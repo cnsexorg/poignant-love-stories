@@ -15,53 +15,47 @@
     "bride",
     "mother",
     "divorce",
-    "suicide"
+    "chest",
+    "weaving"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "《孔雀东南飞》，《玉台新咏》",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E5%AD%94%E9%9B%80%E4%B8%9C%E5%8D%97%E9%A3%9E%E3%80%8B%EF%BC%8C%E3%80%8A%E7%8E%89%E5%8F%B0%E6%96%B0%E5%92%8F%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "《古诗为焦仲卿妻作》（《孔雀东南飞》），《玉台新咏》卷一，识典古籍全文库",
+      "url": "https://www.shidianguji.com/book/CADAL02068327/chapter/1l1tv3c0wisdk",
+      "note": "长诗原文：兰芝织素、阿母逼休、仲卿陈情、临别留物、太守下聘、青庐赴水、合葬华山各节依此核对；三日断五匹、箱帘六七十、赍钱三百万、杂彩三百匹、从人四五百等数量均出自原诗。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Peacocks Fly Southeast",
-      "url": "https://www.britannica.com/search?query=The%20Peacocks%20Fly%20Southeast",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "中国国家图书馆，《〈孔雀东南飞〉研究》PDF 论文",
+      "url": "https://www.nlc.cn/upload/attachments/2026-05-15/bc33380e.pdf",
+      "note": "用于核对诗中服制、婚俗（青庐、丝履、聘礼）与汉代庐江地方背景；诗句异文以原诗通行整理本为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: bride",
-      "url": "https://www.metmuseum.org/art/collection/search?q=bride",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Chest for Storing Garments, 1400s, lacquered wood with mother-of-pearl inlay, Cleveland Museum of Art (148009)",
+      "url": "https://www.clevelandart.org/art/148009",
+      "note": "中国传统嫁妆箱笼的实物参照；画面为明代漆器衣箱，不作为焦刘故事现场。"
     }
   ],
   "image_ids": [
-    "cma-679036-kongque-dongnan-fei",
     "cma-148009-kongque-dongnan-fei",
+    "cma-679036-kongque-dongnan-fei",
     "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Mother with Sons Playing Music",
     "Cleveland Museum of Art, CC0: Chest for Storing Garments",
+    "Cleveland Museum of Art, CC0: Mother with Sons Playing Music",
     "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
   ],
   "sensitivity": "content_note",
-  "content_note_zh": "故事涉及自杀或自尽情节，以概述处理，不描写具体方法。",
-  "content_note_en": "The story involves suicide or self-harm, summarized without describing methods.",
+  "content_note_zh": "故事涉及自尽情节，以概述处理，不描写具体方法。",
+  "content_note_en": "The story involves suicide, summarized without describing methods.",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

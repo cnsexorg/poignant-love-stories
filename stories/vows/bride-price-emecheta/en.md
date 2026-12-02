@@ -1,45 +1,19 @@
 # The Bride Price
 
-## I
+At the school in Lagos, Aku-nna held her exercise book under her arm and waited for the closing bell. The concrete corridor burned in the sun, chalk dust lay in the blackboard tray, and somewhere down the street a vendor called out his palm wine. Her teacher, Chike Ofulue, stood by the lectern collecting work; his shirt was washed pale, and his register opened at her page.
 
-In Africa in 1976, The Bride Price begins to be told. It does not pretend to be a document: In a Lagos school, Aku-nna falls in love with a poor teacher; her stepfather has already agreed to another bride price. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The way home went through a narrow lane, corrugated iron roofs pressing low overhead, the air smelling of dried fish and firewood. She and her brother walked behind their mother while neighbors greeted them in Igbo. Their father, Ezekiel Odia, had worked the docks and the workshops; his leg was injured, and at first they thought it only tiredness. Herbs were laid on it, the swelling did not go down, and only then was he taken to hospital. The door of that room was never pushed open by him coming home.
 
-## II
+Aku-nna's name means "father's wealth" in Igbo. Her father had raised her and her brother Nna-nndo in Lagos; her mother, Ma Blackie, had gone back to the country for a time to seek a child. When the news reached the village, the mother married her late husband's elder brother Okonkwo according to custom, and took the two children back to the family compound at Ibuza. Vines climbed the mud walls, cassava slices dried in the yard, and the wooden stools for ancestors stood at the center of the main room.
 
-The Bride Price is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+Her stepfather Okonkwo took charge of the household. He meant to win the title of a chief, and the ceremonies and feasts for kinsmen all cost money, so he came to see Aku-nna as a bride price he would one day recover. The elders sat on wooden stools in the main room, weighing which family was well off and what price they could offer; he listened and nodded, counting his daughter's value into his own expenses. People in the compound said a girl raised at home brought her parents a just return in bride price. He began asking which young men had solid enough means to provide cloth, goats, palm wine, and cash. Aku-nna had been schooled in Lagos and did well in her lessons; she might have stayed on to teach and live on her own wages, but once they returned to the village, one door after another closed on that road.
 
-## III
+When she was fifteen, her monthlies came. She hid it at first, afraid that once it was known, suitors would call at once. In class Chike went through the textbook page by page; Aku-nna sat in the front row and listened more closely than anyone. He noticed the sentences in her exercises, and the difficulties at home. They spoke little, exchanging a hurried word or two in the corridor or at the school gate; back in the compound she went over his lessons again. Chike understood her trouble and helped her keep it hidden. The two met quietly between the school and the compound, and their feeling for each other deepened little by little. Chike came from an Osu family, descendants of slaves sent to the mission schools in the early colonial years; under the old compound rules, Osu and non-Osu could not marry. His own people were not poor, and were willing to offer a respectable bride price, yet the stigma of that lineage stood in the way.
 
-She runs away and marries; her husband cannot pay the full price, and her mother says a marriage without it will not hold. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Bride Price, that is where the ordinary and the irreversible meet.
+One suitor after another called. Okonkwo received the matchmakers in the main room; the bride-price list lay spread on the wooden stool: rolls of cloth, goats, jars of palm wine, cash. The messengers went back and forth, raising the figures between the two houses. A limping young man named Okoboshi and his family set their eyes on Aku-nna; one night, during the Christmas dance rehearsal, they burst in and carried her off, meaning to make the match a done thing. She escaped from that house and went to Chike.
 
-## IV
+The two were joined privately as man and wife. They did not hold the family feast first; before a few people they acknowledged the marriage. Chike's people prepared the bride price according to custom and sent it to Aku-nna's family. Okonkwo, who had taken her mother, and the elders turned the envoys away at the compound gate, would not accept the payment, and would not mark the list. The kinsmen said Osu money could not enter this house; until the price was settled, the match counted for nothing among them. The list was sent back, rolled up against Chike's wall, its edges wrinkled where rain had soaked it.
 
-Tellers of The Bride Price often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Aku-nna carried a fear she never set down plainly for Chike. The elders had an old saying: a girl who leaves home without her bride price paid will be bound by that saying when her time of birth comes, and will not survive. She turned it over at night, unable to tell him the whole of it. The two built their own small house at the edge of the compound, thatch on the roof, a vegetable patch in front. They farmed, kept chickens, mended the thatch like any other couple. Neighbors came in for a drink of water on their way past, and when talk turned to the family, the old barrier still sounded in their voices.
 
-## V
-
-Nothing breaks all at once. In The Bride Price, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-She dies in childbirth; her husband learns only then that she feared her mother’s curse. The story does not follow everyone afterward; it leaves the camera in that place. What a name inside a drum pattern preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Bride Price into a chapter of a novel. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a name inside a drum pattern is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Bride Price to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-To read The Bride Price today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Bride Price have gone elsewhere? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Bride Price alive.
-
-## XI
-
-The Bride Price leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Bride Price is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Later she conceived. When her labor came, she did not survive it, and died on the birthing bed. Only then did Chike learn how long she had carried that fear. The returned bride-price list still lay rolled in the corner, its writing blurred by damp, and no one ever added what was missing.

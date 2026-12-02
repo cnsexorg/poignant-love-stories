@@ -1,45 +1,17 @@
 # The Three Caskets
 
-## I
+In the hall at Belmont, three caskets stood side by side on the long table. One was gilded, its surface polished bright enough to mirror a face; one chased with silver in fine scrolling vine; one bound in lead, grey and dull without a gleam. An inscription was carved on each face, and Portia stood to one side. Her father had left this arrangement when he was alive: the suitor who did not look to rank or dowry, but chose the right casket out of the three, would marry her.
 
-In Europe, in 1596—this is the setting of The Three Caskets, not a date in an archive. The narrative begins with a small moment: In Belmont, Portia’s father leaves a will: whoever chooses the right one of three caskets wins her. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+When he set this condition down, the father wrote its terms into his will. Before choosing, each suitor swore an oath: if he chose wrong, he would not reveal what he had seen inside any casket, would leave Belmont on the spot, and would never propose to another woman. Seats lined both sides of the hall; servants waited in the colonnade with the casket keys. Every caller entered, glanced first at Portia, then at the three caskets, weighing whether he had the means to gamble on this.
 
-## II
+Portia's days at Belmont were not easy. She had her estate and the arrangement her father left, yet could not choose a husband herself; with every suitor who came, she could only stand aside and watch. Her waiting-woman Nerissa kept track of the visitors: the Neapolitan prince talked only of horses, the Count Palatine sat frowning, the Frenchman smiled at everyone, the English baron could not learn the local customs, and the Scottish lord still owed money. These men stood before the caskets once, heard the talk around them, and left Belmont without really opening one. Portia sometimes felt that this arrangement her father had set down was like a gate; who passed through it was not for her to say.
 
-To understand The Three Caskets, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+The Prince of Morocco came first. He stopped before the gilded casket, whose inscription read: "Who chooseth me shall gain what many men desire." Gold, he said, was prized by all; jewels and titles were worthy of such a casket. He would not choose the lead, which asked a man to give and yielded nothing in return, unfit for so high a suit. The people in the hall watched him take the gold casket's key. The lid opened, and inside there was no portrait, only a fool's head with a scroll: "All that glisters is not gold." The prince withdrew, left the country by his oath, and said to no one what the casket held.
 
-## III
+Next came the Prince of Arragon. The silver casket read: "Who chooseth me shall get as much as he deserves." He thought himself worthy of Portia, and disdained the gold casket's chase after the world's common praise. He weighed the silver in his hand, saying his rank and breeding entitled him to this match without presumption. He passed the gold, would not stake anything on lead, and judged the silver fitting his house. The lid of the silver casket opened to the portrait of a blinking idiot, with a scroll saying he had come to the wrong place. He did not linger; he packed his baggage and left Belmont, keeping the oath of silence.
 
-The Prince of Morocco chooses gold, the Prince of Aragon silver; Bassanio chooses lead, and finds Portia’s portrait. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Three Caskets, that is where the ordinary and the irreversible meet.
+Bassanio, the suitor from Venice, stood in the hall a while. First he looked at the gold casket's inscription about what many men desire, then at the silver's about what one deserves, and at last his gaze settled on the lead. He went to the lead casket. Its inscription read: "Who chooseth me must give and hazard all he hath." He thought of things that win by outward show: a face that looks golden, a boastful title, a fine dress worn over emptiness. Gold and silver both beckoned a man to pick the one that looked valuable; he chose lead instead. Before the lid was opened, a song ran through the hall, asking where fancy was bred, in heart or in head. The lead casket opened to Portia's portrait, and beside it a scroll of congratulation, saying his eyes had found their own inheritance.
 
-## IV
+The people in the hall gathered round. When the portrait was taken out, Portia let go the breath she had held for so many days. She entrusted him with her estate and the standing of this house, and gave him a ring as pledge, asking him to wear it and neither lose the ring nor let another take it. The two earlier princes had staked their journey and their name, and both had lost to outward show; this one had staked all his longing before he stepped into the room inside the lead casket. What her father had gambled for when he left this casket arrangement was a man who would not be moved by gold and silver.
 
-What keeps The Three Caskets alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
-
-## V
-
-The turn in The Three Caskets is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-He chooses rightly, because her father knew that a man who chooses lead will not look only at the surface. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Three Caskets are rarely the people who lived it. They shape it into a play and choose details according to their own time; a line in a parish register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Three Caskets again, and the ending matters less than the reason they found in 1596, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Three Caskets today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Three Caskets have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Three Caskets alive.
-
-## XI
-
-So what The Three Caskets leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Three Caskets is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The three caskets still stood on the table. The fool's head from the gold casket and the idiot's likeness from the silver had been taken out, their lids left open; the lead casket stayed where it was, its bottom still lined with the velvet that had held the portrait, a shallow press mark from the portrait frame along its edge. The hall quietened. The men who had sworn their oath took to the road, and no one read the scrolls inside aloud to outsiders.

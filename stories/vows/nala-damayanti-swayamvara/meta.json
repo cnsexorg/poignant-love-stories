@@ -14,54 +14,47 @@
   "motifs": [
     "swayamvara",
     "gods",
-    "letter",
-    "swan"
+    "swan",
+    "garland"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "The Mahabharata, Nala and Damayanti",
-      "url": "https://archive.org/search?query=The%20Mahabharata%2C%20Nala%20and%20Damayanti",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "The Mahabharata, Book 3: Vana Parva, Nalopakhyana Parva, Section LVII ( Ganguli translation), ibiblio",
+      "url": "https://www.ibiblio.org/sripedia/ebooks/mb/m03/m03057.htm",
+      "note": "史诗译本原文：达摩衍蒂在五位那罗形影中凭眨眼辨认凡人、以花环选中那罗、诸王惊叹、诸神赐福各节依此核对；四位天神、花环、赐恩典数目出自本节。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Wisdom Library, \"Story of Damayantī\" (Puranic Encyclopaedia)",
+      "url": "https://www.wisdomlib.org/hinduism/compilation/puranic-encyclopaedia/d/doc241514.html",
+      "note": "用于核对天鹅传信、诸神化作那罗形貌、隐身入内室、祈祷显相等情节次序；属史诗传统的整理条目。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Damayanti Chooses",
-      "url": "https://www.britannica.com/search?query=Damayanti%20Chooses",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: swayamvara",
-      "url": "https://www.metmuseum.org/art/collection/search?q=swayamvara",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "A blindfolded suitor is brought before a princess (recto), 1755, Cleveland Museum of Art (170872)",
+      "url": "https://www.clevelandart.org/art/170872",
+      "note": "印度莫卧儿宫廷选婿/求婚题材细密画，作为厅堂求婚场面的视觉参照；画面并非那罗与达摩衍蒂。"
     }
   ],
   "image_ids": [
-    "cma-169257-nala-damayanti-swayamvara",
-    "cma-135837-nala-damayanti-swayamvara",
-    "met-37955-rama-hermitage"
+    "cma-170872-chitra-leaving",
+    "cma-137648-damayanti-bangle",
+    "cma-147562-damayanti-bangle"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Maharana Jagat Singh Attending the Raslila",
-    "Cleveland Museum of Art, CC0: Birth of the Buddha",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: A blindfolded suitor is brought before a princess",
+    "Cleveland Museum of Art, CC0: The magician disguised as a Brahman returns to claim his \"daughter-in-law\"",
+    "Cleveland Museum of Art, CC0: Pair of Bangles"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

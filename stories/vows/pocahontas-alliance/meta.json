@@ -15,46 +15,47 @@
     "marriage",
     "land",
     "peace",
-    "tobacco"
+    "tobacco",
+    "treaty"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Ralph Hamor, A True Discourse",
-      "url": "https://openlibrary.org/search?q=Ralph%20Hamor%2C%20A%20True%20Discourse",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "John Rolfe, \"Letter to Sir Thomas Dale\" (1614), Encyclopedia Virginia (reproducing the original letter)",
+      "url": "https://encyclopediavirginia.org/entries/letter-from-john-rolfe-to-sir-thomas-dale-1614",
+      "note": "同期书信记录：罗尔夫信中关于爱慕、宗教教化与殖民地和平三重动机的措辞依此核对；条目附原文与学术评述，立场仍属殖民地一方。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Price of Alliance",
-      "url": "https://www.britannica.com/search?query=The%20Price%20of%20Alliance",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), Library of Congress digitized record gdcmassbookdig.truediscourseofp00hamo",
+      "url": "https://www.loc.gov/resource/gdcmassbookdig.truediscourseofp00hamo/",
+      "note": "同期历史记述：罗尔夫求婚、与波卡洪塔斯成婚、婚后和平与贸易、俘虏归还等条约线索依此核对；Hamor 为殖民地当局成员，记述立场偏向定居者一方。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Minnesota State University Pressbooks, \"The Tale of Pocahontas (1614)\"",
+      "url": "https://minnstate.pressbooks.pub/ushistory1/chapter/tale-of-pocahontas-1614/",
+      "note": "美国史教材章节：核对 1607 定居、1614 婚礼、1616 赴英、1617 卒于格雷夫森德及托马斯·罗尔夫一支；供殖民背景与年代交叉核对。"
     }
   ],
   "image_ids": [
-    "cma-109680-pocahontas-alliance",
-    "cma-109240-pocahontas-alliance",
-    "cma-300132-pocahontas-alliance"
+    "cma-151785-pocahontas-john-smith-first-meeting",
+    "cma-113876-pocahontas-rolfe-wedding",
+    "cma-109680-pocahontas-alliance"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Water Jar (Olla) with Rosettes",
-    "Cleveland Museum of Art, CC0: Arkville Landscape",
-    "Cleveland Museum of Art, CC0: Peony Border Floor Lamp"
+    "Cleveland Museum of Art, CC0: Bowl (pocahontas john smith first meeting)",
+    "Cleveland Museum of Art, CC0: Wedding Jar",
+    "Cleveland Museum of Art, CC0: Water Jar (Olla) with Rosettes"
   ],
   "sensitivity": "content_note",
-  "content_note_zh": "故事涉及殖民征服、种族暴力与文化冲突，以批判性概述处理。",
-  "content_note_en": "The story engages colonial conquest, racial violence, and cultural conflict, handled in critical summary.",
+  "content_note_zh": "故事涉及殖民征服、种族暴力与文化冲突，以批判性概述处理；不重演浪漫化的拯救叙事。",
+  "content_note_en": "The story engages colonial conquest, racial violence, and cultural conflict, handled in critical summary; romanticized rescue narratives are not repeated.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

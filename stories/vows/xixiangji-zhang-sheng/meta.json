@@ -15,53 +15,47 @@
     "temple",
     "siege",
     "promise",
-    "examination"
+    "examination",
+    "letter"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "王实甫《西厢记》",
-      "url": "https://openlibrary.org/search?q=%E7%8E%8B%E5%AE%9E%E7%94%AB%E3%80%8A%E8%A5%BF%E5%8E%A2%E8%AE%B0%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "王实甫《西厢记》第一本，识典古籍全文库",
+      "url": "https://www.shidianguji.com/book/NGJ89241199902136545856/chapter/1lpfkmiyc2ivj",
+      "note": "杂剧原文：普救寺相遇、孙飞虎围寺、老夫人当众许婚、张生修书杜确解围、筵席上改兄妹名分、红娘传书各节依此核对；莺莺年十九、旧约郑恒、应举条件出自剧本文本。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "王实甫《西厢记》第五本，古诗文网读本",
+      "url": "https://m.gushiwen.cn/guwen/bookv_46653FD803893E4F172003D49F461B5.aspx?id=0a1b46d2b21a956f26447f87d5f333c5",
+      "note": "后期剧本文本对照：红娘拷问辩理、老夫人以科举为条件、长亭送别及后段团聚线索依此核对；读本为通行整理本，曲文异文以识典古籍原文为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Promise in the Western Wing",
-      "url": "https://www.britannica.com/search?query=The%20Promise%20in%20the%20Western%20Wing",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: temple",
-      "url": "https://www.metmuseum.org/art/collection/search?q=temple",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Story of the Western Chamber – The Delivery of the Love Letter, Cleveland Museum of Art (679094)",
+      "url": "https://www.clevelandart.org/art/679094",
+      "note": "《西厢记》题材版画，作为红娘传书与西厢内室情节的视觉参照；画面为后世刊本插图，不对应杂剧具体场次。"
     }
   ],
   "image_ids": [
-    "cma-132924-xixiangji-zhang-sheng",
-    "cma-679367-xixiangji-zhang-sheng",
-    "met-51081-plowing-weaving"
+    "cma-679094-eileen-chang-hu",
+    "cma-711643-yingying-zhang-sheng",
+    "cma-151033-lu-you-tangwan"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Landscape Album in Various Styles: Spring Plowing",
-    "Cleveland Museum of Art, CC0: Praying Mantis on a Lychee",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Story of the Western Chamber – The Delivery of the Love Letter",
+    "Cleveland Museum of Art, CC0: View of the Gardens and Buddhist Temple of Pekin",
+    "Cleveland Museum of Art, CC0: Two Women with Needlework in a Garden"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《西厢记的婚约》写中国·普救寺在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",
+  "content_note_zh": "《西厢记的婚约》写普救寺在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",
   "content_note_en": "In \"The Promise in the Western Wing\", war, death, and displacement form the background. The narrative summarizes these passages and does not describe combat in detail.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

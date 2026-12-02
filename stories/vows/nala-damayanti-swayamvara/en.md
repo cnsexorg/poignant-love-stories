@@ -1,47 +1,19 @@
 # Damayanti Chooses
 
-## I
+In the swayamvara hall of Vidarbha, the rulers sat in rows by country. A carpet ran from the gate to the raised platform; on the trays were betel leaves, garlands, and copper jars of water, while attendants tethered horses along the colonnade. Damayanti walked in carrying a fresh jasmine garland, the petals still damp with morning dew, their scent rising against her wrist. She was to choose her husband from among these men herself.
 
-In South Asia in a period the sources leave deliberately vague, Damayanti Chooses begins to be told. It does not pretend to be a document: In the palace of Vidarbha, Damayanti is to choose a husband; gods and kings assemble. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+It began with a swan. Nala was king of Nishadha, handsome and brave, skilled in horsemanship and in the sacrifices. The sage Narada spoke to him of Damayanti, daughter of King Bhima of Vidarbha, saying she was beautiful and wise beyond compare in the land. Nala took the words to heart. The capital of Nishadha lay near forests and pastureland; he ruled justly and never neglected a sacrifice. After hearing Narada's account, he often sat alone in the garden, turning the affairs of Vidarbha over in his mind. He did not send an embassy to sue for her; he gave his thought to a single bird. By the garden pool he caught a golden swan and charged it to carry his message. The bird flew over plains and rivers and dropped into the palace grounds of Vidarbha, settling at the edge of the lotus pool where Damayanti sat.
 
-## II
+By the pool the swan turned its head and asked whether she wished to see this man. Damayanti did not answer at once, her fingertip stirring the lotus shadow on the water. She said she had never set eyes on him, yet his features were already fixed in her mind from the description. The swan beat its wings and flew back to Nishadha to carry her words to Nala.
 
-The world inside Damayanti Chooses has rules, but they are the rules of a an epic, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+The swan described Nala's face, his conduct, and his kingdom. She could not say why she grew so restless; once she had heard that name, it stayed with her day and night. She ate little and thinned, sitting with her hand on her knee and staring at the water. Her handmaids saw this and reported it to King Bhima. The king read that his daughter had reached marriageable age, and sent word to every realm: a swayamvara would be held for Damayanti, and any king or prince might come, with his horses and his retinue.
 
-## III
+The invitations went out to the royal cities. Some rulers came with long trains of elephants; some princes drove four-horse chariots, attendants carrying gifts behind them. The open ground outside the hall filled with tethered horses, and fruit and woven cloths from many lands were laid out in the colonnade. Behind her curtain Damayanti heard the reports pass by, name after name, and none touched her; in her heart there was only the man the swan had described by the pool.
 
-She sees only Nala; the gods take his form, and four identical figures stand before her. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Damayanti Chooses is not whether they dared, but whether there was anywhere left to stand after daring. For Damayanti Chooses, that is where the ordinary and the irreversible meet.
+Word reached the heavens. Indra, Agni, Varuna, and Yama, hearing of her beauty, set out for the swayamvara too. Clouds hung low on the road, and wind parted on either side of their chariot. They met Nala, knew Damayanti had set her heart on this mortal, and asked him to carry their message to her first. They gave him the power of invisibility, so that he could enter her inner chamber unseen. Nala hesitated at first, then agreed under their charge. He stood before her and delivered the gods' suit: four deities wished to take her as their wife, and offered the dignity of the celestial world in return. Damayanti answered that the one she had chosen in her heart was Nala alone; she would choose no god.
 
-## IV
+On the day of the swayamvara, the four gods took Nala's form, and stood in the hall beside the real Nala. Damayanti came forward with the garland and found five identical figures before her, dress, brows, and stature all alike. She stood still, unable to tell one from another, and prayed inwardly to the gods to show her which was her beloved. The gods resumed their true forms and left only Nala's shape standing in that place. She remembered that a mortal's eyes blink, while a god's do not move; she lifted her gaze to each in turn, and slipped the garland around the neck of the one whose eyelids blinked softly.
 
-What keeps Damayanti Chooses alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+When the rulers in the hall saw her choose a mortal man, they broke into exclamations of wonder and regret. Some murmured about this king of Nishadha; others looked over the gifts they had brought, feeling the journey had been for nothing. The gods and the great rishis applauded instead, blessing the union. Each of the four deities gave Nala a boon: Agni promised to be near whenever he thought of him; Yama said he would always keep to righteousness; Varuna promised that water would come to him at a thought; Indra granted him sight of the gods at his sacrifices and the constant company of celestial beings. King Bhima performed the wedding rites according to custom; holy water was poured over their joined hands, and the carriages, elephants, and attendants of the dowry filed out of the palace gate. Nala brought Damayanti back to his own capital, where his people came out to meet them.
 
-## V
-
-The turn in Damayanti Chooses is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-She recognizes his feet and garlands him; after the wedding, their exile begins. The story does not explain everything. a sung episode at a temple fair preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Damayanti Chooses was later told as an epic, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a sung episode at a temple fair preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread Damayanti Chooses, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read Damayanti Chooses today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would Damayanti Chooses end another way? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps Damayanti Chooses alive.
-
-## XI
-
-Damayanti Chooses leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Damayanti Chooses is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
-
-The letter carried by the swan had no signature, only a tiny bird drawn at its edge. Damayanti read it three times before letting the day of the swayamvara be set. She did not know that four gods had put on mortal clothes and were waiting to take their seats in the same row.
+The garland she had carried that day was later hung on a pillar of the palace hall. The jasmine withered and dried, and petal by petal it fell, scattering into the weave of the carpet. The tethering posts in the colonnade emptied row by row as the retinue of every realm set out for home; the water in the copper jars was changed again and again, and the scent settled into the timber beams of the hall.

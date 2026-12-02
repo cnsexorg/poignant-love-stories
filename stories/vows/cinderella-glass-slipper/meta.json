@@ -22,46 +22,39 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "Charles Perrault, Cendrillon",
-      "url": "https://archive.org/search?query=Charles%20Perrault%2C%20Cendrillon",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Charles Perrault, \"Cinderella; or, The Little Glass Slipper\" (Cendrillon), tr. Robert Samber, Anderson/Pitt folktexts archive",
+      "url": "https://sites.pitt.edu/~dash/perrault06.html",
+      "note": "佩罗童话英译文：继母女与两姐、灶边劳作、仙女教母以南瓜、六鼠、蜥蜴化车驾侍从、两夜舞会、午夜限刻、失落玻璃鞋、全城试鞋、宽恕两姐各嫁绅士各节依此核对；佩罗本无削足流血情节，据原译本处理。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "The Blue Fairy Book and Other Fairy Tales, Project Gutenberg eBook #52719 (Perrault tales)",
+      "url": "https://www.gutenberg.org/ebooks/52719",
+      "note": "早期英译本对照本，用于核对玻璃鞋、南瓜车、午夜钟声等母题在通行译本中的写法；译本整理不替代佩罗原文。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Glass Slipper",
-      "url": "https://www.britannica.com/search?query=The%20Glass%20Slipper",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: shoe",
-      "url": "https://www.metmuseum.org/art/collection/search?q=shoe",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Washerwomen, c. 1850, Charles Joseph Grips, Cleveland Museum of Art (133026)",
+      "url": "https://www.clevelandart.org/art/133026",
+      "note": "欧洲十九世纪洗衣女工题材版画，作为灰姑娘灶边劳作处境的视觉参照；画面并非童话场景。"
     }
   ],
   "image_ids": [
-    "cma-146740-cinderella-glass-slipper",
     "cma-133026-cinderella-glass-slipper",
-    "met-342621-orpheus-engraving"
+    "cma-146740-cinderella-glass-slipper",
+    "cma-112320-dante-beatrice-first-sight"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Glass Cooler (Seau à verre ordinaire)",
     "Cleveland Museum of Art, CC0: Washerwomen",
-    "The Metropolitan Museum of Art, CC0: Orpheus and Eurydice"
+    "Cleveland Museum of Art, CC0: Glass Cooler (Seau à verre ordinaire)",
+    "Cleveland Museum of Art, CC0: Belt for a Lady's Dress"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

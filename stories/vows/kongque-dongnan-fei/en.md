@@ -1,45 +1,21 @@
 # The Peacocks Fly Southeast
 
-## I
+Before the first cockcrow, the wooden shuttle had already crossed Liu Lanzhi's loom for the third time. The sky outside the window paper was still a grey-green darkness, and the click of the treadles covered the wind in the courtyard. She pressed the pedals with her feet and passed the shuttle through; when a warp thread snapped she bent to tie it, and her fingertips came away fine and white where the cord had pressed them. Five pieces of plain silk she finished in three days, yet her mother-in-law still called her slow, slapping curtains and grumbling through the rooms.
 
-In China, around the 3th century—this is the setting of The Peacocks Fly Southeast, not a date in an archive. The narrative begins with a small moment: In Lujiang, Liu Lanzhi rises before dawn to weave; her mother-in-law says she is too slow. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Her husband Jiao Zhongqing was a petty clerk in the Lujiang prefectural office, leaving before dawn for his duties. He came home late, entered first to greet his mother in the hall, then returned to their inner room. Lanzhi had married into the Jiao household at seventeen; at thirteen she had learned to weave silk, at fourteen to cut garments, at fifteen to play the konghou lute, at sixteen to read the classics. Once in the house she spun and wove day and night without an idle hour. The mother-in-law found fault with everything in her bearing, said she acted on her own will and knew no manners, and ordered her son to send the girl back to her own family.
 
-## II
+Zhongqing knelt before his mother to defend his wife. He said his own lot was humble; he had been fortunate to win such a woman, bound to her as man and wife at the marriage knot, and he would keep her company even in the underworld. They had shared only two or three years, and her conduct had never strayed. The old woman struck the bench in anger, asked how he dared speak for his wife, and told him of a virtuous maiden in the eastern household, Qin Luofu by name, whose figure was unmatched. She would arrange that match herself; let him send Lanzhi away at once and keep her no longer. Zhongqing knelt low and swore that if she were dismissed he would never take another wife. His mother would not yield.
 
-The Peacocks Fly Southeast is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+Back in their room he told Lanzhi through his tears that it was not he who drove her out; his mother was the pressure on him. She should go to her family's house for a while, he said; he would report to the office now and return to fetch her before long. Lanzhi did not argue further. She straightened his robe and spoke of the year she had first entered the house: she had followed the elders' ways in serving them, never acting without leave in her steps and speech; she had toiled night and morning, bearing her loneliness in silence. She believed she had done no wrong and had meant to repay their kindness all her days. Now she was still being sent away, and any promise that he would come for her again meant nothing.
 
-## III
+Her trousseau stood along the west wall, some sixty or seventy chests, bound with green-black silk cords. Lanzhi opened them one by one: garments, handkerchiefs, needlework, dressing boxes, each holding things unlike the next. The short jacket with its embroidered waist pattern still shone along the seams; the double red-linen bed-hung had scent sachets at its four corners, and the fragrance lingered for days before it faded. She left these objects in the Jiao house as keepsakes for the road. A person held cheaply made her things seem cheap too, unfit to welcome another bride; yet to leave them behind was a small comfort between them.
 
-She is sent home, her brother forces a new marriage; Jiao Zhongqing comes to her, and they agree to die together. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Peacocks Fly Southeast is not whether they dared, but whether there was anywhere left to stand after daring. For The Peacocks Fly Southeast, that is where the ordinary and the irreversible meet.
+Lanzhi was sent back to the Liu household. Her brothers managed the household affairs in the hall, and matchmakers called one after another. The clerk's envoy spoke of the magistrate's third son, graceful and without peer in the world; Lanzhi refused from behind the curtain. Next the commandery administrator's house sent word of their fifth son, handsome in face and bearing. When her brother heard the administrator's name he accepted before his sister could answer. The administrator's betrothal procession stretched in a long line: three million coins, threaded on black silk; three hundred pieces of colored silk; rare seafood and delicacies brought from the southern ports; four or five hundred attendants walking the broad street of the commandery. On the day the gifts were carried into the Liu yard, the horse-tethering posts were trampled loose.
 
-## IV
+At night Lanzhi folded her trousseau, covering her mouth with a handkerchief as she wept, drops of moisture falling onto the silk and gauze. She knew this marriage was not hers to choose. Zhongqing asked leave from the office and rode to meet her by the roadside. The horses neighed, the wind pulled at their robes. He told her he would find another way out of this change that had befallen them; she answered that both their houses stood in the same hardship, and they would meet again beneath the yellow springs. They held hands, parted, and went home each to their own side.
 
-What keeps The Peacocks Fly Southeast alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+On the wedding day horses and oxen stamped and snorted at the gate, and Lanzhi was led into the bridal tent. Dusk settled, and the yard went quiet. She gathered her skirt, drew off her silk shoes, walked to the edge of the clear pool, and stepped into the water. When Zhongqing heard the news he knew there was no meeting ahead; he lingered beneath the courtyard tree for a long while, then hanged himself from a branch that pointed southeast.
 
-## V
+The two families asked to bury them together, their grave set beside Mount Hua. Pines and cypresses were planted on either side, paulownias and plane trees between. Boughs leaned over boughs, veins met veins. The tale says a pair of birds rose from the grave, called mandarin ducks, raising their heads to call to one another through every watch of the night. Passersby stopped to listen; widows stepped out of their doors to look.
 
-The turn in The Peacocks Fly Southeast is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-She drowns herself, he hangs himself; the two families bury them side by side. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Peacocks Fly Southeast was later told as a poem, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Peacocks Fly Southeast again, and the ending matters less than the reason they found around the 3th century, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The Peacocks Fly Southeast survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Peacocks Fly Southeast end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Peacocks Fly Southeast alive.
-
-## XI
-
-So what The Peacocks Fly Southeast leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Peacocks Fly Southeast is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+No one counted the chests left behind in the Jiao house after that. The silk cords faded with the years, the scent in the sachets was renewed again and again, still hanging at the four corners of the old bed-hang. The pine roots tangled together under the grave soil; the plane branches met in mid-air, and when the wind came through, every leaf on the grave stirred at once.

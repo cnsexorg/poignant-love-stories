@@ -1,45 +1,19 @@
 # The Promise in the Western Wing
 
-## I
+Inside the gate of Pujiu Temple, pilgrims and scholars lodging for the night came and went. The courtyard held old pines, an ancient well, and a half-crumbled cloister; monks swept fallen leaves. Zhang Sheng, carrying his books and lute, passed through Hezhong prefecture and lodged in the western wing. He had read the classics and meant to sit the capital examination; his purse was light, so he took the quietest room in the temple. On a day of incense in the Buddha hall, he saw the Cui daughter Yingying walk past with her maid Hongniang, and the two exchanged a glance in the cloister. Yingying was nineteen; she was escorting her father's coffin home with her mother, and had been resting here. She carried an old betrothal to her cousin Zheng Heng.
 
-The Promise in the Western Wing is a play, set in China around the 13th century. It begins with an ordinary moment: At the Pujiu Temple, Zhang Sheng sees Cui Yingying; rebels surround the temple, and Lady Cui promises her to whoever saves them. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+The Cui household came from a former chancellor's gate. The old lady, her daughter, and the escorting party had taken rooms in the temple, their chests and ritual vessels settled in the side courtyard. The monks treated the household with special deference, and Hongniang walked ahead to announce them wherever they went. Zhang Sheng saw Yingying several times in the cloister; she walked with her head down, Hongniang shielding her from passersby. Back in the western wing he put that day in the hall into a poem.
 
-## II
+The quiet did not last many days before the sound of horses came from outside the hills. The outlaw Sun Feihu surrounded Pujiu Temple with his men, named the Cui daughter Yingying as his demand, and threatened to burn the temple down. The gate was shut; monks and guests gathered in the Buddha hall, the womenfolk hid in the side courtyard, and the well and the grain stores in the yard were counted. In the hall the old lady called monks and laypeople together and made her offer before everyone: whoever drove the raiders away would have Yingying for a wife, regardless of rank. Zhang Sheng stepped forward and said he had an old friend, General Du Que, holding the pass at Puguan, to whom he could write for aid. The old lady agreed on the spot, and everyone in the temple watched him write the letter.
 
-The world inside The Promise in the Western Wing has rules, but they are the rules of a a play, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+The letter was carried out through the siege. Zhang Sheng waited several days in the temple, arranging for monks to keep night watch and asking after news of the relief force. Outside the walls hoofbeats and shouts never rested day or night; the messenger came back to report that General Du's troops were already on the road. Some days later the Puguan cavalry arrived, and the raiders scattered. After the siege was lifted, a thank-feast was laid in the temple; the old lady had a banquet prepared and seated Zhang Sheng in the place of honor, with monks and kinsmen attending.
 
-## III
+After a round of wine, the old lady called Yingying out to pour a toast to Zhang Sheng. She bade Yingying bow to Zhang as an elder brother, and Zhang to treat Yingying as a younger sister. The betrothal promised in public before the siege was turned, over that one banquet, into a sisterly tie. The old lady's words were courteous and complete: Zhang had saved them, the Cui house was grateful, yet Yingying already had the old pledge to Zheng Heng and could not be promised to another. Zhang Sheng sat at the feast, the wine cup in his hand, and could not speak; Hongniang poured beside him and saw the retraction. After the banquet Zhang fell ill in the western wing, and the messages he sent through Hongniang went one by one to Yingying's room.
 
-Zhang Sheng writes to General White Horse; Lady Cui then says Yingying is already promised to Zheng Heng. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Promise in the Western Wing, that is where the ordinary and the irreversible meet.
+What passed between the two went through the letters in Hongniang's hands. Zhang wrote his heart in short notes; Hongniang carried them to Yingying's window at night. At first Yingying's replies were evasive, the lines of her verse tried and tried again. She held back for her mother's dignity and the old pledge to Zheng Heng, several times sending a returned note; Hongniang carried words between them, drawing the two feelings together little by little. In time the two met privately in the western wing.
 
-## IV
+When the old lady noticed the change in Yingying's bearing, she summoned Hongniang and questioned her about who had arranged the match. Hongniang did not shield herself. She first spoke of the promise the old lady had made in public during the siege; then she said that now the two had met, breaking them apart would only bring shame on the Cui name; in her view the match ought to be acknowledged. One by one she set out the promise made under siege and Zhang's service in driving off the raiders, so that the old lady had no way to refuse.
 
-What keeps The Promise in the Western Wing alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The old lady was moved, yet would not consent outright. She set a condition: Zhang must go to the capital to sit the civil examination, and bring back a rank before he could marry Yingying; without that degree, she would not acknowledge the match. Zhang agreed and packed his bags for the road. At parting Yingying escorted him to the long pavilion, Hongniang following behind; what they agreed on for the future was pressed into a single word of caution. The frost wind of the road stirred the willows; Yingying poured a cup of wine and watched him take it. This parting waited until he came back from the capital with his rank before he could enter the Cui gate again.
 
-## V
-
-Nothing breaks all at once. In The Promise in the Western Wing, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-Hongniang helps them meet; Zhang Sheng goes to the capital, wins first place, and returns to marry her. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Promise in the Western Wing was later told as a play, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread The Promise in the Western Wing, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Promise in the Western Wing today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Promise in the Western Wing have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Promise in the Western Wing alive.
-
-## XI
-
-So what The Promise in the Western Wing leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Promise in the Western Wing is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+After Zhang left for the capital, the western wing stood empty. Pilgrims still passed through the Buddha hall cloister, and the lodging scholars changed one batch for the next. The shouts of the siege, the promise retracted over the wine, the verse notes carried back and forth at night, all stayed within the walls of Pujiu Temple.

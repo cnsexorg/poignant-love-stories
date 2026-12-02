@@ -1,7 +1,7 @@
 {
   "id": "vows-bride-price-mahabharata-kunti-pandu",
   "title_zh": "贡蒂的婚约",
-  "title_en": "Kunti’s Marriage",
+  "title_en": "Kunti's Marriage",
   "door": "vows",
   "collection": "bride-price",
   "collection_order": 10,
@@ -15,53 +15,47 @@
     "boon",
     "marriage",
     "sons",
-    "alliance"
+    "alliance",
+    "basket"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "The Mahabharata, Adi Parva",
-      "url": "https://archive.org/search?query=The%20Mahabharata%2C%20Adi%20Parva",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "The Mahabharata, Adi Parva, Section CXII (Kunti's childhood, Durvasa's mantra, Karna's birth and the basket), Ganguli translation, ibiblio",
+      "url": "https://www.ibiblio.org/sripedia/ebooks/mb/m01/m01113.htm",
+      "note": "史诗译本：贡蒂（普利塔）为苏罗塞纳之女、贡提波迦养女，侍奉杜罗婆娑得咒语，召苏利耶生迦尔纳，置篮顺河漂走各节依此核对；咒语所生三子与双马童所生二子名号出自 Adi Parva 同部。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Wisdom Library, The Mahabharata (M. N. Dutt translation), Adi Parva chapter index",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc4116.html",
+      "note": "史诗整理条目：核对般度与贡蒂、摩陀丽的王廷联姻、Kindama 诅咒与林舍 niyoga 子嗣线索；属史诗传统的现代整理，不替代梵文原典。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Kunti’s Marriage",
-      "url": "https://www.britannica.com/search?query=Kunti%E2%80%99s%20Marriage",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: boon",
-      "url": "https://www.metmuseum.org/art/collection/search?q=boon",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Marriage of Pradyumna and Rukmavati, page from a Bhagavata Purana, Cleveland Museum of Art (148767)",
+      "url": "https://www.clevelandart.org/art/148767",
+      "note": "印度宫廷婚礼细密画，作为王廷联姻与花环选婿场面的视觉参照；画面并非俱卢人物。"
     }
   ],
   "image_ids": [
-    "cma-314406-mahabharata-kunti-pandu",
-    "cma-163651-mahabharata-kunti-pandu",
-    "met-37955-rama-hermitage"
+    "cma-148767-akbar-jodha",
+    "cma-137864-arjuna-draupadi-wedding",
+    "cma-314406-mahabharata-kunti-pandu"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Feast where Vishnu decides he will incarnate as King Dasharatha’s sons, from Chapters 14–15 of the \"Bala Kanda\" (Book of Childhood) of a Ramayana (Rama’s Journey)",
-    "Cleveland Museum of Art, CC0: The Marriage at Cana (folio 58 verso), from a Mirror of Holiness (Mir’at al-quds) of Father Jerome Xavier",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Marriage of Pradyumna and Rukmavati",
+    "Cleveland Museum of Art, CC0: The king gives his daughter in marriage to a pious man's son",
+    "Cleveland Museum of Art, CC0: Feast where Vishnu decides he will incarnate as King Dasharatha's sons"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "涉及婴儿被放入篮中顺水漂走的情节，按史诗叙述概述处理，不展开弃养细节。",
+  "content_note_en": "The episode in which the infant is placed in a basket and sent downriver is summarized as the epic tells it, without dwelling on abandonment.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

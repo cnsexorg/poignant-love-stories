@@ -1,45 +1,19 @@
-# Kunti’s Marriage
+# Kunti's Marriage
 
-## I
+In the swayamvara hall at Hastinapura, Kunti walked among the kings carrying her garland. She was born Pritha, daughter of Shurasena, and had been raised from childhood by her foster father Kuntibhoja. Princes and envoys from many realms sat in rows; garlands, holy water, and the tokens of marriage lay on the trays, and some brought the fabrics and jewelry of their own country as presents of introduction. Of all these people she chose Pandu, and slipped the garland around his neck. Pandu was of the line of Shantanu and ruled the affairs of Hastinapura; his elder brother was blind, and he spoke and acted for the clan.
 
-Kunti’s Marriage is an epic, set in South Asia in a period the sources leave deliberately vague. It begins with an ordinary moment: In Hastinapura, Kunti is married to the lame King Pandu; she hides a boon. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+The match was an alliance between two powers. Kuntibhoja gave his daughter into the Kuru court, and the palace sent back carriages and betrothal gifts according to the custom of the clan. On the wedding day the procession walked from Kuntibhoja's city to Hastinapura; kinsmen escorted them along the road, torches carried through the dust as far as the palace gate. Kunti entered the palace, first paid her respects to the elders, then received the queen's jewelry, and the rites were completed to the priests' chant.
 
-## II
+Growing up in her foster father's house, Kunti was known for being deliberate and capable. She kept the household halls for her foster mother, received visiting envoys, and kept affairs in order. As news of the swayamvara went out to the cities, her name traveled with it. In the hall she did not take the choice from anyone else's hand; she walked to Pandu herself and offered him the garland.
 
-Kunti’s Marriage is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+Before her marriage, Kunti had served the great sage Durvasa in Kuntibhoja's house. The sage was quick-tempered: water handed him, fires lit, his straw bed arranged, everything had to be done to his liking. Kunti stayed beside him all day without slackening. The sage, his wish satisfied, gave her a mantra: think of any deity in her mind, and that deity would come to her and be joined to her. At first she did not half believe it; she tried it on the sun, and Surya the sun god came, and she bore a son. Afraid that a child born before marriage would bring disgrace on the family, she put the baby in a bamboo basket, covered him with cloth, and let the basket drift down the river. It was before dawn when the basket entered the water; she stood on the bank watching the ripples carry it away until the basket rim was out of sight, then turned back, and told no one.
 
-## III
+In Pandu's palace she kept this matter hidden. Pandu later married Madri as a second queen; Madri came of another house, bringing her own attendants and dowry when she entered. The two queens went with the king to live in the forest.
 
-Before marriage she tested it and called the sun god, bearing Karna; she set the child adrift on a river. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Kunti’s Marriage is not whether they dared, but whether there was anywhere left to stand after daring. For Kunti’s Marriage, that is where the ordinary and the irreversible meet.
+On a hunt, Pandu shot a deer that was in fact a sage and his wife in deer form, joined in intercourse. The sage cursed him: if he approached his own wife, he would die at once. The curse settled on him, and he could never enter his wives' chambers again. He did not dare return to the inner palace, and took the two queens to a forest hermitage in the mountains; yet he had no heir to carry on the royal line. The hermitage was ringed by woods, a stream ran between the stones; they built a grass hut, and attendants brought grain and cloth.
 
-## IV
+After a long time in the forest, Pandu spoke to Kunti of continuing the lineage. The royal succession could not stand without sons; his branch held no standing against the kinsmen in the palace, and if he let it slip, the throne of Hastinapura would not pass to his house. Kunti remembered the mantra Durvasa had given her. She called on Dharma in her mind and bore Yudhishthira; she called on Vayu and bore Bhima; she called on Indra and bore Arjuna. She passed the mantra to Madri, who called on the Ashwins and bore Nakula and Sahadeva. The five boys grew up in the hermitage, raised by the king and the two queens; forest fruit, fish from the stream, and grain the priests brought made them sturdy children. Yudhishthira was upright, Bhima strong of arm, Arjuna skilled with the bow, Nakula and Sahadeva handsome; the brothers practiced weapons at the wood's edge and listened to the Brahmins' readings together.
 
-What keeps Kunti’s Marriage alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Kunti never spoke of the child carried down the river. That son, taken in a bamboo basket, was raised elsewhere and named Karna; he grew to be a warrior on the side of the Kauravas. The five brothers in the hermitage later met him on the battlefield, and neither side knew the blood between them. At night Kunti sat alone, remembering the sound of the basket entering the water, and the breathing of these small children in her arms. She kept the two matters side by side, and did not mention either when anyone asked.
 
-## V
-
-Nothing breaks all at once. In Kunti’s Marriage, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-After marriage she bears five sons, and the child she abandoned later stands against them. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell Kunti’s Marriage are rarely the people who lived it. They shape it into an epic and choose details according to their own time; a sung episode at a temple fair keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read Kunti’s Marriage again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read Kunti’s Marriage today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would Kunti’s Marriage end another way? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps Kunti’s Marriage alive.
-
-## XI
-
-So what Kunti’s Marriage leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Kunti’s Marriage is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+What became of the basket is not closed in the epic. How many bends of the river it carried past, who first heard the crying child on the bank, the legend tells in different ways. Kunti stayed among the succession of Hastinapura, watching her five sons grow up, carrying the mantra, the curse, and the drifted basket all with her.

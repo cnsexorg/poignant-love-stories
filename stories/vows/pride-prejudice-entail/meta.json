@@ -15,53 +15,47 @@
     "inheritance",
     "marriage",
     "money",
-    "sisters"
+    "sisters",
+    "deed"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "Jane Austen, Pride and Prejudice",
-      "url": "https://openlibrary.org/search?q=Jane%20Austen%2C%20Pride%20and%20Prejudice",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Jane Austen, Pride and Prejudice, Project Gutenberg eBook #1342",
+      "url": "https://www.gutenberg.org/ebooks/1342",
+      "note": "小说全文：朗伯恩限定继承、班纳特家五女、柯林斯求婚与被拒、夏洛蒂定亲、宾利与简、达西两次求婚、莉迪亚私奔各节依此核对；两千镑年进项、四千镑嫁妆、每女一千镑份例等数字出自原书。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "University of Pennsylvania Libraries, Online Books Page: Pride and Prejudice, Gutenberg lookup #1342",
+      "url": "http://digital.library.upenn.edu/webbin/gutbook/lookup?num=1342",
+      "note": "大学图书馆对该 Gutenberg 文本的书目著录，用于核对版本与出版年份（1813）。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Entailed Estate",
-      "url": "https://www.britannica.com/search?query=The%20Entailed%20Estate",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: inheritance",
-      "url": "https://www.metmuseum.org/art/collection/search?q=inheritance",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Portrait of the Ladies Amabel and Mary Jemima Yorke, c. 1761, Cleveland Museum of Art (122349)",
+      "url": "https://www.clevelandart.org/art/122349",
+      "note": "十八世纪英国贵族少女肖像，作为班纳特姐妹所处的教养与门第氛围的视觉参照；画面并非小说人物。"
     }
   ],
   "image_ids": [
     "cma-122349-pride-prejudice-entail",
     "cma-518715-pride-prejudice-entail",
-    "met-340717-hector-farewell"
+    "cma-98908-house-by-sea"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Portrait of the Ladies Amabel and Mary Jemima Yorke",
     "Cleveland Museum of Art, CC0: Luton Park, Bedfordshire",
-    "The Metropolitan Museum of Art, CC0: Hector taking leave of Andromache: the Fright of Astyanax"
+    "Cleveland Museum of Art, CC0: South Sea House, Dividend Hall"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }
