@@ -22,39 +22,39 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "Ralph Hamor, A True Discourse",
-      "url": "https://openlibrary.org/search?q=Ralph%20Hamor%2C%20A%20True%20Discourse",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), full text, Virtual Jamestown, College of William & Mary",
+      "url": "https://www.virtualjamestown.org/exist/cocoon/jamestown/fha/J1004",
+      "note": "同期一手记述：波瓦坦之女受洗、与英国人成婚、殖民地与部族休战；本文1614年婚事、家居与两边往来的骨架依此记录。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Child of Two Worlds",
-      "url": "https://www.britannica.com/search?query=The%20Child%20of%20Two%20Worlds",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopedia Virginia, \"Ralph Hamor (bap. 1589–by October 11, 1626)\"",
+      "url": "https://encyclopediavirginia.org/entries/hamor-ralph-bap-1589-by-october-11-1626/",
+      "note": "弗吉尼亚大学线上百科对哈莫在殖民地任职、《True Discourse》成书时间与所载绑架、受洗、婚事的梳理；用于核对年代与事件次序。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Mother and Child, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/162297",
+      "note": "母子题材作品，作为家中抚育幼子这一日常动作的参照；作品本身不绘波卡洪塔斯母子。"
     }
   ],
   "image_ids": [
     "cma-162297-pocahontas-rolfe-family",
-    "cma-136911-pocahontas-rolfe-family",
-    "cma-94633-pocahontas-rolfe-family"
+    "cma-151017-pocahontas-rolfe",
+    "cma-113876-pocahontas-rolfe-wedding"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Mother and Child",
-    "Cleveland Museum of Art, CC0: View of Florence",
-    "Cleveland Museum of Art, CC0: An Art Student of Paris"
+    "Cleveland Museum of Art, CC0: Bandolier (Shoulder) Bag, beadwork, 1880s?",
+    "Cleveland Museum of Art, CC0: Wedding Jar, c. 1900"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《两个世界的孩子》写的是北美·詹姆斯敦的一段关系，丧亲与哀悼在其中若隐若现；叙述只保留情感轮廓，不描写死亡细节。",
-  "content_note_en": "In \"The Child of Two Worlds\", farewell and mourning shape the story. Passages involving death are summarized rather than depicted.",
+  "content_note_en": "\"The Child of Two Worlds\" follows a relationship at Jamestown, North America; bereavement and mourning remain in the background, kept to an emotional outline without detail.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

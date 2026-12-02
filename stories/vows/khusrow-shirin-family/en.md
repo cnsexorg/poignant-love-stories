@@ -1,45 +1,21 @@
 # The Son’s Blade
 
-## I
+That night in the palace at Ctesiphon, corridor lamps were lit one after another. Khosrow Parviz sat on the cushions of the inner chamber, a wine cup at hand. After a close advisor reported the border news, he waved the men away. Outside, cypress trees stood in the royal garden; when the wind moved, their leaves rustled. Young Shiruya stood on the other side of a colonnade and did not enter. He waited until his father's figure had passed behind the curtain, then walked back toward his own quarters. The blade at his side tapped lightly with each step, the clink of armor kept low.
 
-The Son’s Blade is a poem, set in the Middle East and Persia around the 12th century. It begins with an ordinary moment: In Ctesiphon, the son of Khusrow and Shirin grows up; his gaze at his father grows colder. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+The poem tells this old matter of one Sasanian Persian house. Khosrow had been king for years, his seat secure, the palace busy with visitors. He had married and loved more than one woman; Shirin was the one who stayed beside him later, an Armenian princess who knew painting and understood the strain of ruling. The palace days ran as before: doors opened at dawn, first the homage of courtiers, then feasts, the hunt, music in the afternoon. Father and son moved through this one palace, met, bowed, asked after health, while what each held in his heart was never laid on the table.
 
-## II
+The compound was large, its rooms nested layer on layer. The cushions of the inner chamber changed with the season: thick felt in winter, woven brocade in summer. The kitchen worked all day preparing wine, roasted meat, and cut fruit; attendants carried copper ewers back and forth and swept the courtyards. Shirin's own yard held a well and a small rack for drying herbs; she looked after the king's food and drink and the assignments of her maids. Each day she sorted the schedule: when to pay homage, when to receive visitors, when the king rested. She did not take sides in court faction; she kept the inner household orderly.
 
-The world inside The Son’s Blade has rules, but they are the rules of a a poem, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. kinship is shaped by that arrangement.
+Shiruya was the eldest in his father's line, and gradually his own retinue and advisors gathered around him. The king was alive, but his standing as heir hung suspended; everyone privately reckoned how long the succession would drag. Each day he took his station in his father's hall, listened to the business of state, watched his father sit on that throne, watched who stepped forward first to answer. Gifts, fiefs, and guards in the palace were checked through his hands; he noted which share was thick, which thin. The blade at his side had been given when he came of age, its sheath lined with bone. He wore it as a matter of course, and only cleaned it back in his own room at night.
 
-## III
+His father's body weakened year by year. The cough increased; he sat long on cushions and went less often to the hunt. Some courtiers began to walk both ways, taking their answers first to the prince's quarters, then repeating them in the inner chamber. Shirin kept watch over the king's daily life in her own quarters, brought medicine, received visitors for him when he could not rise. She saw the stirrings in the prince's yard, but told only trusted servants beside the king, and did not speak of it in public. The conversation that ought to have been spoken between father and son was never started by either.
 
-He stages a coup and shuts his father in a dungeon; Khusrow says, I taught you to hunt, not to kill me. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Son’s Blade is not whether they dared, but whether there was anywhere left to stand after daring. For The Son’s Blade, that is where the ordinary and the irreversible meet.
+The change came in one night. The palace guards were replaced, the inner chamber's door closed from outside. In the telling of the poem, Shiruya led his people into his father's dwelling; the throne stood empty, the old man on his sick bed. By morning what the blade had done was through the palace: the king was dead in his own house, killed by his own son. The flags through the palace were changed; the prince sat on that throne, and those who had been close to his father were some sent away, some bowing in submission.
 
-## IV
+Around that night the servants in the yards each heard the stir; some ran back to their rooms and shut the door, some stood in the colonnade without a sound. By morning the inner chamber was cleared, the dishes removed, the cushions replaced, as if no commotion had passed there. Who had kept which door that night, who had carried which message, the palace understood in silence. Shirin was placed in a side yard, her comings and goings watched; she rose each day as before, ordering the maids to prepare water and warm medicine, only with twice the guards around her yard.
 
-Tellers of The Son’s Blade often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Shirin was kept within the new king's sight. She had been the old king's companion; by the old customs of the court, such a woman was either taken into the new king's household or sent out. The new king desired her; she did not consent, nor did she break with him outright. The request she made was to bury the old king with royal rites, in a tomb high enough to look over the capital. After the funeral, she kept watch at the grave for several days.
 
-## V
+The poem gives only a few strokes to what followed: she ended her own life at the tomb and was buried beside the old king. Others could read what she chose, but not what she thought in those final days. No dialogue between her and the new king was left in the ground, and no one recorded the words she spoke at the grave.
 
-The turn in The Son’s Blade is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-The son kills the father and is soon killed himself; Shirin sits between two graves. Then the narrative closes the door quietly: a line of poetry keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Son’s Blade are rarely the people who lived it. They shape it into a poem and choose details according to their own time; a line of poetry keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Son’s Blade to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-To read The Son’s Blade today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Son’s Blade be different? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Son’s Blade alive.
-
-## XI
-
-The Son’s Blade leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Son’s Blade is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The throne had changed hands, and the corridor lamps were still lit one after another at night. The cypress leaves moved in the wind as they had before. That blade, after cleaning, hung back in the prince's own quarters, and no one mentioned what it had done that night. New cushions were laid in the inner chamber, the wine cup still set at hand; only the person sitting on the cushion was different.

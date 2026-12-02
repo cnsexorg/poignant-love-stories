@@ -13,48 +13,48 @@
   "form": "history",
   "motifs": [
     "mother",
-    "chief",
     "exile",
-    "empire"
+    "cattle",
+    "queen mother"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Zulu oral tradition; H. Rider Haggard, Nada the Lily",
-      "url": "https://openlibrary.org/search?q=Zulu%20oral%20tradition%3B%20H.%20Rider%20Haggard%2C%20Nada%20the%20Lily",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "\"Queen Nandi ka Bhebhe: the forgotten mother of the Zulu nation\", Central African Journal of Humanities, Vol. 23 No. 4 (2025)",
+      "url": "https://www.ingentaconnect.com/content/routledg/cafi/2025/00000023/00000004/art00026",
+      "note": "依据祖鲁口述记述整理的研究：恩南迪出身朗根尼、与桑赞加科纳结合、沙卡幼年母子受排挤、流亡姆特瓦、后来为太后、1827年去世；本文母子流亡与居家骨架依此核对，诗化细节不作信史断言。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Shaka’s Mother",
-      "url": "https://www.britannica.com/search?query=Shaka%E2%80%99s%20Mother",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Mother and Child Figure, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/112818",
+      "note": "非洲母子造像，作为母亲背负、抚育幼子这一动作的器物参照；造像族群与祖鲁不同，仅作母职意象。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Necklace (Amazipho), Zulu beadwork, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/168479",
+      "note": "祖鲁编珠颈饰，作为文中珠串与编珠日常的器物参照；作品年代晚于故事时期，仅作工艺与材质参照。"
     }
   ],
   "image_ids": [
     "cma-112818-shaka-nandi",
-    "cma-95503-shaka-nandi",
-    "cma-168738-shaka-nandi"
+    "cma-168479-shaka-brothers",
+    "cma-153765-widow-song"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Mother-and-Child Figure",
-    "Cleveland Museum of Art, CC0: Kerchief (tensifa)",
-    "Cleveland Museum of Art, CC0: Power figure (nkisi)"
+    "Cleveland Museum of Art, CC0: Mother and Child Figure, wood, early 1900s",
+    "Cleveland Museum of Art, CC0: Necklace (Amazipho), glass beadwork, Zulu, 1800s",
+    "Cleveland Museum of Art, CC0: Commemorative Figure (Lefem), wood and pigment, 1800s"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《沙卡的母亲》把约 1787 年的南非·祖鲁兰放在战争阴影下，死亡与流离只作为背景带过。",
-  "content_note_en": "\"Shaka’s Mother\" is set against war and displacement; death and violence are kept in the background and summarized.",
+  "content_note_zh": "《沙卡的母亲》涉及南非·祖鲁兰的族群排挤与丧亲；叙述只保留日常与轮廓，不展开冲突场面。",
+  "content_note_en": "\"Shaka's Mother\" touches on clan exclusion and bereavement in Zululand, South Africa; the narrative keeps to daily life and outline, without elaborating conflict scenes.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

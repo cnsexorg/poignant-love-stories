@@ -1,45 +1,19 @@
 # The Web She Unwove
 
-## I
+By night the hearth was moved beside the loom, and Penelope drew out the warp threads she had woven in by day. The shuttle lay on the crossbeam; the wool gave off a damp, warm smell, and lamp smoke curled along the rafters. Her fingers moved over the half-woven linen and found the knots tied the day before, undoing one, then another. Outside lay the sea of Ithaca; the sound of waves crossed the yard, beat after beat. In daylight she sat at this loom weaving a shroud for the old king Laertes, saying she would choose a husband from among the suitors once the cloth was done. When night came, torches set beside her, she quietly undid what she had made.
 
-In Europe, in a period the sources leave deliberately vague—this is the setting of The Web She Unwove, not a date in an archive. The narrative begins with a small moment: In the palace of Ithaca, Penelope weaves by day and unravels by night; she says she will choose a suitor when the cloth is done. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Odysseus had been gone from home for many years. The war at Troy was over; other men had returned, but he was still on the road. A band of suitors had moved into the palace, holding the halls, slaughtering cattle and sheep each day, drinking the stored wine, wearing down the grain and meat laid by in his house. They pressed around Penelope, urging her to change her answer. She was the king's wife; her son Telemachus was not yet a grown man, and there was no second man in the household to stand at the gate.
 
-## II
+Her device was the cloth. An old man needs a fitting shroud; no household could set that aside. She announced before them all that when the weaving ended she would marry, choosing one of their number. The suitors waited while she worked the loom. By day she wove, the loom clicking, handmaidens spinning beside her; by night, torch in hand, she unpicked the day's work. This went on for three years before anyone noticed why the cloth never seemed to advance.
 
-To understand The Web She Unwove, do not ask which dynasty it belongs to. Ask how it arranges kinship: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+The household order rested on her alone. Each morning she counted how much oil and wheat remained in the store rooms. In the afternoon she received the suitors in the hall and listened to them parade their families and bride-gifts. At night she went back to her chamber and first checked that her son was asleep. The seating at meals had changed too: the guests took the best places and cut the fattest meat, while she and her son ate a share apart. She had the maids enter every jar of stored wine in a record, which one was opened, how much remained. Telemachus grew taller day by day and began to speak a few words in his mother's defense, but he was young and could not hold off the whole yard of guests. The old nurse Eurycleia made her bed and sometimes urged her to rest; Penelope said tomorrow, and her hands never stopped.
 
-## III
+In the fourth year the secret slipped. Several maids close to her, bribed by the suitors, came on her by night unweaving the cloth and raised the alarm aloud. The men burst into the inner rooms and crowded around the loom, demanding her answer. There was no further excuse for the cloth, so she finished what remained and sat listening to them press her to marry. Her parents sent word from afar urging the match; her son burned with anger as he watched strangers eat away his family's livelihood. She had no second plan; she simply saw each day of the hall through.
 
-She weaves for three years, until a maid tells; the suitors force her to choose. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Web She Unwove, that is where the ordinary and the irreversible meet.
+One day a beggar came to the palace, ragged, and sat by the door. He said he had heard news of Odysseus abroad. Penelope questioned him, asking what her husband had worn when he left, and who had traveled with him. The stranger answered point by point, naming the material of the old cloak and the look of its bronze brooch. Something stirred in her; she did not show it on her face, and had the old nurse wash and dress him.
 
-## IV
+Then she set the bow contest. Odysseus' bow no other man could draw; whoever strung it and shot an arrow through the rings of twelve axes would have her. The suitors stepped up one after another; the bow would not bend. The stranger took it, laid his fingers to it, the string gave one note, and the arrow passed through all twelve axe rings. The laughter in the hall stopped. Then he made his identity known, and father and son cleared the men who had drained the household out of the halls.
 
-What keeps The Web She Unwove alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+That night, words beside the bed were not all spoken at once. Penelope still needed to test him. She told the servants to bring the marriage bed from the outer room, moving it past the olive tree rooted by the headboard. Odysseus answered that the bed could not be moved; that tree he himself had worked around to make the bedframe, and no one could shift it. Only then she crossed to him and put both hands on his arm. The tears held over many years fell; the lamp wick popped once again.
 
-## V
-
-In The Web She Unwove, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-Odysseus returns and kills them with a bow; she will not recognize him until he names the secret of their bed. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Web She Unwove into an epic. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Web She Unwove to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-To read The Web She Unwove today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Web She Unwove be different? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Web She Unwove alive.
-
-## XI
-
-What stays from The Web She Unwove is not whether the ending was sad or happy, but how they lived their way to that step. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Web She Unwove is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The linen, woven and unpicked so many times, was later folded and laid away in the store room. It never became the old king's shroud, nor the reason for a second marriage. The shuttle stood idle on the loom, and dust settled on the wool. The sea of Ithaca still beat against the shore; the halls returned to the hands of one family, and the wine and wheat stores were built back slowly, one season at a time.

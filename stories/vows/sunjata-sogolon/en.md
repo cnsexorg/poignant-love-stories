@@ -1,45 +1,21 @@
 # The Lion Mother
 
-## I
+Sogolon carried the child on her back, going around the worn stone in the yard. The child's hand gripped the cloth on her shoulder, his face tucked into the crook of her neck, his breath warm. In the hut the fire pit held ash; a calabash ladle stood by the hearth with the afternoon's leftover millet porridge. She glanced at the person on her back and steadied her steps, crossing the threshold first before the child's feet came out.
 
-In Africa, in 1235—this is the setting of The Lion Mother, not a date in an archive. The narrative begins with a small moment: In Mali, Sogolon gives birth to Sundiata; he cannot stand. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+In the Mande country, the king of Nyani was Maghan Kon Fatta. The epic tells that hunters brought a prophecy: the royal house would receive a son of uncommon gifts, who would one day rule over the people. By that prophecy the king took Sogolon as his wife. She came from the land of Dò; her looks did not draw favor, and she carried a hunch in her back, and even inside the palace she was not well treated. The first wife, Sassouma, resented her because this child of hers divided the king's attention, and gossip in the palace grew day by day.
 
-## II
+The quarters in the palace too were ranked. The first wife's yard stood among cattle and sheep, and visitors made for it first; Sogolon's shelter lay at the edge, its grain portion thin, its milk not rich. She did not contest words aloud. Before dawn she pounded rice, wrapped the child on her back, and went to fetch water by the river while the sun was good. The fire pit in the hut kept its embers through the day, firewood stacked along the wall, and the millet in the calabash was topped up whenever it neared the bottom.
 
-The Lion Mother is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+The child was named Màan Sunjata, called Sunjata. When the age came for him to walk, his legs still could not hold his body, and he could not run and leap like other children. The half-brother Dankaran Toumani learned to walk first, chased the sheep in the yard, threw stones, and turned to laugh at the child who could not move. Sogolon brought her son back to her own hut, fed him porridge, rubbed his legs, and carried him up and down around the shelter every day. She did not argue with anyone about what the child would become; she saw to the three meals and the blanket at night.
 
-## III
+After the king died, the elder line held power, and the pressure on mother and child could no longer be contained. Sogolon knew there was no staying, and began to pack: several skin bags, a calabash for grain, the child's small bow, the clay pots she carried. She did not contest the count of cattle left in the palace; she took only what the road needed. Mother and son left Nyani, taking shelter first with a neighboring clan and then moving elsewhere. In the villages where they stopped, she pounded rice and tended fires for others, in exchange for a mouthful of porridge for the child.
 
-She carries him through years of exile; when people mock him, she tells him he is a lion. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Lion Mother, that is where the ordinary and the irreversible meet.
+The clan that sheltered them gave them a thin plot of land; she grew millet and some gourds. The child learned to speak, and the first words were hers: fire, water, cattle, home. She taught him which wild fruits on the road were edible, which leaves brought down a fever, which beasts were not to be approached. At night mother and son shared one straw mat, and she tucked his feet against her own warmth.
 
-## IV
+Abroad, Sunjata grew strong little by little. The epic keeps the iron staff: someone gave him a heavy iron rod to learn to stand; he leaned it against the ground, pushed his body upright, and the rod pressed a deep mark into the earth. Once his legs had strength, he ran, and learned with the adults to use a knife and drive cattle. Sogolon kept beside him, watching him grow taller than she was, watching him make a companion in Fakoli. She remained the person who served the child's porridge first and packed the bags afterward.
 
-Tellers of The Lion Mother often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The days did not settle for good. Disputes rose between clans, and his name spread farther; those in the old palace grew uneasy hearing it. Sogolon urged her son to sort his bundles once more, tie tight the skins that could be carried, fill the water calabashes. She did not decide for him where to go or whether to fight; she prepared the food and the herbs for the road. When the grown son went back to claim the heritage of the Mande, that step he took himself. What she had given was the years in which he never went hungry or fell ill.
 
-## V
+Later Sunjata gathered his men and faced Soumaoro Kanté of Sosso, winning a way out for the Mande. In the epic he became a chief like a lion, his lands joined into one. Sogolon did not take a name in the foremost rank; she remained the person who had carried her child on her back along the exile road. When those around her spoke of royal deeds, they still came back to her: the child lived to grow up first because, again and again, she changed villages and brought the porridge to his mouth.
 
-Nothing breaks all at once. In The Lion Mother, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-He stands, returns to Mali, and takes back the kingdom. The story does not explain everything. a name inside a drum pattern preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Lion Mother into an epic. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a name inside a drum pattern is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread The Lion Mother, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Lion Mother today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Lion Mother be different? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Lion Mother alive.
-
-## XI
-
-So what The Lion Mother leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Lion Mother is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Many years afterward, Mande bards went village to village with the kora, weaving this mother and son into the long sung line. In the playing there was the prophecy, the exile, the sound of the iron staff finding the earth. When the singer reached Sogolon, he paused: the roads she walked carrying her child away were the ground beneath everything that came after. The porridge calabash was long since gone, but the kora passed from hand to hand, its strings still kept in the old playing style.

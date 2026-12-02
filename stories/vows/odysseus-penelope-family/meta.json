@@ -22,46 +22,39 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "Homer, Odyssey",
-      "url": "https://archive.org/search?query=Homer%2C%20Odyssey",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Homer, Odyssey, Book 19, ll. 148–317, tr. A. T. Murray, Perseus Scaife ATLAS",
+      "url": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:19.148-19.317/",
+      "note": "珀涅罗珀自述织裹尸布、白日织布夜里拆散、三年后被侍女识破被迫完工；本文织布拆布、储粮被耗、与陌生客人问答一节依此卷。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Center for Hellenic Studies, \"15. Back to the Loom\" (Penelope's web in Odyssey Book 19)",
+      "url": "https://chs.harvard.edu/chapter/15-back-to-the-loom/",
+      "note": "哈佛大学希腊研究中心对裹尸布计谋与珀涅罗珀长段叙述的梳理；用于核对三年期限、侍女泄密与居家秩序细节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Web She Unwove",
-      "url": "https://www.britannica.com/search?query=The%20Web%20She%20Unwove",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: weaving",
-      "url": "https://www.metmuseum.org/art/collection/search?q=weaving",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Phiale (Libation Dish), c. 500–400 BCE, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/150092",
+      "note": "希腊古风时代青铜奠酒杯，作为伊萨卡王室宴饮与器物世界的参照；器物本身不绘故事人物。"
     }
   ],
   "image_ids": [
     "cma-109342-odysseus-penelope-family",
     "cma-152815-odysseus-penelope-family",
-    "met-338013-dido-departure"
+    "cma-150092-daphnis-chloe"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Aphrodite",
-    "Cleveland Museum of Art, CC0: Finger Ring with Figure of Nike",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "Cleveland Museum of Art, CC0: Aphrodite, terracotta, 400–200 BCE",
+    "Cleveland Museum of Art, CC0: Finger Ring with Figure of Nike, gold, 300s BCE",
+    "Cleveland Museum of Art, CC0: Phiale (Libation Dish), bronze, c. 500–400 BCE"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《织了又拆的布》的背景是希腊·伊萨卡的冲突与迁徙，涉及死亡的部分以概述处理。",
-  "content_note_en": "\"The Web She Unwove\" takes place amid war and loss; the violent passages are summarized rather than depicted.",
+  "content_note_en": "\"The Web She Unwove\" is set against conflict and migration in Ithaca, Greece; deaths are summarized rather than described.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

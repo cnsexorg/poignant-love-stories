@@ -9,7 +9,7 @@
   "place": "希腊·色萨利",
   "era": "ancient",
   "year_label": "传说时代",
-  "bond": "family",
+  "bond": "devotion",
   "form": "drama",
   "motifs": [
     "sacrifice",
@@ -22,46 +22,39 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Euripides, Alcestis",
-      "url": "https://openlibrary.org/search?q=Euripides%2C%20Alcestis",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Euripides, Alcestis, Loeb Classical Library, LCL 12",
+      "url": "https://www.loebclassics.com/view/euripides-alcestis/1994/pb_LCL012.163.xml?readMode=recto",
+      "note": "悲剧原文片段：阿波罗与死神开场争执、阿德墨托斯一家、王后替死、赫拉克勒斯在宫中做客并赴坟地夺回王后；本文人物、地名与待客、面具归来等情节依此剧。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "University of Pennsylvania, Discentes: \"An Appeal to Death: A Dialogue between Apollo and Thanatos (Alcestis 24–76)\"",
+      "url": "https://web.sas.upenn.edu/discentes/2025/02/16/an-appeal-to-death-a-dialogue-between-apollo-and-thanatos-alcestis-24-76/",
+      "note": "大学课程页对开场阿波罗与死神对话的译注；用于核对替死安排、珀利阿斯之女身份与赫拉克勒斯一行背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Queen Who Died Instead",
-      "url": "https://www.britannica.com/search?query=The%20Queen%20Who%20Died%20Instead",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: sacrifice",
-      "url": "https://www.metmuseum.org/art/collection/search?q=sacrifice",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Mirror Support: Siren, c. 475 BCE, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/143266",
+      "note": "希腊古风时代青铜镜架，作为王宫女子妆奁与宫廷器物世界的参照；器物本身不绘剧中人物。"
     }
   ],
   "image_ids": [
     "cma-143266-alcestis-admetus",
     "cma-128045-alcestis-admetus",
-    "met-360210-pyramus-thisbe"
+    "cma-161642-hero-leander"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Mirror Support: Siren",
-    "Cleveland Museum of Art, CC0: Mirror",
-    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe"
+    "Cleveland Museum of Art, CC0: Mirror Support: Siren, bronze with silver inlays, c. 475 BCE",
+    "Cleveland Museum of Art, CC0: Mirror, bronze, c. 470–460 BCE",
+    "Cleveland Museum of Art, CC0: Horse Figurine with Looped Legs, bronze, mid-600s BCE"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《替死的王后》发生在传说时代的希腊·色萨利，失去亲友是情节的底色；正文只作概述，不描写具体死亡。",
-  "content_note_en": "In \"The Queen Who Died Instead\", bereavement and mourning form the emotional background. The narrative keeps to the outline and does not describe death in detail.",
+  "content_note_en": "\"The Queen Who Died Instead\" is set in legendary Thessaly, Greece; bereavement forms the background. The narrative keeps to the outline and does not describe death in detail.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

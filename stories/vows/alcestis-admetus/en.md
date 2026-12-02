@@ -1,45 +1,21 @@
 # The Queen Who Died Instead
 
-## I
+Before dawn in the palace at Pherae, Thessaly, the household fire had been banked all night. A maidservant brought warm water and set the children's bread on the table. In the inner room Queen Alcestis sat on the edge of the bed, folding the children's small cloaks, one after another, and laying each at the foot of the bed. The two children did not understand; the elder held her skirt and asked whether they could go out to watch the sheep in the yard that day. She pressed his hand and did not answer at once.
 
-The Queen Who Died Instead is a play, set in Europe in a period the sources leave deliberately vague. It begins with an ordinary moment: In Thessaly, Admetus may live if someone dies in his place; his parents refuse, and his wife Alcestis steps forward. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+Admetus was master of this palace. Years before, Apollo had been condemned to serve below and had kept Admetus' sheep here for several years, and the two had grown close. On Admetus' behalf Apollo pleaded with the Fates and won one way out: when Admetus' appointed death arrived, if a kinsman were willing to die in his place, he could remain. He first asked his aged parents, and both refused. He asked everyone near him, and the last to be asked was Alcestis. Daughter of Pelias, married into Pherae, mother of his son and daughter. She said yes, and walked toward the day appointed in his stead.
 
-## II
+The order of the palace had broken over these days. On ordinary mornings the maids drew water in turn, wiped the tables, set the meal places, and the gatekeeper waited to see his master out. Now the colonnade was quiet; everyone walked lightly. Old servants came and went in the inner room, taking in herbal tea that cooled and was warmed again. The children were led to the yard on the other side to play, but the elder heard the weeping in the corridor and ran back to his mother. Alcestis drew him onto her lap and smoothed his collar. Look after your brother, she said, and wait for your father to come home.
 
-The Queen Who Died Instead is a play, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+She set the household affairs in order one by one. Which chest held the winter clothes, which jars of oil were kept for the children's marriages, at what hour the stove was lit each day, who bolted the door at night. The maidservants noted it all, until one broke down in sobs. She went once more to check that both children slept soundly and tucked the blankets at their corners. Outside the sky had turned pale gray; wind moved through the yard, carrying the smell of freshly cleaned beasts and the smoke of burnt offering. Admetus kept watch beside her, his voice hoarse, unable to say a word to keep her back.
 
-## III
+By day a guest reached the gate. Heracles was on his way to Thrace and passed through Pherae; following the law of guests, he came to the door seeking lodging and a meal. The household was busy with the queen's affair and had no heart for visitors, but Admetus received him in the front hall as custom required, ordered wine and meat, and told the servants not to speak of the mourning inside. Heracles, unaware, sat down to drink and asked why his host looked heavy; he took it for the loss of a distant relative. He ate heartily, his voice loud, and for a while the front hall held its noise.
 
-She dies, and he regrets it; Heracles, visiting as a guest, goes down to the underworld and brings her back. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Queen Who Died Instead, that is where the ordinary and the irreversible meet.
+The old servant could not bear it and slipped the truth to him: the queen had died in the king's place, she was in the inner room now, near her end. Heracles' drink sobered at once. He did not take his leave. He pulled off his feast cloak and went out to the burial ground. In the telling of the play, he confronted Death itself at the grave, wrestled until he prevailed, and took the woman back from the other's hands.
 
-## IV
+Inside, Alcestis' breath had run its course. She was carried to the bed and slipped away; the family gathered around. Admetus kept vigil, and the two children were led forward to call their mother one last time. Her hand fell, and the weeping in the room could not be held back. The funeral preparations began: black clothes were put on, marks of mourning hung inside and out.
 
-Tellers of The Queen Who Died Instead often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+When Heracles appeared at the palace gate, the woman he brought was veiled, her face hidden. He handed her to Admetus and said this was the person he had brought back; keep her beside you until the anger of the gods in her has settled, and she will speak in her own time. Admetus looked at the veiled figure and dared not recognize her at first. He took her arm, led her into the house, and had the maids settle her in the old inner room.
 
-## V
+The veil was not lifted at once. In the first days after she came back she spoke little, sitting most of the time to watch the children run in the yard. The elder hung back behind a pillar at first, stealing looks; she beckoned him over and touched his hair. The younger could no longer clearly remember his mother, and only felt that this veiled woman was warm. When a maidservant brought food in, she ate sparingly, mouthful after mouthful, slowly.
 
-In The Queen Who Died Instead, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-When she returns she does not speak; he reaches for her, and she steps back. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a parish register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Queen Who Died Instead was later told as a play, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a parish register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Queen Who Died Instead to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-To read The Queen Who Died Instead today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Queen Who Died Instead be different? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Queen Who Died Instead alive.
-
-## XI
-
-So what The Queen Who Died Instead leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Queen Who Died Instead is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The days moved on as before: the stove lit before dawn, the children's bread set back on the table, the hall receiving travelers again. Each morning Admetus went first to the inner room to see her, asked whether she was warm or cold, listened for whether she could answer. They did not speak at length; mostly of the children, the cattle, which patch of yard needed turning. The law of hospitality he did not lessen in the least: when a traveler came to the door, wine and meat were still set out. He remembered that the way out for this household had been won through a guest's kindness.

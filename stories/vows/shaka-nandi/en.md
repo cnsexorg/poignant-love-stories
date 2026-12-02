@@ -1,45 +1,19 @@
 # Shaka’s Mother
 
-## I
+Nandi carried the child on her back and walked out of the Langeni settlement while morning dew still hung on the grass. The child gripped the thong on her shoulder, his face tucked into the side of her neck. She looked back once at the homestead: the fire pit's smoke had scattered, the milk pot stayed where it was, and the few things she took were tied in one small bundle on her other arm. The bead necklace at her throat lay against her skin, its beads worn bright; she had strung it bead by bead herself, before her marriage.
 
-In Africa, in 1787, the story of Shaka’s Mother begins with a small, ordinary moment. In a Zulu homestead, Nandi gives birth to Shaka; his father is a chief, his mother a captured Langeni woman. Dust rises from the red-earth road; the shadow of a baobab stretches long. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+She was the daughter of Bhebhe, chief of the Langeni clan. In her youth she was with Senzangakhona and bore him Shaka. The match had not been settled according to the clan's customs first, and the child's standing became talk within the community. People pointed and murmured; she could not stay at peace in her own yard, and the cattle and sheep around her were cut back again and again. She did not argue. She only saw to the child: feeding him thick milk, wrapping him in the hide blanket, tucking his feet against her own warmth at night.
 
-## II
+The daily round was the clan's own. Before dawn she rose to milk the cows, keeping the thickest share for the child cutting teeth. In daylight she tanned hides, working fat into the skin until it softened, cutting it into coverings and cushions. The bead necklace she strung in spare moments, red, white, and blue beads set in order; when she wore it, the beads touched with a soft sound as she moved. Neighbors asked her to advise on a child's marriage or the dividing of stock; she agreed where she could, and did not say hard words where she could not. She knew the respect the clan showed rested on her father's standing; when that standing weakened, the cordiality in front of her wore thin too.
 
-To understand Shaka’s Mother, begin with the rules of Africa: Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. In that arrangement, kinship was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+When Shaka reached the age to walk, he was sturdy and quick-tempered. The other children of the clan would not play with him, so he alone threw sticks and chased goats in the yard. Nandi taught him to read the tracks on the road, to know which grassland could graze cattle and which fruit was edible. Her hands did not stop: tanning hides, stringing beads, cutting traded cloth into clothes he could wear. She knew there was no staying long in this clan, and began to ask after households elsewhere that might take them in.
 
-## III
+Later mother and child left their homeland and moved by stages to the Mthethwa, sheltered under Dingiswayo. The road carried little: a skin bag of milk, one clay pot, the child's hide blanket. By day they walked, resting in the lee of a rock; at night they kept a small fire, she holding the child in front of her, waking to listen to the sounds around them. In the villages where they stopped, she tended cattle and tanned hides for others in exchange for food. Once settled, she fed the stock and kept the milk shed. The cattle went out at dawn and came back at dusk; she remembered which cow was near calving, which calf needed separate feeding. The new shelter was raised, smoke rose again from its fire pit, and she took the bead necklace from her throat and hung it on a peg inside the hut, where she could see it whenever she looked up from cooking.
 
-Father drives them out; they are mocked in exile, and Shaka swears to return. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Shaka’s Mother, that is where the ordinary and the irreversible meet.
+Their own share of food was thin, and she always gave the child the thick part first, drinking the thinner herself. When he came back from the yard wounded, she dressed the hurt with herbs.
 
-## IV
+Shaka grew, entered Dingiswayo's regiment, and proved his strength in battle, earning his standing step by step. Nandi still lived in the clan's homestead, asking no part of the military affairs, only keeping her own house and neighbors. When people came to flatter her, she kept on with her hides and her beads. Once her son had secured his footing, he brought her to live beside him and provided for her as a mother's due: a separate hut in the compound, cattle and offerings in the proper share. She did not put on a queen's display; each day she still fed the stock, saw to household matters, and received clanspeople who came to see her.
 
-Tellers of Shaka’s Mother often add one small object: a calabash. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Nandi died in 1827. The Zulu compound held a heavy funeral; the cattle slaughtered and the mourning rites were observed in the highest measure. Shaka kept vigil at his mother's bier for many days, and ordered that the fields not be planted and the mead not be brewed for a time in the compound. These heavy rites were what the son gave; the life she had lived before was another matter: a bowl of thick milk, a hut's fire, a necklace she had strung herself.
 
-## V
-
-The turn in Shaka’s Mother is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-He returns as king of the Zulu and places his mother above everyone. Later, people found their own ways to put Shaka’s Mother away: Someone sings his name at the funeral; someone works the story into a drum pattern. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Shaka’s Mother, the street keeps its name but not its meaning.
-
-## VII
-
-Shaka’s Mother was later told as a historical account, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a name inside a drum pattern preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read Shaka’s Mother again, and the ending matters less than the reason they found in 1787, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-Shaka’s Mother survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Shaka’s Mother be different? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Shaka’s Mother alive.
-
-## XI
-
-What stays from Shaka’s Mother is not whether the ending was sad or happy, but how they lived their way to that step. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Shaka’s Mother is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+She was buried on a slope near Eshowe, where the site was later visited by those who came to pay respects. On the slope the grass moved in the wind, and the Zulu countryside lay in view below. Whether the beads in the room were taken down into the box and buried with her, or left on the peg in the old shelter, the oral accounts differ on that point. What is certain is that the hardest road of the childhood of this man who later led the Zulu was carried by his mother, walking him along it on her back.

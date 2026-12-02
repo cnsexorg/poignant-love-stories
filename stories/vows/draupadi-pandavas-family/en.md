@@ -1,45 +1,21 @@
 # The House of Five Husbands
 
-## I
+The copper platter over the fire pit steamed; rice heaped in the middle, stew and spiced paste around it. Draupadi set the wooden spoon on the platter's rim and watched the five brothers take their seats in turn. Outside the yard was cool, colonnades casting shadows one after another; sandalwood burned indoors, its thin smoke rising to the rafters. This platter was the household's shared piece; whoever kept house that turn divided the dishes for her. Children ran in the yard, their laughter coming through the door.
 
-In South Asia in a period the sources leave deliberately vague, The House of Five Husbands begins to be told. It does not pretend to be a document: In Indraprastha, Draupadi marries five brothers; every day she faces five husbands and one mother-in-law. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+She was Draupadi, daughter of King Drupada, born out of the sacrificial fire, and at her swayamvara she chose a husband openly before the assembly. The contest set a bow and arrows; no one else could draw the bow. Arjuna, disguised as a brahmin, strung it and sent one arrow through the suspended target. When she was brought back to the dwelling where their mother Kunti lived, the brothers had entered first. Kunti, not seeing who it was, spoke her customary charge: share among yourselves whatever you have brought home. That one word settled it; she became the shared wife of the five Pandava brothers.
 
-## II
+A household like this had its own rules. Each brother kept his own quarters, and Draupadi lived with one for a year at a time, in this house one year, in that the next; on whose yard the turn fell, that one closed his door to guests, and the others did not enter freely. The kitchen did not keep five stoves. The meals were prepared together and served from that one copper platter. In the morning she assigned the day's work: which field to plow, which room to repair, which child to take to the teacher. The five brothers listened to her arrangement, and matters between them were asked through her first.
 
-The House of Five Husbands is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+Through the years of rotation, the furnishings moved with her: a rolled carpet, the copper platter, the children's spare clothes. She carried her own sewing box; at each new lodging she wiped the stove clean first and set the cups and bowls in their places. Which roof leaked, she noted in her mind, and the next year that room was repaired first. The brothers were each different in temper, one quiet, one quick to argue; she spoke to each in his own way, and kept the measure even between them.
 
-## III
+She was no woman confined to the kitchen. In the palace courtyard she could make decisions; she received visitors and went over the gifts. When a brother went on a journey, she packed his gear; if he returned late, she kept a warm meal for him. Her memory was good: who had given what, who owed what, she kept that account in her head. When Kunti the mother was still alive, the two often talked beside the stove, one asking about household expenses, the other answering about the children's lessons.
 
-She is lost in a dice game and dragged by the hair before the assembly; her five husbands watch, and no one stands first. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The House of Five Husbands, that is where the ordinary and the irreversible meet.
+The palace at Indraprastha was newly built, its ground leveled, halls connected, lotus kept in the pools. Here the brothers established their kingdom, and for a while the days were plentiful: granaries heaped with rice, cattle in the pens, envoys coming and going. In Draupadi's quarters hung woven carpets; the copper platter was polished bright every day. In this yard she raised the children, teaching them greeting, recitation, and riding.
 
-## IV
+The turning came over a dice match. The Kaurava cousins set the game; the eldest, Yudhishthira, staked again and again, losing territory, losing the brothers, and finally staking her too. She was brought into the hall, and someone tried to pull off her sari in public. The room broke into uproar; she held the cloth fast and framed her vow in her heart. The brothers were sent into exile, and she followed them out of the palace into the forest.
 
-If one object is to be found in The House of Five Husbands, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+In the forest there was no copper platter; the cooking gear was an iron pot and wooden bowls carried with them. The old rule of taking turns held: with whom she spent that year, they shared one straw mat at night. Thorn bushes tore the clothes; she mended and wore them again. After rain there was no dry firewood, so she waited for the sun before lighting the fire. Her own sons went along into exile, the youths learning to survive in the wild as they marched.
 
-## V
+Firewood for the forest hearth was gathered in parties, and water came from a spring some distance off. She divided the few belongings: the iron pot in one place, the clothes in another, the valued jewelry hidden under the straw mat. Night watches were assigned by turn, who took the first half, who the second. One shelter gave way to the next; at each, she checked the wind first and then set which way the door opened. In the woods the children learned wild fruit and animal tracks; she watched over them so they did not come to harm.
 
-The turn in The House of Five Husbands is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-After exile she demands revenge; the war kills all her sons. Then the narrative closes the door quietly: a sung episode at a temple fair keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The House of Five Husbands was later told as an epic, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a sung episode at a temple fair preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The House of Five Husbands again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read The House of Five Husbands today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The House of Five Husbands have gone elsewhere? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The House of Five Husbands alive.
-
-## XI
-
-So what The House of Five Husbands leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The House of Five Husbands is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+When the thirteen years ran out, she followed the household home. The palace was put in order again; the copper platter was washed and set back over the fire pit. The children had grown and set up their own households; she remained the one who divided the dishes, kept the accounts, and arranged the day. The turn-by-turn rule had not changed, only that a new generation of children had been added to the yard.

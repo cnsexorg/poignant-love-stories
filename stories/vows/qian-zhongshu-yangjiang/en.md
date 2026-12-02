@@ -1,45 +1,21 @@
 # The Three of Us
 
-## I
+In the small room at Oxford, the kettle sat on the coal stove, just coming to the boil. Yang Jiang set two teacups on the table, and Qian Zhongshu lifted his head from the desk, pencil still in hand. The book he read lay open before him, its margins filled with small writing. Outside the sky was gray-white; the grass in the yard had just been cut, the smell of damp coming through the window crack. In the corner stood an old leather suitcase, its surface worn to dark patches, its handle wrapped once in cloth, holding the books and spare clothes they had brought with them.
 
-The story of The Three of Us starts in China in 1935. Nothing announces it: In Beijing, Qian Zhongshu and Yang Jiang marry; he is clumsy, and she does everything for him. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In 1935 the two were married and went abroad together to study. First Oxford, then Paris. The first year's lodging was narrow; one room served for reading, meals, and letters. Qian Zhongshu had a retentive memory and read deeply, but his hands were not quick at practical things. Now and then he broke a cup or bowl; Yang Jiang cleared up after him and put the pieces back in order. She took on washing, shopping, and the household accounts, leaving his time for books. The suitcase followed them from one lodging to the next; each move went first with books, then winter clothes, last with the small loose items.
 
-## II
+Their daughter Qian Yuan was born in 1937. A small pram stood in the room, cloth diapers hung on the rope by the stove. Yang Jiang got up at night to feed; Qian Zhongshu helped change the wraps, his movements awkward, but the child was steady between the two. The life of three began in this small room: one read, one kept house, the child crawling on the mat in between. The suitcase took the baby's small clothes and a pair of soft shoes; its lid pressed down harder than before.
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which The Three of Us must pass. Kinship was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+In the two Oxford years Yang Jiang managed the household and attended classes. She went out to buy bread and coal and came back to light the stove. When Qian Zhongshu grew tired of reading, he lent a hand in the kitchen and often made a mess of something simple; she did not chide him, but cleared up and taught it again. Their notes went back and forth across the margins of books. On fine weekends the three took the pram to a nearby meadow; the child slept in it, and they walked slowly along the path, watching other people's yards.
 
-## III
+In 1938 they returned to China. The times were unsettled, and the family moved through several lodgings; the suitcase followed each move. In the war years things grew lighter as they went: the books that could not be left behind were bundled and carried, and only the necessary bedding and pots and bowls traveled. The child grew and went to school; coming home, she did her lessons at the table, and the two took turns keeping her company with books. At night one lamp, the three of them each at a corner of the table; they did not speak much, and the sounds of pen, paper, and turning pages filled the room.
 
-They go to Oxford and have a daughter, Qian Yuan; after returning, war and politics separate the family again and again. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Three of Us, that is where the ordinary and the irreversible meet.
+The days in the apartment followed a fixed order. In the morning each washed and dressed, a simple breakfast set on the table; by day each sat at their own desk, Yang Jiang at housework and translation, Qian Zhongshu at his writing, Qian Yuan at school. After dinner the three sat together and spoke a few small things of the day, then went back to their lamps. When visitors came, tea was brewed and sweets set out, and the talk did not run long. No servant was kept; cleaning, mending, and moving books were shared between the two, and the daughter lent a hand once she was old enough.
 
-## IV
+After settling in Beijing, the home was an old apartment. The room was not large; bookshelves ran along the wall to the ceiling, the passage barely wide enough for one person sideways. Yang Jiang managed the three meals and the house; Qian Zhongshu buried himself in manuscripts. Once their daughter was working, she still came back often, asking first after her father's health, then sitting beside her mother to tell what was going on outside. The three went out for walks together, slowly, keeping an eye on one another; to others it was an ordinary family of three. The suitcase was stored on top of the wardrobe and never moved again; its old clothes were replaced by several manuscripts and the letters exchanged over the years.
 
-If one object is to be found in The Three of Us, later tellers often add a locked wooden box. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+Qian Yuan went first, in 1997. In 1998 Qian Zhongshu also left. The room was left with Yang Jiang alone; the bookshelves still stood where they were, and one of the two teacups was put away. She rose at the usual hour as before, went to the study, and sorted the old drafts. The suitcase on the wardrobe was taken down; she turned out the books of those years, old letters, and the child's small things, looking at each in turn.
 
-## V
+In 2003 she wrote the story of this family of three into a book, titled We Three. The book keeps the details of daily life: the small Oxford room, the diapers drying by the stove, the books packed first when moving, the footsteps of three on walks, and the nights kept beside a sickbed. By the time the writing was done, husband and daughter were no longer beside her; the book became the way to gather the three together again.
 
-Nothing breaks all at once. In The Three of Us, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-Daughter and husband die before her; Yang Jiang writes We Three and says the family has scattered. Afterward, the world of The Three of Us goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Three of Us, the street keeps its name but not its meaning.
-
-## VII
-
-The Three of Us was later told as a historical account, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread The Three of Us, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The Three of Us survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Three of Us end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Three of Us alive.
-
-## XI
-
-What stays from The Three of Us is not whether the ending was sad or happy, but how they lived their way to that step. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Three of Us is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The old leather suitcase still sits on top of the wardrobe, the dark patches on its leather not deepened further. The books were printed one after another and reached other hands; those who turn the pages see one household's many ordinary years: who cooked, who read, who went out first, who stayed behind to set down the old matters, one by one.

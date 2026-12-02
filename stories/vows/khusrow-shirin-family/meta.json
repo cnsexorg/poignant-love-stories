@@ -8,7 +8,7 @@
   "culture": "middle-east-persia",
   "place": "波斯·泰西封",
   "era": "medieval",
-  "year_label": "约 12 世纪",
+  "year_label": "传说时代",
   "bond": "family",
   "form": "poetry",
   "motifs": [
@@ -22,23 +22,23 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Nizami Ganjavi, Khusrow and Shirin",
-      "url": "https://openlibrary.org/search?q=Nizami%20Ganjavi%2C%20Khusrow%20and%20Shirin",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Nizami Ganjavi, Khosrow and Shirin, tr. Dick Davis, Penguin Classics (Penguin Random House record)",
+      "url": "http://prh.com/books/768485/khosrow-and-shirin-by-nezami-ganjavi-translated-with-an-introduction-and-notes-by-dick-davis/",
+      "note": "尼扎米叙事诗译本记录：库斯洛、希琳与王子希尔维耶一线的诗中情节；本文父王衰病、王子继位、弑父与墓前终结等均依诗中记述，不与史料混同。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Smarthistory, \"Khusraw Discovers Shirin Bathing\"",
+      "url": "https://smarthistory.org/khusraw-discovers-shirin-bathing/",
+      "note": "对尼扎米《胡斯陆与席琳》波斯抄本插图与人物背景的艺术史解读；用于核对人物名、波斯宫廷语境与诗画传统。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Son’s Blade",
-      "url": "https://www.britannica.com/search?query=The%20Son%E2%80%99s%20Blade",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Kay Kaus Luhrasp on his Throne, Shahnama folio, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/137309",
+      "note": "波斯王座题材细密画，作为宫廷父子、王座与仪仗日常的器物参照；画面人物为《王书》另一故事，不绘库斯洛一家。"
     }
   ],
   "image_ids": [
@@ -47,14 +47,14 @@
     "cma-149818-khusrow-shirin-family"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: King Luhrasp Ascends the Throne: a Processon Arrives at Court (recto); the Story of King Luhrasp (verso) from a Shahnama (Book of Kings) of Firdausi (940-1019 or 1025)",
-    "Cleveland Museum of Art, CC0: Enthroned King Flanked by Griffins",
-    "Cleveland Museum of Art, CC0: Horse Bit with Winged Ibex Cheekpieces"
+    "Cleveland Museum of Art, CC0: Kay Kaus Luhrasp on his Throne, Shahnama folio, c. 1590–1610",
+    "Cleveland Museum of Art, CC0: Enthroned King and Griffin, lacquer book binding, 18th–19th century",
+    "Cleveland Museum of Art, CC0: Horse Bit with Ibex Design, bronze, 700s–1000s"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及暴力与死亡，相关情节以概述处理，不描写血腥细节。",
-  "content_note_en": "The story involves violence and death; these episodes are summarized rather than described graphically.",
+  "content_note_zh": "《王子的刀》以波斯·泰西封的宫廷父子关系为背景，弑父一节只作概述，不渲染暴力细节。",
+  "content_note_en": "\"The Son’s Blade\" centers on a father-son court relationship at Ctesiphon, Persia; the regicide is summarized without dwelling on violence.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

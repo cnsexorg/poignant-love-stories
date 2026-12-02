@@ -22,46 +22,39 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "苏轼《亡妻王氏墓志铭》",
-      "url": "https://openlibrary.org/search?q=%E8%8B%8F%E8%BD%BC%E3%80%8A%E4%BA%A1%E5%A6%BB%E7%8E%8B%E6%B0%8F%E5%A2%93%E5%BF%97%E9%93%AD%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "苏轼《祭亡妻同安郡君文》，元祐八年（1093）",
+      "url": "https://www.shidianguji.com/zh/book/HY0648/chapter/1kp3m1iucvrbe",
+      "note": "祭文原文：妇职既修、母仪甚敦，三子如一，爱出于天；从我南行，菽水欣然；惟有同穴，尚蹈此言。本文人物关系、随迁贬谪与同穴遗愿依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Wang Runzhi’s Kitchen",
-      "url": "https://www.britannica.com/search?query=Wang%20Runzhi%E2%80%99s%20Kitchen",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "周云容《眉山苏氏家风家教解密（三）：兴衰无不本于闺门》，澎湃新闻",
+      "url": "https://m.thepaper.cn/newsDetail_forward_26042534",
+      "note": "记述王闰之为王弗堂妹、继室，抚苏迈如己出，随苏轼历宦海沉浮；用于核对婚年、子女与黄州家世细节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: second wife",
-      "url": "https://www.metmuseum.org/art/collection/search?q=second%20wife",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden, 1745, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/151033",
+      "note": "中国闺中女红题材册页，作为家庭日常劳作的器物参照；画面本身绘后世园景，不作苏轼家中现场。"
     }
   ],
   "image_ids": [
     "cma-145123-su-shi-wang-runzhi",
     "cma-162091-su-shi-wang-runzhi",
-    "met-51081-plowing-weaving"
+    "cma-151033-lu-you-tangwan"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Landscape in the Style of Huang Gongwang",
     "Cleveland Museum of Art, CC0: Calligraphy in Running Style based on Wang Bo's Essay on Tengwang Pavilion",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Two Women with Needlework in a Garden"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

@@ -1,45 +1,19 @@
 # A Night of Moonlight
 
-## I
+When the moon climbed over the mud wall of the earthen hut in Qiang Village, Fuzhou, Lady Yang was still awake. She sat by the window and drew a corner of the thin curtain aside. Moonlight lay on the kitchen board and showed half a basin of wild greens left unfinished. The fire in the stove had been banked long ago; the ash held a faint warmth. Inside, one small oil lamp burned, its wick curled into a flower, the light shifting now and then. The children were asleep; the youngest lay curled on the straw mat at her feet, breathing lightly and evenly.
 
-A Night of Moonlight is a poem, set in China in 756. It begins with an ordinary moment: During the An Lushan rebellion, Du Fu is trapped in Chang’an; his wife and children are in Fuzhou. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+It was the fifteenth year of Tianbao, and reports of the war reached the village in waves. In the sixth month the Tongguan pass fell. Du Fu had brought the whole family out of Chang'an and they had walked a long road before settling in Qiang Village. The hut was borrowed from a villager; its walls were thin and wind came through the cracks. She put in order whatever the household could carry: a peck or so of rice, a few changes of clothes, the children's cloth wraps, a small packet of herbs. The book trunk her husband had left on the road she set by the bed and did not touch.
 
-## II
+In the seventh month the heir was proclaimed at Lingwu. Du Fu settled his family and set off alone north to join the loyalist court, hoping to serve in putting down the rebellion. He left before dawn. She walked him to the village gate and watched his back dissolve in the morning mist. The roads were unsafe; cavalry of the rebels were everywhere. He never reached Lingwu. He was picked up on the way and taken back into occupied Chang'an. Word drifted to Qiang Village; she could not learn whether it was true. She locked the door and waited.
 
-A Night of Moonlight is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+Fog rose on the August nights. She covered the children with their old padded robes and sat back down by the window. The mist climbed out of the yard and moved along the paper pane; her hair took dampness, the temple locks sticking to her cheek. The moonlight was crisp and cold on the arm she stretched out. She lifted her eyes to the moon, round, shining over this village in Fuzhou and over the city several hundred li away. She did not know whether he looked at the same moon, whether he was ill, whether he had eaten.
 
-## III
+The youngest son turned and called his father in a murmur. She bent down to tuck the robe around him and said softly, sleep now, your father is on the road. The child slept again. She stayed where she was and listened to the crickets outside, loud and sparse by turns. These children were small. They did not yet understand missing Chang'an, or the streets their father walked there, or the well where he drank. They knew only that tonight's porridge was thinner than yesterday's, that their father was away, and that their mother went to bed later.
 
-He sees the moon and writes of her watching it alone; the children are too young to miss their father. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For A Night of Moonlight, that is where the ordinary and the irreversible meet.
+She recalled how, in past months when the moon was bright, the household had run differently. The door closed and the family ate under one lamp; the children quarreled over a flatbread and he laughed as he split it for them. At night the couple leaned together at the window to watch the moon, its light falling on both. Those days were like something seen across water: visible, out of reach.
 
-## IV
+At that same hour Du Fu sat in a borrowed room inside Chang'an. From time to time cavalry of the rebels passed in the street; he could not go far, and no letter of his family could leave. Autumn moonlight came through the lattice and lay on his desk. Looking at the moon, he did not write of his own hardship. He worked instead from what he imagined in Fuzhou: the wife alone in her chamber watching the moon, the small children who did not yet understand, the mist wetting her hair, the arm chilled beneath the clear light. He set these thoughts down in a regulated poem of eight lines, ending with a single question: when would they lean together once more against the thin curtain, and let the moonlight dry the tears on both their faces?
 
-Tellers of A Night of Moonlight often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The poem could not be sent. The post roads were broken by the war; he kept the lines in his mind. In Qiang Village she went through the days as before: light the fire at dawn, cook the porridge, soothe the children, mend clothes, drive the chickens back into their coop at dusk. At night she still sat at the window for a while and watched the moon; the thin curtain lifted and fell in the wind. She did not know that in Chang'an someone had written her into a poem, or that the wish in those lines — two faces lit together, tears dried by moonlight — would take many years to land.
 
-## V
-
-Nothing breaks all at once. In A Night of Moonlight, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-He imagines her standing so long that the night dew wets her hair. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn A Night of Moonlight into a poem. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread A Night of Moonlight, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read A Night of Moonlight today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would A Night of Moonlight end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps A Night of Moonlight alive.
-
-## XI
-
-What stays from A Night of Moonlight is not whether the ending was sad or happy, but how they lived their way to that step. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, A Night of Moonlight is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The curtain moved with the family through several later moves, frayed at the edges. When Chang'an was recovered, Du Fu and his household were reunited, and he lived beside her for some further years. Those who watched the moon from the window did at last sit together, but the fog and chill of that one night were never spoken of again.

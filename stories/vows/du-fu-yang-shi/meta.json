@@ -22,46 +22,39 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "杜甫《月夜》",
-      "url": "https://openlibrary.org/search?q=%E6%9D%9C%E7%94%AB%E3%80%8A%E6%9C%88%E5%A4%9C%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "杜甫《月夜》（天宝十五载，756），中国华文教育网诗词解读页",
+      "url": "http://old.hwjyw.com/zhwh/traditional_culture/zgwx/classic_poems/dufu/200803/t20080312_13979.shtml",
+      "note": "诗题、八句原文与创作背景：杜甫被叛军所拘于长安，家眷在鄜州羌村；本文月夜独看、小儿女未解、香雾云鬟、清辉玉臂、虚幌双照等细节依此诗。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "汉典诗词，杜甫《月夜》，出处《全唐诗》卷二二四",
+      "url": "https://sc.zdic.net/tang/0610/12/a9c652d3c02f51116319039a55b2821f.html",
+      "note": "核对诗作文本、篇目归属与鄜州（今陕西富县）地名；注释说明诗人身在长安、遥想闺中的写法。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: A Night of Moonlight",
-      "url": "https://www.britannica.com/search?query=A%20Night%20of%20Moonlight",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: moon",
-      "url": "https://www.metmuseum.org/art/collection/search?q=moon",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Mountain Landscape in Moonlight, 1200s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/153729",
+      "note": "宋元月夜山水挂轴，作为诗中月色与清光的视觉参照；画面本身不绘杜甫家中场景。"
     }
   ],
   "image_ids": [
     "cma-153729-du-fu-yang-shi",
-    "cma-121469-du-fu-yang-shi",
-    "met-51081-plowing-weaving"
+    "met-51392-moonlit-terrace",
+    "cma-121469-du-fu-yang-shi"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Mountain Landscape in Moonlight",
-    "Cleveland Museum of Art, CC0: Tea Bowl:  Jian Ware",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "The Metropolitan Museum of Art, CC0: Moonlit Terrace",
+    "Cleveland Museum of Art, CC0: Tea Bowl, Jian Ware"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《月夜》写中国·鄜州在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",
-  "content_note_en": "In \"A Night of Moonlight\", war, death, and displacement form the background. The narrative summarizes these passages and does not describe combat in detail.",
+  "content_note_en": "\"A Night of Moonlight\" is set amid the conflict and separation of Fuzhou, China; the narrative keeps to the emotional line and does not dwell on violence.",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

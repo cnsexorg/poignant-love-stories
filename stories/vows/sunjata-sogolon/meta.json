@@ -22,39 +22,39 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "Sunjata: A West African Epic",
-      "url": "https://archive.org/search?query=Sunjata%3A%20A%20West%20African%20Epic",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Sunjata: A West African Epic of the Mande Peoples, recorded, edited and translated by David C. Conrad, narrated by Djanka Tassey Condé, NYPL Research Catalog record b22152319",
+      "url": "https://www.nypl.org/research/research-catalog/bib/b22152319",
+      "note": "口述史诗的整理记录：索戈隆、王家预言、松贾塔幼年、异母兄弟相争、流亡与归来等章节；本文母子流亡、铁杖立地与归家争业的骨架依此记录。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Columbia University World Epics, \"Epic of Sun-Jata\"",
+      "url": "https://edblogs.columbia.edu/worldepics/project/epic-of-sundiata/",
+      "note": "大学世界史诗项目对曼德口头传统流传与核心情节的概述；用于核对族群、地区与史诗口传性质，不把诗中异禀细节写成信史。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Lion Mother",
-      "url": "https://www.britannica.com/search?query=The%20Lion%20Mother",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Nursing Woman with Child, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/136656",
+      "note": "非洲哺乳母子造像，作为母亲背负、喂养孩子这一日常动作的器物参照；造像所属族群与曼登不同，仅作母职意象。"
     }
   ],
   "image_ids": [
     "cma-136656-sunjata-sogolon",
-    "cma-150873-sunjata-sogolon",
-    "cma-168739-sunjata-sogolon"
+    "cma-159837-sunjata-exile",
+    "cma-98653-sunjata-balla"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Nursing Woman with Child",
-    "Cleveland Museum of Art, CC0: Tunic Fragment with Segmentum",
-    "Cleveland Museum of Art, CC0: Crucifix"
+    "Cleveland Museum of Art, CC0: Mother and Child Figure, wood and paint, late 1800s–early 1900s",
+    "Cleveland Museum of Art, CC0: Kora, before 1918"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

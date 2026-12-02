@@ -10,7 +10,7 @@
   "era": "modern",
   "year_label": "约 1935 年",
   "bond": "family",
-  "form": "history",
+  "form": "memoir",
   "motifs": [
     "marriage",
     "daughter",
@@ -22,46 +22,39 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "杨绛《我们仨》",
-      "url": "https://openlibrary.org/search?q=%E6%9D%A8%E7%BB%9B%E3%80%8A%E6%88%91%E4%BB%AC%E4%BB%A8%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "《杨绛：集戏剧家、散文家与小说家于一身》，中国作家网",
+      "url": "http://www.chinawriter.com.cn/n1/2026/0624/c404091-40746110.html",
+      "note": "记录杨绛生平（1911–2016）、与钱锺书婚姻、女儿钱瑗，以及2003年散文集《我们仨》出版与译介；本文婚姻、牛津读书、一家三口与回忆录成书的骨架依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Three of Us",
-      "url": "https://www.britannica.com/search?query=The%20Three%20of%20Us",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Painting of Three Horses and Four Grooms, Yuan dynasty handscroll, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/136295",
+      "note": "中国长篇手卷人马题材绘画，作为家中长物、书卷相伴这一日常意象的参照；画面本身不绘钱氏一家。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: marriage",
-      "url": "https://www.metmuseum.org/art/collection/search?q=marriage",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Chest for Storing Garments, lacquer and wood, 1400s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/148009",
+      "note": "储物衣箱，作为迁徙装箱、旧物留存这一动作的器物参照；器物年代与故事年代不同，仅作家用箱具意象。"
     }
   ],
   "image_ids": [
     "cma-136295-qian-zhongshu-yangjiang",
     "cma-121436-qian-zhongshu-yangjiang",
-    "met-51081-plowing-weaving"
+    "cma-148009-kongque-dongnan-fei"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Three Horses and Four Grooms",
-    "Cleveland Museum of Art, CC0: Tea Bowl: Jian ware",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Painting of Three Horses and Four Grooms, Yuan dynasty handscroll",
+    "Cleveland Museum of Art, CC0: Tea Bowl, Jian Ware, 1100s–1200s",
+    "Cleveland Museum of Art, CC0: Chest for Storing Garments, 1400s"
   ],
-  "sensitivity": "mention",
-  "content_note_zh": "《我们仨》以中国·北京为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
-  "content_note_en": "\"The Three of Us\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

@@ -1,45 +1,21 @@
-# Wang Runzhi’s Kitchen
+# Wang Runzhi's Kitchen
 
-## I
+A log snapped in the stove. Wang Runzhi lifted the wooden lid a crack and steam struck her face. She wiped her temple on her sleeve and reached for the coarse clay jar in the corner. A cloth sealed its mouth, held down by a small stone. Inside was a little rice wine kept back from the year before, saved for a visitor, or for the evenings when Su Shi came home late and needed something warm against the cold. The jar had stood in that corner for years; its glaze was worn to a pale ridge, and anyone entering the room saw it first.
 
-The story of Wang Runzhi’s Kitchen starts in China in 1060. Nothing announces it: In Meishan, Wang Runzhi marries Su Shi; she is the cousin of his first wife, and the first thing she does is look at the kitchen. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+She was the younger cousin of Su Shi's first wife, Wang Fu. Three years after Wang Fu died, she married Su Shi as his second wife, at twenty-one. When she crossed the threshold, Wang Fu's son Su Mai was already old enough to call out to people. She did not open a separate stove for him, or put the child in a separate bed. When Su Mai's clothes grew short, she cut and stitched them the same way she did for her own two boys, Su Dai and Su Guo. In the elegy he wrote after her death, Su Shi recorded that the three children were treated as one, their mother's affection falling evenly on all of them.
 
-## II
+For a while the household ran in Meishan. The courtyard was small, the eaves low; on rainy days the tile channel dripped, drop after drop, onto the bluestone step. She kept the rice bin, the sewing basket, and the order of which child needed a padded coat. At the start of each month she measured out a peck of coarse rice and mixed in beans; toward month's end she tightened the measure again. When the children cried for something sweet, she split a baked sweet potato from the hearth and gave them half each. Su Shi came back from official gatherings and she did not press him for details of court business. She set the warmed meal before him. Late at night, while he read, she mended clothes in the next room; the needle passed through cloth softly, the lamp wick popped, and neither of them moved.
 
-The world around Wang Runzhi’s Kitchen was not neutral. Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In such a world, kinship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Wang Runzhi’s Kitchen begins there, not in feeling but in permission.
+Later Su Shi was posted away, and she followed, place after place. Fengxiang, Hangzhou, Mizhou, Xuzhou. Wherever they arrived, the stove and the bedding were settled first. Which pot worked, which wall let in wind, she learned in one turn through the house. In her cases the things she valued most were not jewelry: old padded coats and the children's shoes and socks went in first. Her own belongings lay at the bottom, jostled the whole journey, and she reached for them last.
 
-## III
+The year of the Wutai poetry case, Su Shi was taken away and the household scattered in confusion. She packed with steady hands, bundling the manuscripts sheaf by sheaf and tucking them at the bottom of a trunk. Others urged her to burn the writings, lest they bring more trouble down on the family. She looked at the bundle and did not do it. When the case ended, the family was banished to Huangzhou. The place was remote, the fields sparse, the rice short. She went down to the slope with him to gather wild vegetables and turned the soil barefoot; mud settled under her nails, and she came back to light the fire and cook all the same.
 
-When he is banished she follows; in Huangzhou there is no rice, so she pawns her jewelry; he writes poems while she mends clothes. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Wang Runzhi’s Kitchen is not whether they dared, but whether there was anywhere left to stand after daring. For Wang Runzhi’s Kitchen, that is where the ordinary and the irreversible meet.
+The winter in Huangzhou was cold. The small stove by the Snow Hall bit with smoke; they burned dead branches collected on the hillside, the flames leaping and dropping. She worked a narrow plot east of the slope for winter greens. Frost sat on the leaves; she rinsed them in well water before the pot. One evening Su Shi came back from outside with two guests and said there was nothing to go with wine. She took the clay jar from the corner, poured out the wine kept so long, peeled radishes from the garden, and sliced ginger over the pot. A guest asked how long the wine had lain there. She said it was kept for just such an evening. In the Record of the Red Cliff, Second, Su Shi noted that night: he asked his wife whether there was wine; she said she had kept a peck of it, against his sudden need.
 
-## IV
+The household was not always pinched. When Su Shi rose again and returned to office, the gate saw more visitors and gifts thicker than before. She remained thrifty and courteous, her tone unchanged by his rank. The official robes hung on the rack, but she still kept the household accounts: the price of firewood, of rice, of the children's schooling fees. She followed him between two posts; she did not brighten in success or darken in hardship.
 
-Tellers of Wang Runzhi’s Kitchen often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+On the first day of the eighth month in the eighth year of Yuanyou, she died in the capital, aged forty-six. Toward the end she spoke little; what she said concerned the children and the house. Su Shi placed home-cooked dishes, wine, and fruit before her spirit tablet and wrote the elegy. In it he wrote that she had followed him south and accepted plain fare gladly; and that now who would meet him at the gate, who would bring him food from the fields. He called himself the poorer in kindness, and asked only to share one tomb, and to keep that word.
 
-## V
+Her coffin rested at the Huiji temple outside the capital. When Su Shi was later demoted again, to Lingnan and then Hainan, he traveled alone, without the person who kept the stove, the accounts, and the children. In Huizhou he turned old matters over in letters to old friends, and his words still held the details: the wine she kept, the servants she tended, the way she had raised Su Mai as her own.
 
-In Wang Runzhi’s Kitchen, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-After her death, Su Shi writes in her epitaph: she ate a great deal of bitterness with me. Later, people found their own ways to put Wang Runzhi’s Kitchen away: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Wang Runzhi’s Kitchen, the street keeps its name but not its meaning.
-
-## VII
-
-Wang Runzhi’s Kitchen was later told as a historical account, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read Wang Runzhi’s Kitchen again, and the ending matters less than the reason they found in 1060, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Wang Runzhi’s Kitchen today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Wang Runzhi’s Kitchen be different? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Wang Runzhi’s Kitchen alive.
-
-## XI
-
-What stays from Wang Runzhi’s Kitchen is not whether the ending was sad or happy, but how they lived their way to that step. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Wang Runzhi’s Kitchen is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The clay jar did not go south with him. After her death the household pieces were gradually given away or laid into trunks; the coarse jar stayed in its old corner. Later, following Su Shi's wish, his brother Su Zhe buried him beside Wang Runzhi on the Little Emei Mountain in Jiaxian. No separate stele marked her; her name lay with his in the same grave. The hearth had long gone cold, the wine in the jar long dried, but the lines of the elegy remained: three sons treated as one, and the vow of a shared tomb kept.

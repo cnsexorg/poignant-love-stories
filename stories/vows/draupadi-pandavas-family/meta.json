@@ -12,56 +12,49 @@
   "bond": "family",
   "form": "epic",
   "motifs": [
-    "polyandry",
+    "shared home",
+    "five brothers",
     "palace",
-    "exile",
-    "honor"
+    "exile"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "The Mahabharata, Sabha Parva",
-      "url": "https://archive.org/search?query=The%20Mahabharata%2C%20Sabha%20Parva",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Mahabharata, Adi Parva, swayamvara and wedding chapter, Swaveda text",
+      "url": "https://www.swaveda.com/texts/mahabharata/1186/",
+      "note": "大史诗初选婿大会、阿周那射中靶心、昆提一句话定共妻之事；本文女子出身、选婿经过与五兄弟共居的骨架依此卷。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Divya Chadhava, Mahabharata Book 2, Sabha Parva (gambling and exile chapters)",
+      "url": "https://divyachadhava.com/en/sanatan-sahitya/mahabharata-2-sabha-parva",
+      "note": "会堂掷骰、押上领地与王后、 forest exile 等章节梳理；用于核对赌局次序、十三年流放与归家情节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The House of Five Husbands",
-      "url": "https://www.britannica.com/search?query=The%20House%20of%20Five%20Husbands",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: polyandry",
-      "url": "https://www.metmuseum.org/art/collection/search?q=polyandry",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "A King Gives His Daughter in Marriage, Tuti-nama, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/137864",
+      "note": "莫卧儿时期宫廷嫁女细密画，作为史诗时代王室婚姻与宫院日常的器物参照；画面不绘黑公主一家。"
     }
   ],
   "image_ids": [
-    "cma-170819-draupadi-pandavas-family",
-    "cma-146165-draupadi-pandavas-family",
-    "met-37955-rama-hermitage"
+    "cma-137864-arjuna-draupadi-wedding",
+    "met-37955-rama-hermitage",
+    "cma-162510-pandava-lineage"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Zulaykha in her palace and as an elderly woman with Joseph (recto), from a Panj Ganj (Five Treasures) of Abd al- Rahman Jami (Persian, 1414–1492)",
-    "Cleveland Museum of Art, CC0: Nine Celestial Bodies (Navagraha)",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: A King Gives His Daughter in Marriage, Tuti-nama, c. 1560–1570",
+    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana in the Hermitage, c. 1760",
+    "Cleveland Museum of Art, CC0: Rama, Lakshmana, and Sita before an Enthroned Rama, Kalighat, c. 1875"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《五个丈夫的家》的背景是印度·因陀罗普拉斯塔的宫廷纷争与流放，冲突以概述处理，不展开受辱场面。",
+  "content_note_en": "\"The House of Five Husbands\" is set against court strife and exile at Indraprastha, India; conflict is summarized, and the humiliation scene is not elaborated.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }
