@@ -6,62 +6,64 @@
   "collection": "promise",
   "collection_order": 9,
   "culture": "europe",
-  "place": "德国·城堡",
-  "era": "early-modern",
-  "year_label": "约 1812 年",
+  "place": "德国·王宫林苑",
+  "era": "medieval",
+  "year_label": "19 世纪记录",
   "bond": "romantic",
   "form": "folktale",
   "motifs": [
     "frog",
     "well",
     "ball",
-    "promise"
+    "promise",
+    "three nights",
+    "iron bands"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "Brothers Grimm, The Frog King",
-      "url": "https://archive.org/search?query=Brothers%20Grimm%2C%20The%20Frog%20King",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Grimms' Fairy Tales, No. 1 The Frog King; or, The Iron Henry, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/5314",
+      "note": "金球落井、青蛙以守约为酬劳、国王责令践诺、三夜同床、王子解除咒语、忠仆亨利心口三道铁环崩裂的情节依此格林童话初译文本。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Grimm Stories, KHM 1 Der Froschkönig",
+      "url": "https://www.grimmstories.com/language.php?grimm=001&l=en&r=zh",
+      "note": "对照井边许诺、宫门求见与马车途中铁环裂开一段的叙述差异。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Promise in the Well",
-      "url": "https://www.britannica.com/search?query=The%20Promise%20in%20the%20Well",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Coffret with Woodcut, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/392753",
+      "note": "中世纪木雕匣，用作王宫器物语境的图像参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: frog",
-      "url": "https://www.metmuseum.org/art/collection/search?q=frog",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Pyramus and Thisbe, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/360210",
+      "note": "欧洲古典爱情题材藏画，用作婚宴与启程段落的背景参照。"
     }
   ],
   "image_ids": [
     "cma-392753-frog-prince",
-    "cma-124733-frog-prince",
-    "met-360210-pyramus-thisbe"
+    "met-360210-pyramus-thisbe",
+    "cma-127090-anna-karenina"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Coffret with Woodcut of Saint Veronica's Vernicle",
-    "Cleveland Museum of Art, CC0: Dead Blue Roller",
-    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe"
+    "The Cleveland Museum of Art, CC0: Coffret with Woodcut",
+    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe",
+    "The Cleveland Museum of Art, CC0: Wedding Cup"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

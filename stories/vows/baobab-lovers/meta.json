@@ -6,7 +6,7 @@
   "collection": "promise",
   "collection_order": 7,
   "culture": "africa",
-  "place": "非洲·萨凡纳",
+  "place": "马达加斯加·莫龙达瓦郊外",
   "era": "ancient",
   "year_label": "传说时代",
   "bond": "romantic",
@@ -14,47 +14,56 @@
   "motifs": [
     "tree",
     "drought",
-    "sacrifice",
-    "water"
+    "separation",
+    "water",
+    "twisted trunks",
+    "prayer"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "African oral tradition, baobab lover tales",
-      "url": "https://archive.org/search?query=African%20oral%20tradition%2C%20baobab%20lover%20tales",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Malagasy oral tradition, Baobab Amoureux legend near Morondava",
+      "url": "https://face2faceafrica.com/article/madagascar-avenue-of-baobabs-the-site-where-legend-says-star-crossed-lovers-turned-into-trees12",
+      "note": "两人各由家族许配他人、婚后分离、向至上神祷告、死后化为两株交缠猴面包树的传说脉络依此地方记录； Attested 版本不含献祭或自焚情节。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Avenue of the Baobabs, Madagascar, Feelnubia travel folklore record",
+      "url": "https://feelnubia.org.uk/index.php/journey-travel-tourism/natural-landmarks-of-the-continent-avenue-of-baobabs-madagascar/",
+      "note": "核对双生猴面包树的地理位置、树种与当地称谓。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Vow of the Baobab",
-      "url": "https://www.britannica.com/search?query=The%20Vow%20of%20the%20Baobab",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Water Transport Jar, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/159001",
+      "note": "非洲储水器，对应旱季取水与檐下水缸的生活场景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Headdress (chi wara), The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/141744",
+      "note": "非洲农耕题材头饰，用作萨凡纳村落语境的图像参照。"
     }
   ],
   "image_ids": [
-    "cma-141744-baobab-lovers",
     "cma-159001-baobab-lovers",
+    "cma-141744-baobab-lovers",
     "cma-130598-baobab-lovers"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Headdress (chi wara)",
-    "Cleveland Museum of Art, CC0: Water Transport Jar",
-    "Cleveland Museum of Art, CC0: Panel from a Head Covering (‘Ajar)"
+    "The Cleveland Museum of Art, CC0: Water Transport Jar",
+    "The Cleveland Museum of Art, CC0: Headdress (chi wara)",
+    "The Cleveland Museum of Art, CC0: Panel from a Head Covering ('Ajar)"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及牺牲、献祭或自焚情节，以概述处理。",
-  "content_note_en": "The story involves sacrifice, offering, or self-immolation, handled in summary.",
+  "content_note_zh": "故事涉及包办婚姻与被迫分离，相关情节以概述处理，不铺陈苦难细节。",
+  "content_note_en": "The story involves arranged marriages and forced separation; these episodes are summarized without dwelling on hardship.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

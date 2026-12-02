@@ -6,62 +6,64 @@
   "collection": "promise",
   "collection_order": 10,
   "culture": "europe",
-  "place": "丹麦·哥本哈根",
-  "era": "modern",
+  "place": "丹麦·一间儿童房",
+  "era": "medieval",
   "year_label": "1838 年",
   "bond": "romantic",
-  "form": "folktale",
+  "form": "literary",
   "motifs": [
     "toy",
     "dance",
     "journey",
-    "fire"
+    "fire",
+    "one leg",
+    "tin heart"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "Hans Christian Andersen, The Steadfast Tin Soldier",
-      "url": "https://archive.org/search?query=Hans%20Christian%20Andersen%2C%20The%20Steadfast%20Tin%20Soldier",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Hans Christian Andersen, The Steadfast Tin Soldier, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/32571",
+      "note": "二十五名锡兵、独腿锡兵与纸舞女、排水沟纸船、鱼腹往返、被投入炉中、灰中留下锡心的情节依此安徒生童话文本。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Andersen Works Register, The Steadfast Tin Soldier, H.C. Andersen Centre",
+      "url": "https://andersen.sdu.dk/vaerk/register/info_e.html?oph=1&vid=20",
+      "note": "核对作品发表年份与篇目著录信息。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Steadfast Tin Soldier",
-      "url": "https://www.britannica.com/search?query=The%20Steadfast%20Tin%20Soldier",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Angelica and Medoro, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/123630",
+      "note": "欧洲绘画中的一对恋人形象，用作锡兵与舞女相互凝望一段的背景参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: toy",
-      "url": "https://www.metmuseum.org/art/collection/search?q=toy",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "The Oath of Abraham's Servant, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/144255",
+      "note": "欧洲叙事绘画，用作室内叙事段落的图像参照。"
     }
   ],
   "image_ids": [
     "cma-123630-steadfast-tin-soldier",
     "cma-144255-steadfast-tin-soldier",
-    "met-435713-medea-disillusioned"
+    "cma-160063-house-by-sea"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Angelica and Medoro",
-    "Cleveland Museum of Art, CC0: The Oath of Abraham’s Servant",
-    "The Metropolitan Museum of Art, CC0: The Disillusioned Medea"
+    "The Cleveland Museum of Art, CC0: Angelica and Medoro",
+    "The Cleveland Museum of Art, CC0: The Oath of Abraham's Servant",
+    "The Cleveland Museum of Art, CC0: Figures Seated by a Lake in a Wooded Landscape"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

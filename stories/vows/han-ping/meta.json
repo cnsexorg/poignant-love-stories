@@ -15,53 +15,55 @@
     "tree",
     "tomb",
     "king",
-    "revenge"
+    "letter",
+    "catalpa",
+    "mandarin duck"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "干宝《搜神记》",
-      "url": "https://archive.org/search?query=%E5%B9%B2%E5%AE%9D%E3%80%8A%E6%90%9C%E7%A5%9E%E8%AE%B0%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "干宝《搜神记》卷十一《韩凭妻》，《太平御览》卷五五九引文",
+      "url": "https://www.guoxuedashi.com/a/5602qrkl/86075f.html",
+      "note": "韩凭妻被宋康王夺走、密书四句、罚作城旦、夫妇自尽、双冢相望、梓木连理与鸳鸯栖枝的情节依此记录；密书原文与衣带遗文保留原样。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "国学大师·典故“鸳翼”条",
+      "url": "https://www.guoxuedashi.com/diangu/10136vgez/",
+      "note": "核对“相思树”命名由来及南人谓鸳鸯为夫妇精魂的后世附会。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Tree of Longing",
-      "url": "https://www.britannica.com/search?query=The%20Tree%20of%20Longing",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Portrait of a Man at Nanking Tombs / Stone Warriors, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/712133",
+      "note": "南朝陵墓石刻武士形象，用作宋国坟冢段落的图像背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: tree",
-      "url": "https://www.metmuseum.org/art/collection/search?q=tree",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Tomb Guardians, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/161426",
+      "note": "镇墓俑群，呼应两座相望之冢的墓葬语境。"
     }
   ],
   "image_ids": [
     "cma-712133-han-ping",
-    "cma-161428-han-ping",
-    "met-51081-plowing-weaving"
+    "cma-161426-liangzhu-butterfly",
+    "cma-151403-liangzhu"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Portrait of a Man at Nanking Tombs/Stone Warriors",
-    "Cleveland Museum of Art, CC0: Tomb Guardian with Human Face",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "The Cleveland Museum of Art, CC0: Portrait of a Man at Nanking Tombs / Stone Warriors",
+    "The Cleveland Museum of Art, CC0: Tomb Guardians",
+    "The Cleveland Museum of Art, CC0: Court Lady with Tall Headdress, Tomb Figurine"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及暴力与死亡，相关情节以概述处理，不描写血腥细节。",
-  "content_note_en": "The story involves violence and death; these episodes are summarized rather than described graphically.",
+  "content_note_zh": "故事涉及囚禁、自尽与坠台，相关情节以概述处理，不描写血腥细节。",
+  "content_note_en": "The story involves imprisonment, suicide, and a fall from a platform; these episodes are summarized rather than described graphically.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

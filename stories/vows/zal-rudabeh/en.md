@@ -1,45 +1,23 @@
 # Zal and Rudabeh
 
-## I
+Outside Kabul, in the camp, Zal spread a lariat across his knees and checked the places where the knots had gone fuzzy. The campfire had died down; the night wind came through the mountain pass and snapped the tent corners. He had been born with white hair, and his father Sam, taking it for an ill omen, had abandoned him on the wild cliffs of Mount Alburz. The Simurgh had carried him back to its nest and raised him there, teaching him to read the paths and the winds, and to speak. Only later, when father and son were reconciled, did he return among people. He kept a single feather of the bird close to his chest, the token left at parting.
 
-Zal and Rudabeh is an epic, set in the Middle East and Persia around the 10th century. It begins with an ordinary moment: In a tower in Kabul, Rudabeh sees Zal; his hair is white, like a bird’s. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+On the cliff top the Simurgh had built its nest at the highest branch. Zal had watched the bird read which way clouds rose and which way rain fell, and the wind of its wings had tangled his hair. At parting the bird had plucked a feather and given it to him: if he ever lit the feather in distress, it would come from far away. He kept the feather with him and never burned it.
 
-## II
+Since rejoining the camp he had ridden with Sam's company from city to city, and his horsemanship had grown sharp; he could draw a bow to the full. At first the men in the retinue whispered about his white hair, but after watching him handle affairs steadily for a time, they said no more. On this posting he was camped outside Kabul, his tents pitched on the flat ground at the foot of the hills, where by night he could see the lamplight on the city walls.
 
-Zal and Rudabeh is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+Rudabeh was the daughter of Mihrab, king of Kabul, and her line ran back to the king Zahhak. She often climbed the battlements at night to watch the campfires below the walls, her women beside her holding her shawl closed. That evening she looked down from the crenellations and saw Zal standing before his tent, a torch lighting his face, his white hair shining in the fire. She went back inside and told her women to send someone to the camp and ask who this man was.
 
-## III
+The next day the women went to Zal's tent and brought word back: he was Sam's son, raised in the mountains by a supernatural bird, now posted outside the city with his company. Rudabeh could not sleep that night, and sent a cup over by the women, a few words pressed beneath the base, asking what it had been like to grow up in the hills. Zal sent back an ornament in return, carried by the same women, with word that the matter of the feather was not to be discussed in camp.
 
-She lets down a rope and pulls him up; her father refuses, saying he was raised by a bird. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Zal and Rudabeh is not whether they dared, but whether there was anywhere left to stand after daring. For Zal and Rudabeh, that is where the ordinary and the irreversible meet.
+Messages passed between the two sides for eight days. In the camp some urged Zal to be careful; the Kabul house and Sam's line had never dealt with each other, and old grudges lay between the families. In the palace the women likewise told Rudabeh that the wall was high and the distance wide, and such a match might never come to anything. Neither of them drew back. Each night Rudabeh climbed the tower, looked first toward the camp, then told her women what message to carry the next day. Zal checked the lariat again, tightening the rope ends and testing the loops twice, and asked his retainers which stretch of wall had the lowest parapet and when the guards changed at night.
 
-## IV
+On the appointed night Rudabeh waited on the tower. She loosened her long braid and let it down over the crenellation until its end reached the foot of the wall. A retainer handed Zal the lariat; he caught the loop and climbed the wall by the braided rope, vaulting over the parapet. The two met on the tower, the torch set in the corner, its light low, showing only each other's hands. She spoke of the camp's days, and he of the nest in the mountains, and their talk did not stop until dawn.
 
-What keeps Zal and Rudabeh alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The obstacles between camp and palace were laid out afterward. Sam's people, hearing that Zal had set his heart on Mihrab's daughter, worried that old grudges would rise again; on Mihrab's side some said Zal had been raised in the wilds and his birth was not proper, and the match would not sound well. The two sides negotiated back and forth, gifts sent, words passed, and the elders laid out the stakes one by one. In the end Sam and Mihrab gave their assent, and the match was settled.
 
-## V
+The wedding was held in Kabul. Tents ran from the palace out to the open country; flutes played and the drums beat on the stone paving. Rudabeh wore flowers in her hair, and Zal kept the Simurgh feather in the pocket over his heart. After their marriage they had a son, Rostam, who became the most famous hero of the Persian epics.
 
-The turn in Zal and Rudabeh is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+In the tradition, accounts differ on whether Zal climbed by the braid or by the lariat. What is certain is that between tower and camp those nights, several messages passed first, and then a rope was let down.
 
-## VI
-
-Zal brings priests and warriors to prove himself; they marry at last, and their son is Rostam. The story does not follow everyone afterward; it leaves the camera in that place. What a line of poetry preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell Zal and Rudabeh are rarely the people who lived it. They shape it into an epic and choose details according to their own time; a line of poetry keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read Zal and Rudabeh to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Zal and Rudabeh today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Zal and Rudabeh have gone elsewhere? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Zal and Rudabeh alive.
-
-## XI
-
-So what Zal and Rudabeh leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Zal and Rudabeh is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The walls of Kabul still stand, and the mountain wind still passes through the pass at night. The camp below the tower has changed hands many times over; the bird's feather was long ago lost to some storeroom. The name of Rostam, however, has stayed alive in the singers' verses.

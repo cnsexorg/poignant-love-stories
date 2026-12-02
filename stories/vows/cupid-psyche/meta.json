@@ -15,53 +15,55 @@
     "lamp",
     "trust",
     "palace",
-    "trial"
+    "trial",
+    "oil drop",
+    "box of sleep"
   ],
   "source_type": "myth",
   "sources": [
     {
       "type": "myth",
       "primary": true,
-      "citation": "Apuleius, The Golden Ass",
-      "url": "https://archive.org/search?query=Apuleius%2C%20The%20Golden%20Ass",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Apuleius, Metamorphoses (The Golden Ass), Book IV.28–VI.24, Cupid and Psyche",
+      "url": "https://faculty.georgetown.edu/jod/apuleius/cupid.html",
+      "note": "普绪刻被弃山顶、风送入宫、夜间隐面丈夫、灯油烫伤丘比特、维纳斯三项苦役、冥界盒子与朱庇特赐婚的叙事依此拉丁原文。"
+    },
+    {
+      "type": "myth",
+      "primary": false,
+      "citation": "Apuleius, Metamorphoses, Loeb Classical Library reader",
+      "url": "https://www.loebclassics.com/view/apuleius-metamorphoses/1989/pb_LCL044.289.xml?readMode=reader",
+      "note": "对照第六卷丘比特寻回普绪刻、朱庇特赐不死饮酿与成婚一场的英译。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Invisible Husband",
-      "url": "https://www.britannica.com/search?query=The%20Invisible%20Husband",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Psyche Throwing Herself into the River, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/150538",
+      "note": "以普绪刻形象为主题的藏品，用作她在山野漂泊段落的图像参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: lamp",
-      "url": "https://www.metmuseum.org/art/collection/search?q=lamp",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Aphrodite, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/109342",
+      "note": "维纳斯神像，对应故事中司爱女神的角色。"
     }
   ],
   "image_ids": [
-    "cma-156756-cupid-psyche",
-    "cma-108507-cupid-psyche",
-    "met-338013-dido-departure"
+    "cma-150538-victoria-mourning-jewelry",
+    "cma-109342-odysseus-penelope-family",
+    "cma-152815-odysseus-penelope-family"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Dancing Satyr",
-    "Cleveland Museum of Art, CC0: Border Strips of a Skirt",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "The Cleveland Museum of Art, CC0: Psyche Throwing Herself into the River",
+    "The Cleveland Museum of Art, CC0: Aphrodite",
+    "The Cleveland Museum of Art, CC0: Finger Ring with Figure of Nike"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

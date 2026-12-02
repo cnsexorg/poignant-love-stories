@@ -15,46 +15,55 @@
     "princess",
     "bird-man",
     "rope",
-    "marriage"
+    "marriage",
+    "braid",
+    "Simurgh feather"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "Ferdowsi, Shahnameh",
-      "url": "https://archive.org/search?query=Ferdowsi%2C%20Shahnameh",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Ferdowsi, Shahnameh (Book of Kings), Zal and Rudabeh, Warner and Warner translation",
+      "url": "https://archive.org/details/shahnama01firduoft",
+      "note": "扎尔被弃山崖、西木孚抚育、喀布尔城楼传书、攀城相会、两族议婚与罗斯坦出生的叙事依此史诗卷一；发辫与套索两种攀城记述并存。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Ferdowsi, The Shah Nameh, Internet Classics Archive",
+      "url": "https://classics.mit.edu/Ferdowsi/kings.html",
+      "note": "核对史诗中扎尔身世与喀布尔王族谱系的章节脉络。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Zal and Rudabeh",
-      "url": "https://www.britannica.com/search?query=Zal%20and%20Rudabeh",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "King Luhrasp Ascends the Throne, from a Shahnama of Firdausi, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/137310",
+      "note": "《列王纪》抄本细密画，用作波斯史诗语境的图像参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Princess with Wine Bottle and Cup (recto), The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/125565",
+      "note": "波斯宫廷女性形象，对应鲁达贝的人物身份。"
     }
   ],
   "image_ids": [
-    "cma-171606-zal-rudabeh",
+    "cma-137310-khusrow-shirin-wedding",
     "cma-125565-zal-rudabeh",
-    "cma-95048-zal-rudabeh"
+    "cma-94963-qays-lubna"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Royal Round Tent Made for Muhammad Shah",
-    "Cleveland Museum of Art, CC0: Princess with Wine Bottle and Cup (recto)",
-    "Cleveland Museum of Art, CC0: Plate"
+    "The Cleveland Museum of Art, CC0: King Luhrasp Ascends the Throne, from a Shahnama of Firdausi",
+    "The Cleveland Museum of Art, CC0: Princess with Wine Bottle and Cup",
+    "The Cleveland Museum of Art, CC0: Luster Wall Tile with a Couple"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

@@ -1,45 +1,23 @@
 # The Tree of Longing
 
-## I
+Wind carrying sand crossed the terrace of Qingling, and He Shi held the railing and looked down. Below lay the lanes of the Song capital, rammed-earth walls stacked one behind another, the fields outside the city stretching to the old course of the Yellow River. The sun was past its height; the shadows of the tile roofs stretched out, and cattle and sheep were driven back into their pens, raising a column of dust at the village edge. She still wore the old dress she had brought from Han Ping's house, but she had soaked the cloth in secret and left it to rot in the shade; after a few days the threads were perished and fuzzed at the touch of a finger.
 
-The Tree of Longing is a folktale, set in China in the 4th century BCE. It begins with an ordinary moment: In the palace of Song, King Kang takes a liking to He Shi, Han Ping’s wife; Han Ping is sent to build walls. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+Han Ping was a household attendant beside King Kang of Song, and his wife He Shi was a beautiful woman. The king had seen her once at a banquet, and the next day he took her into the palace. Han Ping nursed his resentment, and the king had him seized and sentenced to wall-building labor: by day he carried earth and swung the rammer, by night he slept in a grass hut at the foot of the rampart. The work site choked with dust, and each blow of the wooden rammer jarred the soles of his feet. The other laborers squatted against the wall to chew coarse bread at the rest, and none dared speak for him.
 
-## II
+The two were cut off by palace wall and city wall and could not see each other. He Shi sent a letter to Han Ping through an old woman who carried meals. She did not write plainly, only four lines: "The rain pours and pours; the river is broad and the water deep; the sun rises and my heart faces it." The old woman pinched the hem of her coat and slipped the letter into his palm. The king intercepted the letter and asked his minister Su He to explain. Su He said: the endless rain means her grief is heavy; the broad river means the two cannot pass between them; the rising sun facing her heart means she has resolved to die.
 
-To understand The Tree of Longing, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+Han Ping read the letter on the labor site. The earth basket pressed on his shoulder, the work chant rising stroke after stroke, sweat running down his spine. He did not argue, and he sent no word back. That night lying in the hut, he watched the small strip of sky above the rampart and turned the four lines over in his mind. Wind moved outside; the torch on the wall flickered, its shadow stretching and shrinking on the ground. Before long he killed himself at the city wall.
 
-## III
+When the news reached the palace, He Shi was combing her hair by the window. The comb drew through the strands, and a broken lock fell among its teeth. She set the comb down, loosened her belt, and hid a letter inside it. She knew the king would never let her be buried with Han Ping; these were the only words she could leave. She tied the belt back and smoothed her temples before the mirror.
 
-She writes him a letter in riddles; he reads it and kills himself; she jumps from a high terrace. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Tree of Longing, that is where the ordinary and the irreversible meet.
+The king led her up to the terrace of Qingling. It stood forty feet high, and below them lay tier upon tier of grey tile roofs; the wind snapped the banner corners on the platform. The steps were rammed earth, and a fine dust fell away underfoot. He Shi walked behind the king, her dress so rotten it could not be touched. At the edge of the terrace she threw herself down. Those beside her reached out and caught only a handful of torn cloth, threads scattering through their fingers before she had already fallen.
 
-## IV
+The letter she had hidden in her belt said this: the king would have her live, but she wished to die; her bones, she begged, should be given to Han Ping and buried with his. The king flew into a rage and refused. He had the two buried apart, the graves facing each other from a distance. Word went down from him: if the pair loved one another so hard that they could make these two tombs join, he would not forbid it.
 
-Tellers of The Tree of Longing often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Overnight, a large catalpa sprouted from the head of each grave. In ten days both trees had grown thick enough to clasp with two arms; their trunks bent toward each other, roots knotted underground, branches interlacing above. A mandarin duck, male and female, came to roost on the boughs every day, drawing their necks together morning and evening and crying out in hoarse, lingering calls, as if there were words they never finished saying. The grass beneath them was worn flat by visitors, and villagers burning paper left an open strip between the two trunks.
 
-## V
+The people of Song grieved for the pair and named the tree the Tree of Longing. The name grew out of these two graves and was spoken from one year to the next.
 
-Nothing breaks all at once. In The Tree of Longing, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+The letter hidden in her belt did not survive in full; only the plea for a shared burial is recorded. The rammed earth of Qingling later slipped into a slope, but the people of Song still knew where the two graves stood. Later tradition says the ducks on the tree are the spirits of Han Ping and his wife.
 
-## VI
-
-The king buries them apart, and a tree grows from each grave, their roots joined. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Tree of Longing into a folktale. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread The Tree of Longing, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read The Tree of Longing today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Tree of Longing be different? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Tree of Longing alive.
-
-## XI
-
-So what The Tree of Longing leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Tree of Longing is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The catalpa roots have knotted underground for a thousand years, and whenever wind passes, the branches lean toward each other. Travelers who look up and see the trees locked branch to branch always stand a while before going on their way.

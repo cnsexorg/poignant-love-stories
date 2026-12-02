@@ -6,7 +6,7 @@
   "collection": "promise",
   "collection_order": 8,
   "culture": "americas",
-  "place": "北美·大平原",
+  "place": "北美·草原",
   "era": "ancient",
   "year_label": "传说时代",
   "bond": "romantic",
@@ -15,46 +15,55 @@
     "bridge",
     "sky",
     "storm",
-    "reunion"
+    "reunion",
+    "afterlife road",
+    "rainbow"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "North American oral tradition, rainbow bridge tales",
-      "url": "https://archive.org/search?query=North%20American%20oral%20tradition%2C%20rainbow%20bridge%20tales",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Cheyenne afterlife tradition, spirit journey along the Milky Way to the ancestors' camp, World History Encyclopedia",
+      "url": "https://www.worldhistory.org/trans/fr/2-2462/au-dela-cheyenne/",
+      "note": "核对北美平原部族口传中亡魂远行、先到者在营地迎接的观念；正文未使用具体人名，相逢一节按传说笔法处理。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Land of the Grandparents: Pathway of the Dead, North American tribal afterlife records",
+      "url": "http://www.unexplainedstuff.com/Afterlife-Mysteries/Tribal-Religions-Land-of-the-grandparents.html",
+      "note": "核对各支系以星空为亡者道路、坟前篝火为魂灵照路的记录。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Rainbow Bridge",
-      "url": "https://www.britannica.com/search?query=The%20Rainbow%20Bridge",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "View of Schroon Mountain After a Storm, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/93014",
+      "note": "雨后山岳风景，对应草原雷阵雨与虹光初现的环境。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Water Jar (Olla) with Rainbird, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/117338",
+      "note": "北美西南原住民雨鸟陶罐，用作雨虹与部族生活语境的图像参照。"
     }
   ],
   "image_ids": [
-    "cma-122732-rainbow-bridge",
-    "cma-125058-rainbow-bridge",
-    "cma-103793-rainbow-bridge"
+    "cma-93014-trail-of-tears",
+    "cma-117338-pink-dolphin",
+    "cma-125058-rainbow-bridge"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Brooklyn Bridge, New York",
-    "Cleveland Museum of Art, CC0: The Clove - A Storm Scene in the Catskill Mountains",
-    "Cleveland Museum of Art, CC0: Portrait of a Man"
+    "The Cleveland Museum of Art, CC0: View of Schroon Mountain After a Storm",
+    "The Cleveland Museum of Art, CC0: Water Jar (Olla) with Rainbird",
+    "The Cleveland Museum of Art, CC0: The Clove - Storm Scene in the Catskill Mountains"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "故事涉及死亡与死后世界，相关情节以概述处理，不铺陈悲伤细节。",
+  "content_note_en": "The story deals with death and the afterlife; these episodes are summarized without dwelling on grief.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

@@ -15,53 +15,55 @@
     "lake",
     "boat",
     "beauty",
-    "retreat"
+    "retreat",
+    "oar",
+    "water chart"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "《越绝书》；《吴越春秋》",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E8%B6%8A%E7%BB%9D%E4%B9%A6%E3%80%8B%EF%BC%9B%E3%80%8A%E5%90%B4%E8%B6%8A%E6%98%A5%E7%A7%8B%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "司马迁《史记》卷四十一《越王勾践世家》",
+      "url": "https://www.quanxue.cn/ls_zhengshi/shiji/shiji41.html",
+      "note": "范蠡佐勾践二十余年灭吴、辞爵乘舟浮海、改名鸱夷子皮与陶朱公的行迹依此篇；勾践“可与共患难，不可与共乐”的评语亦出此篇。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Five Lakes",
-      "url": "https://www.britannica.com/search?query=The%20Five%20Lakes",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "《吴越春秋》勾践入臣外传，国学大师在线文本",
+      "url": "https://www.guoxuedashi.com/a/253i/4702g.html",
+      "note": "核对越国君臣入吴、归国复仇的编年脉络；范蠡与西施同舟去越的附会之说不见于正史，正文中标为传说。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: lake",
-      "url": "https://www.metmuseum.org/art/collection/search?q=lake",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Clouds Visiting a Mountain Retreat, 1633, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/145987",
+      "note": "明代山水立轴，用作归隐湖山段落的图像背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Boats at Anchor on West Lake at the City Gate, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/149415",
+      "note": "江南水网与泊舟场景，对应五湖泛舟一段。"
     }
   ],
   "image_ids": [
     "cma-145987-fan-li-xi-shi",
     "cma-679062-fan-li-xi-shi",
-    "met-51081-plowing-weaving"
+    "cma-149415-yuerenge"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Clouds Visiting a Mountain Retreat",
-    "Cleveland Museum of Art, CC0: Gusu Beauty–Winter",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "The Cleveland Museum of Art, CC0: Clouds Visiting a Mountain Retreat",
+    "The Cleveland Museum of Art, CC0: Gusu Beauty–Winter",
+    "The Cleveland Museum of Art, CC0: Boats at Anchor on West Lake at the City Gate"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

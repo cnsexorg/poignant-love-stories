@@ -1,7 +1,7 @@
 {
   "id": "vows-promise-ruru-pramadvara",
   "title_zh": "蛇誓",
-  "title_en": "The Serpent’s Vow",
+  "title_en": "The Serpent's Vow",
   "door": "vows",
   "collection": "promise",
   "collection_order": 4,
@@ -15,53 +15,55 @@
     "snake",
     "death",
     "boon",
-    "marriage"
+    "marriage",
+    "lifespan",
+    "wreath"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "The Mahabharata, Adi Parva",
-      "url": "https://archive.org/search?query=The%20Mahabharata%2C%20Adi%20Parva",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "The Mahabharata, Adi Parva, Pauloma Parva (Ruru and Pramadvara)",
+      "url": "https://www.deeptome.com/read/hin/m01/m01006.htm",
+      "note": "卢卢与普拉摩德瓦罗订婚、婚前被蛇咬死、天人使者告知可分寿复生、卢卢献出余下寿命一半、婚后恨蛇及蜥蜴一段的叙事依此《摩诃婆罗多》初篇。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Vyasa Mahabharata, Pauloma Parva summary",
+      "url": "https://www.vyasaonline.com/pauloma-parva-2/",
+      "note": "核对星宿婚期、分寿复生与卢卢此后仇视蛇类的情节脉络。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Serpent’s Vow",
-      "url": "https://www.britannica.com/search?query=The%20Serpent%E2%80%99s%20Vow",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Krishna Quells the Serpent Kaliya, from a Bhagavata Purana, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/314446",
+      "note": "印度细密画中的蛇王题材，用作林间蛇患段落的图像参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: snake",
-      "url": "https://www.metmuseum.org/art/collection/search?q=snake",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/37955",
+      "note": "仙人净修林场景，对应故事的森林修行背景。"
     }
   ],
   "image_ids": [
     "cma-314446-ruru-pramadvara",
-    "cma-170802-ruru-pramadvara",
-    "met-37955-rama-hermitage"
+    "met-37955-rama-hermitage",
+    "cma-170890-shakuntala-dushyanta"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Krishna Quells the Serpent Kaliya, from a Bhagavata Purana",
-    "Cleveland Museum of Art, CC0: Calligraphy: Preface to the Anvar-i Suhaili",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "The Cleveland Museum of Art, CC0: Krishna Quells the Serpent Kaliya, from a Bhagavata Purana",
+    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja",
+    "The Cleveland Museum of Art, CC0: Women enjoying the river at the forest's edge"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《蛇誓》以印度·森林为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
-  "content_note_en": "\"The Serpent’s Vow\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
+  "content_note_zh": "故事以印度森林为背景，写告别与哀悼；涉及死亡的段落保持克制，不铺陈伤情细节。",
+  "content_note_en": "Set in an Indian forest, the tale deals with parting and mourning; death episodes are treated with restraint and without graphic detail.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

@@ -15,46 +15,55 @@
     "crane",
     "weaving",
     "secrecy",
-    "feather"
+    "feather",
+    "loom",
+    "cloth"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "Japanese folktale, Tsuru no Ongaeshi",
-      "url": "https://archive.org/search?query=Japanese%20folktale%2C%20Tsuru%20no%20Ongaeshi",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Tsuru no Ongaeshi (The Crane Wife), Japan Society kamishibai story text",
+      "url": "https://www.japansociety.org.uk/usercontent/7ebeb6cac5e0a36191facda5c3a208d4/Tsuru-no-Ongaeshi-Print-Version.pdf",
+      "note": "救鹤、女子归家成婚、织屋不得偷看、七日织布、门缝窥见鹤拔羽为线、真身被见后离去的情节依此口传记录。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Japanese/Reader/The Grateful Crane, Wikibooks",
+      "url": "https://en.wikibooks.org/wiki/Japanese/Reader/The_Grateful_Crane",
+      "note": "对照鹤女房异文中邻人追问、男子负约与离别一段的叙述脉络。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Crane Wife",
-      "url": "https://www.britannica.com/search?query=The%20Crane%20Wife",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Crane, bronze, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/125668",
+      "note": "鹤形雕塑，用作故事主角化身的图像参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Evening Snow at Kambara, from the Fifty-three Stations of the Tokaido, The Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/152495",
+      "note": "雪国冬景浮世绘，对应故事的风雪环境。"
     }
   ],
   "image_ids": [
     "cma-125668-crane-wife",
-    "cma-111673-crane-wife",
-    "cma-140320-crane-wife"
+    "cma-152495-setsuko-leaving",
+    "cma-447812-setsuko-leaving"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Crane",
-    "Cleveland Museum of Art, CC0: Full Moon with Crow on Plum Branch",
-    "Cleveland Museum of Art, CC0: Square Jar with Birds and Flowers (lid)"
+    "The Cleveland Museum of Art, CC0: Crane",
+    "The Cleveland Museum of Art, CC0: Evening Snow at Kambara",
+    "The Cleveland Museum of Art, CC0: Sweets Bowl with Egrets and Willow in Snow"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

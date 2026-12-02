@@ -1,45 +1,23 @@
-# The Serpent’s Vow
+# The Serpent's Vow
 
-## I
+Beneath the vine trellis in the hermitage wood, Ruru set a wreath of flowers on the stone ledge. He had picked it at dawn, the petals still holding dew, and it was to be fastened in the bride's hair when the wedding day came. His father Pramati had raised him in the forest: reciting scriptures, keeping vows, washing his bowl by the stream. He had grown into a young man now, quiet-eyed, who looked up only when footsteps approached.
 
-In South Asia, in a period the sources leave deliberately vague—this is the setting of The Serpent’s Vow, not a date in an archive. The narrative begins with a small moment: In the forest, Ruru sees Pramadvara lying among flowers; a snake has bitten her. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Pramadvara was the daughter of Vishvavasu, king of the gandharvas, and Menaka, an apsara. She had been abandoned in the forest at birth and found by the sage Sthulakesha, who brought her up in his hermitage. In the woods she gathered fruit, drew water, and wove mats; the mountain wind tangled her hair and then tucked it behind her ear. She knew which berries were safe to eat and which stretch of stream ran clear enough to drink from the hand.
 
-## II
+The two met in the sage's wood. Ruru watched her climb the stone steps with her water jar, the rope biting her palm, her steps steady, a corner of her robe splashed wet. He stood behind a tree until she drew near, then asked whether the water came from the springhead upstream. She answered, and asked in return which sage's disciple he was. He went back and told his father what he felt; Pramati went to Sthulakesha to ask for her hand. The two sages looked at the young people and agreed to the match. The wedding was fixed by the stars, on the day of the Purva Phalguni nakshatra.
 
-To understand The Serpent’s Vow, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+In the days before the wedding, Ruru put his own dwelling in order. He swept the fallen leaves from the mouth of the cave, wove a new mat, and picked flat stones by the stream to sit on. Each evening he walked to the wood's edge and listened in the direction where she lived, counting how many days remained. The wreath sat on the ledge, darkening day by day, its edges curling.
 
-## III
+On the day it happened, Pramadvara walked alone across the forest meadow. The grass was deep, and a snake lay hidden beneath the roots; she did not see it, and stepped on it. The fangs caught her ankle, and the venom traveled fast. When the hermits came running at the sound, she had already fallen in the grass, her face blue, her breath gone. The dew had not dried on the blades, and the berries she had gathered lay beside her hand.
 
-He offers half his life to bring her back; Death releases her, and they marry. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Serpent’s Vow, that is where the ordinary and the irreversible meet.
+Ruru ran out from the cave and knelt beside her. He reached for her breath, his hand hovering above her face, and did not draw it back. The wreath was still on the ledge, the petals dry and curled. He lifted her from the grass onto the flat stone; his sleeve caught on a thorny bush and split open, and he did not look down at it.
 
-## IV
+He would not accept the loss, and went alone deep into the forest to mourn. His weeping filled the trees and carried far; birds rose from the branches and settled again. He did not eat and did not return to the dwelling, walking the ground under the trees day and night until the fallen leaves were trodden to mud. A messenger from the higher worlds came to him through the sound of grief and told him she could be brought back, but there was a price: he must give up half of whatever years remained to him and hand that portion to her.
 
-Tellers of The Serpent’s Vow often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The messenger did not press him for an answer. Ruru stood in the wood, leaves and gravel underfoot, the sun filtered through the canopy, light patches creeping across the ground. He did not ask how many years were left, and he did not bargain for a smaller share. He agreed on the spot. The messenger went to the keeper of lifespans and transferred half of Ruru's years to Pramadvara.
 
-## V
+She opened her eyes in the grass, her breath returned, and she was the same person. Seeing Ruru kneeling beside her, she reached out and touched his sleeve. The two were then married before the sages, and the wreath was fastened in her hair once more. Ruru's remaining years were halved from that day; the half was lived for him by her, and the life they kept together came out of the single span he had once held alone.
 
-In The Serpent’s Vow, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+After that, Ruru hated snakes. Walking the forest, he would raise his staff and strike at any he met, venomous or not. The people of the wood knew this fierceness and drove their livestock aside when they saw him coming. One day he spotted what he took for a snake on a rock and lifted his staff to kill it. The creature spoke and asked why he struck down every snake he saw. It was no snake at all, but a lizard. Ruru heard its account and lowered his staff.
 
-## VI
-
-Later he is turned into a snake, and she finds him again. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Serpent’s Vow into an epic. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a sung episode at a temple fair is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread The Serpent’s Vow, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Serpent’s Vow today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Serpent’s Vow end another way? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Serpent’s Vow alive.
-
-## XI
-
-So what The Serpent’s Vow leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Serpent’s Vow is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+He would say afterward that snakes were the reason he had once lost his wife; but before he raised the staff, he always looked closely to see what kind of creature lay coiled on the stone.

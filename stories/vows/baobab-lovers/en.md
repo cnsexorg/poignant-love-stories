@@ -1,45 +1,23 @@
 # The Vow of the Baobab
 
-## I
+In the dry season the savannah baked pale, and wind carrying fine sand passed over the grass tips. The young man stood at the village edge, looking toward the neighboring village. A dry riverbed lay between the two settlements; he and the woman had met at the market since childhood, spoken a few extra times, and each had set the other in their heart. Market days were hot, stalls pressed against stalls, seed sellers, mat weavers, and pot menders crowded together. The two often caught a glimpse across the crowd and passed a handful of salt or a bag of fruit, and that counted as a word between them.
 
-In Africa in a period the sources leave deliberately vague, The Vow of the Baobab begins to be told. It does not pretend to be a document: In the dry season of the savanna, two lovers swear beneath a baobab: whoever leaves first will become a tree. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+His family had already arranged another match for him. The matchmaker had walked to the girl's household twice; the betrothal gifts were a goat and a length of cloth. On her side, the parents had promised her to someone else, a bridegroom in a village beyond the next. Betrothal gifts passed on both sides, the wedding feasts were laid, and each married someone else, living in separate villages. On the day of the feasts he heard from someone which household she had married into, and she heard that he had taken a wife. After that, on market days, they caught only a distant glimpse, asked after the household, and walked their own ways without drawing near.
 
-## II
+The tradition says neither of them spoke the wish aloud. At night, unable to sleep, he walked out to the great tree beyond the village and prayed to the sky that the two might be put together. After she returned to her own village, she prayed the same prayer, kneeling in the open ground behind her house, her voice kept low. The prayer did not take hold at once; life went on as before: tilling the fields, drawing water, looking after the household animals. When the dry season held back the rain, the seedlings in the fields yellowed at the edges, and people had to think about eating first.
 
-The world inside The Vow of the Baobab has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+The waiting had its visible signs. Every evening when he finished work he stopped at the dry riverbed and stood a while, looking across to the far bank. In her yard she pounded grain, one stroke after another, listening for movement outside. The water jars of both households stood under the eaves, filled at dawn and nearly empty by nightfall. He remembered the dress she wore to market; she remembered which ridge he carried water along. The prayers went on, one after another, with no answer given; they asked for nothing else, only to be together when they died, and not split between two villages as they had been in life.
 
-## III
+When the dry season stretched long, the riverbed cracked into slabs and the grass roots turned brittle. Villagers saved what water they had; a woman carrying her jar home from the well had to rest twice on the road. He helped a neighbor mend the stock pen; she sewed a hem for her sister-in-law, and each kept their household standing. When a child was born in a household or an elder died, they went to the feasts and the condolence visits in their own villages, nodded at each other, and spoke no more.
 
-The man goes far to find water; the woman waits; when he returns, she has become a tree. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Vow of the Baobab is not whether they dared, but whether there was anywhere left to stand after daring. For The Vow of the Baobab, that is where the ordinary and the irreversible meet.
+When the two had died, so the legend runs, their prayer was heard in heaven. They were not parted; instead two baobabs grew up beside the dry riverbed. One was him, one was her. From saplings their trunks leaned toward each other, and over the years they twisted together, roots knotted underground, branches meeting above. Other trees stand one to a place; these two grew beside each other, the way two walkers keep shoulder to shoulder.
 
-## IV
+Passing herders were the first to notice the two trees. Both grew thick and strong, bark grey-brown, bare branches reaching into the dry sky. When the wind came, the trunks stood close and their shadows merged on the ground. Village women took shade beneath them; children ran around the trunks; elders sat on the roots and talked. Droving parties stopped in the shade whenever they passed, and let their animals drink their fill before going on.
 
-What keeps The Vow of the Baobab alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+In the dry season villagers also came under the trees to settle matters: who had borrowed whose ox, which plot was allotted to which branch of the family, all said in the shade. Elders said promises made beneath these two trees were kept by the trees themselves; no stone was set up to mark the spot, and no one measured how tightly the trunks had wound together.
 
-## V
+No one can say how many years the two trees have stood there. Locals call them the loving baobabs, and tell people not to raise their voices under the branches or startle the birds that roost there. However long the dry season, the bark holds water and the trees do not wither; when the rains come, new leaves push out at the branch tips, white flowers open on the boughs, and the fruit hangs low enough for children to reach.
 
-In The Vow of the Baobab, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+The water jar used for carrying still stands under the eaves of a village house, its rim worn into a shallow groove. The two trees remain beside the dirt road outside Morondava, trunks twisted together, and every passing vehicle slows a little as it goes by.
 
-## VI
-
-He holds the trunk, and her voice comes from inside: the water is under the roots. Then the narrative closes the door quietly: a name inside a drum pattern keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Vow of the Baobab into a folktale. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a name inside a drum pattern is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Vow of the Baobab to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Vow of the Baobab survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Vow of the Baobab end another way? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Vow of the Baobab alive.
-
-## XI
-
-So what The Vow of the Baobab leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Vow of the Baobab is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The legend does not say whether the two speak inside the trees; it only says they have kept close, year after year, through dry season and rain, and have not parted.

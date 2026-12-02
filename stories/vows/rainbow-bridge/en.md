@@ -1,45 +1,23 @@
 # The Rainbow Bridge
 
-## I
+Thunderstorms moved fast across the grassland. Clouds pressed in from the horizon, rain hammered the grass, and stopped as quickly as it had come. When the sun came out through a gap in the cloud, an arch lay across the sky, one end resting on the eastern ridge, the other on the western bend of the river. The people said the arch was the road between the living world and the spirit world; those who had died went along it to the camp where the ancestors lived. Elders pointed it out to the children: where the arch shone brightest, that was where people on the road met.
 
-In the Americas, in a period the sources leave deliberately vague—this is the setting of The Rainbow Bridge, not a date in an archive. The narrative begins with a small moment: On the Great Plains, a woman is lost in a thunderstorm; her husband searches along the river. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+A young man and a young woman had grown up in the same camp. They met by the river bend often enough: he taught her how a horse stepped, which hoof fell steady and which needed the rein pulled in; she mended his deerskin boots, her stitches following the grain of the hide. The people in the camp saw how it stood, and only waited for the spring camp move to settle the match. In those days he grazed the herd by day and stopped at the bend on his way back each evening; she tanned hides beside the tent and looked up when she heard the hooves. The things they had exchanged were few: a whetstone, a length of leather thread for the boots.
 
-## II
+Camp life moved with the seasons: in spring they moved to the river, in summer up to the high slopes, in autumn they dried grass for hay, in winter they gathered around the fire and told stories. The two helped their own households raise tents, butcher livestock, and tan hides; there was little time to meet, but each knew the stretch of path by the bend.
 
-The world inside The Rainbow Bridge has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+The promised day had not come when the young man fell ill first. The cold winds of early autumn left him fevered; he lay down for ten days and more, and then he was gone. The people, following their custom, kept a fire burning at his grave for four days without letting it die, so that his spirit would have time to take the luminous road. Those keeping the fire took turns adding wood; the night wind pressed the flame low, and it rose again at dawn. The woman kept the pair of boots she had mended, the thread of her stitching still showing on the shafts, and stored them beside her own sleeping place, glancing at them each morning when she rose.
 
-## III
+The next winter the woman went as well. She went quietly, lying down and not waking. In the saying of the people, her spirit left the body and followed the light along the long road toward the ancestors' camp. She left few things behind: her sewing tools resting on the hide roll, the boots still in their place, the whetstone tucked under a corner of the felt.
 
-He sees a rainbow arch from the river to the horizon; she stands at the other end. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Rainbow Bridge, that is where the ordinary and the irreversible meet.
+The tradition says that halfway along the road one passes an arch lying across the sky. On this side of the arch stretches the grassland left by the living; on that side wait the people who arrived first. Those ahead meet the newcomers at the edge of the camp, hand them water, show them their place, and tell them where the fire burns and on which slope the livestock pen stands.
 
-## IV
+The woman's spirit walked the road. Other spirits were on it, some moving fast, some slow, none raising their voices. After a stretch she remembered one thing in life she had not finished: the match for the spring camp move had never been settled. She stood a while by the roadside; wind passed over the grass, as it had done when she walked the river bend in life. Someone else on the road glanced back at her and went on.
 
-What keeps The Rainbow Bridge alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The arch shone ahead of her, color laid over color, curving from her feet to the top of the sky. She stepped onto it; the road was not wide, empty on both sides. Wind crossed the arch carrying the smell of wet grass after rain, and the smoke of distant fires. Near the high point of the arch, she saw someone coming from the other side, the outline growing clearer: it was the young man.
 
-## V
+The two met in the middle of the arch. He looked as he had when he left; so did she. They did not speak—on that road, little was said in any case. He reached out and took the thing she had brought, and she followed him toward the far end of the arch, their steps falling on the same stretch of light. When wind crossed the arch, their shadows lay side by side on the light.
 
-In The Rainbow Bridge, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+In the camp beyond the arch, the people who had arrived first had already lit their fires. The glow could be seen across the road, a warm patch. The boots stayed in the living camp, set beside the sleeping place he had once used, the leather slowly hardening.
 
-## VI
-
-He steps onto the bridge, and it breaks; after that, whenever it rains, he sees her in the rainbow. Then the narrative closes the door quietly: a line in an immigration register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Rainbow Bridge are rarely the people who lived it. They shape it into a folktale and choose details according to their own time; a line in an immigration register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Rainbow Bridge again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read The Rainbow Bridge today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Rainbow Bridge end another way? if the ticket had been bought a day earlier, if the border had not moved, if the fever had not come. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Rainbow Bridge alive.
-
-## XI
-
-The Rainbow Bridge leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Rainbow Bridge is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+On the grassland, whenever a rainbow appears after the rain, elders point it out to the children: when the arch goes up, that is people on the road meeting. No one has measured how long the arch runs, and no one says what became of those on it afterward.

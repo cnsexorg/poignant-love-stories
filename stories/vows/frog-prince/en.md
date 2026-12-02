@@ -1,45 +1,21 @@
 # The Promise in the Well
 
-## I
+Behind the palace lay an old well in the wood, its water deep; when the sun reached the bottom one could see the stone cracks. Ferns grew by the well, moss clung to the rim, and the stone edge was polished smooth by generations of children. The king's youngest daughter loved to play there with her golden ball, tossing it up, catching it, tossing it again as the ball turned once in the sunlight and fell back into her hand. Her ladies-in-waiting gathered flowers at the edge of the wood and looked up at her from time to time. This day she threw it a little high; it missed her palm, rolled down the grass slope, and dropped into the well.
 
-In Europe in 1812, The Promise in the Well begins to be told. It does not pretend to be a document: At the castle well, the princess’s golden ball falls into the water; a frog says he will fetch it if she lets him come home with her. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+She leaned over the rim and looked down. The water was dark and deep, and the ball was gone. She began to cry, and wept harder and harder; her tears fell into the well and made small rings. A frog surfaced in the well, bulging-eyed, hopped to the edge, and asked what she was crying for. She said her golden ball had fallen in; it was the thing she had played with all her days, given to her by the king only the year before. The frog said it could bring the ball back, but there must be a reward. She asked what he wanted. The frog said to be taken into the palace, to eat at the same table, use her plate, sleep on her little bed, and be her companion.
 
-## II
+The princess did not want to, but the ball was in the well. She glanced at the rim and then at the frog, and promised: if it fetched the ball, everything would be as he asked. The frog dove under the water, waited a while, and came up with the ball in its mouth, setting it on the rim. She grabbed the ball and ran to the palace, her skirt brushing the ferns, leaving the frog at the well without looking back.
 
-The world inside The Promise in the Well has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+Early the next morning the frog crawled across the grass to the palace door and called to the princess through the gate. The porter heard and reported it. She heard him and held the bolt fast, refusing to open. The king came from the great hall, heard the voice outside, and asked what was wrong. She told him the promise by the well, adding that she had spoken only to get the ball back, that the words had been given on the spur of the moment. The king said a spoken word must be kept; what one has promised must be honored, and the door was to be opened now, to see what it asked for.
 
-## III
+The door opened. The frog was led into the palace and sat down first at the table. The princess watched him fold his hind legs, his skin wet and shining, and edged toward the side of her chair. The frog ate bread from her plate and drank from her cup; the spoon and knife clicked lightly against the rim. The king sat at the head of the table and did not hurry her. When he had finished, he said he wanted to go up to her little bed.
 
-She agrees, takes the ball, and runs; the frog follows to the palace and knocks. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Promise in the Well, that is where the ordinary and the irreversible meet.
+The princess would not carry him, and the king said beside her that what had been promised had to be done, one thing after another. Only then did she lift the frog. The stair was narrow; one hand held the rail, the other held the frog, and when they reached the bed she set him beside the pillow. The first night she lay far away, curled in the corner, afraid to turn over; the second night she lay a little nearer, able to hear the sound in his throat; by the third night she no longer moved aside, lying on her side and watching him squat on the pillow, moonlight on the paper window.
 
-## IV
+When she woke on the third morning, the frog was gone from the bed; a well-favored prince lay there instead. He said a spell had bound him to the well, and it could be broken only if someone kept the promise, brought him into the palace, and kept him company through the nights. The king heard this and settled the match; clothes and a procession were made ready in the palace, and musicians were summoned.
 
-If one object is to be found in The Promise in the Well, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+The carriage was prepared to leave the city for the prince's own country. The prince had an old servant named Henry, who had followed him faithfully for years. While the prince was bound in the well, Henry had grieved so deeply that he had bound three iron bands around his heart, fearing it would split. The carriage went on, wheels over the stone paving and then over the dirt road, the trees along the way drawing back. Halfway along, a clank came from behind, and then another.
 
-## V
+The prince thought the carriage had broken and looked back. Henry lifted the curtain and reported that the bands had loosened; his master had come home, and the three bands that had held his heart were splitting one after another. The carriage went on, and the sound of iron rings falling mixed with the rolling of the wheels.
 
-The turn in The Promise in the Well is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-She refuses to open; the king says a promise must be kept; she throws the frog against the wall, and he becomes a prince. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Promise in the Well was later told as a folktale, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a parish register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Promise in the Well again, and the ending matters less than the reason they found in 1812, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Promise in the Well today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Promise in the Well have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Promise in the Well alive.
-
-## XI
-
-So what The Promise in the Well leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Promise in the Well is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The golden ball stayed in the princess's hands afterward, polished bright. The grass by the well grew on year after year, the water remained dark and deep, and the moss on the rim had grown a layer thicker.

@@ -1,45 +1,21 @@
 # The Crane Wife
 
-## I
+The village lay in a hollow of the snow country. When the young man pushed open his wooden door, he saw a crane on the snow, its leg caught in a snare, beating its wings and unable to break free. Fine snow struck the feathers; the bird lay close to the ground, neck stretched out, its claws sunk in the snowdrift. He squatted down and untied the knot; his fingers were stiff with cold, and it took him two tries to loosen the loop. The crane stood, shook its plumage, tilted its head toward him, pecked once at the rope he had freed, and then limped off toward the hills.
 
-The Crane Wife is a folktale, set in East Asia beyond China in a period the sources leave deliberately vague. It begins with an ordinary moment: In a snow country, a man rescues an injured crane; the next day a woman knocks at his door. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+He lived alone, with only a low table and a clay bowl in the house. In winter he sold firewood for rice, and the fire in the stove was often cold. Mountain wind came through the door crack, and white frost stood along the wall base. That night someone knocked; outside stood a woman who said the snow on the road had grown deep and she asked for shelter. He let her in and added charcoal to the fire. The coal warmed the room; they spoke a few words around the fire, where she had come from and where she was going. She stayed on. In time they were married.
 
-## II
+Once married, the house took on the look of a home. She swept the floor, set the bowls in order, and mended the sleeves worn thin on his coat. When he came back from cutting wood, hot porridge waited on the stove. Neighbors who called said his house had not looked like a place anyone lived in before. The woman said she would weave a cloth, and asked him to partition a weaving room behind the house. She warned him once more: he must not push the door open to watch while she worked; only on that condition would the cloth come out well. He promised, pasted new paper over the window of the room, and moved the woodpile away from the door.
 
-To understand The Crane Wife, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+The first time, the weaving room door closed and the loom began, clack, clack, the sound carrying to the front room. He waited outside, counting the days by that noise. By day he went up the mountain to cut wood, and on his return he stopped behind the house to listen; at night wind passed through the bamboo grove, and the loom kept going behind the wall. He asked the old woman who carried meals, and she only smiled and said a man need not stand watch at the weaving door. Day one, day two, and on the seventh day the sound stopped. She pushed the door out, holding a length of cloth, her face pale, her body thinner by a round. The weave was fine and bright, and the merchant in town paid a high price for it.
 
-## III
+The cloth was sold, and rice and cotton came into the house; steam rose from the stove again. After a while townspeople asked about the cloth, and the young man grew greedy and asked his wife to weave another. A look of sadness crossed her face; she stroked the hem of her robe, then agreed, only warning him once more: he must not peek, for if he did she could not stay. He gave his promise readily enough, but marked the day in his mind.
 
-She marries him and weaves cloth; she says, do not look while I weave. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Crane Wife is not whether they dared, but whether there was anywhere left to stand after daring. For The Crane Wife, that is where the ordinary and the irreversible meet.
+The second time the room closed and the loom started again. He could not settle in the front room; his ear stayed turned toward the back of the house. Neighbors too asked why the door was closed for weaving again, and he fended them off. He thought he would not look at her face, only see how she made the cloth, and she would never know. He went around to the window, walked through the snow to the wall, and peered in through the crack.
 
-## IV
+There was no woman in the room. A crane sat at the loom, pulling feathers from its own body and weaving them one by one into the cloth. Most of the feathers were gone; the bird stood thin and patchy, raw marks on its skin, shoulders hunched, down still stuck to its beak. The young man stared until his heel knocked against the doorframe, and the loom paused for a beat inside.
 
-What keeps The Crane Wife alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The crane turned and saw him at the crack. It changed back into the woman, holding the finished cloth, and came to the door. She said she was the crane he had rescued those days before, come back to repay the kindness; now that her true form had been seen, she could not remain. She laid the cloth in his hands and told him, in substance, that the bag of rice in the house would last him through the spring. He reached out to stop her, his hand halfway through the air, and drew it back; he knew he could not hold her.
 
-## V
+Then she changed into the crane again, spread her wings, and flew off through the snowy sky toward the hills. The young man stood in the doorway, snow settling on his shoulders, the cloth still warm from the loom. He went back inside; the charcoal in the stove had turned to ash, and the rice bag was indeed still full. The weaving room stood empty, half a length of thread still on the loom.
 
-Nothing breaks all at once. In The Crane Wife, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-He looks and sees a crane plucking its own feathers; she flies away and never returns. The story does not follow everyone afterward; it leaves the camera in that place. What an entry in a temple death register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Crane Wife was later told as a folktale, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What an entry in a temple death register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread The Crane Wife, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The Crane Wife survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Crane Wife have gone elsewhere? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Crane Wife alive.
-
-## XI
-
-What stays from The Crane Wife is not whether the ending was sad or happy, but how they lived their way to that step. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Crane Wife is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+That cloth was later stored at the top of the cupboard, folded neatly; no one in town ever saw it again. Each year when the first snow falls, villagers still glance toward the hills, seeing only the snow line pressed against the ridge as the wind pours through the pass.
