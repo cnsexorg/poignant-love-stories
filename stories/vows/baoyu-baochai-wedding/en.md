@@ -1,45 +1,23 @@
 # The Golden and Jade Match
 
-## I
+Red candles had burned halfway through the night, wax tears gathering in a thin ring around the bronze stands. The jade bauble on Baoyu's chest, tied with a red cord, tapped lightly against his robe as he rose. The bridal chamber was laid with red felt; bed hangings fell to the edge of the couch, and a tray of fruit and a few plates of snacks stood before the dressing mirror. The wedding cups on the table had not yet been filled, and the maids stood in a line outside the door, keeping their footsteps soft.
 
-The Golden and Jade Match is a chapter of a novel, set in China around the 18th century. It begins with an ordinary moment: In the Rong mansion’s wedding hall, Baoyu thinks Daiyu is under the veil; he lifts it, smiling. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+The Jia household had arranged a match for Baoyu with the Xue family's daughter Baochai. Baoyu's heart was fixed on Daiyu, and he had been half-deranged for days. Grandmother Jia, Lady Wang, and Xifeng worked out a scheme: tell everyone the bride was the Lin girl, and reveal the truth only after the bows and the ceremony were done. Gifts from the various ladies of the house were registered in a book first — silver ingots, bolts of cloth, folding screens laid out table by table. The Xue dowry was carried along the covered walkway of the Rongguo mansion; the gold-thread veil lay at the bottom of a chest, hairpins and ornaments checked off one by one, seals pasted on the chest lids.
 
-## II
+Xifeng went first to sound Baoyu out. She stepped into the inner room with a smile. "Cousin Bao, great news. The master has picked an auspicious day to marry you. Are you pleased?" Baoyu looked at her and smiled, nodding faintly. "Shall we bring Sister Lin over to be your wife?" He burst out laughing. Xifeng could not tell whether he understood or was addled, and said that if he stayed this foolish they would not marry him after all. Baoyu straightened suddenly. "I'm not the fool. You are." He started up to see Sister Lin, but Xifeng caught him and held him back, saying the new bride was too shy to receive visitors. He pressed whether she would see him after the wedding; Xifeng went along with him, saying she would if he stayed calm, and would not if he went on so.
 
-The Golden and Jade Match is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+At the Xue house, Aunt Xue told Baochai all the terms of the match and said she had already agreed. Baochai kept her head down in silence at first, then wept on her own. Her aunt comforted her with gentle words for a long while before Baochai withdrew to her room, and Baoqin went in to keep her company. Outside the women carrying the dowry came and went; chests bumped the doorframe with a muffled sound. Baochai ordinarily dressed plainly; today she changed out of her everyday clothes, a single gold pin in her hair, and sat by the window listening to the voices outside.
 
-## III
+On the appointed day the bridal chair set off from the Xue gate at dawn, wind players and drummers following the procession, and crowds packed the lane entrances to watch. Baoyu changed clothes; the jade on his chest was fastened tight again with red cord by Xiren and the others. The bride was led into the chamber, red veil falling to her shoes, the women of the household gathered around the bed laughing. One rite after another was completed in the hall; guests drank at the banquet, and the noise of toasts and games carried over the courtyard wall into the inner quarters. Hot dishes went up from the kitchen in trayfuls and came back down the same way.
 
-It is Baochai; in the Xiaoxiang Lodge, Daiyu burns her poems and dies coughing blood. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Golden and Jade Match, that is where the ordinary and the irreversible meet.
+When the room was left to the two of them, Baoyu went to the bedside, still thinking the girl beneath the veil was Daiyu. He reached to lift it; his finger met the satin first, a cool smooth slip under the pad of his thumb. The veil rose, and by candlelight sat Baochai: composed and upright, the gold pin in her hair, no smile on her face, her hands folded on her knees, nails trimmed neat.
 
-## IV
+For that moment Baoyu said nothing. The questions he had prepared — whether her illness had lifted, how to speak of the old handkerchief he had once sent her — all stopped in his throat. Baochai kept her eyes lowered, waiting for him to speak first. Outside, a maid coughed, and the room went quiet again, the red candle cracking softly as it burned; a wick sputtered once under the snuffers.
 
-If one object is to be found in The Golden and Jade Match, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+He stepped back half a pace, murmuring Daiyu's name. He asked those around him where Sister Lin had gone; those who could not answer only urged him to drink the nuptial wine. The dishes on the table cooled by degrees, the wine smell mixing with candle smoke and hanging in the chamber. Outside, the banquet guests drifted away, and servant women cleared the bowls and cups, their footsteps walking the gallery from one end to the other.
 
-## V
+At the Bamboo Lodge, Daiyu's condition worsened day by day; this is kept as a background strain, not told in detail. On Baoyu's wedding day the two courtyards were separated by most of the garden: one filled with music and shouting, the other quiet among bamboo tips, joined by a winding gallery and several inner courts, lanterns strung one after another along the way.
 
-Nothing breaks all at once. In The Golden and Jade Match, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+The match bound Baoyu and Baochai together. Baochai was steady and ran the household with care, and no one above or below could fault her; Baoyu could never pull himself together and would sit blankly for long stretches, staring out the window. They ate at the same table, a spread of dishes between them, their chopsticks never reaching the same plate. At night they retired to separate rest, and the lamp wick was trimmed again as the flame knotted.
 
-## VI
-
-Baoyu walks out of the hall and sees red everywhere. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Golden and Jade Match into a chapter of a novel. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Golden and Jade Match again, and the ending matters less than the reason they found around the 18th century, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Golden and Jade Match today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Golden and Jade Match end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Golden and Jade Match alive.
-
-## XI
-
-The Golden and Jade Match leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Golden and Jade Match is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The question he did not ask that night never found another suitable hour to be asked. The chamber candles were replaced again and again; the wedding cups were put away in a cupboard; the red veil was folded at the top of the dowry chest. He sat across from Baochai, the words rising and going back down, and lifted his tea to drink — the tea had turned warm.

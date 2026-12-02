@@ -1,45 +1,23 @@
 # The Wedding of Lady Aoi
 
-## I
+In the night garden of the Minister of the Left's mansion, fallen leaves had been raked into small heaps along the veranda. Curtain screens ran from the main hall door to the eaves, their indigo cloth over a ground of silver foil patterns. The wedding gifts were laid out in the east side chamber: folded bolts of cloth, an ink-stone box, lacquer caskets, arranged table by table according to rank. Guests arrived by carriage or on horseback and dismounted at the gate; their attendants handed gifts to the doormen to be registered. Genji stood in the garden while his retainers lined up behind him, their boots crunching on the gravel.
 
-In East Asia beyond China around the 11th century, The Wedding of Lady Aoi begins to be told. It does not pretend to be a document: At the wedding in Kyoto, Genji sits beside Lady Aoi; she is four years older and higher in rank. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The match had been arranged between the Minister's house and the imperial line. The bride, Lady Aoi, was the minister's eldest daughter, two years older than Genji, reserved in bearing and proud by nature. Genji was a former emperor's son, lowered to common rank; he was famously handsome and carried a reputation for gallant affairs in the capital. The two houses married for mutual support of their standing: the minister valued Genji's birth and bearing, and the court was glad to tie a bond with so weighty a noble family.
 
-## II
+Guests were seated on either side of the main hall: the minister's kin on the east, Genji's party on the west. Lamps were lit one after another, and ladies brought in wine cups; the rustle of silk outran the low conversation. Platters held dried fruit and grilled fish, and after the first round women came around to add soup. Under the customs of the aristocratic houses, the bride and groom met behind a curtain, exchanging bows across the screens. The minister drank one cup with Genji and said, in substance, that his daughter was slow by nature, and asked Genji to bear with her in the years ahead.
 
-The Wedding of Lady Aoi is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+Genji was shown to the seat before the curtain to wait. No sound came from behind it. Aoi sat within the screen, attended only by her two nurses. He waited a long time; a rustle of cloth came from beyond the folding screen, but no one drew the curtain aside. His retainers had not expected such coldness from the new relatives; they exchanged glances, and no one dared speak first. The shadow of a pine lay across the paper door; a lamp wick knotted, and no one trimmed it.
 
-## III
+When the wine had gone round three times, the women came to offer toasts. Genji returned the bows according to etiquette, his eye on the curtain cloth hanging at the edge, a slit lifted by the draft through the hall. That night the two did not speak face to face. He lodged in the bridegroom's quarters while she stayed in her own chambers; in the morning a maid brought word only that the bride had slept well, with nothing further added. After rising, a maid brought warm water for rinsing and the powders and rouge for the morning toilet; Genji used them briefly and took his leave for his own mansion.
 
-Neither will speak first; after the wedding they behave like two guests. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Wedding of Lady Aoi, that is where the ordinary and the irreversible meet.
+In the years that followed, the two lived apart by station and by temperaments. Aoi was steady and did not open conversation first; Genji kept other attachments away from the house, and had little to say when he returned. The minister's house, mindful of rank, treated him with full courtesy, New Year gifts and seasonal offerings never missed. The maids in the mansion said among themselves that for a couple so formally wed, the chamber was quieter than most.
 
-## IV
+At a festival procession once, carriages disputed the road, and Aoi's party clashed with the carriage of Rokujo no Miyasudokoro. Resentment gathered in Rokujo, and afterward it attached itself to Aoi, wearing her down night after night. This episode follows the outline of the tale itself and is not staged as direct scene.
 
-What keeps The Wedding of Lady Aoi alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Aoi gave birth to a son, Yugiri, and her health stayed frail after the birth. Genji arranged matters inside and out, assigning hands according to the customs of prayer and visitation of the time: prayers at the temples went on without a break, and bowl after bowl of medicine was carried into the room. She did not recover; this is kept as a strain in the background, and the sickroom itself is not described in detail.
 
-## V
+After Aoi died, Genji took Yugiri into his own household to raise. As the boy grew, he applied himself to books and to the martial arts; looking at his features, Genji would sometimes recall that night at the minister's mansion, when leaves lay thick across the garden.
 
-In The Wedding of Lady Aoi, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+When Yugiri came of age, he married and entered court service. At palace entertainments someone mentioned that his mother had been the eldest daughter of the Minister of the Left. He could not remember her face; he only heard from an old nurse about the wedding furnishings of that day: the screens, the ink-stone box, the folded cloths, each registered in a book, carried in and out on shoulders.
 
-## VI
-
-She dies after childbirth, and only then does he realize he was waiting for her to speak. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Wedding of Lady Aoi are rarely the people who lived it. They shape it into a chapter of a novel and choose details according to their own time; an entry in a temple death register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Wedding of Lady Aoi to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Wedding of Lady Aoi survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Wedding of Lady Aoi be different? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Wedding of Lady Aoi alive.
-
-## XI
-
-So what The Wedding of Lady Aoi leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Wedding of Lady Aoi is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Every year on Aoi's death anniversary, Yugiri sent someone with offerings to the street where the old minister's mansion had stood, asking after any former servants still along the row. The maple leaves on that street turned red and fell again each autumn, and the leaves were still swept to the veranda at the appointed times.

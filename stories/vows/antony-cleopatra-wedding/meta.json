@@ -9,51 +9,65 @@
   "place": "埃及·安条克",
   "era": "ancient",
   "year_label": "公元前 37 年",
-  "bond": "romantic",
+  "bond": "political",
   "form": "history",
   "motifs": [
     "wedding",
-    "politics",
-    "Rome",
-    "queen"
+    "alliance",
+    "gift",
+    "power"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Plutarch, Life of Antony",
-      "url": "https://openlibrary.org/search?q=Plutarch%2C%20Life%20of%20Antony",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Plutarch, Life of Antony, tr. John Dryden, MIT Classics",
+      "url": "https://classics.mit.edu/Plutarch/antony.html",
+      "note": "安东尼召克娄巴特拉赴叙利亚、两人成婚及腓尼基、科厄勒叙利亚、塞浦路斯、奇里乞亚、犹太沿海与纳巴泰阿拉伯等地封赏一节，依此传记载。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Wedding at Antioch",
-      "url": "https://www.britannica.com/search?query=The%20Wedding%20at%20Antioch",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'Cleopatra VII'",
+      "url": "https://www.britannica.com/topic/Cleopatra-queen-of-Egypt",
+      "note": "核对克娄巴特拉的王朝身份、与安东尼的关系及罗马方面的反应。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleopatra, 1515–50, engraving, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/124945",
+      "note": "以克娄巴特拉为主题的版画肖像，用于人物形象参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Inlay Headdress Fragment, 1550–1292 BCE, faience, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/101363",
+      "note": "埃及王室头饰镶嵌残片，用于王冠与妆饰的器物参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Meeting of Solomon and the Queen of Sheba, late 1600s–1747, black chalk, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/167132",
+      "note": "东方女王与君王会面的素描稿，用于跨宫廷联姻场面的同文化圈参照。"
     }
   ],
   "image_ids": [
-    "cma-148794-antony-cleopatra-wedding",
+    "cma-124945-antony-cleopatra-first-meeting",
     "cma-101363-antony-cleopatra-wedding",
-    "cma-135656-antony-cleopatra-wedding"
+    "cma-167132-sheba-solomon"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Talatat: Portrait of Nefertiti",
-    "Cleveland Museum of Art, CC0: Fragment of an Inlay Headdress",
-    "Cleveland Museum of Art, CC0: Talatat: Nefertiti Offers to the Aten"
+    "Cleveland Museum of Art, CC0: Cleopatra, engraving",
+    "Cleveland Museum of Art, CC0: Inlay Headdress Fragment",
+    "Cleveland Museum of Art, CC0: Meeting of Solomon and the Queen of Sheba"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《安条克的婚礼》写埃及·安条克在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",
-  "content_note_en": "In \"The Wedding at Antioch\", war, death, and displacement form the background. The narrative summarizes these passages and does not describe combat in detail.",
+  "content_note_zh": "《安条克的婚礼》写权力、战争与政治结盟；正文只交代脉络，不展开战役与死亡场面。",
+  "content_note_en": "\"The Wedding at Antioch\" treats power, war, and political alliance as background. The narrative keeps to the outline and does not describe battles or deaths in detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

@@ -1,45 +1,21 @@
 # Draupadi’s Swayamvara
 
-## I
+In the great hall of the Panchala palace, white stone pillars stood one after another, their capitals carved with lotus patterns. The bow rested on a wooden frame in the middle of the hall, its body black, its string freshly twisted ox sinew. High in the hall hung a carved wooden fish, its eye of polished metal; below stood a bronze basin full of water, and the archer was to take aim at the fish's eye from its reflection in the water. The floor below was packed with princes, warriors, and Brahmans from many lands; garlands, bronze jars, and dried fruit lay on the long tables, sandalwood mixed with flower scent in the heat, and the banners under the eaves twitched in the wind.
 
-Draupadi’s Swayamvara is an epic, set in South Asia in a period the sources leave deliberately vague. It begins with an ordinary moment: At Draupadi’s swayamvara, she stands on the platform and the bow hangs above. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+Draupadi, called the Dark Princess, was daughter of King Drupada, and the time had come for her to choose a husband. The king sent out invitations with the condition written on the notice: whoever could draw the bow and strike the fish's eye would take the princess home, with estates and attendants as dowry. Word reached the five Pandava brothers in exile; they disguised themselves as Brahmans, changed into ochre robes, and entered the city of Panchala with the guests, taking seats at the side of the hall and listening in low voices to talk of each prince's skill.
 
-## II
+One prince after another came forward. Some could not move the string, faces flushing red; some loosed an arrow that went wide, striking the brick floor with a sharp clatter and rolling to the table leg. Murmurs ran through the benches, and garlands were crumpled in laps. The priest sat by the fire basin, watching round after round withdraw. Then a young man in Brahmin dress rose, made his way through the crowd to the bow, bowed first to the king, and took the bow in both hands, his knuckles pressing the worn grooves of the grip.
 
-Draupadi’s Swayamvara is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+He drew it to a full moon, shoulders opening, and the arrow left the string, passed through the fish's eye high above, and dropped into the bronze basin below with a splash that threw up a few beads of water. For a moment the whole hall was still, then everyone rose together, the bronze jars on the tables jumping. The princess came forward carrying a garland, its jasmine still damp with dew, and set it around the young man's neck. He was Arjuna, the third of the five Pandava brothers.
 
-## III
+The party returned to the forest camp where they were staying, the fire still holding last night's charcoal. When Kunti, their mother, heard them come back, she asked first what they had begged that day. The brothers answered in their old habit that whatever had been brought back would be shared among them. Kunti had not seen who or what they had brought; taking it for alms, she said: "Since you are back, divide it among the five of you." The words once spoken, those around her froze; a log cracked in the fire, and no one picked up the thread.
 
-Kings fail to string it; a young brahmin rises and shoots through the rotating fish’s eye. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Draupadi’s Swayamvara, that is where the ordinary and the irreversible meet.
+When Drupada heard of this, he was both startled and troubled: a man in Brahmin dress had won the princess, and now five brothers were to share her. He summoned the five to his presence and questioned their birth and station; the identity of the Pandavas was then made plain. The elders and priests of the city gathered to settle how the match should be arranged; some thought the title irregular, others looked at the five brothers' bearing and skill and judged them no ordinary house. In the telling of legend, this bond had its destiny in a former life, and this life only fulfilled an old vow.
 
-## IV
+The wedding was held in the Panchala palace. The procession ran from the palace gate to the hall steps; trumpeters blew their conches, women sprinkled rice over the new couple, and children ran after the parade. Draupadi greeted each of the five brothers as her husbands according to the rites, while the priest recited prayers around the fire, the light reflecting on her red veil. Guests sat at separate tables, and the gifts were entered in a register: cloth, jewelry, grain, bronze vessels, carried in chests along the covered walkway, seals marked with the giver's name.
 
-What keeps Draupadi’s Swayamvara alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The match carried other people's eyes from the first day. The five brothers kept separate houses, and Draupadi lived in turn in each courtyard, the well and the kitchen assigned by rotation. In the council of the palace her words carried weight, and they drew resentment as well; the princes' glances at her across the tables were not all the same. The bow from the swayamvara was later kept in the royal storehouse beside the ritual vessels; its string was replaced now and again, and no one drew it again.
 
-## V
+Years after the wedding, the quarrel between the Pandavas and the Kauravas deepened until it led to exile and a great war. Draupadi followed the five brothers through forest years and the turmoil of battle; this is told only as the outline of events, without staging the scenes. The humiliations she suffered in the palace and the disputes at table are kept as background to those large events, not laid out in their own right.
 
-Nothing breaks all at once. In Draupadi’s Swayamvara, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-He is Arjuna; she garlands him, and later marries all five brothers. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn Draupadi’s Swayamvara into an epic. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a sung episode at a temple fair is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread Draupadi’s Swayamvara, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-Draupadi’s Swayamvara survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Draupadi’s Swayamvara be different? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Draupadi’s Swayamvara alive.
-
-## XI
-
-So what Draupadi’s Swayamvara leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Draupadi’s Swayamvara is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The old site of Panchala lies in the countryside of northern India today, fields running into fields, the white stone pillars of the palace long gone, the stone rim of the old well worn into hollows. On market days villagers rest by the well and speak of the ancient princess choosing her husband; the twang of the bow and the splash in the bronze basin remain in the songs carried by word of mouth, from one village to the next.

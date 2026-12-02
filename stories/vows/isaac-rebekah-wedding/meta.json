@@ -22,34 +22,48 @@
     {
       "type": "myth",
       "primary": true,
-      "citation": "Genesis 24",
-      "url": "https://archive.org/search?query=Genesis%2024",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Genesis 24, New International Version, Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Genesis+24&version=NIV",
+      "note": "埃利以撒赴故乡求亲、井边遇黎贝加、金环金镯、家人问准、归途入撒拉帐篷一节，依此章记载。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Match at the Well",
-      "url": "https://www.britannica.com/search?query=The%20Match%20at%20the%20Well",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'Isaac'",
+      "url": "https://www.britannica.com/topic/Isaac",
+      "note": "核对以撒、黎贝加与亚伯拉罕家族的人物关系与经文背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Fragment, before 1968, silk compound twill weave, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/143796",
+      "note": "古代近东织物残片，用于同地区服饰织物参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Decorative Plaque: Man; and Griffin in Combat, 900–800 BCE, ivory, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/144115",
+      "note": "新亚述时期象牙饰板，用于铁器时代早期近东器物参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Fragment with Senmurvs, prior to 1971, silk lampas weave, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/146022",
+      "note": "丝织纹样残片，用于同文化圈纺织工艺参照。"
     }
   ],
   "image_ids": [
     "cma-143796-isaac-rebekah-wedding",
-    "cma-155583-isaac-rebekah-wedding",
-    "cma-144115-isaac-rebekah-wedding"
+    "cma-144115-isaac-rebekah-wedding",
+    "cma-146022-ishmael-descendants"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Fragment",
-    "Cleveland Museum of Art, CC0: \"Foundation Nail\" of Gudea",
-    "Cleveland Museum of Art, CC0: Decorative Plaque: Man; and Griffin in Combat"
+    "Cleveland Museum of Art, CC0: Fragment (silk compound twill)",
+    "Cleveland Museum of Art, CC0: Decorative Plaque: Man; and Griffin in Combat",
+    "Cleveland Museum of Art, CC0: Fragment with Senmurvs"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

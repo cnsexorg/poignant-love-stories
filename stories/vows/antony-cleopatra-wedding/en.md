@@ -1,45 +1,17 @@
 # The Wedding at Antioch
 
-## I
+In the hall of the Antioch mansion, bronze lamps were lit one after another, frankincense smoke clinging around the pillars, lamplight swaying on the walls. Roman officers stood in formation on the west side, bronze buckles on their armor polished bright; guests from Syria and Egypt sat on the east, their dress a mix of silk and linen. The long tables held golden cups, roast meat, figs, and olives, and the night wind off the Orontes carried damp air and the smell of leather armor. Servants at the door announced wave after wave of arrivals, footsteps crossing the stone paving back and forth. The attendants' horses stood in the outer gallery, white breath from their nostrils; servants carried bronze basins back and forth for guests to wash.
 
-In a period the sources leave deliberately vague, in Africa, The Wedding at Antioch begins without ceremony: In Antioch, Antony marries Cleopatra; not one Roman senator attends. Dust rises from the red-earth road; the shadow of a baobab stretches long. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+Mark Antony was one of the Roman triumvirs, holding command over the eastern provinces and having settled affairs in Syria; old comrades from the army were posted in every camp. He had married Fulvia earlier in life; after her death he wed Octavia, sister of Octavian, who remained in Rome. This year he summoned the Egyptian queen Cleopatra to Syria, and the two were married at Antioch. The news was kept quiet on both sides; in Rome he was taken to be away on provincial business, and few in the Senate spoke of the match.
 
-## II
+Cleopatra was queen of the Ptolemaic dynasty, fluent in several languages, and had held her throne in Egypt for years; priests and merchants in her capital took their orders from her. Antony was known in Rome for courage and generosity, first in the assault on a city, never stingy in rewarding his men, yet a man who would not be bound by rules. The two had met before in Alexandria, and the old attachment had never broken; the longer he stayed in the East, the more often he sent to Egypt, goods and letters going back and forth on the same ships. She spoke Egyptian, Greek, and Latin, and could receive envoys from other peoples without an interpreter; his frankness, bred in the camp, matched her shrewdness well.
 
-Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. That is the narrow door through which The Wedding at Antioch must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+On the wedding day the rite followed Eastern custom; a priest recited the prayers, and the bride and groom sat side by side on the couch, a figured carpet beneath their feet. Among the Roman guests some exchanged low glances: Antony still had a wife in Rome, and the match counted for little in Roman eyes, regarded only as a private arrangement of the East. Cleopatra wore her crown, seated beside Antony, her Egyptian attendants behind her, a handmaid holding a perfume casket by the pillar, and the garlands on the tables were renewed again and again.
 
-## III
+After the wedding, Antony assigned territory piece by piece to Cleopatra: Phoenicia, Coele-Syria, Cyprus, much of Cilicia, the balsam-producing coast of Judaea, and part of Nabataean Arabia. The documents were drawn up by his military clerks and sealed before dispatch. These were lands where Roman provinces and client kingdoms had long run together, their borders shifting with each war; as one grant after another went out, local nobles either submitted or held back and watched. When these grants reached Rome, a good many in the Senate were displeased, feeling he was giving away Roman provinces as personal gifts, drawing borders as casually as if they were a dowry.
 
-She wears Egyptian royal robes and he crowns her; this is not a family feast but an alliance of two states. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Wedding at Antioch is not whether they dared, but whether there was anywhere left to stand after daring. For The Wedding at Antioch, that is where the ordinary and the irreversible meet.
+The feast ran deep into the night; musicians played, and attendants carried freshly poured wine to each table. Olives and cheese were taken off the platters and replaced with sweetmeats and dried fruit. Antony took off his signet ring, pressed it into a wax seal, and handed it to an attendant to keep. The ring was the seal he used on documents, rarely leaving his hand, its face worn with the marks of fingers. Cleopatra watched the action in silence. Raising his cup, he told her, in substance, that the eastern cities would stand as the pledge of their alliance. Someone at table sang an Eastern tune, strings against drums; the Roman officers were unused to it but raised their cups all the same, and no one left first.
 
-## IV
+The marriage bound Egypt to the Roman military power in the East: Egyptian grain and money supplied the legions, and Roman troops guarded the queen's borders. Years later Antony broke with Octavian, was defeated at Actium, and the two died one after another in Alexandria. This is given only as the outline of events, without staging the fighting or the manner of their deaths. The alliance held for several years, envoys passing between the two sides; the turn came only when Octavian stirred opinion in Rome and painted Antony as a man who had turned from his own country.
 
-If one object is to be found in The Wedding at Antioch, later tellers often add a calabash. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
-
-## V
-
-The turn in The Wedding at Antioch is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-Rome later uses the wedding to accuse him of betrayal. Later, people found their own ways to put The Wedding at Antioch away: Someone sings his name at the funeral; someone works the story into a drum pattern. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Wedding at Antioch, the street keeps its name but not its meaning.
-
-## VII
-
-Later tellers turn The Wedding at Antioch into a historical account. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a name inside a drum pattern is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread The Wedding at Antioch, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The Wedding at Antioch survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Wedding at Antioch have gone elsewhere? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Wedding at Antioch alive.
-
-## XI
-
-So what The Wedding at Antioch leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Wedding at Antioch is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The later fate of that signet ring is not set down in any record. Legend has it traveled with Antony's baggage to Syria, and others say it ended in the Egyptian palace. Roman rings of the same kind seen today were mostly dug from tombs along the eastern Mediterranean; their faces carry the owner's family mark, and can no longer be traced to anyone in particular. Patina wraps the engraved grooves, and says only that the ring was once worn on someone's hand day after day. The ring lay underground for many years; when unearthed the engraving on its face was still there, though the metal had lost its shine. Archaeologists classed it among Roman-period ornaments, displayed side by side with pieces of the same kind.

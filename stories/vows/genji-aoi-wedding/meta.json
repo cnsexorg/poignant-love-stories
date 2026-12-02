@@ -22,34 +22,48 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "《源氏物语》葵卷",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AF%AD%E3%80%8B%E8%91%B5%E5%8D%B7",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Murasaki Shikibu, The Tale of Genji, chapter 9 \"Aoi\" (modern-Japanese translation by Yosano Akiko, source: Aozora Bunko); Gifu University graded-reader edition",
+      "url": "https://www1.gifu-u.ac.jp/~masaru/a1/yosano-genji.html",
+      "note": "葵之上的身份、与源氏的冷淡婚姻、夕雾出生及六条御息所怨灵缠身一节，依《源氏物语》葵卷脉络；该页为大学托管的英文改写本，底本为公版日文原文。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Wedding of Lady Aoi",
-      "url": "https://www.britannica.com/search?query=The%20Wedding%20of%20Lady%20Aoi",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'The Tale of Genji'",
+      "url": "https://www.britannica.com/topic/The-Tale-of-Genji",
+      "note": "核对物语的成书时代、平安贵族文化背景与人物框架。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Writing Box (Suzuribako) with the \"First Song\" (Hatsune) Chapter from the Tale of Genji, early 1900s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/145100",
+      "note": "莳绘砚箱，取自《源氏物语》章节意象，用于平安文学的器物参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Writing Box (Suzuribako) with the \"First Song\" (Hatsune) Chapter from the Tale of Genji (lid), early 1900s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/145101",
+      "note": "同一砚箱的盖面纹饰，与前件配成一组。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Minamoto no Nakakuni Visits Lady Kogō, late 1600s, triptych of hanging scrolls, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/156864",
+      "note": "日本绘画，平安题材故事场景，用于同文化圈的图像参照。"
     }
   ],
   "image_ids": [
     "cma-145100-genji-aoi-wedding",
-    "cma-156864-genji-aoi-wedding",
-    "cma-95389-genji-aoi-wedding"
+    "cma-145101-genji-keepsake",
+    "cma-156864-genji-aoi-wedding"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Writing Box (Suzuribako) with the “First Song” (Hatsune) Chapter from the Tale of Genji",
-    "Cleveland Museum of Art, CC0: Minamoto no Nakakuni Visits Lady Kogō",
-    "Cleveland Museum of Art, CC0: The Minister Toru Daijin Standing by a Lake Beneath a Crescent Moon, from the series A True Mirror of Chinese and Japanese Poetry"
+    "Cleveland Museum of Art, CC0: Writing Box (Suzuribako) with the Hatsune Chapter from the Tale of Genji",
+    "Cleveland Museum of Art, CC0: Writing Box (Suzuribako) with the Hatsune Chapter (lid)",
+    "Cleveland Museum of Art, CC0: Minamoto no Nakakuni Visits Lady Kogō"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《葵之上的婚礼》发生在约 11 世纪的日本·京都，失去亲友是情节的底色；正文只作概述，不描写具体死亡。",

@@ -1,45 +1,17 @@
 # The Match at the Well
 
-## I
+By the well in the evening, the waterwheel's wooden beam creaked, groundwater spilling over the stone trough, coolness spreading across the dirt road. Eliezer, the old servant of Abraham, led ten camels and waited under the tree outside the city gate; the camels knelt and ruminated, white breath from their nostrils, packs strapped tight on their backs. He had come from far away to find a wife for the young master, Isaac, carrying jewelry, silver, and a few documents for the road. His own servants stood by the tethered animals, keeping watch over the packs. The stone trough by the well had been licked smooth by livestock, and a few farmers waiting for water leaned against the tree, watching the camels that had come so far.
 
-In the Middle East and Persia in a period the sources leave deliberately vague, The Match at the Well begins to be told. It does not pretend to be a document: Abraham’s servant comes to a well in Haran and sees Rebekah drawing water; she waters all ten camels. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The master was old, and his only son Isaac had grown to manhood. Abraham sent his servant back to the ancestral land of Aram-Naharaim, to the house of the Nahor clan, to sue for a bride, charging him not to take a local woman for his son. The servant set out with the camels, traveled many days across waste ground and river valleys, and at last came in sight of the city. His charge was plain: take no local woman for the son, and do not lead Isaac himself away from Canaan. He stopped by the well and prayed in his heart: when a maiden comes out to draw water, I will ask her for a drink; if she waters the camels as well, she will be the one appointed.
 
-## II
+Rebekah came out to draw water. She was the daughter of Bethuel, granddaughter of Nahor, and she was fine to look at, a wide belt tied at her waist. The servant went to meet her and asked for a drink; she lowered the jar from her shoulder, handed it to him, and when he had drunk, said the camels should drink too. Then she went back to the well again and again, drawing water until the camels had their fill. The rope of the jar wore against her palm, a thin sweat rose on her forehead, and her hair hung to the rim of the jar.
 
-The world inside The Match at the Well has rules, but they are the rules of a a myth, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+The servant brought out a gold ring and two gold bracelets, put them on her, and asked whose daughter she was. Rebekah answered each question, saying her father was Bethuel and that she had a brother Laban at home. The servant bowed his head and thanked the God who had led him. She ran home with the news, telling all about the man at the well and the jewelry he had given; her brother Laban, hearing what the stranger had brought, hurried to the well and urged the guest toward the house.
 
-## III
+Inside, Laban led the servant to the guest room; the camels were unloaded, fodder and water made ready, and the evening meal was set on the table, bread, lentils, and grapes laid on the platter. The servant sat down to eat but first made his errand plain, and would not touch the food before he had spoken. The servant sat down to eat, but first made his errand plain: how Abraham his master had been blessed by God, his house filled with cattle, silver, and servants; how he had been sent to sue for a bride for the young master; how God had led him along the road and brought him to this girl at the well. When he had told the whole course of events, he asked whether the match would be agreed, and the household listened in silence, the women by the door and the men around the guest table. He added that whatever had befallen them on the road, God had kept the party safe, and he would not have spoken if the bond were not God's will.
 
-He explains his errand, and she says, “I will go”; she travels with the caravan and sees Isaac in the field. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Match at the Well, that is where the ordinary and the irreversible meet.
+After Bethuel and Laban had conferred, they said the matter was in God's hand and could not be turned down. They asked Rebekah herself: Will you go with this man? She answered: "I will go." So it was settled; the servant prepared the gifts for the return journey, stayed the night, and set out early the next morning. Her household packed her belongings, and her sisters and mother saw her to the door, with words of advice for the road.
 
-## IV
+The journey back took many days. When they drew near Canaan, Isaac was walking in the field, dusk pressing in from all sides. He heard the camel bells and looked up to see the caravan. Rebekah alighted from her camel and covered herself with a veil. Isaac went to meet her, and the two stood by the field and looked at each other for a moment. He brought her into the tent where his mother Sarah had lived, and took her as his wife. The servants outside, hearing the new mistress had arrived, bowed behind the curtain and did not draw near. Since Sarah's death Isaac had stayed downcast; with Rebekah come, he found comfort, and the lamp in the tent was lit night after night again.
 
-If one object is to be found in The Match at the Well, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
-
-## V
-
-Nothing breaks all at once. In The Match at the Well, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-She dismounts and covers her face with a veil; Isaac brings her into his mother’s tent and marries her. The story does not follow everyone afterward; it leaves the camera in that place. What a line of poetry preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Match at the Well was later told as a myth, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line of poetry preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Match at the Well to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-To read The Match at the Well today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Match at the Well end another way? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Match at the Well alive.
-
-## XI
-
-So what The Match at the Well leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Match at the Well is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The well remains in the countryside of that homeland today, its stone rim worn with rope marks; villagers still wash clothes and rest beside it. The sound of the rope rising and falling is the same as in that time, only the people drawing water have changed crop after crop. At festivals the village still sets offerings by the well in thanks for the water that feeds them; when elders tell the scripture match, they always begin with the water jar. The maiden who lowered her jar and passed the water on stays in the passage of the scripture.

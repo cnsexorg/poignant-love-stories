@@ -1,67 +1,23 @@
 # The Bow and the Vow
 
-## I
+On the square before Janaka's palace in Mithila, the great bow rested on its bronze frame, its string freshly laid and catching the sun in one thin bright line. Flagpoles and canopies stood around the enclosure; envoys from many kingdoms sat in rows of wooden benches by nationality. On the long tables lay garlands, sweetmeats, and golden cups of clear water, and the wind carried the honeyed scent of the flowers mixed with sandalwood dust sprinkled on the ground. Rama stood in the front rank of the guests, and his brother Lakshmana held half a pace behind him; both wore plain traveling robes.
 
-In Mithila, the bow lay across the hall like a road that had fallen asleep.
+Sita was the daughter of Janaka, king of Mithila, and the time had come for her to choose a husband. Before the assembled court Janaka proclaimed that whoever could draw the bow of the god Shiva would take his daughter away in marriage. The news reached Ayodhya, and Rama and Lakshmana traveled to Mithila in the company of sages. Rama was the eldest son of King Dasharatha; he had trained under sages since boyhood, and he carried himself with a quiet steadiness. On the road, at village inns and resting stops, the sages told him old tales of royal houses, and he listened more than he spoke.
 
-It was Shiva's bow. No one could string it. King Janaka had announced that whoever could bend it would marry Sita. Sita was not a prize. She was the daughter he had found in a furrow, and she had grown up loved. But in the story as it was first told, she still stood behind a screen while a man tried his strength against a piece of wood.
+One by one the princes who had come forward approached the bow. Some gripped the limbs with both hands until their faces flushed, yet the string did not move. Others bent to lift it and bowed at the waist before the bow would yield, which drew a laughter the benches could not quite suppress. Janaka sat on the raised dais, twisting his beard, and said nothing. The Brahmans on the east side spoke in low voices of the bow's history, how it had once stood as a sacred weapon in a temple, too near for ordinary men to touch.
 
-Rama came. He was a prince in exile, dressed in bark cloth, with his younger brother Lakshmana beside him. He walked to the bow, lifted it, and pulled. The string sounded once, like a branch breaking far away. Then the bow broke.
+Rama made his way through the crowd to the bronze frame. He bowed to the bow first, then set his left hand under the body and his right to the string. When the string drew tight with a soft sound, the whole court fell quiet. He drew the bow slowly to full stretch; before an arrow had been nocked, the shaft split in two, and the snapped string sprang back with a hum like distant thunder. A guest rose from his bench, and a garland slipped from his knees to the ground; the golden cups on the tables jumped, and clear water sloshed out to soak the wood.
 
-The hall went quiet. Sita came out from behind the screen and put the garland around his neck. She was not won by him; she walked toward him. Later paintings would make Rama tall and Sita downcast. In the oldest poem, she looks up.
+Once the bow had broken, the match was settled. The wedding procession ran from Janaka's gate to the lodging where Rama stayed; trumpeters blew their conches and the drums beat one stroke after another on the stone paving, while women sprinkled rice over the new couple and children ran after the parade. Sita came forward in a red veil, supported by her women, and the two walked around the fire while the priest recited the prayers. Betrothal gifts were carried through the gate in cartloads: jewels, bolts of cloth, cattle, grain, each entered in a long register. In the same ceremonies, according to legend, Lakshmana married Urmila, Sita's younger sister, and Bharata and Shatrughna had their own marriages arranged.
 
-## II
+Back in Ayodhya, Dasharatha was old and meant to hand the throne to Rama. In the royal household, Kaikeyi held the king to a promise he had once made, and claimed two boons: Rama must go into the forest for fourteen years, and Bharata would rule in his place. The king could not withdraw what he had sworn. Rama put on bark garments and took leave of his parents; Sita packed the few things she would carry and refused to be left behind. "Where you go, I go," she told him. Lakshmana fastened his sword at his waist and followed the two out of the city.
 
-The wedding was held in Mithila. Rama and his three brothers married Janaka's four daughters. A fire was lit, priests chanted, and the couple walked around the flame. Marriage here was not a private arrangement. It joined families, kingdoms, and lineages. The vow was short: to walk together, to bear together, to keep a common life.
+For years the three moved through the forest. They drank from streams when thirsty, gathered berries when hungry, and spread dry grass beneath a great tree to sleep; deer passed the fire without starting. Ravana, demon king of Lanka, was egged on by his sister's malice; he contrived to carry Sita away and took her to the island of Lanka. Rama allied himself with the monkey army and made a friend of Hanuman. The host crossed the sea and laid siege to Lanka, and the fighting dragged on, arrows and stones flying from wall to camp.
 
-Then the common life was taken away.
+When the city fell, Sita came back to Rama. Among the troops there were whispers about the time she had spent in the enemy city. Rama put her to the trial by fire. The flames rose, and it is said the gods of fire shielded her; when the fire died down, she walked out of the ashes unhurt, not a scorch mark in her hair. The two returned with the army to Ayodhya, and townspeople lined the route to watch their procession pass.
 
-In Ayodhya, Queen Kaikeyi demanded the two boons the old king had once promised her. She wanted her son Bharata on the throne and Rama sent into exile. Rama did not argue. He gave up the crown and walked into the forest for fourteen years.
+After they had been home for some while, talk in the town reached Rama again. He sent Sita away from the city. She was already with child, and in a hermitage she gave birth to two sons. Years later the boys sang the tale before the court, their voices clear, and Rama recognized them; he called Sita back, but by the legend she would not stay. She knelt and asked the earth to receive her, and the ground split open and closed again behind her.
 
-Sita wanted to go with him. Rama tried to persuade her to stay. The forest had wild animals, hunger, and unseen dangers. She said: where you go, I go; the forest you live in will be my city. She was not ignorant of hardship. She simply refused to let the word "wife" remain inside a palace wall.
+During the exile, Bharata refused to take the throne. He traveled to the forest himself to call Rama home, but Rama would not break his father's vow. Before leaving, Bharata took the pair of wooden sandals Rama had left behind in the woods, carried them back to Ayodhya, and set them beside the throne. Every matter of state was laid before those sandals first, and only then decided.
 
-They left. Lakshmana went with them. The three of them crossed the river in bark cloth and entered the hills. The gates of Ayodhya closed behind them.
-
-## III
-
-At first the forest was quiet.
-
-They built a hut by the river, stayed at the hermitages of sages, gathered fruit, carried water, listened to birds. Rama and Sita lived like an ordinary exiled couple, except that they could have been king and queen.
-
-Then Ravana came.
-
-The demon king of Lanka first sent his sister Shurpanakha to test them. Lakshmana cut off her ears and nose, and she went back crying for revenge. Ravana sent the demon Maricha in the form of a golden deer to draw Rama away. Rama chased the deer; Lakshmana, urged by Sita, went after him. Before leaving, Lakshmana drew a line around the hut and said: do not cross it.
-
-Sita was alone. A mendicant came begging. She crossed the line.
-
-Ravana seized her and carried her in his flying chariot to Lanka, where he kept her in the Ashoka grove. He offered her palaces, jewels, attendants. Marry me, he said. My husband is Rama, she said. Ravana did not touch her. He feared her vow, and perhaps he feared that if he did, he would no longer be a demon king but only a thief.
-
-Rama searched for years. He met Hanuman, the monkey army, and Vibhishana, Ravana's brother who had left Lanka. He sent Hanuman across the sea to find Sita and bring back her token. Then he built a bridge, brought his army to the walls of Lanka, and fought.
-
-## IV
-
-The war lasted a long time. Ravana's ten heads were cut off and grew back. In the end Rama killed him with a weapon given by Brahma.
-
-Sita was brought to the battlefield. She was thin, her clothes were old, but her eyes were still bright. Rama looked at her and said something that has been argued over for centuries: I rescued you for my honor, not for myself.
-
-Then he asked her to prove her purity. She walked into the fire. The fire did not burn her. Agni, the fire god, lifted her out and said she was innocent.
-
-They returned to Ayodhya, were crowned, and lived well for a time. Then people began to talk. She had been kept by Ravana for so long; who could be sure she had not been touched? Rama heard them. He sent Sita to the forest, to the poet Valmiki. She was pregnant.
-
-In the forest she gave birth to twins, Lava and Kusha. Sixteen years later, the boys sang their parents' story at Rama's horse sacrifice. Rama recognized them, and recognized Sita. He asked her to come back, but he required another proof.
-
-Sita stood before the assembly and said: if I have never betrayed my husband, let the earth mother receive me. The ground opened, and she went in. She did not come back.
-
-## V
-
-It is easy to turn this into a story about a faithful wife. But if we see only fidelity, we miss the bow.
-
-Sita's first choice was in the hall at Mithila. She could have waited for her father to arrange a marriage. She could have waited for a stronger king. She could have stayed behind the screen. She walked out. Her second choice was at the gate of Ayodhya. Rama told her to stay; she refused. Her third was before the fire. She could have refused, run, wept. She walked in. Her last choice was before the assembly. She stopped proving. She gave herself to the earth.
-
-Rama is not a simple villain either. He was exiled because his father kept a promise; he rescued Sita because a husband should; he doubted her because a king should. His tragedy is that he treated both duties as absolute, and when they collided, he sacrificed his wife. The epic does not say this is right. It shows the tear in the fabric, and lets us see that a man called "perfect" can lose a particular person again and again in the name of the larger order.
-
-The fire did not burn Sita. The earth received her. What remains is not the lesson that a woman must prove herself, but a harder question: when a vow becomes part of public order, does the person who is made to keep it still have the right to say no?
-
-## Sources
-
-The primary narrative follows Valmiki's Ramayana in Ralph T. H. Griffith's English translation, with reference to the Encyclopaedia Britannica entry on the Ramayana and three objects in The Metropolitan Museum of Art. The epic varies widely across manuscripts, regions, and performance traditions. The later book that contains Sita's banishment and return to the earth is generally considered a later layer, and scholars disagree about its relation to the earliest story. This essay keeps that uncertainty rather than treating one version as fact. Rama and Sita belong to epic and religious tradition, not to verifiable history.
+After Rama returned, the sandals were put away in the palace storehouse. The legend does not say how they wore out over the years. The bronze frames on the square at Mithila were replaced again and again, but the hum of the snapped string has stayed in the songs the wandering singers carry from one village to the next.

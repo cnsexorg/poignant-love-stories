@@ -22,34 +22,48 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Nizami Ganjavi, Khusrow and Shirin",
-      "url": "https://openlibrary.org/search?q=Nizami%20Ganjavi%2C%20Khusrow%20and%20Shirin",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Nizami Ganjavi, Khusrow and Shirin (Khamsa, second poem); Thomas J. Watson Library digital collection, Metropolitan Museum of Art",
+      "url": "https://libmma.contentdm.oclc.org/digital/api/collection/p15324coll10/id/84424/download",
+      "note": "霍斯陆寻访希琳、法尔哈德凿山、两人成婚及后续结局的诗歌脉络依据；该文献为博物馆图书馆数字化的研究与抄本资料。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Wedding of Shirin",
-      "url": "https://www.britannica.com/search?query=The%20Wedding%20of%20Shirin",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "The Marriage of Khusrau and Shirin, folio from a Khamsa (Quintet) of Nizami, 1524–25, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/446602",
+      "note": "成婚场景的同时代细密画记录，用于核对宫廷仪典与人物装束的图像传统。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "The Poet Nizami Reading a Fragment from His Khamsa, 1600s, Persian miniature, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/125575",
+      "note": "波斯诗人与五卷诗题材细密画，用于同文化圈文学图像参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Velvet Fragment with Khusrau Sees Shirin Bathing, 1600s, silk and metal thread, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/124015",
+      "note": "《霍斯陆与希琳》题材丝绒残片，用于故事在织物上流传的参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Beaker with Seated Princes, 1180–1220, Mina'i ware, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/98300",
+      "note": "波斯釉彩杯器，用于宴饮器物的同文化圈参照。"
     }
   ],
   "image_ids": [
+    "cma-125575-shirin-tomb",
     "cma-124015-khusrow-shirin-wedding",
-    "cma-137310-khusrow-shirin-wedding",
-    "cma-150991-khusrow-shirin-wedding"
+    "cma-98300-khusrow-shirin"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Velvet Fragment, Khusrau Sees Shirin Bathing",
-    "Cleveland Museum of Art, CC0: King Luhrasp Ascends the Throne: a Processon Arrives at Court, recto of the left folio of a double-page composition from a Shahnama (Book of Kings) of Firdausi (940-1019 or 1025)",
-    "Cleveland Museum of Art, CC0: Fragment of a Caftan"
+    "Cleveland Museum of Art, CC0: The Poet Nizami Reading a Fragment from His Khamsa",
+    "Cleveland Museum of Art, CC0: Velvet Fragment with Khusrau Sees Shirin Bathing",
+    "Cleveland Museum of Art, CC0: Beaker with Seated Princes"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《希琳的婚礼》发生在约 12 世纪的波斯·泰西封，失去亲友是情节的底色；正文只作概述，不描写具体死亡。",

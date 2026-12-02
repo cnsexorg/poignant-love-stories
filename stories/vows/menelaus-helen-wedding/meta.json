@@ -22,41 +22,48 @@
     {
       "type": "myth",
       "primary": true,
-      "citation": "Euripides, Helen; Apollodorus, Library",
-      "url": "https://archive.org/search?query=Euripides%2C%20Helen%3B%20Apollodorus%2C%20Library",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Apollodorus, The Library, Book 3, tr. Sir James George Frazer, Theoi Classical Texts Library",
+      "url": "https://www.theoi.com/Text/Apollodorus3.html",
+      "note": "求婚者集会、奥德修斯献策、廷达柔斯令众人起誓、选定墨涅拉俄斯一节依此卷 3.10 记载。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Helen’s Choice",
-      "url": "https://www.britannica.com/search?query=Helen%E2%80%99s%20Choice",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'Helen of Troy'",
+      "url": "https://www.britannica.com/topic/Helen-Greek-mythology",
+      "note": "核对海伦、墨涅拉俄斯、帕里斯与特洛伊战争的人物关系框架。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: suitors",
-      "url": "https://www.metmuseum.org/art/collection/search?q=suitors",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Box Mirror with Head of Athena (disk), 330–270 BCE, bronze partially gilt, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/147043",
+      "note": "希腊古典时代铜镜，用于斯巴达女性妆奁的器物参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Box Mirror with Head of Athena (lid), 330–270 BCE, bronze partially gilt, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/147042",
+      "note": "同一铜镜的盖面，与前件配成一组。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Dancing Eros, 300–200 BCE, terracotta, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/94593",
+      "note": "希腊化时期赤陶小爱神，用于同文化圈婚礼宴乐的图像参照。"
     }
   ],
   "image_ids": [
-    "cma-141647-menelaus-helen-wedding",
     "cma-147043-menelaus-helen-wedding",
-    "met-435713-medea-disillusioned"
+    "cma-147042-helen-menelaus",
+    "cma-94593-helen-menelaus"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Fragment sent with \"Dancing Lady\": Small Section of a Forearm",
     "Cleveland Museum of Art, CC0: Box Mirror with Head of Athena (disk)",
-    "The Metropolitan Museum of Art, CC0: The Disillusioned Medea"
+    "Cleveland Museum of Art, CC0: Box Mirror with Head of Athena (lid)",
+    "Cleveland Museum of Art, CC0: Dancing Eros"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《海伦的选择》写希腊·斯巴达在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",

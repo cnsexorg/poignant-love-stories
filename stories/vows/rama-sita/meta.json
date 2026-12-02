@@ -22,25 +22,25 @@
   "source_type": "myth",
   "sources": [
     {
-      "type": "literature",
+      "type": "myth",
       "primary": true,
       "citation": "Valmiki, Ramayana, translated by Ralph T. H. Griffith, Sacred Texts",
       "url": "https://www.sacred-texts.com/hin/rama/index.htm",
-      "note": "罗摩与悉多婚礼、流放、悉多被劫、楞伽之战与悉多归返的主要叙事依据；不同梵文写本与地方传统在细节上有差异。"
+      "note": "罗摩与悉多婚礼、十四年流放、悉多被劫、楞伽之战、火验与归返的主要叙事依据；不同梵文写本与地方传统在细节上有出入。"
     },
     {
-      "type": "literature",
+      "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Ramayana'",
       "url": "https://www.britannica.com/topic/Ramayana-Indian-epic",
-      "note": "用于确认史诗的成书范围、主要人物与故事框架。"
+      "note": "核对史诗的成书范围、主要人物与故事框架。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja, ca. 1780, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/37955",
-      "note": "康格拉风格细密画，表现罗摩、悉多与拉克什曼在仙人住所；用于流放段落的图像传统。"
+      "note": "康格拉风格细密画，表现罗摩、悉多与拉克什曼纳在仙人住所；用于流放段落的图像传统。"
     },
     {
       "type": "history",
@@ -54,7 +54,7 @@
       "primary": false,
       "citation": "Rama, Sita, and Lakshmana being Honored by Sages, Hanuman, and his Army, 17th–18th century, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/38551",
-      "note": "泰米尔纳德象牙浮雕，表现罗摩、悉多、拉克什曼受圣人与哈奴曼猴军敬礼。"
+      "note": "泰米尔纳德象牙浮雕，表现罗摩、悉多、拉克什曼纳受圣人与哈奴曼猴军敬礼。"
     }
   ],
   "image_ids": [
@@ -71,6 +71,6 @@
   "content_note_zh": "故事包含绑架、战争与要求女性以火证明清白的情节。",
   "content_note_en": "The story includes abduction, war, and a trial by fire imposed on a woman to prove her purity.",
   "status": "published",
-  "score": 94,
+  "score": 91,
   "published_at": "2026-12-02"
 }

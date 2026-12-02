@@ -1,45 +1,17 @@
 # The Wedding of Shirin
 
-## I
+In the great hall of the Ctesiphon palace, velvet hangings fell from the beams to the floor, and candles on their stands were lit row after row, lamplight swaying softly on the walls. Musicians sat in the west gallery, drums and harps tuned and waiting for the signal to begin. Courtiers stood in two lines by rank; on the tables lay golden cups, sweetmeats, and rosewater, and the air held flower scent mixed with lamp smoke. Outside the hall, attendants crossed the courtyard with dishes and wine jars, their sandals soft on the stone. Brocade banners hung along the gallery, attendants waiting with basins and ointments; the courtiers' robes fell into two color groups.
 
-The Wedding of Shirin is a poem, set in the Middle East and Persia around the 12th century. It begins with an ordinary moment: In the palace of Ctesiphon, Shirin finally marries Khusrow; she has waited for years. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+Khusrow was a prince of the Sasanian royal house, later to inherit the throne; Shirin was an Armenian princess of the Christian faith. Their bond had taken a long road round: Khusrow first saw Shirin's portrait, then set out in search of her. The stonecutter Farhad had also fallen in love with Shirin, and was sent to cut a road through Mount Bisitun; deceived by a false report that she was dead, he threw himself from the cliff. None of this past was raised in public on the wedding day, though a few old courtiers exchanged a glance in the gallery. Khusrow had once been exiled by his father and spent a period abroad; Shirin had grown up in the Armenian court, attended by her own handmaidens.
 
-## II
+After years of waiting, the two were married at Ctesiphon. The rite followed the customs of the Persian royal house; a priest recited the prayers, and bride and groom sat side by side on the brocade couch beside the throne. Shirin's attendants stood behind her, holding her jewelry box; Khusrow's courtiers came forward one after another to offer congratulations, good wishes running from one voice to the next. The chief priest said, in substance, that the bond between them should last as long as the kingdom: "May the bond endure as long as the realm." Drums struck first, the harpists plucked their strings, and the bride and groom received congratulations side by side on the couch; the master of ceremonies read out the register of gifts.
 
-To understand The Wedding of Shirin, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+Midway through the feast, dancers turned in the open space of the hall, and the golden cup passed from table to table. Khusrow took a filled cup and handed it to Shirin first; each drank a sip, then the cup went on to the next guest. The cup's wall was painted with flowers and birds, its rim worn to a soft glow by the lips of earlier drinkers. Shirin's hands rested on her knees as she listened to the courtiers, nodding now and then, her velvet sleeve slipping half an inch with the movement. Servants set down platters of nuts and fruit, and the smell of grilled meat rose over the wine. The wine in the cup was an old Persian brew, deep red; dried fruit lay in silver dishes beside rose petals preserved in honey.
 
-## III
+The hall was lively, yet Shirin knew well how many lives lay between this marriage and its beginning. The road Farhad had cut still ran on Mount Bisitun, chisel marks lined across the rock face; she did not raise it at the feast, and Khusrow did not ask. A wick sputtered; an attendant stepped forward to trim it, and the lamplight swayed once across the hangings. Outside, night had settled, and the footsteps of the patrols could be heard beyond the palace wall. She thought of the chisel marks on the mountain road and the messages that had come during those years of search; laughter ran around the feast, and her fingers tightened on her knee.
 
-At the wedding, Khusrow’s son is watching; he later kills his father and marries her. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Wedding of Shirin, that is where the ordinary and the irreversible meet.
+After the wedding the two moved between palace and country residence; Khusrow dealt with affairs of state, and Shirin kept her own devotions and the women's quarters. Persian poets wrote the bond into a five-part romance, sung section by section from court to marketplace, and travelers could hear passages of it in roadside inns along the trade routes, set to lute and drum. The country residences had parks around them where deer and leopards were kept; the two moved with the seasons, the procession stretching for miles on the road.
 
-## IV
+Years later Khusrow was murdered by his son Shiruya; Shirin reached his tomb and died there. This is given only as the outline of events, without staging the manner of their deaths. After his death, authority at court passed to the new king; Shirin's last years were spent at the tomb and in prayer.
 
-If one object is to be found in The Wedding of Shirin, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
-
-## V
-
-In The Wedding of Shirin, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-Shirin smiles once at the wedding, and never again. Then the narrative closes the door quietly: a line of poetry keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Wedding of Shirin was later told as a poem, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line of poetry preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Wedding of Shirin again, and the ending matters less than the reason they found around the 12th century, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Wedding of Shirin today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Wedding of Shirin be different? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Wedding of Shirin alive.
-
-## XI
-
-The Wedding of Shirin leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Wedding of Shirin is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The five-part romance was copied into manuscripts again and again, pictures added to the text. Today the Metropolitan Museum of Art holds a folio from 1524–25 depicting the wedding of Khusrow and Shirin: the couple seated together, courtiers around them, old collectors' notes and fold marks in the margins. The paper has yellowed, the colors faded one layer, and the golden cup in the painting still rests between the two of them. Thread holes from former binding remain on the back of the folio, where it had once sat in another volume; today it lies flat in a display case, lit from above.

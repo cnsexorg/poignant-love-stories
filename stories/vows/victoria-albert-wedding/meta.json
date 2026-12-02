@@ -22,41 +22,48 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "Queen Victoria’s Journal, 10 February 1840",
-      "url": "https://openlibrary.org/search?q=Queen%20Victoria%E2%80%99s%20Journal%2C%2010%20February%201840",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Royal Archives, Queen Victoria's Journals, entry of 10 February 1840, Royal Collection Trust record",
+      "url": "https://www.royal.uk/the-royal-archives",
+      "note": "婚礼当日的日记记录藏于英国皇家档案馆；正文关于誓词、装束与婚后头痛歇卧的细节，与该日记条目及 HRP 传记条目相互印证。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The White Wedding",
-      "url": "https://www.britannica.com/search?query=The%20White%20Wedding",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Historic Royal Palaces, 'Queen Victoria' (Kensington Palace history and stories)",
+      "url": "https://www.hrp.org.uk/kensington-palace/history-and-stories/queen-victoria/",
+      "note": "核对维多利亚即位、阿尔伯特来访与婚后王室生活的背景信息。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: wedding",
-      "url": "https://www.metmuseum.org/art/collection/search?q=wedding",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Wedding Cup, before 1949, lacquer, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/127090",
+      "note": "婚礼杯器，用于近代宴饮器物参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Portrait of Constantine Phipps, 1770, watercolor on ivory in a later gold and woven hair bracelet, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/128815",
+      "note": "微型肖像与发辫手镯，用于随身纪念饰物的器物参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Botanical Magazine: White Cape-Coast Lily, 1806, hand-colored engraving, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/132618",
+      "note": "白色花卉版画，与婚礼白纱的意象对应。"
     }
   ],
   "image_ids": [
-    "cma-152765-victoria-albert-wedding",
-    "cma-132618-victoria-albert-wedding",
-    "met-360210-pyramus-thisbe"
+    "cma-127090-anna-karenina",
+    "cma-128815-victoria-albert-companionship",
+    "cma-132618-victoria-albert-wedding"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The Doge's Palace, Venice",
-    "Cleveland Museum of Art, CC0: The Botanical Magazine or Flower Garden Displayed:  White Cape - Coast Lily",
-    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe"
+    "Cleveland Museum of Art, CC0: Wedding Cup",
+    "Cleveland Museum of Art, CC0: Portrait of Constantine Phipps in a woven hair bracelet",
+    "Cleveland Museum of Art, CC0: White Cape-Coast Lily"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

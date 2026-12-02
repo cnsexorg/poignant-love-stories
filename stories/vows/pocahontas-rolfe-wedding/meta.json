@@ -22,34 +22,48 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "Ralph Hamor, A True Discourse",
-      "url": "https://openlibrary.org/search?q=Ralph%20Hamor%2C%20A%20True%20Discourse",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Encyclopedia Virginia, 'Pocahontas (d. 1617)'",
+      "url": "https://encyclopediavirginia.org/entries/pocahontas-d-1617/",
+      "note": "综合殖民地早期记录与档案条目，核对玛托阿卡受洗、1614 年 4 月 5 日成婚、叔父见证及 1617 年格雷夫森德离世等信息。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Wedding at Jamestown",
-      "url": "https://www.britannica.com/search?query=The%20Wedding%20at%20Jamestown",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), Library of Congress digital record",
+      "url": "https://www.loc.gov/item/rc01002778/",
+      "note": "弗吉尼亚殖民地早期记录数字化副本，用于核对 1613—1614 年殖民地与波瓦坦联盟关系、罗尔夫求婚与成婚背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Wedding Jar, 1800s, Eastern Band of Cherokee, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/113876",
+      "note": "北美东南部陶罐器物，用于部族饮食与婚嫁器物的参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Bandolier Bag, 1850–1900, Anishinaabe, beadwork on wool cloth, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/151017",
+      "note": "北美原住民珠饰挎包，用于同文化圈织物工艺参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Locket, 1700s, gold and crystal with woven hair, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/122381",
+      "note": "近代早期纪念坠饰，用于随身信物的器物参照。"
     }
   ],
   "image_ids": [
     "cma-113876-pocahontas-rolfe-wedding",
-    "cma-160289-pocahontas-rolfe-wedding",
-    "cma-124816-pocahontas-rolfe-wedding"
+    "cma-151017-pocahontas-rolfe",
+    "cma-122381-pocahontas-locket"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Wedding Jar",
-    "Cleveland Museum of Art, CC0: Portrait of Lisa Colt Curtis",
-    "Cleveland Museum of Art, CC0: Portrait of George Washington"
+    "Cleveland Museum of Art, CC0: Bandolier Bag",
+    "Cleveland Museum of Art, CC0: Locket"
   ],
   "sensitivity": "content_note",
   "content_note_zh": "故事涉及殖民征服、种族暴力与文化冲突，以批判性概述处理。",

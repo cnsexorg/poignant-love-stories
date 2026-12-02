@@ -22,41 +22,48 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "The Mahabharata, Adi Parva",
-      "url": "https://archive.org/search?query=The%20Mahabharata%2C%20Adi%20Parva",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "The Mahabharata, Book 1: Adi Parva, tr. Kisari Mohan Ganguli, Sacred Texts",
+      "url": "https://www.sacred-texts.com/hin/maha/",
+      "note": "德罗波蒂选婿、阿周那中靶、贡蒂误言五兄弟均分及婚礼安排的主要叙事依据；口传写本在细节上有地方变体。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Draupadi’s Swayamvara",
-      "url": "https://www.britannica.com/search?query=Draupadi%E2%80%99s%20Swayamvara",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'Mahabharata'",
+      "url": "https://www.britannica.com/topic/Mahabharata",
+      "note": "核对般度五子、黑公主与俱卢族纷争的人物框架。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: bow",
-      "url": "https://www.metmuseum.org/art/collection/search?q=bow",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "The king gives his daughter in marriage to the pious man’s son, from a Tuti-nama (Tales of a Parrot): Fifty-second Night, c. 1560, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/137864",
+      "note": "莫卧儿细密画中的国王嫁女场景，用于印度宫廷婚礼的图像参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Pair of Bangles, 185–72 BCE, gilt bronze, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/147562",
+      "note": "古印度手镯饰物，用于婚礼首饰的器物参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Rumal with Vishnu temple and subsidiary shrines, 1700s, silk and silver embroidery on cotton, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/95470",
+      "note": "印度刺绣方巾，用于故事在纺织品上流传的参照。"
     }
   ],
   "image_ids": [
     "cma-137864-arjuna-draupadi-wedding",
-    "cma-387679-arjuna-draupadi-wedding",
-    "met-37955-rama-hermitage"
+    "cma-147562-damayanti-bangle",
+    "cma-95470-krishna-rukmini"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The king gives his daughter in marriage to the pious man’s son, from a Tuti-nama (Tales of a Parrot): Fifty-second Night",
-    "Cleveland Museum of Art, CC0: Bidri Hookah Bowl with Roses",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: The king gives his daughter in marriage to the pious man’s son, Tuti-nama",
+    "Cleveland Museum of Art, CC0: Pair of Bangles",
+    "Cleveland Museum of Art, CC0: Rumal with Vishnu temple and subsidiary shrines"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
