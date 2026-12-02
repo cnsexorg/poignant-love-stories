@@ -1,0 +1,60 @@
+{
+  "id": "memory-legend-izanami-izanagi",
+  "title_zh": "黄泉比良坂",
+  "title_en": "The Slope to Yomi",
+  "door": "memory",
+  "collection": "legend",
+  "collection_order": 2,
+  "culture": "east-asia",
+  "place": "日本·黄泉",
+  "era": "ancient",
+  "year_label": "传说时代",
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "underworld",
+    "comb",
+    "fire",
+    "separation"
+  ],
+  "source_type": "myth",
+  "sources": [
+    {
+      "type": "myth",
+      "primary": true,
+      "citation": "《古事记》",
+      "url": "",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
+      "url": "https://www.britannica.com/",
+      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Metropolitan Museum of Art, Open Access, object related to this story",
+      "url": "https://www.metmuseum.org/art/collection",
+      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+    }
+  ],
+  "image_ids": [
+    "met-51081-plowing-weaving",
+    "met-51392-moonlit-terrace",
+    "met-51038-porcelain-lantern"
+  ],
+  "image_plan": [
+    "main",
+    "secondary",
+    "detail"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-02"
+}

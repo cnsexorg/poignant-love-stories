@@ -1,0 +1,54 @@
+{
+  "id": "vows-betrayal-la-malinche-cortes",
+  "title_zh": "翻译",
+  "title_en": "The Interpreter",
+  "door": "vows",
+  "collection": "betrayal",
+  "collection_order": 7,
+  "culture": "americas",
+  "place": "墨西哥·特诺奇蒂特兰",
+  "era": "early-modern",
+  "year_label": "1519 年",
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "interpreter",
+    "conquest",
+    "alliance",
+    "betrayal"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Bernal Díaz del Castillo, The Conquest of New Spain",
+      "url": "",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
+      "url": "https://www.britannica.com/",
+      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Metropolitan Museum of Art, Open Access",
+      "url": "https://www.metmuseum.org/",
+      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+    }
+  ],
+  "image_ids": [],
+  "image_plan": [
+    "image pending"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-02"
+}

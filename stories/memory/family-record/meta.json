@@ -1,0 +1,60 @@
+{
+  "id": "memory-descendants-family-record",
+  "title_zh": "家谱",
+  "title_en": "The Family Record",
+  "door": "memory",
+  "collection": "descendants",
+  "collection_order": 4,
+  "culture": "east-asia",
+  "place": "日本·京都",
+  "era": "early-modern",
+  "year_label": "约 18 世纪",
+  "bond": "family",
+  "form": "history",
+  "motifs": [
+    "scroll",
+    "names",
+    "temple",
+    "ancestor"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Japanese temple family records, koseki",
+      "url": "",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
+      "url": "https://www.britannica.com/",
+      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Metropolitan Museum of Art, Open Access, object related to this story",
+      "url": "https://www.metmuseum.org/art/collection",
+      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+    }
+  ],
+  "image_ids": [
+    "met-51081-plowing-weaving",
+    "met-51392-moonlit-terrace",
+    "met-51038-porcelain-lantern"
+  ],
+  "image_plan": [
+    "main",
+    "secondary",
+    "detail"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "故事涉及死亡、暴力或战争。",
+  "content_note_en": "The story includes death, violence, or war.",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-02"
+}

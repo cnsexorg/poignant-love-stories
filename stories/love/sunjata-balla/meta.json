@@ -1,0 +1,60 @@
+{
+  "id": "love-kindred-sunjata-balla",
+  "title_zh": "格里奥的琴",
+  "title_en": "The Griot’s Kora",
+  "door": "love",
+  "collection": "kindred",
+  "collection_order": 9,
+  "culture": "africa",
+  "place": "马里·尼亚尼",
+  "era": "medieval",
+  "year_label": "约 1235 年",
+  "bond": "friendship",
+  "form": "epic",
+  "motifs": [
+    "epic",
+    "griot",
+    "lameness",
+    "kingdom"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Sunjata: A West African Epic",
+      "url": "",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
+      "url": "https://www.britannica.com/",
+      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Metropolitan Museum of Art, Open Access, object related to this story",
+      "url": "https://www.metmuseum.org/art/collection",
+      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+    }
+  ],
+  "image_ids": [
+    "met-338013-dido-departure",
+    "met-335932-dido-farewell",
+    "met-460190-dido-welcome"
+  ],
+  "image_plan": [
+    "main",
+    "secondary",
+    "detail"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-02"
+}

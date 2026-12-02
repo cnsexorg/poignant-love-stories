@@ -1,0 +1,60 @@
+{
+  "id": "parting-war-hecuba-trojan-women",
+  "title_zh": "特洛伊的女人",
+  "title_en": "The Women of Troy",
+  "door": "parting",
+  "collection": "war",
+  "collection_order": 10,
+  "culture": "europe",
+  "place": "特洛伊·废墟",
+  "era": "ancient",
+  "year_label": "传说时代",
+  "bond": "family",
+  "form": "drama",
+  "motifs": [
+    "war",
+    "captivity",
+    "queen",
+    "grief"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Euripides, Hecuba; The Trojan Women",
+      "url": "",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
+      "url": "https://www.britannica.com/",
+      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Metropolitan Museum of Art, Open Access, object related to this story",
+      "url": "https://www.metmuseum.org/art/collection",
+      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+    }
+  ],
+  "image_ids": [
+    "met-435713-medea-disillusioned",
+    "met-787840-medea-embarks",
+    "met-787846-medea-flees"
+  ],
+  "image_plan": [
+    "main",
+    "secondary",
+    "detail"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "故事涉及死亡、暴力或战争。",
+  "content_note_en": "The story includes death, violence, or war.",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-02"
+}

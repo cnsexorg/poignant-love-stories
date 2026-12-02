@@ -1,0 +1,60 @@
+{
+  "id": "parting-migration-chuang-guandong",
+  "title_zh": "闯关东",
+  "title_en": "Into the Northeast",
+  "door": "parting",
+  "collection": "migration",
+  "collection_order": 9,
+  "culture": "china",
+  "place": "中国·山东",
+  "era": "modern",
+  "year_label": "约 19 世纪",
+  "bond": "family",
+  "form": "history",
+  "motifs": [
+    "famine",
+    "train",
+    "land",
+    "frontier"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "《闯关东》民间记忆；东北移民史",
+      "url": "",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
+      "url": "https://www.britannica.com/",
+      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Metropolitan Museum of Art, Open Access, object related to this story",
+      "url": "https://www.metmuseum.org/art/collection",
+      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+    }
+  ],
+  "image_ids": [
+    "met-51081-plowing-weaving",
+    "met-51392-moonlit-terrace",
+    "met-51038-porcelain-lantern"
+  ],
+  "image_plan": [
+    "main",
+    "secondary",
+    "detail"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-02"
+}

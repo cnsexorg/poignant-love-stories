@@ -1,0 +1,54 @@
+{
+  "id": "memory-cemetery-cemetery-hill",
+  "title_zh": "山上的墓",
+  "title_en": "The Grave on the Hill",
+  "door": "memory",
+  "collection": "cemetery",
+  "collection_order": 7,
+  "culture": "americas",
+  "place": "美国·新英格兰",
+  "era": "modern",
+  "year_label": "约 1850 年",
+  "bond": "family",
+  "form": "history",
+  "motifs": [
+    "hill",
+    "stone",
+    "family",
+    "seasons"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "New England cemetery records; family archives",
+      "url": "",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
+      "url": "https://www.britannica.com/",
+      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Metropolitan Museum of Art, Open Access",
+      "url": "https://www.metmuseum.org/",
+      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+    }
+  ],
+  "image_ids": [],
+  "image_plan": [
+    "image pending"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-02"
+}

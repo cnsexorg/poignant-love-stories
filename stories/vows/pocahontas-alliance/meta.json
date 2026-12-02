@@ -1,0 +1,54 @@
+{
+  "id": "vows-bride-price-pocahontas-alliance",
+  "title_zh": "联姻的价码",
+  "title_en": "The Price of Alliance",
+  "door": "vows",
+  "collection": "bride-price",
+  "collection_order": 9,
+  "culture": "americas",
+  "place": "北美·詹姆斯敦",
+  "era": "early-modern",
+  "year_label": "1614 年",
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "marriage",
+    "land",
+    "peace",
+    "tobacco"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Ralph Hamor, A True Discourse",
+      "url": "",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
+      "url": "https://www.britannica.com/",
+      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Metropolitan Museum of Art, Open Access",
+      "url": "https://www.metmuseum.org/",
+      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+    }
+  ],
+  "image_ids": [],
+  "image_plan": [
+    "image pending"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "故事涉及死亡、暴力或战争。",
+  "content_note_en": "The story includes death, violence, or war.",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-02"
+}

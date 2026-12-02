@@ -1,0 +1,60 @@
+{
+  "id": "memory-homeland-deserted-village",
+  "title_zh": "荒村",
+  "title_en": "The Deserted Village",
+  "door": "memory",
+  "collection": "homeland",
+  "collection_order": 6,
+  "culture": "middle-east-persia",
+  "place": "巴勒斯坦·加利利",
+  "era": "contemporary",
+  "year_label": "1948 年",
+  "bond": "homeland",
+  "form": "history",
+  "motifs": [
+    "village",
+    "keys",
+    "ruins",
+    "return"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Palestinian oral histories, 1948",
+      "url": "",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
+      "url": "https://www.britannica.com/",
+      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Metropolitan Museum of Art, Open Access, object related to this story",
+      "url": "https://www.metmuseum.org/art/collection",
+      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+    }
+  ],
+  "image_ids": [
+    "met-455041-layla-school",
+    "met-446291-layla-desert",
+    "met-843752-layla-kalighat"
+  ],
+  "image_plan": [
+    "main",
+    "secondary",
+    "detail"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-02"
+}

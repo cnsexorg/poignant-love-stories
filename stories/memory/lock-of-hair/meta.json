@@ -1,0 +1,60 @@
+{
+  "id": "memory-relics-lock-of-hair",
+  "title_zh": "发环",
+  "title_en": "The Hair Ring",
+  "door": "memory",
+  "collection": "relics",
+  "collection_order": 9,
+  "culture": "europe",
+  "place": "英国·维多利亚时代",
+  "era": "modern",
+  "year_label": "约 1850 年",
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "hair",
+    "ring",
+    "mourning",
+    "keepsake"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Victorian hairwork jewelry collections; V&A",
+      "url": "",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
+      "url": "https://www.britannica.com/",
+      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Metropolitan Museum of Art, Open Access, object related to this story",
+      "url": "https://www.metmuseum.org/art/collection",
+      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+    }
+  ],
+  "image_ids": [
+    "met-360210-pyramus-thisbe",
+    "met-362765-pyramus-gouache",
+    "met-200795-pyramus-faience"
+  ],
+  "image_plan": [
+    "main",
+    "secondary",
+    "detail"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "故事涉及死亡、暴力或战争。",
+  "content_note_en": "The story includes death, violence, or war.",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-02"
+}

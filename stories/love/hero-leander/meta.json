@@ -1,0 +1,60 @@
+{
+  "id": "love-missed-hero-leander",
+  "title_zh": "海峡的灯",
+  "title_en": "The Lamp across the Strait",
+  "door": "love",
+  "collection": "missed",
+  "collection_order": 4,
+  "culture": "europe",
+  "place": "希腊·赫勒斯滂海峡",
+  "era": "ancient",
+  "year_label": "传说时代",
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "lamp",
+    "swim",
+    "storm",
+    "tower"
+  ],
+  "source_type": "myth",
+  "sources": [
+    {
+      "type": "myth",
+      "primary": true,
+      "citation": "Ovid, Heroides XVIII–XIX; Musaeus, Hero and Leander",
+      "url": "",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
+      "url": "https://www.britannica.com/",
+      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Metropolitan Museum of Art, Open Access, object related to this story",
+      "url": "https://www.metmuseum.org/art/collection",
+      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+    }
+  ],
+  "image_ids": [
+    "met-360210-pyramus-thisbe",
+    "met-362765-pyramus-gouache",
+    "met-200795-pyramus-faience"
+  ],
+  "image_plan": [
+    "main",
+    "secondary",
+    "detail"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "故事涉及死亡、暴力或战争。",
+  "content_note_en": "The story includes death, violence, or war.",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-02"
+}
