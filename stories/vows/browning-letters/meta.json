@@ -8,7 +8,7 @@
   "culture": "europe",
   "place": "英国·伦敦",
   "era": "modern",
-  "year_label": "1845–1846",
+  "year_label": "1845 — 1846",
   "bond": "romantic",
   "form": "letter",
   "motifs": [
@@ -17,50 +17,43 @@
     "illness",
     "elopement"
   ],
-  "source_type": "memoir",
+  "source_type": "literature",
   "sources": [
     {
-      "type": "memoir",
+      "type": "literature",
       "primary": true,
-      "citation": "Elizabeth Barrett Browning, Sonnets from the Portuguese",
-      "url": "https://openlibrary.org/search?q=Elizabeth%20Barrett%20Browning%2C%20Sonnets%20from%20the%20Portuguese",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Elizabeth Barrett Browning, Sonnets from the Portuguese (Project Gutenberg, EBook #2002)",
+      "url": "https://www.gutenberg.org/ebooks/2002",
+      "note": "《葡萄牙人的十四行诗》英文全文；第四十三首“How do I love thee? Let me count the ways”及诗序据此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Sonnets from the Portuguese",
-      "url": "https://www.britannica.com/search?query=Sonnets%20from%20the%20Portuguese",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, “Elizabeth Barrett Browning”",
+      "url": "https://www.britannica.com/biography/Elizabeth-Barrett-Browning",
+      "note": "核对生卒年、温波尔街居家养病、一八四五年通信与见面、一八四六年秘密成婚并赴意大利、一八四九年生子、一八六一年卒于佛罗伦萨。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: letters",
-      "url": "https://www.metmuseum.org/art/collection/search?q=letters",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Prisoner of War Writing a Letter, Cleveland Museum of Art (107063)",
+      "url": "https://www.clevelandart.org/art/107063",
+      "note": "欧洲近代写信题材石版画，作为两人通信往来的视觉参照；画中人物不对应当事人。"
     }
   ],
   "image_ids": [
-    "cma-130369-browning-letters",
-    "cma-169939-browning-letters",
-    "met-360210-pyramus-thisbe"
+    "cma-107063-manon-lescaut",
+    "cma-131338-vera-roland-letters",
+    "cma-167942-abelard-heloise"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The Toilet, from The Rape of the Lock by Alexander Pope",
-    "Cleveland Museum of Art, CC0: Egypt and Nubia, Volume III: Mosque of Sultan Hassan, from the Great Square of the Rameyleh",
-    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe"
+    "Cleveland Museum of Art, CC0: Prisoner of War Writing a Letter",
+    "Cleveland Museum of Art, CC0: Flüelen, from the Lake of Lucerne",
+    "Cleveland Museum of Art, CC0: Letters from My Windmill: The Diligence of Beaucaire"
   ],
-  "sensitivity": "mention",
-  "content_note_zh": "故事涉及疾病、贫困与死亡，以克制笔触处理。",
-  "content_note_en": "The story involves illness, poverty, and death, handled with restraint.",
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

@@ -1,45 +1,21 @@
 # Begonias and Letters
 
-## I
+Deng Yingchao turned down the wick of the kerosene lamp, folded the letter she had written once, twice, and slid it into its envelope. Outside the Tianjin alley the street had gone quiet; somewhere a tram rolled past, its sound low along the ground before it thinned away. She wrote Enlai across the flap, paused, and added Xiangyu, his courtesy name — she used the two names, one then the other, in her letters. Half a sheet of draft paper lay on the table; a skin had dried over the ink in the inkstone.
 
-In 1925, in China, Begonias and Letters begins without ceremony: In the Awakening Society in Tianjin, Zhou Enlai and Deng Yingchao write to each other; they discuss politics and their health. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+They had met through the student movement in Tianjin. In 1919 the Awakening Society held its meetings in a room that could barely hold twenty people. He spoke without raising his voice, yet his arguments pressed one into the next; she sat in the corner taking notes, and at the end of a session the two of them handed a stack of leaflets across the table to each other. Over the following years he moved between Tianjin, Shanghai, and Guangzhou, while she stayed in the north working among women. They saw little of each other, but the letters never stopped. The letters carried politics, health, who had been posted where. They married in 1925, without a large ceremony; colleagues gathered for a meal.
 
-## II
+Married life never settled into one fixed house. He went first to Guangzhou, then Wuhan and Shanghai; she moved with her own assignments, and a separation of a year or eighteen months was common. A courier came round at intervals, the manila envelope flat and smooth against his chest. When she opened his letter she read the date first, then looked for whether he had written enough sleep. When he opened hers, he looked first for any word of illness. The same sheets passed back and forth until the edges wore soft and the fold was nearly through; still they went on writing.
 
-The world around Begonias and Letters was not neutral. Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Begonias and Letters begins there, not in feeling but in permission.
+In March 1951 he spent a day in Tianjin, paying his respects at the funeral of Zhang Boling, calling on friends, sitting through meetings, joining old classmates at a small gathering, and taking the night train back to the capital. Before leaving he wrote to her: after you set off I did not feel busy at all, though this one day in Tianjin was crowded enough; and he ended, when I come home after the term, the begonias and peach blossoms will all be dressed in bloom to greet their master. She read the letter twice and slipped it under the glass top of her desk. The begonias in the courtyard were his favourite. When buds formed in spring, she watered them and looked twice, as if watching the flowers for him.
 
-## III
+The Geneva Conference of 1954 kept him away for eight weeks. Back in Beijing, she saw the begonias open, cut a full bloom, and pressed it into a thick book; she added a red leaf picked on Xiangshan Hill, tucked the pressed flower and leaf into an envelope with a slip of paper, and sent it by courier. The slip read: one red leaf, sent to carry my longing. The conference ran more than eighty days. He worked deep into the night; those around him urged him repeatedly to write before he replied. Her letter had arrived long ago, he wrote; you remain as you are, warmth and reason woven together, and I cannot match you. It was four in the morning, matters still unfinished, the courier leaving tomorrow, so this had to be a hurried note; with it went the courtyard flowers his comrades had gathered, a small token from afar. The two blooms, one north and one south, dried flat between the pages of their envelopes.
 
-They marry without ceremony; for decades they are often apart, but the letters never stop. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Begonias and Letters is not whether they dared, but whether there was anywhere left to stand after daring. For Begonias and Letters, that is where the ordinary and the irreversible meet.
+Her own health was uncertain through those years; hospital stays were frequent. When he was away, his letters came back to the doctors' opinions, the food she was given, whether she could get out of bed. When she came home from hospital, he wrote: day by day you are getting better, nearly out, and I am truly glad; I have set my whole heart on welcoming you back, and have already begun to tidy our room to receive you. At the close: paper short, feeling long, a thousand and ten thousand kisses. The sheet was thin and the writing dense; toward the end the ink lay heavier than at the start.
 
-## IV
+So the years passed, letter after letter. The lamp on the table had become electric, the letter paper official, but the names did not change: she called him Enlai, Xiangyu; he called her Chao. In the same city they talked through the day's business over supper; apart, they wrote the same words into a letter. The begonias flowered once a year, a short season, and she always pressed a bloom or two before the petals fell. The old books of pressed flowers grew thicker, red leaves tucked between different pages, tied together with the letters and put away in the cabinet.
 
-If one object is to be found in Begonias and Letters, later tellers often add a locked wooden box. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+In March 1959 he was away at a conference and wrote her a short note at night: several days had passed without your call; at noon I heard you were ill again, and I have been anxiously thinking of you. It was late; hearing that Congying was leaving for the south tomorrow morning, he wrote this brief note to carry his longing. He signed Xiangyu. The note was short, restrained, and the care showed between the lines. Such short notes accumulated over the years; sometimes they held only the weather, sleep, what he had eaten, longing tucked in among the business.
 
-## V
+In January 1976 Zhou Enlai died in Beijing. Deng Yingchao left his study much as it was: papers still in their places, brush pot still at the corner of the desk. She brought out the letters gathered over the years, sorted them year by year into bundles, and the dried begonia blooms fell out of the pages onto the table. She put the flowers back between the leaves and set the envelopes in order.
 
-In Begonias and Letters, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-He calls her “Xiao Chao,” she calls him “Enlai”; after his death she keeps sorting his papers. Afterward, the world of Begonias and Letters goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Begonias and Letters, the street keeps its name but not its meaning.
-
-## VII
-
-Begonias and Letters was later told as a letter, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read Begonias and Letters again, and the ending matters less than the reason they found in 1925, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-Begonias and Letters survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Begonias and Letters be different? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Begonias and Letters alive.
-
-## XI
-
-What stays from Begonias and Letters is not whether the ending was sad or happy, but how they lived their way to that step. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Begonias and Letters is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+When people later asked how they had lived through those years, she would say it came to no more than writing more letters than most. In the Beijing courtyard the begonias carried on: buds in spring, green leaves in summer, swept-up fallen leaves in autumn. The pressed flowers and the tied bundles of letters remained in the collection she helped arrange, the paper faintly yellowed, one fold laid over another.

@@ -8,48 +8,48 @@
   "culture": "americas",
   "place": "美国·海德公园",
   "era": "modern",
-  "year_label": "1905–1945",
+  "year_label": "1905 — 1945",
   "bond": "romantic",
   "form": "history",
   "motifs": [
-    "cousins",
+    "partnership",
     "politics",
-    "marriage",
-    "letters"
+    "disability",
+    "household"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Eleanor Roosevelt, This Is My Story",
-      "url": "https://openlibrary.org/search?q=Eleanor%20Roosevelt%2C%20This%20Is%20My%20Story",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Encyclopaedia Britannica, “Eleanor Roosevelt”",
+      "url": "https://www.britannica.com/biography/Eleanor-Roosevelt",
+      "note": "核对两人远房表亲关系、一九〇五年成婚、六个子女、一九一八年露西·默瑟事件后转为伙伴婚姻、一九二一年罗斯福罹患小儿麻痹、第一夫人时期与一九四五年罗斯福去世。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Partners by the Fire",
-      "url": "https://www.britannica.com/search?query=Partners%20by%20the%20Fire",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Woman in Front of a Fireplace, Cleveland Museum of Art (148001)",
+      "url": "https://www.clevelandart.org/art/148001",
+      "note": "十八世纪欧美室内壁炉场景粉笔画，与文中炉边通信、分工议事的情境相应；画中人不对应当事人。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Pair of Portrait Miniatures, Cleveland Museum of Art (119027)",
+      "url": "https://www.clevelandart.org/art/119027",
+      "note": "成对肖像小像，作为夫妻并置关系的视觉参照；画像人物与罗斯福夫妇无关。"
     }
   ],
   "image_ids": [
     "cma-148001-roosevelt-eleanor",
-    "cma-140161-roosevelt-eleanor",
-    "cma-119027-roosevelt-eleanor"
+    "cma-119027-roosevelt-eleanor",
+    "cma-140161-roosevelt-eleanor"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Woman in Front of a Fireplace",
-    "Cleveland Museum of Art, CC0: A Woman's Work",
-    "Cleveland Museum of Art, CC0: Pair of Portrait Miniatures"
+    "Cleveland Museum of Art, CC0: Pair of Portrait Miniatures",
+    "Cleveland Museum of Art, CC0: A Woman's Work"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

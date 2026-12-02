@@ -7,53 +7,53 @@
   "collection_order": 7,
   "culture": "africa",
   "place": "南非·约翰内斯堡",
-  "era": "contemporary",
-  "year_label": "1964–1990",
+  "era": "modern",
+  "year_label": "1958 — 1990",
   "bond": "romantic",
   "form": "history",
   "motifs": [
     "prison",
     "letters",
-    "politics",
-    "separation"
+    "separation",
+    "activism"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Nelson Mandela, Long Walk to Freedom; Winnie Mandela, 491 Days",
-      "url": "https://openlibrary.org/search?q=Nelson%20Mandela%2C%20Long%20Walk%20to%20Freedom%3B%20Winnie%20Mandela%2C%20491%20Days",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Encyclopaedia Britannica, “Nelson Mandela”",
+      "url": "https://www.britannica.com/biography/Nelson-Mandela",
+      "note": "核对两人一九五八年结婚、一九六四年入狱、罗本岛关押至一九八二年、一九九〇年二月十一日获释、一九九二年分居与一九九六年离婚；条目为工具书记述，狱中通信细节未作逐字引用。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Letters from Outside the Prison",
-      "url": "https://www.britannica.com/search?query=Letters%20from%20Outside%20the%20Prison",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Royal Beadwork Breast Cover (Incebetha), Cleveland Museum of Art (456948)",
+      "url": "https://www.clevelandart.org/art/456948",
+      "note": "南部非洲祖鲁/科萨风格串珠饰物，作为当地女性饰物与信物的视觉参照；饰物不属曼德拉家族。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Necklace (Amazipho), Cleveland Museum of Art (168479)",
+      "url": "https://www.clevelandart.org/art/168479",
+      "note": "祖鲁串珠项链，与串珠饰物同属南部非洲工艺传统；作为陪伴物的视觉参照。"
     }
   ],
   "image_ids": [
-    "cma-168416-nelson-winnie",
-    "cma-146111-nelson-winnie",
-    "cma-456948-nelson-winnie"
+    "cma-456948-nelson-winnie",
+    "cma-168479-shaka-brothers",
+    "cma-146111-nelson-winnie"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Pipe",
-    "Cleveland Museum of Art, CC0: Male Figure from a Pair (asye usu)",
-    "Cleveland Museum of Art, CC0: Royal ceremonial beadwork: breast cover (incebetha)"
+    "Cleveland Museum of Art, CC0: Royal Beadwork Breast Cover (Incebetha)",
+    "Cleveland Museum of Art, CC0: Necklace (Amazipho)",
+    "Cleveland Museum of Art, CC0: Male Figure (Asye Usu)"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及宗教或政治迫害，以概述处理。",
-  "content_note_en": "The story involves religious or political persecution, handled in summary.",
+  "content_note_zh": "《监狱外的信》涉及种族隔离监禁与政治放逐，均以概述处理，不描写狱中酷刑与审讯场面。",
+  "content_note_en": "\"Letters from Outside the Prison\" touches on apartheid imprisonment and banishment; these are summarized without depicting torture or interrogation.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

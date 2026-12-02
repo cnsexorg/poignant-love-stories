@@ -13,50 +13,43 @@
   "form": "letter",
   "motifs": [
     "letters",
+    "begonias",
     "revolution",
-    "marriage",
-    "companion"
+    "companionship"
   ],
   "source_type": "memoir",
   "sources": [
     {
       "type": "memoir",
       "primary": true,
-      "citation": "《周恩来邓颖超通信选集》",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E5%91%A8%E6%81%A9%E6%9D%A5%E9%82%93%E9%A2%96%E8%B6%85%E9%80%9A%E4%BF%A1%E9%80%89%E9%9B%86%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "周恩来1951年3月17日家书（载周恩来纪念网·人民网）",
+      "url": "http://zhouenlai.people.cn/n1/2020/0817/c409117-31824225.html",
+      "note": "家书原文，“海棠桃李均将盛装笑迎主人”一句与天津一日行程据此；夫妻称谓与通信语气依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Begonias and Letters",
-      "url": "https://www.britannica.com/search?query=Begonias%20and%20Letters",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, “Zhou Enlai”",
+      "url": "https://www.britannica.com/biography/Zhou-Enlai",
+      "note": "核对周恩来生卒年、身份与配偶邓颖超；条目为工具书记述，不把后世转述当作书信原文。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: letters",
-      "url": "https://www.metmuseum.org/art/collection/search?q=letters",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Story of the Western Chamber – The Delivery of the Love Letter, Cleveland Museum of Art (679094)",
+      "url": "https://www.clevelandart.org/art/679094",
+      "note": "中国古代递信题材版画，作为书信往来的视觉参照；画中人物不对应当事人。"
     }
   ],
   "image_ids": [
-    "cma-95173-zhou-enlai-dengyingchao",
+    "cma-679094-eileen-chang-hu",
     "cma-132908-zhou-enlai-dengyingchao",
-    "met-51081-plowing-weaving"
+    "cma-679377-meng-jiangnu"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Hollow Tile:  Lintel from Tomb-Chamber Doorway",
+    "Cleveland Museum of Art, CC0: Story of the Western Chamber – The Delivery of the Love Letter",
     "Cleveland Museum of Art, CC0: Landscape after Guo Zhongshu",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Plum and Camellia in a Bronze Vase"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《海棠与信》的背景是中国·天津的冲突与迁徙，涉及死亡的部分以概述处理。",

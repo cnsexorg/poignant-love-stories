@@ -22,41 +22,32 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "《汉书·张敞传》",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%B1%89%E4%B9%A6%C2%B7%E5%BC%A0%E6%95%9E%E4%BC%A0%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "班固《汉书》卷七十六·赵尹韩张两王传（全文录文镜像，国学导航）",
+      "url": "http://www.guoxue123.com/shibu/0101/00hs/088.htm",
+      "note": "张敞生平、治京兆捕盗、画眉应对与终不得大位均据此传；引文“闺房之内，夫妇之私，有过于画眉者”出自本传。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Drawing Her Brows",
-      "url": "https://www.britannica.com/search?query=Drawing%20Her%20Brows",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Court Official (Tomb Figure), Cleveland Museum of Art (137280)",
+      "url": "https://www.clevelandart.org/art/137280",
+      "note": "中国古代官吏陶俑，作为汉代官员形象的视觉参照；俑非张敞本人。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: brows",
-      "url": "https://www.metmuseum.org/art/collection/search?q=brows",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Mirror with Auspicious Animals Surrounded by Rings of Squares and Semicircles, Cleveland Museum of Art (159133)",
+      "url": "https://www.clevelandart.org/art/159133",
+      "note": "汉末青铜镜，与文中对镜画眉的器物情境相应；镜饰纹样不对应故事内容。"
     }
   ],
   "image_ids": [
     "cma-137280-zhang-chang-huamei",
-    "cma-132016-zhang-chang-huamei",
-    "met-51081-plowing-weaving"
+    "cma-159133-su-shi-jiangchengzi"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Court Official (Tomb Figure)",
-    "Cleveland Museum of Art, CC0: Landscape after Ni Zan",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Mirror with Auspicious Animals Surrounded by Rings of Squares and Semicircles"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

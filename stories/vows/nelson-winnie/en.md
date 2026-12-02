@@ -1,45 +1,27 @@
 # Letters from Outside the Prison
 
-## I
+On the high veld outside Johannesburg the sun bleached the wire fence white. Winnie stood in the yard waiting for the visit bus, the permit in her hand, its corner softened by sweat. This was the ordinary state of things after 1964: he in an island prison, she outside, the two kept going by letters that passed through a layer of censorship and by the few visits allowed each year.
 
-In a period the sources leave deliberately vague, in Africa, Letters from Outside the Prison begins without ceremony: In Johannesburg, Winnie receives Nelson’s letters from Robben Island; they are cut, and many words are missing. Dust rises from the red-earth road; the shadow of a baobab stretches long. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+Nelson Mandela was a Thembu, born into the royal line of Mvezo; he practised law in his early years and committed himself to the anti-apartheid struggle. Winnie Madikizela came from Pondoland and worked as a social worker in Johannesburg. The two married in 1958. He was still tangled in the Treason Trial; she followed him to meetings, fund-raising, organizing women's groups. The married life was never settled: police surveillance, night searches, meetings broken up by summonses.
 
-## II
+The first years of the marriage they shared a small room in the city. He went to court and meetings; she kept house and ran the women's groups. At night they came home and told each other the day's business. Neighbors knew their car; children ran in the yard. Such ordinary domesticity did not last long. The rhythm of the struggle filled their time piece by piece, and being apart became the norm.
 
-The world around Letters from Outside the Prison was not neutral. Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Letters from Outside the Prison begins there, not in feeling but in permission.
+When they met, Mandela was already involved in the African National Congress Youth League; Winnie worked as a nurse's aide in the city. He spoke with composure; she was quick and direct. They settled not long after knowing each other. The wedding followed the traditional rites, with relatives from both families present. The authorities in Johannesburg were not kind to the newlyweds; surveillance began from the married life itself.
 
-## III
+In 1964 the Rivonia Trial ended with Mandela sentenced to life imprisonment, first on Robben Island. On the day of the sentence Winnie sat in the gallery without crying out. From that year on, the household, the public voice, the network of contacts all fell on her alone. He quarried stone on the island, mended the linings of his pockets, kept notes in his cell; she traveled the cities, running errands for families of political prisoners, carrying word of his case.
 
-She raises the children alone, is detained and banned; she writes back, I am still here. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Letters from Outside the Prison, that is where the ordinary and the irreversible meet.
+The island's day was set by the prison authorities. Roll call in the yard at dawn, then quarry work and mending, exercise in the afternoon, cell doors locked at night. Paper and pen were limited; letters passed through inspection before they went in or out. Inside the cell he still kept his fellow prisoners' affairs in mind, carrying messages for others and writing down his own reading of the times.
 
-## IV
+Letters were one of the few channels between them. The prison authorities opened every letter, checked it, and passed it on; the paper wore fuzz at the edges, phrases were cut out and left blank. She wrote of the children, her own travels, what was moving outside; he wrote back asking after the household, urging her to keep well. Visits came round at long intervals; they spoke through glass with a guard listening beside them, saying what was essential, the rest carried in looks.
 
-Tellers of Letters from Outside the Prison often add one small object: a calabash. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+In 1977 Winnie was banished to Brandfort, her movement restricted to that small town. She settled into an unfamiliar house and kept running errands for detainees' families, organizing the women of the village. The distance between them grew greater; letters took longer to move, sometimes weeks on the road. In her plain room she received notes sent out from his prison; he waited for her word inside his cell.
 
-## V
+The Brandfort house was bare, furniture incomplete, wind coming through the window cracks at night. She made what space she had ready to receive women who came to tell her of the hardship after their husbands' arrests. The townspeople kept their distance; she grew vegetables, looked after the children, and waited for letters. The island days also kept their order: labor at dawn, exercise in the yard in the afternoon, lying on the cot at night with his thoughts. The two counted the days within their own orders.
 
-The turn in Letters from Outside the Prison is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+She still had a steady stream of visitors in Brandfort: families who came from elsewhere, journalists, sympathizers. She received them, listened to their grievances, and spoke of the outside attention Mandela's case was drawing. Town shops sometimes refused to sell to her; she lived on relief and a small income. At night she wrote letters, waiting for the morning bus when they were done.
 
-## VI
+Those years she carried isolation and pressure as well. Newspaper reports, warnings from the authorities, estrangement from acquaintances, layer on layer; she did not stop her work. Hearing of her situation in prison, he urged caution in his letters and worried for her safety. Each held on through their own hardship; what they could give the other were only a few steady words on paper.
 
-After his release they stand side by side, but they are no longer husband and wife. Later, people found their own ways to put Letters from Outside the Prison away: Someone sings his name at the funeral; someone works the story into a drum pattern. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Letters from Outside the Prison, the street keeps its name but not its meaning.
+On 11 February 1990 Mandela was released. When they met again, the prison walls had stood between them for most of their marriage. Back home, the old estrangement did not lift at once; he faced the new affairs of state, and she had the position she had worked out outside in those years. In 1992 they separated; in 1996 the marriage was formally dissolved.
 
-## VII
-
-The people who tell Letters from Outside the Prison are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a name inside a drum pattern keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read Letters from Outside the Prison to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-Letters from Outside the Prison survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Letters from Outside the Prison have gone elsewhere? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Letters from Outside the Prison alive.
-
-## XI
-
-So what Letters from Outside the Prison leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Letters from Outside the Prison is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+This marriage did not reach old age together. Through the prison years each carried the days the other was absent; after his release, the road ahead could not be walked side by side. The censored, cut letters, together with the visit records, remained in the archives opened later; the beadwork ornaments sit in a glass case, the thread still tight.

@@ -1,45 +1,27 @@
 # Partners by the Fire
 
-## I
+In the old house at Hyde Park the fire burned steady; Eleanor sat beside it writing letters, a stack of notes on her lap. Outside, New York State snow lay heavy on the pine boughs. The door opened and Franklin came in on his cane, the cold air of the outside on him; she sealed the letter and set it beside the stack of papers he was taking away.
 
-In the Americas, in a period the sources leave deliberately vague, the story of Partners by the Fire begins with a small, ordinary moment. By the fire at Hyde Park, Franklin and Eleanor marry; they are distant cousins, and she has called him “Cousin Franklin” since childhood. Reeds bend by the river; smoke rises from a wooden house. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+The two were distant cousins, married in New York on 17 March 1905. The first years of marriage were spent in the city; children came one after another, six in all, between 1906 and 1916. Eleanor ran the household and joined women's associations; Franklin entered politics, moving step by step from the state assembly to Washington. At the family dinner table he spoke of the disputes in the legislature, she of the activities of the women's groups; each kept a separate circle of contacts.
 
-## II
+The six children were born across these years: Anna, a daughter, in 1906; sons James, Elliott, Franklin, and John; one infant son died young. With so many children in the house, nurses and tutors took turns at their care; Eleanor began with looking after the babies and arranging meals, and slowly learned to hold together the traffic of a large family. Franklin worked outside; what he saw when he came home was a household in order.
 
-To understand Partners by the Fire, begin with the rules of the Americas: Indigenous kin networks collide with colonial law, while steamship tickets and customs forms decide who may stay. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+After the wedding their family life and their political views slowly interwove. He was young, open, easy in company; she was reserved, earnest, often quiet in a crowd. The difference in temperament did not become a rift; rather each filled the other's shortfall: he spoke at the front of the stage, she held the details together behind the scenes.
 
-## III
+In 1918 Eleanor found letters from Lucy Mercer in his briefcase. The matter brought the marriage to a crossing point. The two talked for a long time, and settled on this: the marriage would continue as a partnership; each kept his or her own space and activities, and the two looked after household and responsibilities together. The rift was not smoothed over; it was held down by both, and their way of living changed.
 
-He contracts polio, and she travels the country for him; he has another woman, she moves out, but remains his political partner. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Partners by the Fire, that is where the ordinary and the irreversible meet.
+In the summer of 1921 Franklin was stricken with polio and lost the use of his legs. After the illness he spent most of his time in a wheelchair, traveling by being carried or by car. Eleanor did not stay at home in the role of caregiver; she went out on his behalf, visiting districts, receiving women's groups, contacting political friends across the country, and brought back what she saw and heard. He judged the situation from his wheelchair; she walked to the places he could not reach.
 
-## IV
+The years of his treatment were spent first at the spa in New York State, later back at Hyde Park. Recovery was slow; his legs never regained their strength. Eleanor wrote to him every week, sending news of the household and politics, and visited him at the spa. The two agreed: she would hold the outside world for him, and he would weigh the next step from his room.
 
-Tellers of Partners by the Fire often add one small object: a patched cloth bag. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Her schedule those years was full. She took trains into the countryside, went into factories and mining towns, listened to workers describe their hardships; on her return she wrote notes and went through them one by one at dinner. His legs would not move, but his mind stayed clear; after hearing her out he made his judgment. The division of labor settled: he held decisions and public speaking, she held visits, contacts, and social issues; as the children grew up and left home, this partnership was what remained in the house.
 
-## V
+When Franklin became president in 1933, Eleanor was the first lady. In the White House she continued to receive callers, tour stricken areas, write articles and speeches, carrying the voices of ordinary people into the president's circle. In the Depression years she went to mining fields, farms, and migrant camps, and wrote what she saw into her column. Over the fireside chats he explained policy to the nation; on her side she brought the plight of ordinary people to his attention.
 
-The turn in Partners by the Fire is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+She kept her own staff in the White House: secretaries, aides, attendants, who helped with correspondence and schedule. Each morning she received visiting groups; in the afternoon she went out on visits; in the evening she wrote her column and answered letters. Franklin heard her report in his study and folded what she had brought back into policy discussions. Her tour notes later appeared often in newspapers and on the radio.
 
-## VI
+The White House years were not light. Callers came in waves; letters piled the desk. She answered letters at night and went out by day. His wheelchair turned in the corridors, rubber wheels on the floorboards; she crossed rooms, fitting appointments and trips into the schedule. In the same house the two often could only sit together at dinner, comparing the day's business.
 
-After his death she goes on with her own work. The place around Partners by the Fire does not pause: Someone lights a candle in a church; someone writes a name into an immigration register. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Partners by the Fire, the street keeps its name but not its meaning.
+During the war years each was busy in turn. He ran state affairs and the war effort from Washington; she visited Britain, inspected troops, and campaigned for civil rights at home. On 12 April 1945 Franklin died at Warm Springs, Georgia; Eleanor returned to the White House to arrange the funeral. The papers, notes, and correspondence he left behind she sorted out one by one.
 
-## VII
-
-Partners by the Fire was later told as a historical account, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in an immigration register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read Partners by the Fire again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Partners by the Fire today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Partners by the Fire have gone elsewhere? if the ticket had been bought a day earlier, if the border had not moved, if the fever had not come. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Partners by the Fire alive.
-
-## XI
-
-So what Partners by the Fire leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Partners by the Fire is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Afterward she did not withdraw into private life. She took part in United Nations affairs, chaired discussions on human rights, and worked for postwar refugees and women's rights until her death in 1962. The old house at Hyde Park was kept as it had been: the desk and chairs in the study, the note basket by the fire, still in place. The years the two divided and worked together by that fire remained in the furnishings of the home and in the records she wrote afterward.

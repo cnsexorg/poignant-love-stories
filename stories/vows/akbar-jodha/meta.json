@@ -7,60 +7,53 @@
   "collection_order": 10,
   "culture": "south-asia",
   "place": "印度·法泰赫普尔西克里",
-  "era": "early-modern",
+  "era": "early modern",
   "year_label": "约 1562 年",
   "bond": "romantic",
   "form": "history",
   "motifs": [
-    "marriage",
-    "religion",
-    "palace",
-    "alliance"
+    "marriage alliance",
+    "court",
+    "religious accommodation",
+    "palace"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Abul Fazl, Akbarnama; Mughal court histories",
-      "url": "https://openlibrary.org/search?q=Abul%20Fazl%2C%20Akbarnama%3B%20Mughal%20court%20histories",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Encyclopaedia Britannica, “Akbar”",
+      "url": "https://www.britannica.com/biography/Akbar",
+      "note": "核对一五六二年娶琥珀王拉贾·比哈里·马尔之女、拉杰普特—莫卧儿联盟、皇子萨利姆（贾汉吉尔）等事实；条目为工具书记述，《阿克巴本纪》细节未作逐字引用。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Akbar and Jodha",
-      "url": "https://www.britannica.com/search?query=Akbar%20and%20Jodha",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Marriage of Pradyumna and Rukmavati, from a Bhagavata Purana, Cleveland Museum of Art (148767)",
+      "url": "https://www.clevelandart.org/art/148767",
+      "note": "十六世纪印度宫廷婚礼场景画，作为联姻仪礼的视觉参照；画中人物不对应阿克巴与琥珀公主。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: marriage",
-      "url": "https://www.metmuseum.org/art/collection/search?q=marriage",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "A King Gives His Daughter in Marriage, from a Tuti-nama, Cleveland Museum of Art (137864)",
+      "url": "https://www.clevelandart.org/art/137864",
+      "note": "约一五六〇年莫卧儿手抄本插画中的嫁女场面，与政治联姻情境相应；画中人物不对应当事人。"
     }
   ],
   "image_ids": [
     "cma-148767-akbar-jodha",
-    "cma-142033-akbar-jodha",
-    "met-37955-rama-hermitage"
+    "cma-137864-arjuna-draupadi-wedding",
+    "cma-387679-arjuna-draupadi-wedding"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The Marriage of Pradyumna and Rukmavati, page from a Bhagavata Purana",
-    "Cleveland Museum of Art, CC0: Surya, the Sun God",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Marriage of Pradyumna and Rukmavati",
+    "Cleveland Museum of Art, CC0: A King Gives His Daughter in Marriage",
+    "Cleveland Museum of Art, CC0: Bidri Hookah Bowl"
   ],
-  "sensitivity": "mention",
-  "content_note_zh": "故事涉及跨宗教婚姻与宫廷政治，以历史语境处理。",
-  "content_note_en": "The story involves interfaith marriage and court politics, handled in historical context.",
+  "sensitivity": "none",
+  "content_note_zh": "“乔达·拜”为后世俗称；正史多称玛丽亚姆·乌兹·扎马尼，正文已标注两名所指同一人。",
+  "content_note_en": "\"Jodha Bai\" is a later popular name; court sources generally call her Mariam-uz-Zamani. The note records that the two names refer to the same person.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

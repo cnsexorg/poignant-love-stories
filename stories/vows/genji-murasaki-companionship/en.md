@@ -1,45 +1,23 @@
-# Murasaki’s Later Years
+# Murasaki's Later Years
 
-## I
+In the garden of the Nijō mansion the cherry blossoms had passed, and the red plum was putting out buds again. Murasaki lay on the couch by the window, watching the leaves turn over in the wind. A maid brought medicinal broth; she took it and set it beside her, not drinking at once. She had lived in this mansion for years, day in and day out beside Genji; the furnishings within the rooms, the flowering trees along the veranda, had been put in place by the two of them, year after year.
 
-In East Asia beyond China, around the 11th century—this is the setting of Murasaki’s Later Years, not a date in an archive. The narrative begins with a small moment: In Kyoto, Genji and Murasaki live together for many years; he still visits other women. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+She had been brought from the northern hills as a girl and raised in the Nijō mansion, later becoming the person closest to Genji. The mansion was full of comings and goings; other ladies each had their own birth and station. She bore no children, and an unease pressed on her throughout. Genji treated her well, and she took this house as her own: viewing the cherries in spring, the maple leaves in autumn, the two of them watching together from the veranda as the seasons turned.
 
-## II
+She had been raised near her grandmother, her mother died young; when Genji brought her into the Nijō mansion she was still a child. He himself taught her reading and writing, looked after her dress and upbringing, and watched her grow into the most gracious mistress of the house. She kept this kindness in her heart, and it made her fear loss the more: the women who came and went at his side each had their own station, some with children, some with family standing; her hold in the mansion rested only on his affection.
 
-The world inside Murasaki’s Later Years has rules, but they are the rules of a a chapter of a novel, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+In the same mansion they lived many years of the same days. In the morning she straightened his dress; in the evening they sat together over letters. When he went out to a banquet, she waited on the veranda until he came back. She remembered which tree in the garden bloomed first, which clump of bamboo needed trimming; the things he brought home from outside were first brought to her room to see. Small matters piled one on another, wearing out a shared understanding, and also the impatience and the attachment that went with it.
 
-## III
+As the years went on her body grew weaker year by year. After a grave illness she convalesced for more than a year, yet still could not gather her strength. She conceived the wish to take vows, to cut the ties of this world, put on the monastic robe, and spend her days reciting sutras in a temple. Genji would not consent; if she left, he said, the mansion would be empty. She laid the wish aside, but her illness did not improve.
 
-She stops arguing and only straightens his sleeve when he leaves; when she falls ill, he realizes how long she has endured. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Murasaki’s Later Years is not whether they dared, but whether there was anywhere left to stand after daring. For Murasaki’s Later Years, that is where the ordinary and the irreversible meet.
+That year she vowed to sponsor a thousand-copy rite of the Lotus Sutra, for her own merit and for those in the mansion. The sutra scrolls were copied one by one and set before the altar; the bells and chimes of the rite rang from morning to evening. The Akashi lady came to see her, and Hanachirusato as well; several close ladies sat by her sickbed for half a day. She took leave of each of them in turn, her words calm, as if seeing off an ordinary visit.
 
-## IV
+The garden had been managed by her for years. The cherry and plum trees were old now, their branches reaching over the veranda eaves. She entrusted the garden to the young Third Prince, asking him to look after the flowering trees in years to come: blossoms in spring, fallen leaves in autumn, so the mansion would not run to waste. The child agreed; she held his hand and watched the light in the garden for a while.
 
-If one object is to be found in Murasaki’s Later Years, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+After summer came, her condition worsened. The Akashi empress, returning to the capital, turned aside to visit the Nijō mansion and sat by the couch talking for half a day. Murasaki roused herself to rise and bow; her words were already faint. Cicadas rose in waves from the garden trees; incense burned in the room, the medicine smell mixed with the fragrance. She passed away on an evening in summer.
 
-## V
+After the empress's visit she could no longer rise without help. She ate less and less, and her clear hours came toward evening. Each day after court Genji went first to her wing, sat by the couch, and spoke of things outside the palace; her answers were faint, her eyes still following him. That evening the cicadas were unusually dense; when the maid came out to call them, the incense in the room had not burned down.
 
-The turn in Murasaki’s Later Years is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+Genji kept watch in the room that had gone quiet. Her prayer beads lay by the pillow, the clothing chests closed, the cherry and plum still standing in the garden. He remembered the years they had watched flowers from the veranda together, and the poem she had made in her illness: white though the spring blossoms are, only dying together is the deepest grief. He did not take another wife, nor did he change the furnishings of the mansion.
 
-## VI
-
-After her death he sees the clothes she left and cries aloud for the first time. The story does not follow everyone afterward; it leaves the camera in that place. What an entry in a temple death register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Murasaki’s Later Years was later told as a chapter of a novel, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What an entry in a temple death register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read Murasaki’s Later Years to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Murasaki’s Later Years today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Murasaki’s Later Years have gone elsewhere? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Murasaki’s Later Years alive.
-
-## XI
-
-Murasaki’s Later Years leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Murasaki’s Later Years is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+A year later Genji withdrew from the noise of the world and entered monastic life. The Nijō garden remained in the chapters of the tale: cherry and plum blooming and falling with the seasons, the sutra scrolls and prayer beads still recorded where they had been in her lifetime.

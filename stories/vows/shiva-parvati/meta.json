@@ -6,57 +6,50 @@
   "collection": "companionship",
   "collection_order": 6,
   "culture": "south-asia",
-  "place": "印度·喜马拉雅山",
-  "era": "ancient",
+  "place": "印度·喜马拉雅",
+  "era": "mythic",
   "year_label": "传说时代",
   "bond": "romantic",
   "form": "myth",
   "motifs": [
+    "asceticism",
     "mountain",
-    "ascetic",
     "wedding",
-    "union"
+    "devotion"
   ],
   "source_type": "myth",
   "sources": [
     {
       "type": "myth",
       "primary": true,
-      "citation": "Kalidasa, Kumarasambhava; Puranic tradition",
-      "url": "https://archive.org/search?query=Kalidasa%2C%20Kumarasambhava%3B%20Puranic%20tradition",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Kalidasa, Kumārasambhava, Canto 1 (English commentary with Sanskrit verses, Sri Kanchi Kamakoti Peetham)",
+      "url": "https://kamakoti.org/kamakoti/articles/Kumara-Sambhavam/Kumara-Sambhavam1.html",
+      "note": "希瓦万与弥那生女帕尔瓦蒂（乌玛）、那罗陀预言、帕尔瓦蒂侍奉湿婆等主干情节据此篇核对；迦摩被第三只眼焚化、七仙人提亲等情节属史诗与往世书传统。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Wedding on the Mountain",
-      "url": "https://www.britannica.com/search?query=The%20Wedding%20on%20the%20Mountain",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Smithsonian's National Museum of Asian Art, “Shiva, Nataraja, Lord of the Dance”",
+      "url": "https://asia-archive.si.edu/learn/india-shiva-nataraja-lord-of-the-dance/shiva/",
+      "note": "核对湿婆作为瑜伽行者、火葬场居者与帕尔瓦蒂之夫的神祇定位；博物馆教育条目，不承担故事主干。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: mountain",
-      "url": "https://www.metmuseum.org/art/collection/search?q=mountain",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Parvati Placing a Wedding Garland on Shiva (verso), Cleveland Museum of Art (162469)",
+      "url": "https://www.clevelandart.org/art/162469",
+      "note": "帕瓦蒂为湿婆戴花环的绘画，与婚礼戴花环情节直接对应；画作年代晚于传说本身。"
     }
   ],
   "image_ids": [
-    "cma-146186-shiva-parvati",
-    "cma-146976-shiva-parvati",
-    "met-37955-rama-hermitage"
+    "cma-162469-village-by-river",
+    "cma-154793-gandhari-lament",
+    "cma-111811-uttara-abhimanyu"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Prince and ascetics, from the Late Shah Jahan Album",
-    "Cleveland Museum of Art, CC0: Section of a Coping Rail",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Parvati Placing a Wedding Garland on Shiva (verso)",
+    "Cleveland Museum of Art, CC0: Standing Shiva Mahadeva",
+    "Cleveland Museum of Art, CC0: Nataraja, Shiva as Lord of the Dance"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

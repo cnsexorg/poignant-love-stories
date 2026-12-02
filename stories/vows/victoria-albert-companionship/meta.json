@@ -8,59 +8,52 @@
   "culture": "europe",
   "place": "英国·温莎",
   "era": "modern",
-  "year_label": "1840–1861",
+  "year_label": "1840 — 1861",
   "bond": "romantic",
   "form": "history",
   "motifs": [
     "marriage",
-    "children",
+    "royalty",
     "grief",
-    "memory"
+    "mourning"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Queen Victoria’s Journals; biographies of Prince Albert",
-      "url": "https://openlibrary.org/search?q=Queen%20Victoria%E2%80%99s%20Journals%3B%20biographies%20of%20Prince%20Albert",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Encyclopaedia Britannica, “Albert, Prince Consort”",
+      "url": "https://www.britannica.com/biography/Albert-Prince-Consort",
+      "note": "核对两人表兄妹关系、一八三九年求婚与一八四〇年成婚、九个子女名单、阿尔伯特病逝温莎及伤寒死因、维多利亚守寡近四十年等事实。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Forty Years",
-      "url": "https://www.britannica.com/search?query=Forty%20Years",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Portrait Miniature of Constantine Phipps in Gold and Woven Hair Bracelet, Cleveland Museum of Art (128815)",
+      "url": "https://www.clevelandart.org/art/128815",
+      "note": "十八世纪英国肖像小像与发镯装帧，作为王室肖像与纪念饰物的视觉参照；画中人非阿尔伯特。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: marriage",
-      "url": "https://www.metmuseum.org/art/collection/search?q=marriage",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Portrait of a Couple, Cleveland Museum of Art (97155)",
+      "url": "https://www.clevelandart.org/art/97155",
+      "note": "十六世纪后期欧洲夫妇双人肖像油画，作为夫妻并坐情境的参照；画中人与英国王室无关。"
     }
   ],
   "image_ids": [
-    "cma-110597-victoria-albert-companionship",
     "cma-128815-victoria-albert-companionship",
-    "met-338013-dido-departure"
+    "cma-97155-nora-helmer",
+    "cma-122344-victoria-mourning-jewelry"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Dance of Death:  The Miser",
-    "Cleveland Museum of Art, CC0: Portrait of Constantine Phipps",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "Cleveland Museum of Art, CC0: Portrait Miniature of Constantine Phipps in Gold and Woven Hair Bracelet",
+    "Cleveland Museum of Art, CC0: Portrait of a Couple",
+    "Cleveland Museum of Art, CC0: Portrait of Mary Anne Jolliffe"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《四十年》以英国·温莎为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
-  "content_note_en": "\"Forty Years\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
+  "content_note_zh": "《四十年》涉及阿尔伯特病逝与维多利亚长期丧服，死亡部分以克制笔触处理。",
+  "content_note_en": "\"Forty Years\" touches on the prince consort's death and the queen's long mourning; the bereavement is treated with restraint.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

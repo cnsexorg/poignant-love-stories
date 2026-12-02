@@ -1,45 +1,29 @@
 # The Wedding on the Mountain
 
-## I
+Below the snow line, cedar and rhododendron scrub spread along the slope. Parvati sat on a stone, watching her father's herds pass in the distance. She was the daughter of Himavan, king of the mountains, and Queen Mena; born on the mountain, she also bore the name Uma. Her brother was Mainaka, the mountain lord, and she had grown up in the wind, quick-handed and quiet in temper.
 
-In South Asia, in a period the sources leave deliberately vague—this is the setting of The Wedding on the Mountain, not a date in an archive. The narrative begins with a small moment: In the Himalayas, Parvati performs austerities to win Shiva; he sits motionless like a stone. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+The mountain kingdom's palace stood on the slope; herds grazed in the valleys, and the streams on the heights supplied drinking water and irrigation. Himavan ruled justly, and neighboring states held him in respect. Queen Mena kept her daughter at her side to educate her in manners, spinning, and household management. Parvati grew up composed and quiet; young men passing the royal palace on the mountain road always glanced at the princess.
 
-## II
+The sage Narada once visited the royal palace, read her features, and left a prophecy: this daughter would bear a son who, grown to manhood, would slay the demon Taraka, scourge of the three worlds. The king heard it with gladness and anxiety alike — the husband his daughter married must be one worthy of her. Parvati was still young then, and took the prophecy for grown-ups' talk.
 
-The world inside The Wedding on the Mountain has rules, but they are the rules of a a myth, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+Shiva lived on the slopes of the Himalaya, the Ganga flowing past him in the cedar shade. After Sati burned herself, he had left the celestial halls and settled deep in austerity, his hair matted, his body smeared with ash, unmoved by anything outside him. The gods remembered the prophecy: only a son born of Shiva and Parvati could destroy Taraka. To draw Shiva out of his meditation they sent the god of desire, Kama.
 
-## III
+Kama strung his bow and shot the arrow of longing at Shiva. Shiva did not stir; the third eye opened on his forehead, and a flash of fire burned Kama to ash. After desire had scattered, the mountain grew quieter than before. Parvati had watched from the side and did not draw back. She made up her mind to go herself to Shiva's hermitage, and to earn his answer through service.
 
-Kama shoots an arrow, and Shiva opens his third eye and burns him to ash; Parvati keeps practicing. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Wedding on the Mountain, that is where the ordinary and the irreversible meet.
+The gods gathered to take counsel. Taraka oppressed the celestial realms by virtue of his power; only a son of Shiva could subdue him, yet Shiva's heart was still water, and no urging could move him. They reasoned that if Kama went to stir him, and the mountain princess attended him, some opening might yet be found. Kama, accompanied by the spring god Vasanta, climbed the mountain slope; the bowstring sounded, and the arrow of desire flew toward Shiva.
 
-## IV
+She put on the dress of an ascetic and climbed the mountain with her companion. Where Shiva sat in meditation it was cold; wind drove snow powder across the rock face. She gathered his firewood, lit his fire, brought water, and kept watch beside him while he recited his scriptures; he did not speak, and she did not disturb him. Day after day passed; the smoke of the pyre rose and scattered, and her penance spread through the mountains.
 
-Tellers of The Wedding on the Mountain often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+In her austerity she followed the ways of the sages: fasting, holding her diet in check, sitting motionless in the cold wind. Later legend says she once stood on one foot until the snow rose to her ankles; such details belong to later elaboration of the tale. Kalidasa's poem keeps only the main line: she served Shiva and moved him through her sincerity.
 
-## V
+Shiva still gave no answer. The gods grew anxious, and the seven sages set out for the mountain city to formally ask for her hand from Himavan. The sages said that though Shiva was wrapped in austerity, Parvati's devotion had reached him; the match was fitting. The king assembled his clan to discuss it, consented, and fixed the wedding three days later.
 
-In The Wedding on the Mountain, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+The wedding was held on the slopes of the Himalaya. The sacred fire was lit, the sages chanted, and the gods came down from the celestial halls to watch. Parvati changed into bridal dress, the garland in her hands; Shiva rose from his meditation and received her. The two were married before the fire, the bull Nandi keeping watch beside them. Later their son Skanda grew up, led his forces against the demon Taraka, and the prophecy was fulfilled.
 
-## VI
+After the wedding they settled on the mountain. Shiva still sat in meditation often; Parvati kept watch beside him, arranging the offerings. When snow fell she wrapped a skin around him. Between palace and hermitage she managed the incense and tribute that came and went; he remained a recluse, and she took the world's requests onto herself. They spoke little; the mountain days ran their course by sunrise and sunset.
 
-At last he wakes and marries her; their wedding is held on the snow. The story does not explain everything. a sung episode at a temple fair preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+Outside the hermitage, cattle grazed on the slopes, Nandi keeping watch at the cave mouth. Visiting sages met Parvati first before being announced to Shiva; she prepared water and flowers to receive the guests. While Shiva sat in meditation, she arranged the offerings nearby and listened to the dripping in the cave. When the two spoke, it was of the mountain snow, the water in the ravine, and the flowers of the coming year.
 
-## VII
+Year after year the same seasons repeated above and below the mountain. The cedars put out branches, the rhododendrons bloomed, the sacred fire on the ritual path was lit and went out. Parvati stayed at Shiva's side, sharing his forest dwelling and his worship; the ash on his body, the crescent moon in his hair, the serpent coiled about him, all were familiar to her. The firewood she had gathered in her penance, the stones where she had lit the fire, stayed in their old place.
 
-The Wedding on the Mountain was later told as a myth, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a sung episode at a temple fair preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Wedding on the Mountain to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Wedding on the Mountain survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Wedding on the Mountain end another way? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Wedding on the Mountain alive.
-
-## XI
-
-What stays from The Wedding on the Mountain is not whether the ending was sad or happy, but how they lived their way to that step. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Wedding on the Mountain is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+In later generations, when people honored the mountain, they still lit fires and offered garlands below the snow line, carrying this mountain-husband and wife into rites repeated year after year.

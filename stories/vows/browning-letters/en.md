@@ -1,45 +1,27 @@
 # Sonnets from the Portuguese
 
-## I
+At number 50 Wimpole Street in London, the curtains stayed drawn on the second-floor room; a fire burned in the corner. Elizabeth Barrett sat on the sofa wrapped in a shawl, a letter unfolded on her knees. She opened the envelope; the letter was neatly folded, signed Robert Browning. In January 1845, after reading her 1844 volume of poems, he wrote that he loved her verses with all his heart, dear Miss Barrett.
 
-In Europe, in a period the sources leave deliberately vague, the story of Sonnets from the Portuguese begins with a small, ordinary moment. In a London room, Elizabeth Barrett lies ill; Robert Browning writes that he loves her poems. Ivy turns its leaves on the stone wall; church bells carry across the river. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+Her room was on the second floor, light weak, a lamp lit even by day. On the mantel stood several volumes of her own poems; against the wall, a desk and stacks of proofs. Most of the time she sat on the sofa wrapped in her shawl, reading, answering letters, revising drafts; she went downstairs rarely.
 
-## II
+She was nearing forty, long an invalid. From girlhood her health had been poor, and most days she stayed inside this house reading and writing. Her father, a wealthy man from a Jamaican planting family, kept a strict household; the daughters' marriages were his to arrange. Her volumes came out one after another, and the outside world called her a poet, while the people in the house saw only a patient who needed rest. When his letter reached her, she took it at first for courtesy and answered with politeness kept at a distance.
 
-The world around Sonnets from the Portuguese was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Sonnets from the Portuguese begins there, not in feeling but in permission.
+He wrote one letter after another. They spoke of poetry, of books each had read, also of health, weather, things outside the window. Her answers grew longer from short ones, laying her thoughts before him across a desk. In May 1845 they met in the room. He was six years her junior, neatly dressed, plainspoken; she sat on the sofa, shawl pulled to her shoulders. After that meeting the letters did not stop; they grew denser.
 
-## III
+The rhythm of the correspondence settled over time. In the morning she opened his letter first, read it, and answered; his letters quoted poetry, spoke of the plays he had written, and asked after her sleep, her appetite, whether the day outside was overcast or clear. At first her replies were careful; gradually she wrote of the early loss of her brother, of the long years laid up in her room. Across the London streets between them, they said what no one else could hear.
 
-They write for more than a year; she finally rises and elopes with him to Italy. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Sonnets from the Portuguese, that is where the ordinary and the irreversible meet.
+Those letters held hesitation as well as care. She could not believe a body like hers could ever walk back into life. Letter by letter he took the reservations apart, saying she ought to walk out into the sunlight. Over more than a year her strength did return; she could leave the house, could walk the streets. Her father disapproved of the contact and watched her more closely. The two agreed to say nothing.
 
-## IV
+On 12 September 1846 they were married quietly in St Marylebone Parish Church, with no relatives or friends present. A week later she left London with him for Italy. When her father learned of it afterward, he cut her off. The ship crossed the sea, then carriages north; the Tuscan countryside opened out as they went. She settled first in Pisa, later moved to Florence, into an apartment at Casa Guidi.
 
-If one object is to be found in Sonnets from the Portuguese, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+The Italian air changed her body. She could go into the streets, visit churches and galleries, look out over the Arno from the apartment balcony. The paving stones grew hot in the sun; the smell of olive oil and fresh bread drifted up the lanes; evening bells came down from the church towers, and the two walked slowly home along the river embankment.
 
-## V
+In Florence they kept their own pace. In the morning each wrote; in the afternoon they went out together, through churches and open markets, and in the evening watched their son take his first steps in the apartment. The Italian doctors, seeing her condition, said the climate suited her better than London; her strength steadied year by year, no longer tied to the house all year as it had been on Wimpole Street.
 
-In Sonnets from the Portuguese, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+In March 1849 their son Robert was born, and the household gained the sound of small steps. He went on writing poetry, and so did she; in the evenings they sat at separate tables in the same room, and exchanged what they had written after. The sonnets she had kept for herself were gathered one by one during the courtship years, shown to no one.
 
-## VI
+The sonnets were written with restraint, holding in turn by turn the doubt, the gratitude, the certainty of their courtship. She had not wanted them published; Robert insisted they go into the volume. The title's "Portuguese" was a joking nickname drawn from her dark hair and her slightly foreign profile. After publication the lines were quoted and recited, carried out of the private context of their letters.
 
-She writes forty-four sonnets and refuses to publish them in her lifetime, saying they are private. Later, people found their own ways to put Sonnets from the Portuguese away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Sonnets from the Portuguese, the street keeps its name but not its meaning.
+These sonnets were later published in her 1850 volume under the title Sonnets from the Portuguese. The forty-third opens: How do I love thee? Let me count the ways. Private records became printed words on a page, read by people far from that room. Her years in Florence were not finished; on 29 June 1861 she died, and was buried in the Protestant Cemetery outside the city.
 
-## VII
-
-Later tellers turn Sonnets from the Portuguese into a letter. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read Sonnets from the Portuguese to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-Sonnets from the Portuguese survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Sonnets from the Portuguese be different? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Sonnets from the Portuguese alive.
-
-## XI
-
-So what Sonnets from the Portuguese leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Sonnets from the Portuguese is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+He stayed in Italy to settle her affairs. The years they had shared at Casa Guidi remained in the apartment's record. Her letters and poems were collected in different volumes, the sonnets set out one after another, the lines still as they had been written between Wimpole Street and Florence.

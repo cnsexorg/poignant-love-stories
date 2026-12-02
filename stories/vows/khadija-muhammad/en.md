@@ -1,45 +1,27 @@
-# Khadija’s Caravan
+# Khadija's Caravan
 
-## I
+In the market of Mecca, leather stalls stood one against the next, camels resting in the shade chewing fodder. Khadija stood at the door of her own caravanserai, watching a consignment loaded onto camel saddles. She was of the Quraysh; her father Khuwaylid had left a commercial estate, two husbands had died before her, and she ran herself this caravan that traded along the road to Syria.
 
-The story of Khadija’s Caravan starts in the Middle East and Persia in 595. Nothing announces it: In the Meccan caravan, Khadija hires a young man to trade for her; his name is Muhammad. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+Muhammad was around twenty-five at the time, leading caravans and trading on behalf of others, known in Mecca for honesty and trustworthiness, called al-Amin, the trustworthy. Khadija hired him to lead her caravan to Syria. The party crossed valleys and passed oases in safety; the return cargo showed a better profit than previous years. On his return he settled the accounts, item by item clear, hiding nothing, exaggerating nothing. Khadija saw this and formed her own thought.
 
-## II
+On the road he looked after the camel train, checking goods at market fairs, keeping accounts at the staging posts. The men of the caravan trusted his word; deliveries were never shorted. At the Syrian fair he sold the cargo and bought back local textiles and medicines; once a sandstorm rose on the return leg, and he led the party to shelter, saving most of the goods.
 
-To understand Khadija’s Caravan, begin with the rules of the Middle East and Persia: Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+She had a name in Mecca's merchant circles. The estate left by her two husbands turned a profit year after year under her hand; when a clan family needed to tide over, they trusted her judgment. She did not promise lightly, and what she promised she kept. Before a caravan set out she checked the goods herself, asked after the route and the season, and audited the accounts on the return. When Mecca spoke of her, it called her capable and dependable.
 
-## III
+Muhammad was then employed by different owners, leading caravans and trading. He was young and sparing of words, yet never shorted a weight or measure in a delivery; when disputes rose on the road, others took his judgment. Her uncle had dealings with him and came back praising his honesty. She had already kept an eye on the young man; after the Syria trip her mind was made up.
 
-She is fifteen years older and proposes to him; after marriage she is the first to believe in him. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Khadija’s Caravan, that is where the ordinary and the irreversible meet.
+She sent a woman close to her, Nafisa, to sound his willingness. When the message was carried back, Muhammad consented to the match. Khadija was more than ten years his senior, a widow with children, her own mistress within the clan; the marriage was arranged according to Meccan custom, and the two were wed, around the year 595.
 
-## IV
+Married life unfolded in Mecca. She ran the caravan; he looked after the household and the contacts between it. Daughters were born one after another; among them Fatima later married Ali. When he went out he brought back what he had seen; she listened in the caravanserai, and discussed with him the commercial decisions she could not settle alone. The two ate and received guests in the same room; at night they heard the mountain wind pass through the gorge outside Mecca.
 
-If one object is to be found in Khadija’s Caravan, later tellers often add a small brass box for spice. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+She managed the household expense; servants and wet nurses each had their duties. The daughters grew up in the courtyard, and she taught them to keep house and receive guests. When Muhammad went about outside, he brought back what he had seen. The Mecca market opened along the hillside, spices, leather, and textiles laid out in rows; the two sometimes went together to inspect goods and listen to the merchants bargain. Home at night, the fire lit, and the day's business was done.
 
-## V
+Years later, when he sat in retreat in the cave of Hira and returned trembling, saying he had received a revelation, Khadija was the first to believe him. She comforted him, wrapped a garment around him, and used her own wealth and judgment to carry him through the earliest hardship. What he recited afterward she heard at his side; the door of the house was often open to those who came to listen.
 
-Nothing breaks all at once. In Khadija’s Caravan, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+Those years he was often talked about; the attitude of neighbors swung between warmth and coldness. Within the clan Khadija smoothed his way; when doubts arose, she spoke for him with her own judgment and standing. She bore most of the household expense; the caravan's returns were turned into food, clothing, and relief, sent to those who had come to join him first. The two did not speak much, but they carried the hardship together.
 
-## VI
+At first there were few believers; people often came to the house to hear the message he brought. Khadija led the guests in and set food and drink before them. When someone in the clan made things difficult for him, she did not stand aside; she stood on his side. Her commercial estate became household provision and relief for those who had come to join him first. She did these things quietly, without boasting to outsiders.
 
-When he first sees the revelation in a cave and runs home trembling, she says: no, you are not mad. Later, people found their own ways to put Khadija’s Caravan away: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Khadija’s Caravan, the street keeps its name but not its meaning.
+The marriage lasted about twenty-five years. He took no other wife while she lived. Around 620 Khadija died; not long after her death he lost his protection and his position grew difficult. Later generations called that year the Year of Sorrow. The commercial estate, household goods, and clothing she left behind were used in part to support the early followers.
 
-## VII
-
-The people who tell Khadija’s Caravan are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a line of poetry keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read Khadija’s Caravan again, and the ending matters less than the reason they found in 595, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read Khadija’s Caravan today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Khadija’s Caravan be different? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Khadija’s Caravan alive.
-
-## XI
-
-Khadija’s Caravan leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Khadija’s Caravan is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The camel road outside Mecca remains, its flagstones worn shallow by camel pads. Above the old caravanserai lies the canyon light; the wind still passes through the mountain mouth. The copies of the scripture preserved afterward have been kept page by page, the ink checking against what was recited at the time. The leather bags she once packed have not survived, but the caravan routes live on in the accounts carried by traders who came and went.

@@ -1,45 +1,25 @@
 # Forty Years
 
-## I
+In the study at Windsor Castle the fire burned steady. Victoria bent over her journal, the quill scratching across the page. Outside, Berkshire rain ran down the glass. When the door opened she did not look up; she knew the step. Albert came in and set a stack of papers awaiting decision at the corner of her desk, his coat carrying the cool air of the corridor.
 
-In Europe, in a period the sources leave deliberately vague, the story of Forty Years begins with a small, ordinary moment. In Windsor, Victoria and Albert marry; he reads her papers, and she shields him from Parliament. Ivy turns its leaves on the stone wall; church bells carry across the river. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+She had come to the throne in 1837, still young. In October 1839, during their stay at Windsor, the marriage had to be proposed by the woman, as the royal custom required. She asked him to marry her. He agreed. On 10 February 1840 they were married in London. Albert was the second son of the Duke of Saxe-Coburg-Gotha, born at Rosenau, educated in Brussels and later at the University of Bonn. He and Victoria were first cousins; the match had been arranged by their uncle, Leopold I, King of the Belgians.
 
-## II
+In the days of the proposal, the oak leaves in the Windsor grounds had just begun to turn yellow. She kept to her room for a day to think it over, and when she saw him again she spoke the words. He bowed in answer, his manner grave. The two had grown familiar during earlier visits in Coburg and England, with little correspondence between them, yet the match was settled within a short space of time.
 
-The world around Forty Years was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Forty Years begins there, not in feeling but in permission.
+In the first years after the wedding the court kept its distance from this foreign-born prince. He held no formal title and drew no salary, and the ministers watched him with reserve. Victoria handed him the letters and papers from her desk one by one; he answered her correspondence, arranged audiences, and looked into the running of the royal household. The two of them sat at opposite ends of a long table, she on state business, he on accounts, while in the evenings the children ran about, their feet crossing the carpet.
 
-## III
+The children came one after another. Victoria, the eldest, was born in 1840 and later married Frederick III of Prussia; Albert Edward, the eldest son, was born in 1841 and reigned later as Edward VII. Then came Alice, Alfred, Helena, Louise, Arthur, Leopold, and Beatrice — nine in all. Arrangements for the nursery, the choice of wet nurses and tutors, were discussed over lamps at night; when a child fell ill, the two of them kept watch by the cradle in turns. Albert organized the royal household and gave his attention to public causes; he spent long years preparing the Great Exhibition of 1851.
 
-They have nine children; he dies at forty-two, and she wears black for forty years. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Forty Years, that is where the ordinary and the irreversible meet.
+His role in the palace never became easy to define. In name he was only the prince consort; in practice he carried off most of the state business that weighed on the queen: correspondence, receiving foreign guests, filing papers all passed through his hands. Victoria leaned on him, and when she could not make up her mind she heard his view first. Their temperaments differed: she was quick, he cool and methodical. In discussion he laid the pros and cons out layer by layer, and she decided after hearing him through.
 
-## IV
+There was often state business through the palace evenings. The papers Albert arranged were ordered by weight of importance, and Victoria went through each one; when a diplomatic dispute divided them, the two spoke quietly by the fire until their views met. He also gave his time to educational matters and the management of the royal estates, traveling the counties to inspect them and reporting what he had seen on his return.
 
-Tellers of Forty Years often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+In the autumn and winter of 1861 Albert fell ill. At first it was taken for an ordinary cold. He was already troubled over his eldest son and had traveled back and forth, and the illness dragged on. On 14 December he died at Windsor, of typhoid fever, aged forty-two. Victoria kept watch at his bedside. The pendulum in the palace kept swinging; the garden outside lay under a layer of fallen leaves.
 
-## V
+After the funeral she left his study as it had been: papers in their places, the inkstand at the corner of the desk, the chair pushed back to the table. She put on mourning dress and wore black for nearly forty years, until her own death in 1901. People at court said the queen would not let anyone touch the prince's rooms; the fire was lit there as usual, as if he had only stepped out for a walk and might push the door open at any moment.
 
-Nothing breaks all at once. In Forty Years, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+The mourning dress became a habit: dark skirts, widow's cap and veil, unchanged for years. Court banquets went on as before, and she sat in her usual place, while the empty chair beside her was no longer occupied. The reform plans Albert had drafted were carried through one by one, as if she were finishing the work he had left unfinished.
 
-## VI
+In the years that followed she returned to him again and again in her letters and journals. State business went on: ministers received, documents signed, only there was no one at her side any longer to sort the letters, audit the accounts, lay out the arguments when she grew impatient. The nine children made their own marriages and their own ways. She moved between Windsor, Osborne, and Balmoral, her black dress trailing along the corridor carpet.
 
-Every day she has fresh flowers placed in his room. Later, people found their own ways to put Forty Years away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Forty Years, the street keeps its name but not its meaning.
-
-## VII
-
-Forty Years was later told as a historical account, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a parish register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read Forty Years to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-Forty Years survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Forty Years have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Forty Years alive.
-
-## XI
-
-Forty Years leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Forty Years is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Albert's desk stayed at Windsor, the ink dried and refilled, dried and refilled again. Years later, when the castle was opened to visitors, the study was still arranged as it had been in his lifetime: the quill on its rest, his bust standing on the mantel. Those who passed through kept their steps light. Outside, the rain was still the rain of that Berkshire year.

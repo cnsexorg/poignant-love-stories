@@ -1,59 +1,59 @@
 {
   "id": "vows-companionship-genji-murasaki-companionship",
   "title_zh": "紫之上的晚年",
-  "title_en": "Murasaki’s Later Years",
+  "title_en": "Murasaki's Later Years",
   "door": "vows",
   "collection": "companionship",
   "collection_order": 5,
   "culture": "east-asia",
   "place": "日本·京都",
-  "era": "medieval",
+  "era": "ancient",
   "year_label": "约 11 世纪",
   "bond": "romantic",
   "form": "novel",
   "motifs": [
-    "marriage",
+    "court",
     "illness",
-    "jealousy",
-    "death"
+    "Buddhism",
+    "garden"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "《源氏物语》御法卷",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AF%AD%E3%80%8B%E5%BE%A1%E6%B3%95%E5%8D%B7",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "紫式部《源氏物语》御法卷（与谢野晶子译，青空文库 #5056）",
+      "url": "https://www.aozora.gr.jp/cards/000052/files/5056_13291.html",
+      "note": "紫之上病弱、千部《法华经》供养、与明石御方及花散里作别、托付庭园花木、夏日辞世等情节均据此卷核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Murasaki’s Later Years",
-      "url": "https://www.britannica.com/search?query=Murasaki%E2%80%99s%20Later%20Years",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, “The Tale of Genji”",
+      "url": "https://www.britannica.com/topic/The-Tale-of-Genji",
+      "note": "核对《源氏物语》成书时代、平安宫廷背景，以及紫之上为物语虚构人物的定位。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Album of Illustrations for the Tale of Genji, Cleveland Museum of Art (136664)",
+      "url": "https://www.clevelandart.org/art/136664",
+      "note": "《源氏物语》绘卷册页，作为平安宫廷与物语场景的视觉参照；画中人物不对应当事人。"
     }
   ],
   "image_ids": [
-    "cma-151340-genji-murasaki-companionship",
-    "cma-118815-genji-murasaki-companionship",
-    "cma-136666-genji-murasaki-companionship"
+    "cma-136664-genji-murasaki-first-meeting",
+    "cma-154405-genji-fujitsubo",
+    "cma-114211-genji-utsusemi"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Gathering of Poetic Immortals with Poem Drafts",
-    "Cleveland Museum of Art, CC0: The Courtesans Hanamurasaki and Koshikibu of the Tamaya Promenading in the Rain",
-    "Cleveland Museum of Art, CC0: Birds and Flowers in a Landscape of the Four Seasons"
+    "Cleveland Museum of Art, CC0: Album of Illustrations for the Tale of Genji",
+    "Cleveland Museum of Art, CC0: Section of an Illustrated Tale of Genji Poetry Contest",
+    "Cleveland Museum of Art, CC0: Portion of Text from the Chapter “Wisps of Cloud”"
   ],
-  "sensitivity": "mention",
-  "content_note_zh": "《紫之上的晚年》发生在约 11 世纪的日本·京都，失去亲友是情节的底色；正文只作概述，不描写具体死亡。",
-  "content_note_en": "In \"Murasaki’s Later Years\", bereavement and mourning form the emotional background. The narrative keeps to the outline and does not describe death in detail.",
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

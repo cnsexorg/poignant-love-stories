@@ -1,20 +1,20 @@
 {
   "id": "vows-companionship-khadija-muhammad",
   "title_zh": "赫蒂彻的商队",
-  "title_en": "Khadija’s Caravan",
+  "title_en": "Khadija's Caravan",
   "door": "vows",
   "collection": "companionship",
   "collection_order": 9,
   "culture": "middle-east-persia",
-  "place": "阿拉伯·麦加",
-  "era": "ancient",
-  "year_label": "约 595 年",
+  "place": "阿拉伯半岛·麦加",
+  "era": "late antiquity",
+  "year_label": "约公元 595 年",
   "bond": "romantic",
   "form": "history",
   "motifs": [
+    "caravan",
     "merchant",
     "marriage",
-    "revelation",
     "support"
   ],
   "source_type": "history",
@@ -22,34 +22,34 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "Ibn Hisham, Sira; Sahih al-Bukhari",
-      "url": "https://openlibrary.org/search?q=Ibn%20Hisham%2C%20Sira%3B%20Sahih%20al-Bukhari",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Encyclopaedia Britannica, “Khadijah”",
+      "url": "https://www.britannica.com/biography/Khadijah",
+      "note": "核对赫蒂彻为古莱什富商遗孀、雇佣穆罕默德赴叙利亚商队、赏识其诚实、经人提亲成婚、约二十五年一夫一妻、六二〇年前后去世等事实；条目为工具书记述，未逐字引用圣传。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Khadija’s Caravan",
-      "url": "https://www.britannica.com/search?query=Khadija%E2%80%99s%20Caravan",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Bahram Gur at the House of a Merchant, from a Shahnama, Cleveland Museum of Art (123433)",
+      "url": "https://www.clevelandart.org/art/123433",
+      "note": "波斯叙事诗手抄本中的商人家宅场景，作为半岛商旅与家宅情境的参照；画中人物不对应当事人。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Qur'an Manuscript Folio (recto); Fragment of Qur'an Manuscript (verso), Cleveland Museum of Art (114269)",
+      "url": "https://www.clevelandart.org/art/114269",
+      "note": "早期古兰经抄本残页，作为经籍传承的视觉参照；纸页不属赫蒂彻本人。"
     }
   ],
   "image_ids": [
-    "cma-123981-khadija-muhammad",
-    "cma-143826-khadija-muhammad",
-    "cma-123433-khadija-muhammad"
+    "cma-123433-khadija-muhammad",
+    "cma-114269-jacob-rachel",
+    "cma-123981-khadija-muhammad"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Hitching Post",
-    "Cleveland Museum of Art, CC0: Fragment with falconer riding a bull in a rondel",
-    "Cleveland Museum of Art, CC0: Bahram Gur Arrives at the House of a Merchant, text page (recto), from a Shahnama (Book of Kings) of Firdausi (940–1019 or 1025), known as the Great Mongol Shahnama"
+    "Cleveland Museum of Art, CC0: Bahram Gur at the House of a Merchant",
+    "Cleveland Museum of Art, CC0: Qur'an Manuscript Folio",
+    "Cleveland Museum of Art, CC0: Hitching Post"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
