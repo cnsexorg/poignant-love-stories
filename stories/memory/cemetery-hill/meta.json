@@ -8,13 +8,13 @@
   "culture": "americas",
   "place": "美国·新英格兰",
   "era": "modern",
-  "year_label": "约 1850 年",
+  "year_label": "约 1850 年代",
   "bond": "family",
   "form": "history",
   "motifs": [
     "hill",
-    "stone",
     "family",
+    "stones",
     "seasons"
   ],
   "source_type": "history",
@@ -22,34 +22,34 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "New England cemetery records; family archives",
-      "url": "https://openlibrary.org/search?q=New%20England%20cemetery%20records%3B%20family%20archives",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Duxbury Historical Society, Vermont: Crossett Hill Cemetery survey record, Duxbury, Washington County, Vermont, June 1, 2004",
+      "url": "https://duxburyvt.com/download/doc020818.pdf",
+      "note": "本篇落到具体一处：克罗塞特家族墓地，十九座有记录墓葬（1853–1895），干砌片石墙、白松、德文路与海斯路之间坡地；地名、年份、家族与地貌依该墓地记录。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Grave on the Hill",
-      "url": "https://www.britannica.com/search?query=The%20Grave%20on%20the%20Hill",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Library of Congress, inscriptions from New England burying grounds, transcribed text",
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/inscriptionsfrom00alle/inscriptionsfrom00alle.text.txt",
+      "note": "交叉核对新英格兰乡村墓地碑刻体例：花岗岩碑、名字与生卒年月、碑石风化与地衣附着等常见情况。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Our Hill from Dumstown, Ohio, 1873, etching, Cleveland Museum of Art (103972)",
+      "url": "https://www.clevelandart.org/art/103972",
+      "note": "配图为十九世纪北美乡野坡地题材版画，作山地墓地语境参照；非克罗塞特墓地实景。"
     }
   ],
   "image_ids": [
     "cma-103972-cemetery-hill",
     "cma-156813-cemetery-hill",
-    "cma-119741-cemetery-hill"
+    "cma-141641-widower-letters"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Our Hill from Dumstown, Ohio",
     "Cleveland Museum of Art, CC0: On Bos'n's Hill",
-    "Cleveland Museum of Art, CC0: Dancing Figure"
+    "Cleveland Museum of Art, CC0: Memento Mori \"To This Favour\""
   ],
   "sensitivity": "none",
   "content_note_zh": "",

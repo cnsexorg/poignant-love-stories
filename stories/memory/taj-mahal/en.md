@@ -1,45 +1,21 @@
 # The Taj Mahal
 
-## I
+South of the old city of Agra, past a dusty crossroads and along the bank of the Yamuna, a walk of about a quarter of an hour brings you to a high wall of red sandstone. Inside the wall lies the burial garden. Its gate faces south; you enter through it and follow a long water channel lined on both sides with cypress trees. The channel holds an upside-down copy of the dome, and when the wind moves, the reflection breaks into long strips that reassemble slowly on the water. On the embankment there are people carrying water, donkey carts going past, the river muddy-yellow where it laps the stone footings.
 
-In a period the sources leave deliberately vague, in South Asia, The Taj Mahal begins without ceremony: By the Yamuna in Agra, Shah Jahan builds a tomb for Mumtaz Mahal; she died in her fourteenth childbirth. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+Ground broke on this place in 1632. Mumtaz Mahal had died the year before, in Burhanpur, after her fourteenth childbirth. Her coffin was carried back to Agra in December and laid for a time in a small building by the river. Shah Jahan did not put her in the royal burial ground. He opened a fresh garden on the right bank of the Yamuna and sent for white marble from the Makrana hills in Rajasthan, block by block, carried downriver to the city. The stone was unloaded at the riverbank and hauled through the bazaar on ox carts. Workmen cut and fitted the stone for twenty-two years; the whole enclosure was not finished until 1653. Two flanking buildings rose on either side, a mosque and a guest house, matched in design so that the central mausoleum sits on the central axis between them.
 
-## II
+The marble runs across the four inner walls of the mausoleum. Into it are set flowers of lapis lazuli, green jade, and coral, buds, leaves, and scrolling stems climbing from the wall footings. Late in the afternoon the stone holds the sun; when a hand rests on it, the palm receives a stored warmth. In the early morning, before the mist lifts, the surface is cold, as though it had just come up out of the river. An old keeper sits under the archway and watches people reach for the wall. "The stone changes with the hour," he says. "Come at noon and touch it; it is still cool."
 
-The world around The Taj Mahal was not neutral. Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Taj Mahal begins there, not in feeling but in permission.
+The garden follows the four-part plan. A cross of channels divides the grass into four plots, dark stone laid along the channel beds, straight walks leading to the steps of the mausoleum. The cypresses stand taller than a man, their shadows layered across the lawn. In flower season visitors bring roses and set them on the stone ledge beside the steps. Wind lifts petals into the channel; they drift downstream for a stretch and catch in the stone joints. The gardener trims branches with iron shears; the cuttings pile against the wall root, drying into a smell of grass and wood shavings mixed together.
 
-## III
+Side by side in the central chamber stand two stone coffins. The inner one belongs to Mumtaz; the outer one received Shah Jahan later. In 1658 his son Aurangzeb deposed him and kept him confined in Agra Fort. From a window of the fort, across the river, the dome was visible. He lived in that room for eight years and died in January of 1666. His coffin was carried across the river and laid in the stone vault beside hers. A narrow gap stays between the two coffins, too narrow for two people to stand side by side. The openwork carving on the coffins, seen through the railing, has lines as fine as embroidery thread.
 
-White marble comes from across India; craftsmen carve for twenty years; he watches it from a castle window every day. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Taj Mahal, that is where the ordinary and the irreversible meet.
+The way there is known to every local: leave the bazaar of the fort district, pass the stalls selling spices and saris, follow the riverbank to the south gate of the enclosure, buy a ticket, and do not climb the steps at once. Halfway down the channel, look back. Gate, archway, and dome line up on one straight axis, and the colonnades on either side mirror each other behind you and ahead. Arriving by boat from the river, the four minarets rise above the tree tops fifty paces from shore.
 
-## IV
+The steps have been worn to a thin shine by generations of soles. Somebody squats on a lower step and taps the stone with a knuckle to hear whether the ring is hollow. Someone else leans a forehead against the railing and stays a long while, watching cloud shadows move across the water. Inside the tomb the light is dim. The Arabic inscription runs up the vaulted arch, black marble set into white, each cut line deep. Visitors soften their step; soles on the stone floor make a sound that circles the vault before it disperses.
 
-What keeps The Taj Mahal alive is often not the grand scene but a small thing later tellers add: a bracelet worn on the wrist. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+When the rains rise, the riverbank turns damp and the air smells of mud and reeds. On cold dry nights the dome shows a pale blue-white under the moon. Before locking up, the keeper walks the channel once more, picks the dead branches out of the water, and counts the cypresses again. A bunch of keys hangs at his belt, rattling with each step.
 
-## V
+Hotels and tea stalls went up around the enclosure later; the haggling voices carry over the red wall. Each morning the gates open and one group after another comes through the south gate, follows the same channel to the steps, looks up at the dome, then down at its shadow in the water. A flower is left on the ledge here and there; others leave nothing at all, stand for a while, and walk away. A woman with a child points out the stone flowers on the wall; the child reaches to touch them and is gently held back.
 
-The turn in The Taj Mahal is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-After his son imprisons him, he can still see the dome; after death he is laid beside her. Later, people found their own ways to put The Taj Mahal away: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Taj Mahal, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell The Taj Mahal are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a sung episode at a temple fair keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Taj Mahal to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Memory here is not looking back but labor: the living must finish the sentence the dead could not. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Taj Mahal survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Taj Mahal end another way? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Taj Mahal alive.
-
-## XI
-
-So what The Taj Mahal leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Taj Mahal is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Outside the walls Agra goes on crowded as before. Inside, the channel keeps returning the dome to the water. Through the year the water stays neither deep nor dry. The cypresses add a ring of growth, flowers on the ledge come and go, and the reflection on the water still faces the whole white block of stone standing on the bank.

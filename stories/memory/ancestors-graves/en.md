@@ -1,47 +1,29 @@
 # The Ancestors’ Yard
 
-## I
+In a lineage compound in the old quarter of Ile-Ife, three earthen graves stand side by side along the west wall. They are low, lined up against the wall root, the soil trodden firm so that no tall tree can grow. At noon the laterite bakes hot; bare feet can bear the middle of the yard, but near the wall the heat climbs up from the soles. A water pot rests on the stone platform before the middle grave, its mouth covered with a piece of gourd rind.
 
-The Ancestors’ Yard is a folktale, set in Africa in a period the sources leave deliberately vague. It begins with an ordinary moment: Behind the village courtyard, the ancestors’ graves stand in a row; each has a stone. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+This yard belongs to a patrilineage. The oldest man in the compound heads its affairs, and disputes within the kin are brought to him first. The graves hold the former heads of the house, ranked by generation, one beside the next. By local custom the lineage dead are not carried to a public burial ground; they are buried at the wall root of the family compound itself. The grave is dug three feet deep by able-bodied men of the kin aged seventeen to fifty, the burial guild leading the digging and supervising the backfilling.
 
-## II
+Before burial the body is washed by elders of the kin, wrapped in several layers of white cloth, then covered with dark woven fabric. The men digging the pit work in shifts, soil passed out basket by basket and piled at the edge. The hole goes three feet deep, its walls patted smooth, a mat laid at the bottom. When earth is filled back in, the men stand around the edge, handful by handful patting the red soil firm; the women wait under the verandah, the drumming muffling the voices.
 
-The Ancestors’ Yard is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+During the funeral days women light fires in the yard. The senior woman assigns hands: some pound yam, some stew meat, some lay out the palm-leaf mats. Drumming runs from morning to evening, with a few shots of gunfire between. Relatives, neighbors, and friends file through the gate, pay their respects at the graves first, then sit along the food stalls and take a share of the meal. The funeral eating lasts several days; the pots never go cold.
 
-## III
+Food stalls run along the verandah: pounded yam in large bowls, stew bubbling with foam, palm wine served out in gourd cups. People from neighboring compounds come with their bowls, sit and eat a while, then hand the bowl back to be filled again. Children crowd around the pots and squat in the corner once a piece of meat is theirs. The drumming does not stop; the drummers change from one shift to the next.
 
-After every harvest the village eats here; the first bite is thrown on the ground. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Ancestors’ Yard, that is where the ordinary and the irreversible meet.
+The way here turns from the main street of the old town into a red-earth lane, crosses the outer verandah, and enters the inner yard. The gate has wooden posts carved with patterns on their heads. An open patch stays in the middle of the compound where clothes and dried yams hang to air. The graves along the wall stand at the far end of the inner court; you hear the chickens first after entering, and see the stone platform and water pot only after a few more steps.
 
-## IV
+The elders of the kin teach the rules. They make the children kneel before the graves, hands on knees, not speaking while standing; before the offering is set out, the sleeves are smoothed flat. When a child asks who lies in the mounds, the elder recites generation after generation, name after name, once, then asks the child to repeat it back.
 
-Tellers of The Ancestors’ Yard often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+After burial the grave becomes a place the household visits often. When hardship falls, members of the kin bring offerings to the grave; the men kneel, and the children kneel in a row behind. Sometimes a goat is slaughtered and its blood sprinkled around the grave; an elder relative recites a prayer asking the ancestors to protect the children in the house. The offering food is shared among those present, water ladled from the pot and poured onto the soil at the grave foot, with a spoonful given to the child kneeling at the front.
 
-## V
+Oral tradition holds that a seventh-day ceremony follows after the person has gone. On that day fires are lit again in the yard and the drumming rises once more, finishing the road of farewell. The elder tells the children gathered around: "The grave lies in the yard, not far away over some mountain; each day you pass carrying water, and before a meal you remember these three at the wall."
 
-The turn in The Ancestors’ Yard is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+In the rains the yard pools and the red earth turns to mud; a ring of small stones goes around the grave foot to keep water from seeping into the soil. In the dry season dust lies thick, and a spoon of water is sprinkled on the ground before sweeping. The elders can name the person in each grave and recite them one by one at prayer; the children hear often enough to learn the names first, and only slowly the generation behind each name.
 
-## VI
+The water pot is refilled when empty. Its water comes from the well at the compound mouth, left to clear before being poured in; the gourd lid is pressed down tight to keep dust out. At festivals fresh offerings are set before the grave and the old ones taken away to be shared. Over the years the earthen mound sinks a little, and laterite is added and patted firm until it matches the wall root.
 
-A child asks whether they can hear; the old man says, eat first. The story does not explain everything. a name inside a drum pattern preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+The children of the compound grow up beside the graves. They learn to chase each other across the open patch first, then learn the kneeling ritual before the tomb. When a new child is born into the house, the elder carries him to the wall to walk the grave row, so he knows these mounds. Women pound rice under the verandah; when the drumming stops, the pestle and mortar carry their sound into the inner court one stroke at a time.
 
-## VII
+The graves are in the yard, and so is daily life. Chickens scratch the wall root and are called off when they reach the platform. Women hang washed clothes on a line behind the graves, water dripping beside the mound. Children chasing each other keep clear of the three mounds, and after a fall check first whether the stone was touched. Mending roofs, weaving mats, pounding rice all happen on the open patch before the graves; like the stove and the well, the graves are one of the places that cannot be moved out of the yard.
 
-The people who tell The Ancestors’ Yard are rarely the people who lived it. They shape it into a folktale and choose details according to their own time; a name inside a drum pattern keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Ancestors’ Yard to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Memory here is not looking back but labor: the living must finish the sentence the dead could not. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-To read The Ancestors’ Yard today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Ancestors’ Yard end another way? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Ancestors’ Yard alive.
-
-## XI
-
-What stays from The Ancestors’ Yard is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Ancestors’ Yard is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
-
-The graves in the courtyard do not stand in a neat row. The oldest has half collapsed, and grass grows through its bricks. Each year, the living set out the offerings and then speak the names in order. By the last name, someone has always forgotten the face, and so the story begins again from the beginning.
+Today this compound in the old quarter of Ile-Ife still stands. The red lane stays narrow, the outer verandah posts stay upright, and the three graves along the west wall stay side by side. The pot is refilled each day, the offerings change with the seasons. The children who grew up here have become the people who run the household; when hardship falls they still bring offerings to the wall, kneel, and pour water onto the soil at the grave foot.

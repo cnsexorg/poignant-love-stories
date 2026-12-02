@@ -1,45 +1,21 @@
 # Buried Together
 
-## I
+In the seventh division of Père Lachaise Cemetery in Paris, when the rain starts, the small neo-Gothic tomb shelter catches it first. Its arches are pointed, its three sides open, carved leaves running along the capitals. Beneath the arcade lie two stone effigies side by side, one on each side, hands resting before them, faces turned upward. The stone has been smoothed by generations of hands; shoulder and sleeve positions shine where fingers have passed. Rain runs down the pointed arches and drips from the platform edge, leaving a dark wet patch on the stone.
 
-In 1142, in Europe, Buried Together begins without ceremony: At the Paraclete, Heloise dies twenty-one years after Abelard; she asks to be buried beside him. Ivy turns its leaves on the stone wall; church bells carry across the river. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+Abelard died in 1142 at the priory of Saint-Marcel near Chalon-sur-Saône, worn down by fever and a skin disorder. By his own wish his remains were to go to the Paraclete. Tradition says the coffin was carried away secretly one night around All Saints' Day, led by the abbot himself, and escorted from Saint-Marcel to the garden by the Seine. Heloise was then abbess of the Paraclete. She had him buried before the altar and watched the earth closed over him. The books and manuscripts he left behind were kept by the house as well.
 
-## II
+The Paraclete lay in the countryside of the Île-de-France, fruit trees planted against its walls, a cloister walk facing a meadow. After morning prayers the nuns walked the circuit of the colonnade and watched dew drip off the grass. She lived there another twenty-one years and died on May 16, 1164. Her coffin was placed beneath his grave, beside him. The letters the two had exchanged over the years stayed in the house: she wrote of how he had taught her to read; he wrote of the rule and station that stood between them. The nuns folded the sheets and kept them in a cabinet locked with an old brass lock.
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which Buried Together must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The way there starts with the old Paraclete site. Leave Paris to the southeast, pass through market towns, follow the field ridges to the orchard. The wall footings remain; broken stones of the chapel lie scattered in the grass, nettles growing in the joints. For those who go to the eastern cemetery instead, enter the main gate of Père Lachaise, climb the central path, and division seven lies on the left, the shelter standing beside an old tree whose bark is furrowed and roots push out under the path curb.
 
-## III
+The bones were moved more than once in the centuries that followed. During the Wars of Religion the Paraclete fell derelict and its nuns dispersed. The old remains were taken up and kept in various places; they survived even through the Revolution. Around 1807 a tomb shelter was built in the medieval style, its pieces drawn from older buildings of different periods. On June 16, 1817, the whole shelter, with the remains it held, was transferred to Père Lachaise. Alexandre Lenoir, who raised the monument, had spent his life saving fragments of historic monuments. The two recumbent figures under the arcade were carved to lie side by side, as though resting on one pillow.
 
-They lay her in his tomb; at last the two skeletons are together. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Buried Together is not whether they dared, but whether there was anywhere left to stand after daring. For Buried Together, that is where the ordinary and the irreversible meet.
+The cemetery keeper has watched over the shelter for years. After rain, he says, a thin moss grows in the stone joints and dries back when the weather turns. He clears away what visitors leave each morning, and each morning he finds something new. He rolls up his sleeve to wipe dust from the effigy shoulder and tells an inquirer: "This shelter is not the original twelfth-century structure; it was assembled later. Whose bones lie beneath, the accounts do not agree."
 
-## IV
+Letters are often tucked beneath the shelter. Envelopes are addressed in many languages, the two names written on the recipient line. Some are folded into squares; others have been opened and refolded, their edges fuzzy. Postcards lean against the column bases, petals press against the corner of the stone platform under the effigies, and now and then an old ring is tied with fine thread to a carved groove of the arch. A visitor squats before the tomb, reads a letter, takes out one of his own, and tucks it beside the stone hand. Others stand without moving, a hand resting on the cold stone rail, looking down at the gap between the two recumbent figures.
 
-What keeps Buried Together alive is often not the grand scene but a small thing later tellers add: a ring cut with a family crest. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Other tombs in the cemetery stand close together, but this path is wider. In autumn leaves collect in the step joints and the caretaker sweeps them into piles. In winter the slabs frost over and slip underfoot. Shadows of pines and limes cover the shelter roof; when the wind passes, the leaves drown out the traffic of the streets outside. On clear afternoons sunlight slants through the arches, laying a thin shaft on the stone floor that crawls across until evening before it moves away.
 
-## V
+Where the remains actually rest remains unresolved to this day. The Paraclete side holds that the two are still buried there, and that the Père Lachaise structure is a cenotaph of stone. Another account places Abelard here and Heloise elsewhere. Human bones do lie beneath the shelter, but after so many transfers no one can identify them fully.
 
-The turn in Buried Together is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-Their tomb is later moved to Pere Lachaise, and they are still buried together. Afterward, the world of Buried Together goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Buried Together, the street keeps its name but not its meaning.
-
-## VII
-
-Later tellers turn Buried Together into a historical account. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read Buried Together again, and the ending matters less than the reason they found in 1142, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read Buried Together today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would Buried Together end another way? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps Buried Together alive.
-
-## XI
-
-What stays from Buried Together is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Buried Together is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Among those who come each year, some have read the letters; others know only the two names from a book. They stand in division seven for a while, leave a line of writing, or leave nothing at all. Under the shelter the two effigies still lie side by side, no stone wall between them. The old packet of letters is not at the grave; the new letters collected at the crypt make a thicker pile of envelopes year by year.

@@ -1,45 +1,29 @@
 # Mirabai’s Samadhi
 
-## I
+In the courtyard of a temple in the Dungarpur region, beneath a banyan tree, stands a white stone platform holding a memorial slab. A fresh garland hangs before the slab, marigolds strung in a circle, their petal edges already wilted. An incense burner rests at the platform corner, a thread of smoke moving along the stone. In the morning there is singing in the yard, a harmonium laying down a steady beat, voice after voice circling the stone platform.
 
-Mirabai’s Samadhi is a poem, set in South Asia around the 16th century. It begins with an ordinary moment: In a temple at Dwarka, a lute lies before Mirabai’s shrine; no one knows where she is buried. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+Tradition says Mirabai was a Rajput princess of the house of Merta, married young into the Mewar court. Her husband died early; when the kin pressed her to perform sati, she did not consent. Later she left the court and traveled on, singing only songs addressed to Krishna. In the closing tradition she walked into the temple at Dwarka and merged into the deity; no body was left behind. The samadhi shrines raised for her mark this ending; no one lies under the slab.
 
-## II
+The way here passes through the narrow lanes of town, earthen walls and shop fronts on either side. At the temple gate you remove your shoes and cross a paved courtyard where copper water pots stand by the well. The inner court lies behind it, the memorial platform under the banyan, beside the main hall's columns. The yard dogs lie in the column shadows and cock an ear when a visitor passes.
 
-To understand Mirabai’s Samadhi, do not ask which dynasty it belongs to. Ask how it arranges devotion: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+The main shrine stands behind the platform, its door open. The niche holds a standing Krishna image with a short flute at its hand; the priest changes flowers and lights a lamp each day, chanting a prayer stanza. Pilgrims come out of the hall and move to the banyan platform, paying the main deity first, then stopping before the memorial slab. The copper pots in the courtyard hold water for washing hands and mouth; bare feet cross the paving, warm from the sun.
 
-## III
+The slab on the platform is smooth, leaned over day after day. Pilgrims stop before the stone with hands folded, then kneel and let a forehead touch the surface lightly; rising, they hang the garland on the peg above the slab and take a share of the offering food. Some sit at the platform edge and hum a stretch of the sung tune, beating time on their knees.
 
-Legend says she walked into the temple and disappeared before the image; only an anklet was found. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Mirabai’s Samadhi is not whether they dared, but whether there was anywhere left to stand after daring. For Mirabai’s Samadhi, that is where the ordinary and the irreversible meet.
+The old temple keeper sits under the verandah, an old stringed instrument at his side. When someone asks what lies under the slab, he shakes his head: no one, he says. What she left behind was song, not bones. The person has gone, but the songs still ring in this courtyard. He plucks a string, and its tone hangs under the verandah.
 
-## IV
+Each morning the old man reaches the yard first to change the garland. The old flowers are taken away and shared among the ascetics and the pilgrims who stayed to the end; the new marigold string goes up, and he sweeps the petals off around the platform. The copper pot is refilled, the incense relit. He has done these tasks for years, his movements unthinking; by the time the circuit is done, the sun has just climbed to the verandah column top.
 
-What keeps Mirabai’s Samadhi alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The singers are mostly local performers who gather in the yard around festivals. They play the harmonium and beat the small drum, singing the bhajans handed down from Mirabai. The verses return again and again to Krishna, the flute-playing youth, the dark monsoon cloud. The tempo is slow, each line drawn out. The listeners sit around the banyan; after a stanza some scatter flowers before the slab, others raise both hands to their foreheads.
 
-## V
+A small copper bowl beside the platform holds clear water for the daily offering; its rim has worn a bright ring, ash settled at the bottom. Before leaning over, a pilgrim dips a finger in the water and touches forehead and chest.
 
-In Mirabai’s Samadhi, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+Incense burns through the year in the yard. The air holds sandalwood, marigold, and the warmth of sunbaked dust. The slab takes warmth from the sun by day and cools at night; petals and spent ash settle in the stone joints. Banyan roots drop to the ground and take hold as new thin trunks, the shade growing wider each year.
 
-## VI
+On festival nights the singing does not stop. Oil lamps hang under the verandah, their light on the banyan roots; listeners fill the yard, women on one side, men on the other. The drum quickens and some rise to step in time. The offering food is passed out, each person taking a sweet rice cake or a handful of dried fruit, eating it from the palm before the next stanza begins.
 
-Every day someone sings her songs there. Then the narrative closes the door quietly: a sung episode at a temple fair keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+Women sometimes leave things before the slab: a thin veil, a few old bangles, a string of freshly picked flowers. These are not carried into the hall; they rest at the platform corner, weathering until old enough to be taken away. At morning temple opening a copper bell is struck once, its note settling into the yard and sending a few birds up from the banyan.
 
-## VII
+Most of her life was spent on the road: leaving the court, walking through villages, staying among believers here and there. The songs that were remembered were later gathered into bhajan collections and sung across Rajasthan and Gujarat. Wandering singers carried the tunes to villages and marketplaces, teaching one place after another; pilgrims leaving the shrine already hum a stanza, humming the whole way home. This platform at the shrine is where the people of the land set that wandering down in one place.
 
-The people who tell Mirabai’s Samadhi are rarely the people who lived it. They shape it into a poem and choose details according to their own time; a sung episode at a temple fair keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read Mirabai’s Samadhi to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Memory here is not looking back but labor: the living must finish the sentence the dead could not. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Mirabai’s Samadhi today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Mirabai’s Samadhi have gone elsewhere? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Mirabai’s Samadhi alive.
-
-## XI
-
-So what Mirabai’s Samadhi leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Mirabai’s Samadhi is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Today the singing in the courtyard has not stopped. The garland before the slab is changed each day, the stringed instrument sounds again at festival time. Pilgrims kneel, foreheads to the stone, rise and hum a familiar stanza. No one lies under the slab still; what remains on the platform is ring after ring of marigolds, and her songs that people raise again and again.

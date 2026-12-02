@@ -1,49 +1,29 @@
 # The Butterfly Grave
 
-## I
+West of Ningbo, in Gaoqiao Township, Yinzhou District, the Yao River bends around a loop called Nine-Dragon Ford. Reeds grow along the bank; when the wind passes, the stalks all bend toward the water. Behind the loop lies an earthen mound, with two steles before it that villagers call the butterfly steles. One horizontal stone reads "Imperially Enfeoffed Lord Liang Shanbo's Grave"; one upright stone records "The Chaste Wife Yingtai, of the Jin," erected in the ding-wei year of the Jiajing reign. Between the two stones a cracked seam runs slantwise from stele top to base.
 
-In China around the 4th century, The Butterfly Grave begins to be told. It does not pretend to be a document: At a grave in Ningbo, two butterflies rise from the grass; people say they are Liang Shanbo and Zhu Yingtai. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The grave is a brick chamber tomb. When it was excavated in 1997, the chamber bricks were still in place, the passage lying on the high dry ground near the riverbank. The joints were pointed with mortar, the walls laid even; few objects came to light, and after excavation the soil was replaced as the mound visitors see today. The mound is low, its turf even, camphor and cypress planted around it. River wind comes up around the bend; the back of the stone cools first, and only after the sun reaches the face does the stone warm through. Offering flowers have stood at the grave foot, their petals carried by the wind into the reed thicket.
 
-## II
+The main hall faces the courtyard, a pair of stone drums before its gate, the verandah columns painted and faded again. An iron incense burner stands in the yard, ash piled halfway up; lanterns hang under the eaves, lit on festival days. The rear court is quieter than the front, camphors filtering sunlight into broken shadows over the grave turf. The brick chamber lies sealed under the grave soil, re-covered after excavation, no opening left on the surface.
 
-The world inside The Butterfly Grave has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+The way there leaves old Ningbo to the west, passes Gaoqiao, and follows the Yao River embankment to the Liang Shanbo Temple. The temple stands before the grave, its gate facing south; once you enter the courtyard and pass the main hall, the burial ground lies in the rear court. The dirt embankment road meets the temple gate; ferries cross the river, the sound of poles touching water carrying across the bend.
 
-## III
+The temple was first built in the first year of the Long'an reign of the Eastern Jin and repaired across generations; the present halls are a later reconstruction. Two old cypresses stand in the yard, trunks too thick for two arms to circle, bark split into deep furrows. Stone table and benches stand beneath them, where fair visitors rest. The steles have weathered wind and rain and been mended; both horizontal and upright stones are held by wooden supports.
 
-The grave is empty; when Zhu Yingtai jumped in, it opened and closed. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Butterfly Grave is not whether they dared, but whether there was anywhere left to stand after daring. For The Butterfly Grave, that is where the ordinary and the irreversible meet.
+Oral tradition holds that on the day Zhu Yingtai visited the grave in offering, the mound split open along a seam and she stepped into it; after that two colored butterflies flew out from between the graves and circled the mound each spring. This is the account carried in local telling; it does not appear on the tomb inscription or the stele records. Butterflies rise and fall under the camphors in spring, yellow and white, resting on grass blades for a while before taking off again. When villagers see them, they say the pair has come back again.
 
-## IV
+The old temple keeper has walked before the steles for many years. He points to the seam between the stones and says the crack was not cut by human hands; it was already there on the old stele. There is a local saying: to grow old together as husband and wife, first pay a visit to the Liang Shanbo Temple. He wipes the horizontal stele corner with his sleeve, then checks the grave turf; where a patch has thinned, he has a fresh clump planted.
 
-What keeps The Butterfly Grave alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Around the seventh day of the eighth month, villagers come to sit through the night at the temple; from the eighth day a four-day fair begins. Pilgrims arrive from the villages around Gaoqiao, some lighting incense before the stele, some walking once around the mound. The offering trays hold rice cakes and fruit; candlesticks burn in the courtyard, the smoke at night mixing with the camphor scent. Children run through the yard until called and led to stand before the steles.
 
-## V
+During the four-day fair, booths go up inside and outside the temple yard: rice cakes, needles and thread, paper flowers along the roadside. Children run with pinwheels, their blades spinning fast. On the night of the sitting vigil, grass mats are spread in the yard and villagers keep watch in shifts until midnight, oil lamps hung under the eaves one by one. From the next day onward, theatergoers, stall browsers, and grave visitors crowd together, the Yao River embankment lined with people too.
 
-The turn in The Butterfly Grave is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+Visitors squat a while before the grave and reach out to touch the carved characters on the stone. Fingers have worn the lettering; the strokes around the middle of the face have turned shallow. Some lean a forehead toward the crack for a look, then step back to take in the two steles standing side by side. The river wind lifts the hems of robes, the reeds rustling together in the bend.
 
-## VI
+The booths sell green rice cakes, rice-year cakes, sugar paintings, paper fans and handkerchiefs printed with butterfly patterns. A craftsman pulls hot sugar syrup into fine threads and lays it on a stone slab to set as a butterfly. Children run before the stele holding sugar butterflies, parents following behind. The Yao River runs wide; the ferry takes a quarter of an hour each way, and fields and cottages on the far bank can be seen from the embankment.
 
-Every spring students come and release paper butterflies. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+In spring the embankment turns tender green, and quite a few couples come to the temple holding hands. They stand before the steles, pay the visit the local saying calls for, then walk a stretch along the Yao River. Ferries cross the bend, oars stirring the water, ripples pushing to the reed roots. Birds hop in the camphor crowns; flowers fall and lie thin over the front steps.
 
-## VII
+The brick chamber lies under the grave soil; above ground there is only turf, two steles, and one seam. Insects call in the grass roots, butterflies rise and fall in the daylight. The rear-court steps have been worn thin and bright by soles, fine grass growing in the joints.
 
-The Butterfly Grave was later told as a folktale, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Butterfly Grave again, and the ending matters less than the reason they found around the 4th century, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The Butterfly Grave survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Butterfly Grave be different? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Butterfly Grave alive.
-
-## XI
-
-The Butterfly Grave leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Memory here is not looking back but labor: the living must finish the sentence the dead could not. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Butterfly Grave is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
-
-Every spring two thin grasses grow from the crack in the tombstone, one facing east and one west; when the wind rises they twist together. The village children say they are the antennae of two butterflies. The old people do not correct them. They only wipe the dew from the leaves onto their eyelids and say it lets them see people from long ago.
-
-After the rain, the wet marks on the tombstone slowly dried, as if someone had wiped them with a finger.
+Today the grave at Nine-Dragon Ford still stands by the Yao River. The temple courtyard has been renovated, the camphors and cypresses a coarser ring; the two steles still stand side by side, the crack still slanting. Butterflies still come to the mound in spring, and the fair still runs four days in the eighth month. The river-bend wind blows over the stone face year after year, and the turf turns yellow and green again.

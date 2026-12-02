@@ -22,41 +22,41 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "Abdul Hamid Lahauri, Padshahnama; Taj Mahal records",
-      "url": "https://openlibrary.org/search?q=Abdul%20Hamid%20Lahauri%2C%20Padshahnama%3B%20Taj%20Mahal%20records",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "UNESCO World Heritage List, No. 252, Taj Mahal (1983 inscription, monument record and description)",
+      "url": "https://whc.unesco.org/en/list/252/",
+      "note": "墓园位置、亚穆纳河右岸、四分园格局、白色大理石与建造年代依该世界遗产记录；本文空间与器物描写以此为据。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Taj Mahal",
-      "url": "https://www.britannica.com/search?query=The%20Taj%20Mahal",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"Taj Mahal\"",
+      "url": "https://www.britannica.com/place/Taj-Mahal",
+      "note": "交叉核对沙贾汗为穆姆塔兹·玛哈尔下令建陵、1658 年被软禁及死后合葬等基本史实。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: tomb",
-      "url": "https://www.metmuseum.org/art/collection/search?q=tomb",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Ministry of Culture, Government of India, \"Taj Mahal\"",
+      "url": "https://culture.gov.in/taj-mahal",
+      "note": "核对建造时段 1631–1648 主体工程、pietra dura 镶嵌工艺与亚穆纳河河岸背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "A Creeper in the Peradeniya Gardens, Ceylon, Cleveland Museum of Art (311761)",
+      "url": "https://www.clevelandart.org/art/311761",
+      "note": "配图为同期南亚园林植物题材；图片池内无莫卧儿陵墓绘画，仅作同文化圈语境参照。"
     }
   ],
   "image_ids": [
-    "cma-170855-taj-mahal",
     "cma-311761-taj-mahal",
-    "met-37955-rama-hermitage"
+    "cma-680764-village-by-river",
+    "cma-314452-krishna-arjuna"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Mahliqa, Daughter of the Emperor of China, Pointing at the Bird-Man Khwaja Mubarak: A Leaf from a Poetical Romance Relating to Shah Alam I (verso); Stenciled Scenes of Lion and Gazelle (verso)",
     "Cleveland Museum of Art, CC0: A Creeper in the Peradeniya Gardens, Ceylon",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Two-Part Panorama with View of the Narmada River at Omkareshwar",
+    "Cleveland Museum of Art, CC0: Maharana Ari Singh II of Mewar (r. 1761–73) with His Consort on a Terrace"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《泰姬陵》把印度·阿格拉的丧亲之痛放在故事背后，相关段落以克制笔触带过，不展开死亡场景。",

@@ -1,45 +1,27 @@
 # Flowers at the Grave
 
-## I
+On the small slope outside Kyoto, the autumn has already grown deep. The grave mound carries no tall trees, only a layer of silver grass whose heads lean together in one direction when the wind passes. Fresh autumn flowers, white and pale purple, stand in an old vase before the tomb. An incense burner rests on the stone platform, a thread of smoke climbing upward until it disperses at mid-air. The bluestone beside the mound is wet with night dew; squatting to touch it, the knuckle meets cold first.
 
-In East Asia beyond China around the 11th century, Flowers at the Grave begins to be told. It does not pretend to be a document: In a Kyoto cemetery, Genji stands at Murasaki’s grave; he brings the wisteria she loved. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The rites were held at the Rokujo-in mansion. Murasaki no Ue had been ill for many days; late in autumn she cut her hair and took the vows. Nuns invited to the house gathered around the sickbed to chant the sutras, prayer beads passing one by one through their fingers, their voices kept low and winding along the pillars. Genji sat on the cushion beside the bed and watched an attendant place incense cakes in the burner, the fire tweezers stirring the ash until smoke rose through it. The light outside the paper screens shortened day by day; before long each evening a lamp had to be lit indoors.
 
-## II
+The attendants at the sickbed kept watch through the night in shifts, some serving broth, some handing a cloth. The dressing box she had used daily lay at the pillow side; its comb and hairpin had not been touched. The wind chime under the eaves still rang by day; as the night wind tightened, its note carried into the room in bursts.
 
-Flowers at the Grave is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+After the rites, the coffin left the mansion and was buried on this slope outside the city. The grave stands beside a small temple, a pine wood behind it where the wind through the crowns carries a heavier sound than in the old town house. The way there leaves the east gate of the mansion, follows a river, crosses two bridges, then climbs the field ridge; a woodcutter's path runs up the slope, fallen leaves spread on the stones so that the footing slips. The women who came behind carried flower branches, their hems brushing the grass tips.
 
-## III
+The flowers before the tomb were picked at dawn beside the temple. Chrysanthemums bloom late, bellflowers have just passed their prime, and a few branches of miscanthus fill the vase. The old nun who keeps the temple swept the fallen leaves from around the grave and wiped the stone platform clean. She turned to the attendant who had come along and asked whether the flowers should be left overnight, for heavy dew would wilt them, and whether fresh branches might be brought the next day. The attendant agreed, saying the prince had given orders for fresh flowers each day.
 
-He lays down the flowers and lights incense; the wind blows the smoke back into his face. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Flowers at the Grave, that is where the ordinary and the irreversible meet.
+During the days of the rites incense did not stop. Ash built up in the burner layer on layer; old ash was scooped out and new incense cakes added. The chanting lasted from morning until lamps were lit; one lamp after another was hung in the house, their reflections on the lattice doors. When the mourners returned to the mansion, the colonnade was empty. The place where she had sat kept an old armrest, its cloth weave still smooth.
 
-## IV
+In the morning the temple gate opens first; the sweeping nun rakes pine needles down the steps, then carries water to the grave to replace the stale water in the vase. Morning light slants from the east slope, touching the stone platform before the silver grass on the mound. A bird calls for a while in the pine crown and flies off, leaving a few seed husks on the grass.
 
-If one object is to be found in Flowers at the Grave, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+The slope held more than this one grave. Old mounds beside the temple stood close together, their stones short or tilted, some already covered by grass. The new grave lay on the south side of the ridge top, its soil still dark, ringed with small stones. The bearers came up the path; when the coffin was lowered into the vault, the women knelt in a row on the slope, their sleeves hanging over the grass.
 
-## V
+Some time later Genji climbed the slope alone. He squatted before the grave, knees pressing his robes, and reached out to straighten the leaning flower branches. The platform was cold; his palm rested on it for a while. The wind set the silver grass rustling, insects calling one after another in the turf, unwilling to stop as night drew on. He looked down at the new grass in the soil, then at the bunch of flowers in the vase; the petal edges had already curled back.
 
-In Flowers at the Grave, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+Back in the city he sat for a while under the verandah where she had once lived. The lattice door stood half open, the furnishings as before, the screen moved to a new position, a thin layer of dust on the sill. An attendant brought tea; he did not touch it. Outside the eaves the sky darkened, autumn insects calling before the steps, their sound much like the one in the grass on the slope.
 
-## VI
+No attendants were at his side. He rose, pressed a sleeve to the corner of his eye, and stood a long while. What should have been said was not finished in the house, and on the slope it still did not leave his mouth in any sentence. The last wisp of smoke thinned out of the burner; on the platform there stayed only a ring of white ash.
 
-He stands until dark, then turns away. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+The temple added offerings to the new grave by season: chestnuts and persimmons in early autumn, rice ears late in autumn. The offering fruit stood on the platform corner and was withdrawn by the nuns once it softened. On rainy days the path turned muddy and the women did not climb the slope; the temple attendants changed the flowers instead. The old nun remembered which bunch had been picked on which day; the vase water was changed daily, its wall wiped free of streaks. A small copper bowl stood at the platform corner, holding clear water for the morning and evening incense; its rim shone where fingers had passed, a little incense ash settled at the bottom.
 
-## VII
-
-The people who tell Flowers at the Grave are rarely the people who lived it. They shape it into a chapter of a novel and choose details according to their own time; an entry in a temple death register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read Flowers at the Grave again, and the ending matters less than the reason they found around the 11th century, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read Flowers at the Grave today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Flowers at the Grave be different? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Flowers at the Grave alive.
-
-## XI
-
-What stays from Flowers at the Grave is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Flowers at the Grave is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+When someone crossed this slope again the following autumn, another layer of silver grass had grown over the mound. The old vase had been refilled with water, the flowers changed by the day. The pine wood sounded as before; the temple nuns had changed several times over, and the fallen leaves on the path still lay layer on layer. No words were left at the grave, only fresh flower branches set in daily, and the incense ash gathered in the burner.

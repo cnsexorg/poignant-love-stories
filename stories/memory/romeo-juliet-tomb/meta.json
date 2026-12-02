@@ -7,60 +7,60 @@
   "collection_order": 8,
   "culture": "europe",
   "place": "意大利·维罗纳",
-  "era": "medieval",
+  "era": "early-modern",
   "year_label": "传说时代",
   "bond": "romantic",
-  "form": "folktale",
+  "form": "legend",
   "motifs": [
     "tomb",
-    "stone",
+    "empty coffin",
     "pilgrims",
-    "legend"
+    "letters"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "Verona civic traditions; Shakespeare, Romeo and Juliet",
-      "url": "https://archive.org/search?query=Verona%20civic%20traditions%3B%20Shakespeare%2C%20Romeo%20and%20Juliet",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Verona official tourism portal, POI record: Juliet's Tomb and Frescoes Museum, San Francesco al Corso",
+      "url": "https://www.visitverona.it/en/poi/juliet-s-tomb-and-frescoes-museum",
+      "note": "墓室位置（路易吉·达·波尔托街五号）、原方济各会修道院地下墓室、空红色大理石石棺及 1938 年迁入现址等城市传统记录；本篇墓所与游客场景依此，传说归属已在正文标明。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "William Shakespeare, Romeo and Juliet, Project Gutenberg eBook No. 1112",
+      "url": "https://www.gutenberg.org/ebooks/1112",
+      "note": "核对戏文人物与维罗纳背景；本篇不复述情节，只写墓所现场。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Tomb in Verona",
-      "url": "https://www.britannica.com/search?query=The%20Tomb%20in%20Verona",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"Romeo and Juliet\"",
+      "url": "https://www.britannica.com/topic/Romeo-and-Juliet",
+      "note": "交叉核对作品年代、维罗纳地名传统与十八世纪以来旅客观瞻脉络。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: tomb",
-      "url": "https://www.metmuseum.org/art/collection/search?q=tomb",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Tomb of Nero, 1763, etching, Cleveland Museum of Art (147901)",
+      "url": "https://www.clevelandart.org/art/147901",
+      "note": "配图为欧洲石棺墓葬题材版画，作语境参照；非朱丽叶石棺原物。"
     }
   ],
   "image_ids": [
     "cma-147901-romeo-juliet-tomb",
     "cma-107365-romeo-juliet-tomb",
-    "met-338013-dido-departure"
+    "cma-142643-lovers-of-teruel"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The Tomb of Nero",
+    "Cleveland Museum of Art, CC0: Tomb of Nero",
     "Cleveland Museum of Art, CC0: Angel from a Tomb",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "Cleveland Museum of Art, CC0: Celestial Banquet Hanging from the Tomb of Bishop Gurb"
   ],
-  "sensitivity": "mention",
-  "content_note_zh": "《维罗纳的墓》把意大利·维罗纳的丧亲之痛放在故事背后，相关段落以克制笔触带过，不展开死亡场景。",
-  "content_note_en": "\"The Tomb in Verona\" treats the loss of family and friends as background; the narrative stays restrained and does not describe death in detail.",
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

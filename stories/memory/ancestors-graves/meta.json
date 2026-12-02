@@ -8,9 +8,9 @@
   "culture": "africa",
   "place": "非洲·村庄",
   "era": "ancient",
-  "year_label": "口传时代",
+  "year_label": "古代",
   "bond": "family",
-  "form": "folktale",
+  "form": "oral-tradition",
   "motifs": [
     "graves",
     "feast",
@@ -22,23 +22,23 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "African oral tradition, ancestor veneration",
-      "url": "https://archive.org/search?query=African%20oral%20tradition%2C%20ancestor%20veneration",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Kings College London, repository thesis: women's roles in burial rituals among the Yoruba of Ile-Ife, southwestern Nigeria (field record of lineage compound graves, Baale, Loogun and isogan guilds)",
+      "url": "https://kclpure.kcl.ac.uk/ws/portalfiles/portal/2933262/244106.pdf",
+      "note": "伊费父系宅院葬俗、院主主持、十七至五十岁男子葬事轮值、女眷分派丧饭等田野记录；本篇具体地点落到伊费老城一座家族宅院，传说细节已在正文标明。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "ACJOL, Burial Rituals among the Yoruba: A Case Study of Ogbomoso (compound burials, grave offerings, seventh-day observance)",
+      "url": "https://acjol.com/paper/4064.pdf",
+      "note": "交叉核对宅院墙根葬坟、坟前献祭、丧宴数日与周期性供奉等习俗。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Ancestors’ Yard",
-      "url": "https://www.britannica.com/search?query=The%20Ancestors%E2%80%99%20Yard",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Mask, wan-balinga, Bwami society, Lega people, Democratic Republic of the Congo, Cleveland Museum of Art (171268)",
+      "url": "https://www.clevelandart.org/art/171268",
+      "note": "配图为中非部族面具，作祖先祭祀语境参照；图片池内无伊费宅院墓葬实景藏品。"
     }
   ],
   "image_ids": [
@@ -47,9 +47,9 @@
     "cma-165187-ancestors-graves"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Mask (wan-balinga)",
-    "Cleveland Museum of Art, CC0: Figure",
-    "Cleveland Museum of Art, CC0: Headdress"
+    "Cleveland Museum of Art, CC0: Mask, wan-balinga, Bwami society",
+    "Cleveland Museum of Art, CC0: Figure, male",
+    "Cleveland Museum of Art, CC0: Headdress, bird form"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

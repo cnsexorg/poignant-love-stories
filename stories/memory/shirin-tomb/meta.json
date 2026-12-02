@@ -22,34 +22,34 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Nizami Ganjavi, Khusrow and Shirin",
-      "url": "https://openlibrary.org/search?q=Nizami%20Ganjavi%2C%20Khusrow%20and%20Shirin",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Nizami Ganjavi, Khusrau and Shirin (Khusrow va Shirin), ending episode: Shirin at Khusrau's tomb, translated prose excerpt, Zoroastrian Centre archive",
+      "url": "http://www.zoroastrian.org.uk/lib/ushao/us71_11.htm",
+      "note": "长诗结尾希琳拒婚、赴库思老墓旁自尽、两人合葬一段依此节选；具体墓地位置属传说传统，正文已标明。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Shirin’s Tomb",
-      "url": "https://www.britannica.com/search?query=Shirin%E2%80%99s%20Tomb",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"Khosrow and Shirin\"",
+      "url": "https://www.britannica.com/topic/Khosrow-and-Shirin",
+      "note": "核对尼扎米 1141–1209 年生平、长诗在波斯文学中的位置与萨珊背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Fragment of Tomb Cover, before 1955, silk double-face compound twill, Cleveland Museum of Art (133122)",
+      "url": "https://www.clevelandart.org/art/133122",
+      "note": "配图为波斯葬具盖织物残片，作墓葬题材语境参照；非希琳墓原物。"
     }
   ],
   "image_ids": [
     "cma-133122-shirin-tomb",
-    "cma-124013-shirin-tomb",
-    "cma-125575-shirin-tomb"
+    "cma-125575-shirin-tomb",
+    "cma-124013-shirin-tomb"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Fragment of Tomb Cover",
-    "Cleveland Museum of Art, CC0: Khusrau Surprising Shirin While Bathing",
-    "Cleveland Museum of Art, CC0: An Episode from the Story of the Sasanian King Khusrau and His Beloved Shirin, from a Khamsa (Quintet) of Nizami (1141–1209) (verso)"
+    "Cleveland Museum of Art, CC0: An Episode from the Story of the Sasanian King Khusrau and His Beloved Shirin, from a Khamsa of Nizami (1141–1209) (verso)",
+    "Cleveland Museum of Art, CC0: Khusrau Surprising Shirin While Bathing"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《希琳的墓》写的是波斯·泰西封的一段关系，丧亲与哀悼在其中若隐若现；叙述只保留情感轮廓，不描写死亡细节。",

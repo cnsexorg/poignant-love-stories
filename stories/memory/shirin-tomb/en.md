@@ -1,45 +1,29 @@
 # Shirin’s Tomb
 
-## I
+On the plain outside Ctesiphon, an earthen mound presses down two names. A spring stands beside the grave; its water comes out of a stone crack and gathers into a narrow channel that runs half a circuit around the mound. After a day of sun the stone keeps its warmth into evening; squatting to lay a palm on it, the heat meets the hand first, and only slowly does the cool of the undersoil come through. Grass grows to the grave foot, dotted with pale red flowers that turn over against the earth when the wind passes.
 
-In the Middle East and Persia, around the 12th century—this is the setting of Shirin’s Tomb, not a date in an archive. The narrative begins with a small moment: In the garden of Ctesiphon, a spring flows before Shirin’s tomb; she had it built in her lifetime. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+The long poem tells it this way: Khusrau was murdered by men sent by his son Shiruyih, and his body was laid in the palace. The new king sent word to Shirin, demanding she marry within seven days. She did not answer yes. She changed into plain dress and walked alone to Khusrau's tomb. Tradition says she ended her life beside that grave; the villagers then buried her in the same vault, the two together in one mound. This passage has no lettering on a stone to confirm it; it has come down line by line in Nizami's verse.
 
-## II
+The grave lies not in a mountain hollow but on open plain. No high walls surround it; a few plane trees spread their branches and cast their shadows over the mound. A flower-woven cover cloth lies over the burial chamber, its edges worn fuzzy, lifted by the wind and let fall again. The soil by the spring is damp and mossy. Sheep and goats come to drink at evening, their hooves leaving a string of small pits in the soft mud along the channel.
 
-The world inside Shirin’s Tomb has rules, but they are the rules of a a poem, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+In the distance the ruined columns of the old Ctesiphon palace are visible, one after another on the sand, their shafts eroded, the carving on their capitals no longer legible. The plain cools fast at nightfall; once the sun sets, the back of the stone turns cold first, dew gathering on the grass blades and dripping into the channel. There are no lamps after dark, only insect song and water; the keeper does not sleep here, and whatever moves around the grave is left to the wind.
 
-## III
+The way there leaves old Ctesiphon and follows the trade road southeast across a stretch of gravel flat; when the spring and plane trees come into view, you have arrived. There are no signposts on the plain. Ask the herdsmen and they point: the double grave by the spring. The channel leads the way; before long you hear the water, reaching the ear ahead of the wind.
 
-After Khusrow dies she sits there every day; after her son is killed, she dies too. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Shirin’s Tomb is not whether they dared, but whether there was anywhere left to stand after daring. For Shirin’s Tomb, that is where the ordinary and the irreversible meet.
+The old grave keeper lives in a nearby village and passes with his flock each day, pulling the weeds from around the mound as he goes. He squats by the channel to wash his hands and tells the traveler asking the way that the stone has been worn by wind and year, the lettering long since shallow. As long as the spring does not dry, he says, the grave stays before people's eyes. He tucks the cover cloth corners back in and checks the water in the channel.
 
-## IV
+In life He has watched over this grave for years, setting a loosened slab right, mending the cover cloth where it frays. Half-grown village children pass by after school, tussling by the spring and skimming stones on the water; at a shout from the old man they circle the grave head and run off. A wedding or a funeral in the village takes the family out to the spring as well, a small handful of petals laid on the cloth corner.
 
-Tellers of Shirin’s Tomb often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Khusrau moved between palace and hunting park, and the castle where Shirin stayed rose by a mountain spring. The years the two missed each other, the turns where others came between them, the poem sets down in detail; before the grave all of it lies under the yellow earth, and what shows above ground is one earthen ridge, one cover cloth, one spring that never rests.
 
-## V
+Flowers are often brought to the grave. Roses and pinks are set on the cloth corner; after a day or half a day their petals wilt and are carried off by the wind. Travelers sit beside the tomb to rest and scoop up a handful of spring water, cool and sweet with the taste of stone roots. Somebody runs a hand over the carved lines of the tablet, weathered smooth by wind and sand so the original strokes can no longer be made out.
 
-In Shirin’s Tomb, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+Caravan parties reach the village before dark to stay the night, and pass the grave again at dawn. Camel bells come over the gravel flat from one side and leave toward the other. Merchants water their camels at the spring here; some break a piece of flatbread and eat it with the water. After they have gone, hoof prints and trampled flower stems stay on the grass, and the wind slowly gathers the flowers back toward the cover cloth.
 
-## VI
+A thin mist rises over the spring at dawn, moving along the water until the sun climbs high and disperses it. Dew bends the grass blades; the channel wakes before any human voice, drop by drop leaking from the stone crack into the trough. Travelers are still on the gravel flat at this hour, and before the grave there is only the sound of wind through the plane trees.
 
-They bury her by the spring; the water sounds like her voice. The story does not explain everything. a line of poetry preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+In the dry season the spring runs thin; in the rains the channel rises to the stone foot. Winter wind on the plain is hard, the plane leaves covering the ground around the grave. Summer sun beats down and burns the grass pale, yet the ring around the spring stays green. Year after year the rain has cut shallow grooves along the ridge; the keeper has brought earth to mend it several times, and the cover cloth has been renewed, its patterns still scrolling stems and birds.
 
-## VII
+The tablet face once carried two names filled with dark pigment. The pigment has worn away over the years, leaving only shallow grooves, and the first and last letters can be made out only up close. The herdsmen cannot read; they know only that this one mound by the spring holds two people. When a traveler from outside asks, the old keeper tells the old episode from the poem, stopping where she walks to the tomb, and leaves the rest to the wind.
 
-Later tellers turn Shirin’s Tomb into a poem. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line of poetry is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read Shirin’s Tomb again, and the ending matters less than the reason they found around the 12th century, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read Shirin’s Tomb today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Shirin’s Tomb be different? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Shirin’s Tomb alive.
-
-## XI
-
-Shirin’s Tomb leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Memory here is not looking back but labor: the living must finish the sentence the dead could not. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Shirin’s Tomb is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Today the double grave still stands by the spring on this plain. The channel still runs half a circuit around the mound; the flock still comes to drink at evening. Wind crosses the gravel flat, lifts the cloth corner, and blows the grave-side petals into the water. The names on the stone have worn shallow; the water in the spring has not.

@@ -1,45 +1,27 @@
 # The Tomb in Verona
 
-## I
+In the crypt below the former Franciscan convent of San Francesco al Corso, at number five Via Luigi da Porto in the south of old Verona, stands a red marble sarcophagus. Its lid is gone, its four sides open, and it is empty inside. The crypt ceiling is low, the plaster damp on the walls; the vault is stone-built, moisture seeping through the joints, the floor holding a wet sheen year-round. A few narrow benches stand against the wall for those who have stood long. A few patches of old fresco are left in faded gray-red. The sarcophagus rim has been polished bright by generations of hands; one corner is chipped away, the break worn smooth.
 
-In Europe, in a period the sources leave deliberately vague—this is the setting of The Tomb in Verona, not a date in an archive. The narrative begins with a small moment: In a Verona convent, an empty stone coffin is called “Juliet’s tomb”; visitors throw coins into it. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+The way there heads south from the Arena, through the narrow lanes of the old tanning quarter, in through the convent archway. You cross a small courtyard with a well in its middle, then go down a stone staircase that grows cooler with each step, footsteps echoing under the vault. A lamp stands at the crypt door; the light is dim, and you need a moment before the outline of the sarcophagus comes clear.
 
-## II
+A few rooms on the convent ground floor hold a small exhibition: detached fresco fragments and old engravings on the walls. Tour groups gather in the courtyard, a guide holding up a small flag until everyone is present before leading them down to the crypt. Long wooden benches stand by the well; those who came first sit and wait, listening to footsteps pass in batches overhead.
 
-The world inside The Tomb in Verona has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+Legend holds that this sarcophagus is where Juliet was laid to rest, and that Romeo was later buried beside her. The attachment dates from the sixteenth century; from the eighteenth onward, travelers from across the continent made a special detour to Verona and went down into the crypt to see the stone. The coffin holds no remains of the two. After various transfers over the centuries, what rests there now is the empty sarcophagus alone. In 1938 it was moved into the crypt it occupies today.
 
-## III
+The stone is about two people tall, its marble veined with fine grain that takes on a sheen of water in damp weather. Visitors gather around the coffin: some lean over to look inside, some squat and lay a palm on the rim, knuckles against the polished stone. A child is lifted up to reach the sarcophagus; fingers touch the edge once before the parent leads him away. Voices in the crypt stay low, a camera shutter sounding now and then.
 
-No one knows whether she was really buried here; in the story, she wakes here. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Tomb in Verona, that is where the ordinary and the irreversible meet.
+The keeper stands duty at the crypt door. The missing corner, he says, came from fragments knocked off in earlier years, carried away piece by piece as souvenirs; supervision is strict now, and crumbs of stone are no longer taken. He points out the polished ring along the rim. Stone does not fear damp, he says; it fears hands touching it year after year. Once polished bright, the original cutting can no longer be seen.
 
-## IV
+The Club volunteers sort the mail in a room upstairs. Letters are piled by country, stamps from across Europe, and from farther away in the Americas and Asia. Replies go out on Club stationery, written stroke by stroke, sealed and held until a basket is full before the post office. Some letters carry a single line; others fill several pages with the affair that was never said aloud.
 
-If one object is to be found in The Tomb in Verona, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+Notes are often left around the sarcophagus. Postcards, folded letters, slips of paper, some pressed under a coffin corner, some tucked into a stone joint, written in many languages. The writer tells a stretch of his own affair and signs only a name and a date. From the 1930s someone began answering these letters in earnest; the Juliet Club was formally organized in 1972, and volunteers read the mail, write replies, and send them out stamped and addressed.
 
-## V
+Among the visitors, some have read the play; others know the two names only from a schoolbook. They stand by the coffin a while, take out a note they brought, and set it on the corner of the stone. Some write nothing at all, squat to look once into the empty coffin, then climb the steps back into sunlight. In the courtyard people rest by the well and look up at the convent's red brick wall.
 
-The turn in The Tomb in Verona is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+Outside the convent archway the lanes ring with a different noise. Cafés set tables out on the pavement, visitors walk in groups over the stone flags, passing balconies with stone rails. The old town streets are narrow, wall against wall, a fork every few steps; the guide's voice carries from ahead, mixed with the clink of cups and plates.
 
-## VI
+Only fragments of the old fresco remain on the crypt side walls; the outline of figures' robes can still be read, the rest merged into the plaster. An information plaque by the wall gives the coffin's dates and transfers, Italian with an English line beside it. On weekends the crypt takes a queue, groups of five or six going in for a few minutes before the next. The upstairs exhibition keeps letters sent over the years, bound by year; opening one, the place names on the envelopes come from every direction.
 
-The coffin is empty; the coins are full. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+The crypt stays cool through the seasons. When the lanes are hot in summer, the chill meets you halfway down the staircase; in winter the ground sweats damp and a ring of beads gathers at the sarcophagus base. The fresco on the wall fades a little each year, while the polished trace on the rim grows deeper.
 
-## VII
-
-Later tellers turn The Tomb in Verona into a folktale. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Tomb in Verona again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The Tomb in Verona survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Tomb in Verona have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Tomb in Verona alive.
-
-## XI
-
-What stays from The Tomb in Verona is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Tomb in Verona is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Today the crypt still lies under the convent. The sarcophagus stays empty, its corner still missing that piece. The notes come and go in batches, and the Club's replies go out basket after basket. Visitors press a palm to the rim, write a name and a date, and climb the steps again. The stone stays in the dark, holding the warmth that many hands have passed over it.

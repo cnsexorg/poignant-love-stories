@@ -22,41 +22,34 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "苏轼《江城子》",
-      "url": "https://openlibrary.org/search?q=%E8%8B%8F%E8%BD%BC%E3%80%8A%E6%B1%9F%E5%9F%8E%E5%AD%90%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "苏轼《亡妻王氏墓志铭》，古诗文网全文页",
+      "url": "https://m.gushiwen.cn/shiwenv_9dbcf45ec290.aspx",
+      "note": "铭文记载卒年二十七、治平二年五月丁亥卒、次年六月壬午葬于眉州东北彭山县安镇乡可龙里、先君先夫人墓西北八步；本篇墓地位置与下葬经过以此为准，不复述悼亡词原文。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Short Pine Ridge",
-      "url": "https://www.britannica.com/search?query=The%20Short%20Pine%20Ridge",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"Su Shi\"",
+      "url": "https://www.britannica.com/biography/Su-Shi",
+      "note": "交叉核对苏轼生平年代、宦游与蜀地籍贯背景；本篇不引用其词作原文。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: grave",
-      "url": "https://www.metmuseum.org/art/collection/search?q=grave",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Mountain Landscape in Moonlight, 1200s, hanging scroll, Cleveland Museum of Art (153729)",
+      "url": "https://www.clevelandart.org/art/153729",
+      "note": "配图为宋代山水月夜题材，作松冈墓地语境参照；图片池内无可龙里墓地实景藏品。"
     }
   ],
   "image_ids": [
-    "cma-152021-su-shi-wangfu-tomb",
+    "cma-153729-du-fu-yang-shi",
     "cma-156106-su-shi-wangfu-tomb",
-    "met-51081-plowing-weaving"
+    "cma-149662-li-qingzhao-jinshilu"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Water and Moon (Potala) Guanyin",
+    "Cleveland Museum of Art, CC0: Mountain Landscape in Moonlight",
     "Cleveland Museum of Art, CC0: Brocade with Djeiran Gazing at the Moon",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Rain-coming Pavilion by the Stone Bridge at Mt. Tiantai"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《短松冈》把中国·眉山的丧亲之痛放在故事背后，相关段落以克制笔触带过，不展开死亡场景。",
