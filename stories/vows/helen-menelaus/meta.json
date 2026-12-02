@@ -6,7 +6,7 @@
   "collection": "betrayal",
   "collection_order": 6,
   "culture": "europe",
-  "place": "希腊·斯巴达",
+  "place": "希腊·斯巴达、特洛伊",
   "era": "ancient",
   "year_label": "传说时代",
   "bond": "romantic",
@@ -15,53 +15,61 @@
     "war",
     "abduction",
     "beauty",
-    "return"
+    "return",
+    "loom"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "Homer, Iliad; Euripides, Helen",
-      "url": "https://archive.org/search?query=Homer%2C%20Iliad%3B%20Euripides%2C%20Helen",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Homer, Iliad, translated by Samuel Butler, Internet Classics Archive",
+      "url": "https://classics.mit.edu/Homer/iliad.html",
+      "note": "主要口传文本依据：海伦在特洛伊城头辨认阿开亚首领、普里阿摩斯问话、阿芙洛狄忒逼她回到帕里斯身边；围城十年与人物关系依此核对。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Euripides, Helen, translated by E. P. Coleridge, Internet Classics Archive",
+      "url": "https://classics.mit.edu/Euripides/helen.html",
+      "note": "对读另一支传说：真海伦滞留埃及、特洛伊城下为影像的情节分支；本文标注为传说异说，不混入荷马叙事。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Helen Comes Home",
-      "url": "https://www.britannica.com/search?query=Helen%20Comes%20Home",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'Helen (Greek mythology)'",
+      "url": "https://www.britannica.com/topic/Helen-Greek-mythology",
+      "note": "核对海伦的出身、斯巴达婚姻、被帕里斯带走及战后归返的神话框架。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: war",
-      "url": "https://www.metmuseum.org/art/collection/search?q=war",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Box Mirror with Head of Athena, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/147041",
+      "note": "希腊青铜镜盒，作为斯巴达宫廷女性梳妆器物的同文化参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Aphrodite, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/109342",
+      "note": "希腊爱神造像，对应阿芙洛狄忒在传说中促成海伦与帕里斯一节。"
     }
   ],
   "image_ids": [
-    "cma-147042-helen-menelaus",
-    "cma-94593-helen-menelaus",
-    "met-342621-orpheus-engraving"
+    "cma-147041-helen-paris",
+    "cma-109342-odysseus-penelope-family",
+    "cma-139817-hecuba-trojan-women"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Box Mirror with Head of Athena (lid)",
-    "Cleveland Museum of Art, CC0: Dancing Eros",
-    "The Metropolitan Museum of Art, CC0: Orpheus and Eurydice"
+    "Cleveland Museum of Art, CC0: Box Mirror with Head of Athena",
+    "Cleveland Museum of Art, CC0: Aphrodite",
+    "Cleveland Museum of Art, CC0: Model for a Fallen Warrior"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《海伦的归来》的背景是希腊·斯巴达的冲突与迁徙，涉及死亡的部分以概述处理。",
-  "content_note_en": "\"Helen Comes Home\" takes place amid war and loss; the violent passages are summarized rather than depicted.",
+  "content_note_zh": "故事背景是希腊与特洛伊的冲突，涉及死亡的部分以概述处理。",
+  "content_note_en": "The story is set against the Greek-Trojan conflict; passages involving death are summarized rather than depicted.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

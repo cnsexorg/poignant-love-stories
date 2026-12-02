@@ -1,45 +1,29 @@
 # The Tale of Yingying
 
-## I
+Morning sun lay across the veranda of Pujiu Temple, and wind off the country beyond Puzhou carried dust through the courtyard; the shadow of an old scholar tree spread over the stone steps. Zhang Sheng lodged in the east wing and walked the veranda in his spare time. He heard voices behind a curtain in the back garden, clear and young, and asked who the women might be. It was the Zhenyuan reign period; he was twenty-three, reserved in manner, and had never been close to a woman.
 
-In China around the 9th century, The Tale of Yingying begins to be told. It does not pretend to be a document: At the Pujiu Temple in Puzhou, Zhang Sheng sees Cui Yingying; rebels surround the temple, and he sends for help. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The widow Madam Zheng and her daughter Yingying were on their way back to Chang'an and had stopped over at the temple. Their maid was called Hongniang. Disturbance had just died down outside: soldiers from the Pu garrison had ridden out to plunder, and everyone in the temple kept a hand on their hearts. Zhang Sheng had old ties with a local commander and sent word to have the temple guarded, so the mother and daughter came to no harm. At the thank-you banquet Madam Zheng called Yingying out to pay her respects; Zhang Sheng saw how gentle and graceful she was, and could not put her from his mind.
 
-## II
+In those days incense still burned in the temple, ash settling in the bronze censer, and the banners along the veranda snapped in the wind. Zhang Sheng made excuses to walk the back garden and several times came upon Yingying gathering flowers or drying herbs with Hongniang; the two looked away and kept their heads down. Back in his room he could not sit still; the poetry scroll lay open on the table and he could not read a single character.
 
-The world inside The Tale of Yingying has rules, but they are the rules of a a chapter of a novel, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+＊
 
-## III
+Again and again Zhang Sheng bowed privately to Hongniang and asked her to carry his feelings to her mistress. At first Hongniang was startled and embarrassed and ran off; after some days she came back with another message, urging him to go through a matchmaker and arrange a proper betrothal. Zhang Sheng said that waiting on the formal exchanges of gift and name for two or three months would leave him like a dried fish laid out on the market stall. Hongniang took the words back, and Yingying made no immediate reply.
 
-Lady Cui makes them brother and sister; he writes love poems, Hongniang carries them, and they meet in secret. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Tale of Yingying, that is where the ordinary and the irreversible meet.
+Zhang Sheng waited through the night; at dawn Hongniang came again to say that the young lady had noted his feelings, but that between man and woman contact was improper, and by custom a matchmaker should be called. Zhang Sheng gave a bitter smile: he could wait, but the situation outside the temple could not, and the women's belongings they had brought were not meant to last out a long delay. Hongniang memorized each phrase and repeated it back to Yingying.
 
-## IV
+After a while Yingying sent a poem slip, the "Night of the Fifteenth Moon": Waiting for the moon below the west chamber, the door half open to the wind; flower shadows stir along the wall, I take it for a visitor from the jade man's side. Zhang Sheng caught the meaning and climbed over the west wall that night. The two met in the west chamber and kept company for many days after. Sometimes she brought a book, and they sat side by side by the window, her line answered by his; sometimes they did nothing at all but listen to the flower seller's cart pass outside. Zhang Sheng saw to her food and drink, warming what had gone cold, and she would leave an embroidered sachet on his desk. In the morning Yingying went back to her own courtyard first; Zhang Sheng stood by the window until her steps died away before returning to wash and dress.
 
-If one object is to be found in The Tale of Yingying, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+Time moved slowly in the temple. Flowers fell on the steps in spring; at night the candle wick grew long, and when the two sat without speaking they heard only wind through the scholar branches. Zhang Sheng wrote of their time together and inscribed the verses on the wall; Yingying read them and kept her head down. Hongniang cleared the tea cups in the outer room, lifting the curtain now and then to glance at the two before withdrawing again.
 
-## V
+＊
 
-Nothing breaks all at once. In The Tale of Yingying, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+Late in autumn Zhang Sheng set off for the capital to sit the examination, and he and Yingying said their goodbyes at the temple. The day was cool; the eave bells tinkled lightly. Yingying stood on the steps wrapped in her outer robe, and the words she meant to say never left her mouth. Zhang Sheng mounted and rode out through the gate, looking back to find her still standing there. A thousand li lay between them on the road to the capital, and letters grew sparser as time passed. At first poem slips still arrived; she asked how his examination had gone, and he answered that the exam halls were cold and he waited for the results. Later the letters shortened, one every ten days, saying only that calls multiplied and he was tired. Yingying stacked the incoming letters by date and laid them at the bottom of her dressing case; at night she took them out to read, then folded them back as they were.
 
-## VI
+Once in the capital, Zhang Sheng turned the connection over in his mind and reached a private decision. He said to those around him that a woman of surpassing beauty was mostly a source of ruin, and that not being able to hold his own against her, he had to withdraw according to propriety. When this got about, people who knew him sighed over it. Later Yingying married another man, and Zhang Sheng took a wife.
 
-He goes to the capital, fails the exam, calls her a dangerous beauty, marries another, and she marries another. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+＊
 
-## VII
+Years afterward Zhang Sheng passed through Puzhou, found where Yingying lived, and asked her husband's leave to call as a cousin. Yingying never came out. She sent a poem to him in secret: I have wasted away since, and cannot rise or dress; it is not shame before others that keeps me down, but for your sake I am haggard, and ashamed before you. A few days later she sent another: What is there to say now we are cast aside? Once we were close as could be. Take the old regard you had for me, and spend it on the woman before you.
 
-The Tale of Yingying was later told as a chapter of a novel, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Tale of Yingying again, and the ending matters less than the reason they found around the 9th century, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read The Tale of Yingying today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Tale of Yingying end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Tale of Yingying alive.
-
-## XI
-
-What stays from The Tale of Yingying is not whether the ending was sad or happy, but how they lived their way to that step. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Tale of Yingying is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Zhang Sheng stayed in the guest house a few days and never crossed that doorway. The flower shadows by the west chamber climbed over the wall year after year as before, and whatever lay between the two of them was, at last, cut clean off.

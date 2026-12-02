@@ -1,45 +1,27 @@
 # The Fire of Carthage
 
-## I
+In the shipyards below the palace, freshly hewn keels lay one after another on their supports, the pine still smelling of resin. From the terrace Dido watched rafts of timber drift down the shore, and the carpenters' axes reached her across the water in broken strokes. Her old nurse followed her gaze and said, in substance, that the Trojans were repairing their ships.
 
-When Dido first saw Aeneas, Carthage was still a new city.
+The timber was what she noticed first. Carthage had been a city only a few years; fresh lime still lay in heaps along the walls, and at night the salt of the harbor mixed with the smoke of the brick kilns. Dido had come from Tyre as a princess, after her brother murdered her husband Sychaeus. She crossed the sea with her followers, bought a stretch of land on the African coast, raised walls, and swore she would never marry again. A storm then drove the Trojan fleet onto her shore. Their leader, Aeneas, came ashore carrying his father on his shoulder and leading his young son. As queen, Dido gave him grain, timber, and room to repair his vessels. In the first days he told her of Troy falling, of his father dying on the homeward road, of his son Ascanius still small; Dido listened, setting down her cup and taking it up again.
 
-She was a princess who had fled Tyre after her brother killed her husband. She crossed the sea with her followers, bought a piece of land on the African coast, and began to build walls. She had sworn never to marry again. Her city was rising; the harbor was filling with ships; the brick kilns smoked. Then a storm blew the Trojan fleet onto her shore.
+＊
 
-Aeneas came to the palace still carrying the salt of the sea. He told her of Troy falling, of his father dying on his shoulders, of his small son Ascanius. Dido listened and set down her cup. She had meant only to be a good host, to give him grain, timber, and a place to repair his ships. But Venus had arranged something else: that Dido should fall in love with him.
+The hunt ended in a sudden downpour. Wind rose through the valley; the huntresses and attendants scattered for shelter, and Dido and Aeneas took cover together in a cave. What happened there happened in that cave. Dido called it a marriage, and the court came to call it the same. With her own hands she had woven him a cloak, its stitching pressed into the collar, and at night, when they sat side by side, she kept returning to that one object. Aeneas stayed on at Carthage: he sat in council, went to feasts, while the harbor ships grew ready day by day. The town's craftsmen kept working, yet the stones on the walls went up more slowly than before, and in the taverns people said the queen had paid little mind to the defenses lately.
 
-## II
+The dockworkers were the first to suspect. They watched the strangers ask after tides and winds, watched the cables coil one by one onto the decks, watched the water jars on board get their cracks mended. The rumor reached the palace, but Dido refused to believe it. She sent Anna to find out what she could; Anna came back saying the ships were being repaired against the chance of a departure. Dido swallowed that answer and kept filling his cup at banquets, listening to his stories of the Ilian past.
 
-Dido told her sister Anna.
+Then she came upon him in the corridor at the end of the day, packing his baggage. His old things from Troy were folded inside; the cloak she had woven was not laid on top yet. She stopped where she stood, and the water in her cup made a small sloshing sound. He did not look up to explain; he folded an old belt into a casket and fastened the brass clasp.
 
-She said: this man makes me remember love; but I do not want to give myself to anyone again. Anna answered: Carthage needs allies, the Trojans need a place to stay; why not accept a husband who is worthy of you? Dido listened. She was not a girl seduced by pretty words. She was a queen, calculating the safety of her city and the safety of her heart.
+She went back to her own palace and did not sleep all night. Outside the papered window, the watchman's steps passed twice. When it was light, she sent word that he should come to her.
 
-The next day Dido and Aeneas went hunting. Juno sent a storm and trapped them in a cave. Virgil writes that they joined there, and Dido called it marriage. No ritual, no witnesses, no contract—only thunder in a cave. She thought that was enough.
+Cedar logs burned in the great hall, the air heavy with smoke. Dido laid her accumulated questions out one by one: did he mean to leave, or to stay; for whom were the ships prepared; what place did she hold in his mind. Aeneas listened with his hands at his sides, then answered that he had not wanted to leave either, but the gods had issued a command: he must cross the sea to Italy and found a nation for his people, and he could not refuse it. He had already left too much behind at Troy, he said; this life was not his own to dispose of.
 
-## III
+"Stay," Dido said. "I will hold this city for you."
 
-The news ran through Carthage. Dido stopped attending to government. The walls went unfinished; the harbor grew quiet. She had given herself to this bond the way she might give a city to another city.
+Aeneas shook his head. His father's shade had urged him in dreams, he said, and his son had reached the age for an inheritance; he had no other place to go. Dido asked again what had happened in the cave counted as, and what all the state business she had settled for him these days counted as. He could not answer, and repeated only the word of the gods. The two of them stood in the hall a long while. The logs popped and cracked in the fire, and neither moved closer to the other.
 
-Then Jupiter sent Mercury to Aeneas. The god’s message was short: you have forgotten your mission. You are to go to Italy and lay the foundation for your son and for Rome. Aeneas was silent for a long time. He loved Dido, but he feared disobeying fate more. He ordered the fleet prepared in secret, hoping to leave before Dido found out.
+＊
 
-Dido found out. She rushed to him and asked: why are you leaving? She reminded him of the vow in the cave, of everything she had done for him, of the walls of Carthage still unfinished. She said: if you must go, at least wait until I am dead. Aeneas said he had never held a marriage torch for her, never made a formal marriage; he was going to Italy because the gods commanded it. His voice was calm, and the calm made her more desperate.
+He left in the end. The fleet stood out under cover of night, sail after sail filling, dark shapes gliding across the harbor water. Dido climbed to the high part of the palace and watched the last sail sink into the sea mist. She ordered a funeral pyre raised in the forecourt and laid on it the sword, the cloak, and the likeness he had left behind. Standing beside the pyre, she spoke a curse toward the sea: that one day the two peoples would meet in arms to settle the wrong done to her that day. In the legend, she then took up the sword and killed herself; when Anna returned, the flames had already reached the beams.
 
-## IV
-
-Dido did not run weeping after his ships.
-
-She told Anna to build a funeral pyre in the palace, saying she would burn what Aeneas had left behind. She put his sword, his clothes, and the bed they had shared on top. At night the fleet sailed from Carthage. Dido stood on the pyre and drove the sword into herself. The flames rose, and the people of Carthage saw the sky red above the palace.
-
-Before she died she left a curse: let my people and his people be enemies forever; let our descendants remember this fire. Virgil later writes that the wars between Rome and Carthage were seeded in that moment. Juno sent Iris to release Dido’s soul, because she had not died a natural death but had been driven to it by love and humiliation.
-
-## V
-
-The story is easily reduced to “a woman kills herself over a faithless man.” But Dido is not a fool blinded by love. She is a widow who has lost a husband and built a city alone; she knows exactly what she is doing. She agreed to the cave. She chose to call the bond a marriage. She chose to die on the pyre. Her tragedy is not that she misunderstood politics. It is that she put politics and love on the same scale, while Aeneas’s scale also held “fate.”
-
-Aeneas is not a simple liar either. He really is commanded by a god, and he really cannot find the words that would be gentle enough. His line “I never held a marriage torch” may stand in Roman law; in Dido’s heart it kills her a second time. Virgil does not judge. He lets each of them stand inside their own obligation, and then lets a city burn.
-
-The fire of Carthage did burn for a long time. Rome and Carthage fought three Punic Wars, and Carthage was finally destroyed. Virgil traces that war back to a woman’s pyre—a poet’s arrangement, not a historical cause. But that is where the story’s power lies: it makes the origin of an empire carry a woman’s curse.
-
-## A Note on Sources
-
-This retelling follows Book Four of Virgil’s Aeneid, with reference to Britannica’s entry on Dido. Virgil makes Dido a contemporary of Aeneas in order to give Rome’s enmity with Carthage a mythical origin; the older Dido legend has different details. The essay does not treat the epic as a historical explanation of the Punic Wars.
+The cloak burned to ash in the fire. The shipyards stayed busy for many more years before they fell quiet, and along that coast people speaking of Carthage still remembered the curse the queen left behind.

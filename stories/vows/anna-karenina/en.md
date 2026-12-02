@@ -1,45 +1,25 @@
 # The Rails
 
-## I
+Steam hung over the platform at the Moscow station, coal smoke dragged low along the ground by the wind, and the lights of the night train came on car by car. Anna stepped down from her carriage, fur muff on her arm, and caught sight of Vronsky standing in the shadow of a lamp. He wore an officer's dress uniform, the brim of his hat set a little low, his gaze fixed on her. Porters shouted outside the barriers; a goods train pulled in, its brakes shrieking along the rails.
 
-In Europe in 1877, The Rails begins to be told. It does not pretend to be a document: At the Moscow station, Anna sees Vronsky; he stands on the platform in uniform. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+She had come from Petersburg to reconcile her brother Stiva with his wife Dolly. Her husband Karenin held a post in government, much older than she, careful and methodical in everything he did. Their son Seryozha was old enough for school and spent his days with his nurse and his tutor. Anna was easy in company; people liked to listen to her at dinners, and Petersburg society knew her as a Karenin. She had meant to stay in Moscow a few days, settle the family matter, and go home.
 
-## II
+The ball came after that. Candles bleached the dance floor white, the boards glossy with wax, and the turning dresses carried a scent of powder and hair oil. Vronsky stayed beside her all evening, asking her to one dance after another. At first Anna excused herself, then let herself be led out; when the party broke up, the two of them stood a while in the gallery, neither moving off first. Back in Petersburg she still went to dinners and called on people, but she fastened her cuffs more tightly than before and often sat staring out of the window.
 
-The world inside The Rails has rules, but they are the rules of a a chapter of a novel, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+On the day of the races, the turf smelled of horses' sweat and freshly turned earth. Vronsky's mare, Frou-Frou, took a jump and broke her back on landing; he was thrown into the grass, and the mare thrashed on the ground. Anna went pale in the grandstand, gripping her parasol until the handle creased. On the way home she slipped a folded note into the pocket of her overcoat, a message from Vronsky's stable asking whether she was unhurt. She thought she had hidden it safely, but when she reached for the coat, the corner of the letter showed at the pocket's mouth.
 
-## III
+Karenin was the first to notice that something was wrong. These days, coming home, he found Anna sitting at her dressing table for a long while, a row of jewels laid out before her, none of them chosen. Asked what ailed her, she said she was only tired from travel. Going through his papers, he heard her speaking in a low voice next door; the door was shut, and when he pushed it open the talk stopped. He did not press the point on the spot. He folded the suspicion inside himself like a document left sealed.
 
-She leaves her husband and son and goes with him; society closes its doors, and he begins to tire of her. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Rails, that is where the ordinary and the irreversible meet.
+Dinner was laid at opposite ends of the long table. The soup was served, and a spoon clicked against a porcelain bowl. Karenin brought up the races, asking whether Vronsky had been hurt in his fall. Anna cut her bread without looking up; she had not watched closely, she said. Karenin set down his spoon and said the whole city was talking about how she had lost her composure in the stands. Anna raised her eyes, and the two of them looked across the table and the two candleholders; the wax was running down the brass bases. She did not defend herself, and he did not ask again. When the meal ended, neither had crossed the table toward the other.
 
-## IV
+＊
 
-If one object is to be found in The Rails, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+The affair could not be kept hidden afterward. Anna conceived Vronsky's child and nearly died in childbirth. She asked Karenin for a divorce; he refused, saying the scandal must not go further. The doors of society closed one after another: the ladies who had once sent invitations no longer had cards delivered, and on the street they turned their heads away when they met her. She left the country with Vronsky, spent a period in Italy, and came back to Petersburg. Once home, she asked to see Seryozha, but the boy stayed in Karenin's house; his tutor sent word that his studies could not be interrupted.
 
-## V
+The days after that narrowed further. Vronsky was away often; when he came home from callers and dinners, she questioned him about where he had gone and whom he had met. At first he answered, then grew tired of the entreaty. Anna sat awake at night outside his study, listening for movement inside, and her eyes were swollen by morning. She thought again of the steam at the Moscow station that night, of the mare struggling on the course, and the string inside her drew tighter day by day.
 
-Nothing breaks all at once. In The Rails, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+＊
 
-## VI
+The last time she went out, she walked near the station. A goods train was pulling in on the platform, voices and noise running together, people shouting. Anna stood at the edge of the tracks, her coat lifted at the hem by the wind. She thought of Seryozha setting off for school that morning, of the way he had raised his hand to say goodbye. As the train bore down, she fell forward onto the rails.
 
-She puts on a black dress, walks to the tracks, and jumps. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Rails are rarely the people who lived it. They shape it into a chapter of a novel and choose details according to their own time; a line in a parish register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Rails again, and the ending matters less than the reason they found in 1877, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The Rails survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Rails be different? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Rails alive.
-
-## XI
-
-So what The Rails leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Rails is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Vronsky enrolled in a Serbian volunteer corps not long afterward and left Petersburg. Seryozha grew up in Karenin's house, and his mother stayed only inside his early memory; the two of them never met again.

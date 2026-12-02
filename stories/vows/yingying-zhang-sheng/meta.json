@@ -6,62 +6,70 @@
   "collection": "betrayal",
   "collection_order": 5,
   "culture": "china",
-  "place": "中国·蒲州",
+  "place": "中国·蒲州（普救寺）",
   "era": "medieval",
   "year_label": "约 9 世纪",
   "bond": "romantic",
   "form": "novel",
   "motifs": [
     "temple",
-    "seduction",
+    "poem slip",
     "examination",
-    "abandonment"
+    "abandonment",
+    "letter"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "元稹《莺莺传》",
-      "url": "https://openlibrary.org/search?q=%E5%85%83%E7%A8%B9%E3%80%8A%E8%8E%BA%E8%8E%BA%E4%BC%A0%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "元稹《莺莺传》，《太平广记》卷四八八",
+      "url": "https://m.gushiwen.cn/guwen/bookv_344ca5c855d9.aspx",
+      "note": "主要文本依据：普救寺相遇、红娘传话、明月三五夜诗笺、西厢往来、赴京应试、一别之后各自嫁娶、过门求见不得与两首谢绝诗；人名、地点与结局依此核对。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "《太平广记》卷四八八·杂传记五，国学导航",
+      "url": "http://www.guoxue123.com/zhibu/0401/01tpgj/490.htm",
+      "note": "对读传文段落：张生年二十三、贞元年间、蒲之东十余里普救寺，以及传末时人对张生忍情的议论。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Tale of Yingying",
-      "url": "https://www.britannica.com/search?query=The%20Tale%20of%20Yingying",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "View of the Gardens and Buddhist Temple of Pekin, 1860 albumen print, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/711643",
+      "note": "寺院园林景致照片，作为普救寺庭院与廊庑环境的同文化参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: temple",
-      "url": "https://www.metmuseum.org/art/collection/search?q=temple",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Story of the Western Chamber – The Delivery of the Love Letter, 1736–95 polychrome woodblock print, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/679094",
+      "note": "《西厢记》传书版画，对应诗笺与丫鬟传话的段落；题材为后世改编，不作唐代现场。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden, 1745 album leaf, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/151033",
+      "note": "园中女红场景册页，作为莺莺与红娘日常起居的同文化图像参照。"
     }
   ],
   "image_ids": [
     "cma-711643-yingying-zhang-sheng",
-    "cma-135008-yingying-zhang-sheng",
-    "met-51081-plowing-weaving"
+    "cma-679094-eileen-chang-hu",
+    "cma-151033-lu-you-tangwan"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: View of the Gardens and Bhuddist [sic] Temple of Pekin",
-    "Cleveland Museum of Art, CC0: Covered Jar",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: View of the Gardens and Buddhist Temple of Pekin",
+    "Cleveland Museum of Art, CC0: Story of the Western Chamber – The Delivery of the Love Letter",
+    "Cleveland Museum of Art, CC0: Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden"
   ],
   "sensitivity": "mention",
   "content_note_zh": "故事涉及私情、离弃与社会名誉压力，以概述处理。",
   "content_note_en": "The story involves a secret relationship, abandonment, and social reputation, handled in summary.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

@@ -26,35 +26,35 @@
       "primary": true,
       "citation": "Virgil, Aeneid, Book 4, translated by John Dryden, Internet Classics Archive",
       "url": "https://classics.mit.edu/Virgil/aeneid.4.iv.html",
-      "note": "狄多与埃涅阿斯故事的主要文本依据：狩猎、山洞、朱庇特遣墨丘利、埃涅阿斯辩解、火葬堆与诅咒。"
-    },
-    {
-      "type": "literature",
-      "primary": false,
-      "citation": "Encyclopaedia Britannica, 'Dido', classical mythology",
-      "url": "https://www.britannica.com/topic/Dido",
-      "note": "核对狄多的推罗出身、建城、丈夫被杀，以及维吉尔对故事的改写。"
+      "note": "主要文本依据：狩猎遇雨、岩洞结合、朱庇特遣墨丘利传话、殿中对质、火葬堆与临别诅咒；人物关系与结局依此卷。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Ferdinando Tacca, The suicide of Dido, Queen of Carthage, late 17th century, The Metropolitan Museum of Art",
-      "url": "https://www.metmuseum.org/art/collection/search/203950",
-      "note": "十七世纪青铜像，表现狄多之死；用于后世视觉传统。"
+      "citation": "Encyclopaedia Britannica, 'Dido'",
+      "url": "https://www.britannica.com/topic/Dido",
+      "note": "核对狄多的推罗出身、丈夫西凯阿斯被杀、渡海建城，以及维吉尔对旧有传说的改写层积。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Francesco Allegrini, The Departure of Aeneas Announced to Dido?, 1624–63, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/338013",
-      "note": "十七世纪草图，表现埃涅阿斯离开的消息传到狄多面前。"
+      "note": "十七世纪草图，表现埃涅阿斯离开的消息传到狄多面前；后世视觉传统参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Aeneas's Farewell to Dido, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/335932",
+      "note": "表现两人辞别一场；用于殿中对质之后的别离段落。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Workshop of Giovanni Maria Vasaro, Dish: Queen Dido of Carthage welcomes Aeneas and his son, ca. 1520, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/460190",
-      "note": "十六世纪意大利彩陶盘，表现狄多迎接埃涅阿斯父子。"
+      "note": "十六世纪意大利彩陶盘，表现狄多迎接埃涅阿斯父子；早期相见段落的图像参照。"
     }
   ],
   "image_ids": [
@@ -68,9 +68,9 @@
     "The Metropolitan Museum of Art, CC0: Dish: Queen Dido of Carthage welcomes Aeneas and his son"
   ],
   "sensitivity": "content_note",
-  "content_note_zh": "故事包含自杀与火葬堆描写；本文以文学分析为主，不描写具体自伤细节。",
-  "content_note_en": "This story mentions suicide and a funeral pyre; the essay focuses on literary interpretation rather than graphic detail.",
+  "content_note_zh": "故事包含自杀与火葬堆描写；正文不展开具体自伤细节。",
+  "content_note_en": "The story mentions suicide and a funeral pyre; the text does not dwell on graphic self-harm detail.",
   "status": "published",
-  "score": 93,
+  "score": 88,
   "published_at": "2026-12-02"
 }

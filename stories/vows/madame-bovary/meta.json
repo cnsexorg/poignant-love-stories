@@ -1,12 +1,12 @@
 {
   "id": "vows-betrayal-madame-bovary",
   "title_zh": "包法利夫人的舞会",
-  "title_en": "Madame Bovary’s Ball",
+  "title_en": "Madame Bovary's Ball",
   "door": "vows",
   "collection": "betrayal",
   "collection_order": 3,
   "culture": "europe",
-  "place": "法国·永镇",
+  "place": "法国·永镇（托斯特、永镇-拉拜）",
   "era": "modern",
   "year_label": "1856 年",
   "bond": "romantic",
@@ -15,6 +15,7 @@
     "ball",
     "debt",
     "affair",
+    "note",
     "arsenic"
   ],
   "source_type": "literature",
@@ -22,46 +23,53 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Gustave Flaubert, Madame Bovary",
-      "url": "https://openlibrary.org/search?q=Gustave%20Flaubert%2C%20Madame%20Bovary",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Gustave Flaubert, Madame Bovary, translated by Eleanor Marx-Aveling, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2413",
+      "note": "主要文本依据：托斯特与永镇的婚姻生活、侯爵府舞会、罗多尔福与莱昂两段往来、借债与执达员清查、结局；人名与情节依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Madame Bovary’s Ball",
-      "url": "https://www.britannica.com/search?query=Madame%20Bovary%E2%80%99s%20Ball",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'Madame Bovary'",
+      "url": "https://www.britannica.com/topic/Madame-Bovary",
+      "note": "核对小说发表年代、外省社会背景与人物关系框架。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: ball",
-      "url": "https://www.metmuseum.org/art/collection/search?q=ball",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Pair of Covered Tureens on Stand (Paire de pots-à-oille), Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/130499",
+      "note": "法国十八世纪餐用器皿，用于外省家庭餐桌与日常器物参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Washerwomen, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/133026",
+      "note": "欧洲乡村劳作女性场景，作为诺曼底乡镇生活的同文化图像参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Glass Cooler (Seau à verre ordinaire), Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/146740",
+      "note": "法国玻璃酒具，用于宴席与居家陈设段落的器物参照。"
     }
   ],
   "image_ids": [
-    "cma-143141-madame-bovary",
     "cma-130499-madame-bovary",
-    "met-338013-dido-departure"
+    "cma-133026-cinderella-glass-slipper",
+    "cma-146740-cinderella-glass-slipper"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Madame Case",
     "Cleveland Museum of Art, CC0: Pair of Covered Tureens on Stand (Paire de pots-à-oille)",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "Cleveland Museum of Art, CC0: Washerwomen",
+    "Cleveland Museum of Art, CC0: Glass Cooler (Seau à verre ordinaire)"
   ],
   "sensitivity": "content_note",
   "content_note_zh": "故事涉及自杀或自尽情节，以概述处理，不描写具体方法。",
   "content_note_en": "The story involves suicide or self-harm, summarized without describing methods.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

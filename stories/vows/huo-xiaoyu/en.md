@@ -1,45 +1,29 @@
 # The Tale of Huo Xiaoyu
 
-## I
+Outside the lodging in Xinchang Ward, the shadow of the scholar trees spread across half the street, and the cicadas called one after another until the sound got under a man's skin. Li Yi had passed the jinshi examination at twenty; that summer he came to Chang'an to wait for the selection examination, sorting his poetry and essays in the room morning and night. The matchmaker Bao the Eleventh Niang called at the door and said there was a Miss Huo in the Old Temple Lane of Shengye Ward who wished to meet him. Li Yi washed and dressed, borrowed a black stallion, and rode to the lane at midday.
 
-In China, around the 9th century—this is the setting of The Tale of Huo Xiaoyu, not a date in an archive. The narrative begins with a small moment: In a Chang’an courtesan house, Huo Xiaoyu sees Li Yi; he is young, writes poetry, and claims the Longxi Li lineage. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Xiaoyu had been the youngest daughter of the Prince of Huo. After the prince died, her mother, Madam Zheng, left the palace household with her and settled in the lane. She had grown used to moving among singing feasts; when she saw Li Yi, she bowed first, then invited him to be seated. The room was neat behind its curtains, tea and fruit laid out on the table, and she spoke in a low voice, the corners of her eyes moving before her mouth smiled. Li Yi had come expecting a single social call, and once seated he did not hurry away.
 
-## II
+They went through several rounds of wine that night. Xiaoyu plucked the strings and sang a tune, her voice held low, as though the dust on the beams would not settle. Li Yi improvised two verses and passed the slip across; she read it, folded the paper, and put it in her sleeve. Outside in the lane a watchman went by, his clapper drifting near and far. On the way back he led his horse slowly, the lamp stretching his shadow long.
 
-To understand The Tale of Huo Xiaoyu, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+The two lived together after that. At night she leaned against him and wept, saying that she came from a courtesan's house and knew she was no match for him; she feared that when her looks faded, the affection would fade with them. Li Yi wiped her tears and said that the wish of his life had been granted this day, and that though his bones and flesh were ground to pieces he would not forsake her. He swore by the bright sun that life and death would keep to this word. She was eighteen that year, he twenty-two. Xiaoyu reckoned it out: in eight more years, when he reached the age to settle and marry, she would cut her hair, enter a religious life, and be no burden to him.
 
-## III
+Before he left, Li Yi promised that when he returned to Huazhou in the eighth month, he would send someone at once to fetch her. He set out to take up his post; Xiaoyu saw him off at the door and watched him mount, standing there until the sound of the horse's hooves could no longer be heard.
 
-They live together, and he swears never to leave her; at home his mother betroths him to a Lu daughter. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Tale of Huo Xiaoyu, that is where the ordinary and the irreversible meet.
+＊
 
-## IV
+The agreed month passed, and no word came. Xiaoyu sent her maid to make inquiries; the report was that the young gentleman had not yet left the city. She waited by the gate day after day. The jade hairpin on her dressing table was taken down twice and put back in place. As the weeks went by, the money ran short first; she took her dresses and ornaments one by one to pawn, and asked acquaintances to go again and again to look for his lodging.
 
-What keeps The Tale of Huo Xiaoyu alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The people she sent came back saying he had changed lodgings twice, and the servants turned everyone away at the gate. Xiaoyu would not give up. On festivals she prepared gifts to send over; the parcels were returned unopened. She sat vacant by day and could not sleep at night, rising and dressing whenever hoofbeats passed outside the door. A woman next door advised her that a scholar with a career ahead of him could scarcely take a courtesan's daughter as wife by family custom, and that she should cut the thought loose. Xiaoyu did not answer, only sorted through the things in her dressing case once more.
 
-## V
+Li Yi, once he reached Chang'an, hid himself away and would not see her. His family had arranged a high-status match for him, with a cousin surnamed Lu; he agreed to it in words, and in his heart he knew the business with Xiaoyu would be hard to explain. His friend Wei Xiaqing met him at the peony gathering at Chongjing Temple and rebuked him to his face: the scenery was so fine, and Madam Zheng lay wronged in an empty room; could he truly bear to abandon her. Li Yi kept his head down and could find no words in answer.
 
-In The Tale of Huo Xiaoyu, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+By then word had spread through the city that Li the Tenth was a faithless man who had wronged the Huo girl. Men of letters felt the unfairness on Xiaoyu's behalf, and bold spirits clenched their fists, ready to avenge her. Li Yi took quiet roads when he went out and declined most of his friends' invitations.
 
-## VI
+＊
 
-Xiaoyu falls ill, and Li Yi dares not visit; after her death, every wife he takes seems to cast her shadow. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+In the end a guest in a yellow cloak brought him to Xiaoyu's door. Xiaoyu had been ill a long time, a medicine bowl always at her pillow; when the announcement came, she had herself helped to change her clothes and came out. The two sat across a table, and a candle wick an inch long had formed in the room. When the yellow-cloaked guest entered, his attendants stood along the veranda. Li Yi saw that Xiaoyu had grown thinner, sickness lying under her powder. She sat down and said nothing for a long while, watching him with her eyes. He stepped half a pace back under that gaze, murmuring apologies, then saying that his family position left him no other course. Xiaoyu shook her head and raised a hand to stop him.
 
-## VII
+She drained her cup, gripped Li Yi's arm with her left hand, threw the cup to the ground, and wept aloud; after a few cries she breathed her last. Before she died she left a word: even as a dead spirit she would be a vengeful ghost, and his wives and concubines would know no peace.
 
-Later tellers turn The Tale of Huo Xiaoyu into a chapter of a novel. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Tale of Huo Xiaoyu to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Tale of Huo Xiaoyu today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Tale of Huo Xiaoyu have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Tale of Huo Xiaoyu alive.
-
-## XI
-
-The Tale of Huo Xiaoyu leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Tale of Huo Xiaoyu is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+After she died, Li Yi escorted the mourning party home and said nothing along the road. That promise of meeting in Huazhou in the eighth month was never kept by anyone. The jade hairpin from her dressing table was laid away in the bottom of a box with her old things and never redeemed.

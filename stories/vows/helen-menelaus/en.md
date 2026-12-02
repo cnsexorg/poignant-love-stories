@@ -1,45 +1,35 @@
 # Helen Comes Home
 
-## I
+When Menelaus stepped into the great hall of the palace, Helen was seated by her loom, the wool in her hands not yet spun out. The bronze pillars inside shone polished, and beyond the window came the wind of the Eurotas, carrying dampness of river water and reeds. He stood in the doorway a while, watching her lower her head to draw the weft through, the hairpin at her temple swaying with the motion. The edge he had sharpened over ten years of battle would not soften once he crossed this threshold.
 
-In Europe, in a period the sources leave deliberately vague—this is the setting of Helen Comes Home, not a date in an archive. The narrative begins with a small moment: In Sparta, Menelaus sails away; Paris comes with gifts and ships. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Helen was the daughter of Zeus and Leda, raised in Sparta; suitors lined up outside the walls for her hand. After she married Menelaus, he took the Spartan throne through the match. The two had a daughter named Hermione. The palace days had gone on like this: feasts, horse races, receiving foreign guests, while maids hung wool to dry along the veranda.
 
-## II
+In those years Menelaus rode out hunting often, and Helen kept the inner court, arranging sacrifices and festivals. She was beautiful, and everyone in and out of the palace knew it; at banquets men's eyes followed her across the room. She spoke with propriety and was not harsh to her maids, but what she kept inside did not easily show on her face.
 
-The world inside Helen Comes Home has rules, but they are the rules of a an epic, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+The Trojan prince Paris arrived in Sparta at this time. Sent by his father Priam, he had crossed the sea to Greece, nominally to look for his sister, and in fact he came with gifts and a fleet. Menelaus lodged him and set a feast; across the table Paris's gaze stayed on Helen. Later Menelaus sailed to the island of Cranae to perform a sacrifice, leaving Helen to keep the household in the city.
 
-## III
+Paris stayed in the palace for several days, presenting the bronze vessels and woven brocade he had brought, and talking with Menelaus of what he had seen at sea. He was an easy speaker, knew how to please his host, and how to draw Helen into the conversation at dinner. Before sailing off, Menelaus charged him to watch over the house, and he agreed readily.
 
-Helen goes with him, and the Trojan War lasts ten years; when the city falls, Menelaus finds her, raises his sword, and lowers it. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Helen Comes Home, that is where the ordinary and the irreversible meet.
+＊
 
-## IV
+When Menelaus came back, the palace was already in disorder. Paris's ship lay at the shore, and Helen had gone aboard with him, bound for Troy. The Greek city-states allied and raised a thousand ships, crossed the sea, and laid siege; the war went on for ten years.
 
-What keeps Helen Comes Home alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Before the armies, Menelaus challenged Paris to single combat; the winner would take Helen. The two faced each other with spears, and Paris was thrown to the ground; Aphrodite sent down a mist and carried him back into Troy. The Greeks below demanded Helen's surrender; the Trojans refused, and the fighting dragged on.
 
-## V
+The legend places Helen on the walls of Troy: she leans on the battlement and points out the Achaean chiefs below to Priam, which one has broad shoulders, which one a deep voice. The old king asks, and she answers one by one, her voice low. The goddess Aphrodite exerts her strength in the dark, forcing her back to Paris's side; she cannot break free, and she cannot speak her anger. Below the walls the two armies shout insults, and on the wall Helen looks down at her own hands.
 
-In Helen Comes Home, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+＊
 
-## VI
+On the day the city fell, Menelaus went through Troy with his sword looking for Helen. He found her in Priam's palace and raised the sword to strike; she lifted her face to him, her hair loose. The sword dropped from his hand to the ground. The soldiers around drew back, and the two stood across the room, neither speaking first.
 
-They return to Sparta as if nothing had happened; only the face in the mirror is older. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+She walked out of Troy with him and did not argue along the way. The fleet strayed at sea, the wind pushing the ship from one coast to another, and the attendants scattered one by one. Menelaus glanced at her now and then, wanting to ask about those years, but swallowed the words before they reached his mouth; she lowered her head to straighten her cuffs, pretending not to notice.
 
-## VII
+The two returned to Sparta afterward. Telemachus, Odysseus's son, came to the palace searching for his father and was entertained; Helen drugged the wine, and whoever drank forgot his sorrows. At the feast she told old stories from Troy, and Menelaus sat beside her, taking up a line now and then. At night in their chamber the lamp stood in the corner; she wove, he polished his sword, each busy with their own work, a bed's width of distance between them.
 
-Later tellers turn Helen Comes Home into an epic. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
+Another branch of the legend tells it differently: the real Helen spent those ten years in Egypt, and only an image made of cloud went to Troy; Menelaus drifted at sea for years after the war before he brought the real Helen home from the shore. Both versions have survived, and those who tell them choose one or the other.
 
-## VIII
+Back in Sparta, the days arranged themselves again: maids brought water at dawn, they rested on the veranda in the afternoon, and watched shadows move across the wall at evening. Hermione had grown up and often asked her mother about the old times; Helen told what could be told, and Menelaus listened beside her without putting in a word.
 
-Read Helen Comes Home to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
+＊
 
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Helen Comes Home today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would Helen Comes Home end another way? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps Helen Comes Home alive.
-
-## XI
-
-What stays from Helen Comes Home is not whether the ending was sad or happy, but how they lived their way to that step. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Helen Comes Home is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Sparta changed masters several times afterward, and the palace foundations lay buried in the riverbank soil. On the open ground by the Eurotas today, broken stones and old wall bases can still be seen; the wind off the river lifts the reeds, and no one speaks again of the woman who pointed out the chiefs from the city wall.

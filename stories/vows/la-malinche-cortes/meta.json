@@ -6,7 +6,7 @@
   "collection": "betrayal",
   "collection_order": 7,
   "culture": "americas",
-  "place": "墨西哥·特诺奇蒂特兰",
+  "place": "墨西哥沿岸至特诺奇蒂特兰",
   "era": "early-modern",
   "year_label": "1519 年",
   "bond": "romantic",
@@ -15,30 +15,45 @@
     "interpreter",
     "conquest",
     "alliance",
-    "betrayal"
+    "betrayal",
+    "chain of speech"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Bernal Díaz del Castillo, The Conquest of New Spain",
-      "url": "https://openlibrary.org/search?q=Bernal%20D%C3%ADaz%20del%20Castillo%2C%20The%20Conquest%20of%20New%20Spain",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Bernal Díaz del Castillo, The True History of the Conquest of New Spain, trans. A. P. Maudslay, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/books/true-history-of-the-conquest-of-new-spain/2AB5720AC8543E8F730339C6A41F385D/listing",
+      "note": "兵士目击记录的英译本目录：马林切（多娜·玛丽娜）的语言能力、与阿吉拉尔的翻译配合、同盟谈判与随军经历；人物关系与事件顺序依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Interpreter",
-      "url": "https://www.britannica.com/search?query=The%20Interpreter",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "World History Encyclopedia, 'La Malinche: A Complicated Woman in Context'",
+      "url": "https://www.worldhistory.org/La_Malinche/",
+      "note": "核对玛琳切在征服过程中的译员与中间人角色，以及后世对她评价分裂的背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Two-headed Female Figurine, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/155411",
+      "note": "墨西哥地区前哥伦布女性造像，作为海湾沿岸与中部美洲文化圈的图像参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Female Figurine with Headdress, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/155406",
+      "note": "中部美洲女性头饰造像，用于营火与沿岸段落的器物参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Mural Fragment with Elite Male and Maguey Cactus Leaves, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/138881",
+      "note": "中部美洲壁画残片，表现贵族男子与龙舌兰叶，用于特诺奇蒂特兰宫廷环境参照。"
     }
   ],
   "image_ids": [
@@ -55,6 +70,6 @@
   "content_note_zh": "故事涉及殖民征服、种族暴力与文化冲突，以批判性概述处理。",
   "content_note_en": "The story engages colonial conquest, racial violence, and cultural conflict, handled in critical summary.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

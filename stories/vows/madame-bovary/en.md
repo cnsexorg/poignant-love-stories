@@ -1,45 +1,27 @@
-# Madame Bovary’s Ball
+# Madame Bovary's Ball
 
-## I
+The draper Lheureux laid a stack of promissory notes on his counter, the paper edges held down by a brass paperweight. Emma turned them over one by one. The signatures on the notes were hers, the sums growing larger each time, the ink of different vintages. Outside lay Yonville's wet road, the mud polished bright by cart wheels, the pharmacist's signboard swaying gently in the wind. She closed the notes and said she would pay down a part of them by the next month.
 
-In Europe, in 1856—this is the setting of Madame Bovary’s Ball, not a date in an archive. The narrative begins with a small moment: At a ball in Yonville, Emma sees men in tailcoats; she remembers the Paris of her books. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Emma had been a farmer's daughter; her father Rouault worked the land and kept the household, and he had sent her to a convent school for a few years. The husband she married, Charles Bovary, was a country doctor, decent and moderately skilled, earning his practice at Tostes. Charles slept soundly through the night, had a healthy appetite, and asked after his patients first thing when he came home. Emma sat by the window, listening to rain on the vegetable plot in the yard, and felt the days close over her layer by layer. She had read many romantic novels, and her head was full of Paris balls, theater boxes, and foreign place names; all around her, though, there were only fields, a church, and neighbors going to market.
 
-## II
+The ball at the Marquis of Vaubyessard's house was the first crack in that surface. She went in a new dress and watched the guests in formal coats and swords, the candelabra lined up down the ballroom, the sweets laid out on silver plates. Afterward she kept remembering that evening's music, the calling card the host had handed her on departure; compared with it, the low roof of her own cottage felt cramped.
 
-To understand Madame Bovary’s Ball, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+After the move to Yonville, she met Léon first, a law clerk. The two ran into each other near the church and the notary's office, talked easily, and were drawn to each other, though neither crossed that first step. Then the landowner Rodolphe Boulanger drew near her, attentive in speech, and invited her out riding. She went with him, and in the woods and along the pastures the two drifted into an affair. She took the connection seriously, planned in secret to run away with him, and went through the packing of clothes and linen in her mind. The night before they were to leave, Rodolphe left a letter, sent her off by the stage post, and himself set out for another district.
 
-## III
+On those days of secret meetings, Emma left the household to the maid, changed into her going-out dress, and slipped out the back door to the pasture edge. Rodolphe spoke with ease, told town jokes, and remembered the small things she had mentioned in passing. She came home with grass chaff in her hair; Charles assumed she had walked far and took her shawl from her shoulders. The small unease in her was covered over by fresh promises, and she would not examine it closely herself.
 
-She borrows money for clothes and takes two lovers; the bills pile up at the door. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Madame Bovary’s Ball, that is where the ordinary and the irreversible meet.
+＊
 
-## IV
+Lheureux's notes began to pile up one on top of another around this time. Emma bought ribbons, curtains, fine cloth, all charged to her name; when a note came due and she could not pay, she signed a fresh one to cover the old. Charles never went through her drawers and never asked where her money went. He only noticed that his wife looked pale lately and urged her to rest. Creditors pressed a few times; she put them off with excuses first, then shifted the small savings Charles had laid aside to stop the holes.
 
-If one object is to be found in Madame Bovary’s Ball, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+By the time the bailiff came to inventory the furniture, the matter could not be hidden. The summons was pasted to the doorframe; the silver in the cupboard, the clock on the wall, the stacked linen sheets were entered on the register, and the appraiser walked the rooms, noting down each object. Charles stood in the main room while the officer read out the list, his hands at his sides. Emma hid upstairs, listening to item after item called from below, her nails digging into her palm.
 
-## V
+The two sat opposite each other at dinner that night. Charles brought up the bills and asked whether she had been in debt for some time. Emma said they were only small charges at the shops, payable little by little. Charles looked at her, wanting to ask but not knowing where to begin; she avoided his eyes and pushed at the potatoes on her plate. The candlestick stood on the table, a stretch of empty space between them, and neither reached across with a word of softening.
 
-The turn in Madame Bovary’s Ball is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+＊
 
-## VI
+She met Léon again afterward, in Rouen, and the two kept company for a period. Léon worked at a legal office in Rouen, and she made trip after trip into town on excuses of shopping or a doctor's visit. The two sat side by side in the carriage and waited for dark to fall in a hotel room. She came home with new dresses and with unpaid bills; when Charles asked, she said the money had gone to household needs. The old debts thickened; the bailiff Lheureux had sent called a second time and threatened to seal the house. Emma borrowed from anyone she could think of, but the families she had known made excuses and would not see her. She went to the storeroom behind the pharmacy, took a packet of arsenic from the cupboard, and hid it in her sleeve. On the way home, the grass along the field path was wet with dew, and she thought of the apple tree under the convent window, of the spring just after she was married.
 
-She swallows arsenic, and her husband finds the letters only after her death. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a parish register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+After she took it, the family sent for a doctor; Charles kept watch at her bedside, but it could not be turned back.
 
-## VII
-
-Madame Bovary’s Ball was later told as a chapter of a novel, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a parish register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread Madame Bovary’s Ball, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-Madame Bovary’s Ball survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would Madame Bovary’s Ball end another way? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps Madame Bovary’s Ball alive.
-
-## XI
-
-So what Madame Bovary’s Ball leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Madame Bovary’s Ball is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+When her things were sorted out, a few unpaid notes still lay in the innermost drawer of the cupboard, their corners yellowed, each signature on them hers, stroke by stroke.

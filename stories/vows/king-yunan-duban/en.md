@@ -1,45 +1,35 @@
-# The Physician’s Head
+# The Physician's Head
 
-## I
+King Yunan sits among the cushions in his hall, patches of white leprosy spread across his arm. The court physicians have applied ointments, washed after washing and dressed after dressing, yet the lesions do not retreat; they only harden into scales on the skin. Myrrh burns in the hall, masking the rankness of the medicated oils, but it cannot lift the weight settling over the king's face.
 
-In the Middle East and Persia, around the 9th century—this is the setting of The Physician’s Head, not a date in an archive. The narrative begins with a small moment: In a Persian palace, the physician Duban cures King Yunan; the king gives him gold. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+The illness has clung to him for a long while. Ointments have been changed round several times; some redden the skin where rubbed, others feel cool on application, and each works only for a moment on the surface. The physicians shift blame among themselves, a queue waits outside the hall, and no one can offer a sure word. The king shows himself less and less and puts off banquets.
 
-## II
+Duban comes from abroad, a physician who carries scrolls with him and knows the medicine handed down from the Greeks. He examines the king's complaint and, before prescribing anything, has a wooden mallet made and a small ball stuffed with fine sand. On his instruction the king mounts, takes the mallet, and rides back and forth striking the ball in the court until he sweats through; afterward he enters the bath and washes in medicated water. Within days the skin clears and the scales slough off. Dust curls under the hooves in the playing field, and the sun burns warm on the riders' backs; Duban stands at the edge of the field and waits until sweat shows on the king's forehead before signaling a rest. In the bathhouse the steam rises thick; soaking in the medicated water, the hard scales soften and rub away down the drain. The king is delighted and gives him robes, horses, and silver, keeping him at court to advise.
 
-The world inside The Physician’s Head has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. friendship is shaped by that arrangement.
+In his first days Duban asked closely after the king's diet, hours of rest, whether he was by nature active or still; attendants recorded the answers. The mallet was carved to his drawing, its haft wrapped in soft leather, the sand-filled ball sewn tight so that it struck the ground with a muffled thud.
 
-## III
+＊
 
-The vizier says a physician who can cure can also poison; the king believes him and orders the physician killed. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Physician’s Head is not whether they dared, but whether there was anywhere left to stand after daring. For The Physician’s Head, that is where the ordinary and the irreversible meet.
+A senior courtier, long favored by the king, watches the favor toward Duban grow day by day and resents it.
 
-## IV
+The courtier had been the man whose words carried most weight beside the throne, and court business passed largely through his hands. After Duban's favor rose, the king often skipped over him in audiences, asking the physician directly; among the gifts handed down, the physician's share was no thinner than his own. He notes Duban's comings and goings, his attendants, the gifts he receives, setting each down until he finds a moment to speak to the king.
 
-Tellers of The Physician’s Head often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The first time he speaks, the king will not hear it. "This man cured my sickness; who at court could take his place?" The courtier withdraws but does not give up. After a while he changes his words: one who can remove what other physicians cannot cure has a skill beyond measure; kept near the throne, the king's safety hangs on his single choice. If the man were a spy sent by another country, he who healed the king today could strike tomorrow.
 
-## V
+At first the king argues back, yet once the words are out a crease has formed in his mind. He sends attendants to watch Duban's dealings with outsiders; what they bring back is ordinary enough—visits asking after health, gifts exchanged, banquets attended—and shows no flaw. But the courtier's words linger in the ear. That night the king cannot sleep; he remembers Duban's tone in answering earlier that day, neither humble nor overbold, as though he had long expected such charges. He turns the phrase unfathomable skill over until dawn. Looking at Duban's bow again after that, he reads another layer into the smile.
 
-Nothing breaks all at once. In The Physician’s Head, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+The king sent a second attendant to ask; the report came back hedged: the physician did have dealings with outsiders, but what was said could not be made out. The charge was neither proved nor cleared, and the king left it on his desk, sleeping poorly for several nights.
 
-## VI
+＊
 
-The physician says he will reveal the book’s secret first; he coats the pages with poison, and the king dies as he turns them. The story does not explain everything. a line of poetry preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+The king summons Duban to the hall. The senior courtier stands beside him. The king repeats the whispered charges and asks whether any of it is true. Duban bows his head and answers that he came from far away to practice medicine alone, never in secret correspondence with another realm. The king will not look at him; if this were so, he asks, why should everyone suspect Duban? Duban raises his head. For a stretch the hall is silent; no one takes up the words.
 
-## VII
+Duban looks around him; the attendants keep their eyes lowered. He tells his origin a second time, and the king still will not look. The courtier adds from the side: a physician who can heal with drugs can also harm with them, as the books make plain.
 
-The Physician’s Head was later told as a folktale, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line of poetry preserves is usually that version, not the days they actually lived.
+Sentence follows: Duban is to be put to death. He does not beg to be spared; he asks only that the king grant one thing: leave him the medical book he brought, and after the execution let the king open it. By the time the king has read three leaves, his severed head will speak to him and explain the medicine in the book. The king agrees. The book has traveled with Duban all the way; its binding is worn, its margins filled with notes. Before the execution he hands it to an attendant with instructions not to open it first. The courtier would have dissuaded the king, but the king waved him off.
 
-## VIII
+＊
 
-Read The Physician’s Head to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
+After the execution, the king returns to the hall for the book. The leaves stick together; he wets a finger to turn them, reading a few lines each time his skin passes over the page. Again and again his finger rubs the paper, and the poison seeps in through fingertip and lip. Halfway through, his fingers go numb and his chest tightens. Then the head below the steps opens its mouth and recites several verses. The king tries to call for someone, but his throat will not make a sound.
 
-## IX
-
-To read The Physician’s Head today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Physician’s Head have gone elsewhere? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Physician’s Head alive.
-
-## XI
-
-So what The Physician’s Head leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Physician’s Head is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Those standing above the court see the king hold himself up against the low table, the book still spread on his knees. No one steps forward; no one speaks.

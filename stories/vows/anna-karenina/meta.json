@@ -6,7 +6,7 @@
   "collection": "betrayal",
   "collection_order": 2,
   "culture": "europe",
-  "place": "俄罗斯·莫斯科",
+  "place": "俄罗斯·莫斯科、彼得堡",
   "era": "modern",
   "year_label": "1877 年",
   "bond": "romantic",
@@ -15,6 +15,7 @@
     "train",
     "affair",
     "society",
+    "note",
     "suicide"
   ],
   "source_type": "literature",
@@ -22,46 +23,53 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Leo Tolstoy, Anna Karenina",
-      "url": "https://openlibrary.org/search?q=Leo%20Tolstoy%2C%20Anna%20Karenina",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Leo Tolstoy, Anna Karenina, translated by Constance Garnett, Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1399",
+      "note": "主要文本依据：车站初见、舞会往来、赛马坠马、家中沉默对质、出国归来后的社交排斥与车站结局；人名与情节依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Rails",
-      "url": "https://www.britannica.com/search?query=The%20Rails",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'Anna Karenina'",
+      "url": "https://www.britannica.com/topic/Anna-Karenina",
+      "note": "核对小说连载年代、俄国上流社会背景与人物关系框架。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: train",
-      "url": "https://www.metmuseum.org/art/collection/search?q=train",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "The Toilet, from The Rape of the Lock by Alexander Pope, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/130369",
+      "note": "欧洲贵族女性梳妆场景的版画，用于社交圈段落的器物与服饰参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Prisoner of War Writing a Letter, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/107063",
+      "note": "写信人伏案书写的欧洲图像，用于短信在两人之间传递的段落。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Woman in a Striped Dress, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/123915",
+      "note": "十九世纪欧洲女性服饰肖像，作为安娜日常装束的同文化参照。"
     }
   ],
   "image_ids": [
-    "cma-154286-anna-karenina",
-    "cma-127090-anna-karenina",
-    "met-340717-hector-farewell"
+    "cma-130369-browning-letters",
+    "cma-107063-manon-lescaut",
+    "cma-123915-petrarch-laura"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Old Woman",
-    "Cleveland Museum of Art, CC0: Wedding Cup",
-    "The Metropolitan Museum of Art, CC0: Hector taking leave of Andromache: the Fright of Astyanax"
+    "Cleveland Museum of Art, CC0: The Toilet, from The Rape of the Lock by Alexander Pope",
+    "Cleveland Museum of Art, CC0: Prisoner of War Writing a Letter",
+    "Cleveland Museum of Art, CC0: Woman in a Striped Dress"
   ],
   "sensitivity": "content_note",
   "content_note_zh": "故事涉及自杀或自尽情节，以概述处理，不描写具体方法。",
   "content_note_en": "The story involves suicide or self-harm, summarized without describing methods.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

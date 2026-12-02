@@ -1,45 +1,37 @@
-# Ahalya’s Stone
+# Ahalya's Stone
 
-## I
+The hermitage stands beside a forest stream, a bamboo fence around a clearing. Ahalya keeps the fire going, spreads kusha grass smooth, and adds a stick of wood to the hearth. Evening light slants down through the treetops; a deer's shadow crosses outside the hut. Her husband, the sage Gautama, goes into the forest each day to meditate and bathe; his steps reach the hut before his voice. He has kept his vows for years within these walls, speaks little, yet his hours follow a fixed round.
 
-In South Asia in a period the sources leave deliberately vague, Ahalya’s Stone begins to be told. It does not pretend to be a document: In a hermitage in Mithila, Ahalya is Gautama’s wife; Indra takes Gautama’s form and comes to her. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+A bamboo grove stands outside the hut, its leaves rustling when the wind passes. In the morning Ahalya husks rice and draws water; in the afternoon she mends clothes under the veranda. When Gautama returns from meditation they eat together, speaking little, yet the hut stays steady. Occasionally a wandering monk asks to stay the night; when questioned about the sage's vows, she answers one by one and never speaks of her own affairs.
 
-## II
+Indra, king of the gods, sees Ahalya from afar and, in the telling of the legend, takes a desire. He knows that a direct visit would be seen through, so while Gautama is away he assumes the sage's form: gray robe, tied topknot, gait, even the tone of speech, all copied. In the dusk this false Gautama pushes open the hermitage door.
 
-To understand Ahalya’s Stone, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+The king of the gods had free supernatural power at his command; in the legend, he paused at the edge of the grove and went over the sage's usual appearance once more: the way he put on his robe, the set of his shoulders as he walked, the habit of a short pause before speaking. He gathered each of these in before stepping toward the hut.
 
-## III
+＊
 
-Gautama returns, sees Indra, and curses them; Ahalya becomes a stone. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Ahalya’s Stone is not whether they dared, but whether there was anywhere left to stand after daring. For Ahalya’s Stone, that is where the ordinary and the irreversible meet.
+Ahalya comes forward to meet him. The man sits by the fire; she brings water and sets food before him. Small things do not match: he does not ask about the forest that day, does not reach to stir the fire, and falls silent too long after eating. She asks about the deer he would have seen at his meditation; he answers vaguely and turns the question aside. A shadow of unease crosses her; she looks up, and his expression is as it usually is. She does not press it down, but keeps the doubt to herself.
 
-## IV
+That night she spread the grass mat for him; when he lay down, the movement of turning over was lighter than usual. She reached to straighten the grass at his pillow, then drew her hand back halfway. A night bird called once outside; within the hut only the dying embers kept a faint glow.
 
-If one object is to be found in Ahalya’s Stone, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+Late at night Gautama returns from the forest. He pauses outside the hut: hearth smoke and matting smell as always, yet once he crosses the threshold he senses something wrong. His gaze moves across the room; the false form cannot hold and reveals Indra's true shape. The sage stands in the doorway, his anger outrunning his questions; he does not wait for defense, and the curse is already spoken.
 
-## V
+Gautama sees that the intruder is Indra, then looks to his own wife. He has kept his vows in the forest for years, and this change in the home came without warning. He does not search the place himself or wait to hear both sides; when the curse words fall, the wind outside the hut dies suddenly.
 
-The turn in Ahalya’s Stone is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+＊
 
-## VI
+The curse falls. Indra is punished; in the legend, a shameful mark remains on his body. Ahalya is turned to stone, left by the path beside the hermitage, and can be released only when Rama's footstep touches her.
 
-Years later, Rama’s foot touches the stone, and she returns to human form. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+＊
 
-## VII
+The stone waits by the road for many years. Monks and woodcutters pass by; no one speaks to it. In rain the surface soaks through and moss creeps along its edges; in dry weather it heats up, then slowly cools again. Morning dew settles on the top and dries when the sun comes out; fallen leaves gather at its base and are rolled away by wind. The hermitage hearth dies down and is relit, the mats replaced again and again. Now and then a traveler rests beside the stone, sets down a pack, drinks a sip of water, and goes on; no one knows the stone was once a person, and no one keeps the count of years for it.
 
-The people who tell Ahalya’s Stone are rarely the people who lived it. They shape it into an epic and choose details according to their own time; a sung episode at a temple fair keeps only the chosen part. The completeness we read today is an edge someone else repaired.
+Many more springs and autumns pass; monks in the neighboring huts change by generations. In talk someone mentions the stone's origin: it was the sage's wife, punished for a fault, waiting for a prince to pass by. The saying passes down and down, and those who hear it half believe.
 
-## VIII
+Later, Rama is banished and crosses this forest with his wife Sita and his brother Lakshmana, coming to the sage's hermitage. The residents come out to welcome them; the party rests outside the hut. Rama steps past the stone, and his toe touches its surface. The curse on the stone loosens; Ahalya takes human form again and stands by the road, bowing to the princes. Rama returns the salute; Sita watches from beside him. Ahalya's hair is pinned up, her dress plain; after standing a moment, she withdraws into the deep forest with the guiding sage. Her old guilt is washed away, and she goes on to the place appointed for her.
 
-Read Ahalya’s Stone again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
+Before leaving she bows once each to Rama and Sita. Rama asks what she means to do afterward; she says only that she will follow the sages' arrangement. The forest road hides her back, and the clearing before the hut grows quiet again.
 
-## IX
+＊
 
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Ahalya’s Stone today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Ahalya’s Stone have gone elsewhere? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Ahalya’s Stone alive.
-
-## XI
-
-What stays from Ahalya’s Stone is not whether the ending was sad or happy, but how they lived their way to that step. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Ahalya’s Stone is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The old site of the hermitage still lies at the edge of the forest, the stream looping around the clearing. Passersby stop for a moment where the stone once stood; the surface has worn smooth with the years, and no one can tell which piece was the original.

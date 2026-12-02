@@ -1,45 +1,33 @@
 # The Zulu Blade
 
-## I
+At Dukuza, beside the royal cattle pen, Shaka stands watching the herd come home. The dry-season wind rolls red dust across the compound; thorn scrub lies gray and still in the distance, and the lowing of the cattle rises in waves. Two half-brothers, Dingane and Mhlangano, come along the veranda at a measured pace, their hands folded inside their cloaks.
 
-The story of The Zulu Blade starts in Africa in 1828. Nothing announces it: In the Zulu palace, Shaka’s two half-brothers stand before him; they smile with knives hidden. Dust rises from the red-earth road; the shadow of a baobab stretches long. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+Shaka was the son of the chief Senzangakhona, born to a woman named Nandi. In his boyhood he and his mother were driven out and grew up on ground belonging to other clans. They lodged in a neighbor's kraal and herded for others, taking cold looks and open insults. The boy kept his silence; when men mocked his birth, he did not answer back, but he remembered what was said. Later Dingiswayo, chief of the Mthethwa, took him in, gave him men and horses, and he came back to the Zulu to take the chieftaincy.
 
-## II
+Those years under another man's roof were hard. Shaka shot up tall, herding goats for the homestead, his soles cracked open under the sun. The boys of the kraal mocked his mother's birth, and he fought a number of brawls without making much of win or loss. Dingiswayo valued his nerve and gave him a band of men; he made a name in the wars of the neighboring chiefdom and gathered authority of his own.
 
-Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. That is the narrow door through which The Zulu Blade must pass. Kinship was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+Once in power, Shaka reorganized the fighting men of the clan. The old long throwing-spear was set aside for a short blade with a wide head and a short haft, built to stab at close quarters. Young men were grouped by age into regiments, their heads shaved, shields and spears issued, and garrisoned in rotation at the royal homesteads. Battles were drawn up in the horn formation: the two flanks curved around while the center held fast. Within little more than a decade, the Zulu name spread from a single clan to a stretch of country; neighboring peoples submitted or migrated away to find room, and in the drought years villages along the routes were drawn into the fighting.
 
-## III
+Regiments were formed by age and were not permitted to marry until the king released them; cattle taken in victory were driven back to the royal homestead first and allocated by merit. Shaka drilled the men himself, and those who lagged were reproved on the spot; the spear had to strike deep, the shield hold, and in his eyes a formation was off by a finger's breadth.
 
-They kill him and throw his body into a waterhole; his empire continues, but his name becomes fear. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Zulu Blade, that is where the ordinary and the irreversible meet.
+＊
 
-## IV
+Nandi, Shaka's mother, died in 1827. Grief unbalanced him, and a string of harsh edicts followed: no planting in that season, no drinking of milk, and a pregnant woman was punished together with her husband. He ordered great herds of cattle slaughtered so that the calves would wail alongside him, as though their weeping might match his own. Those who broke the orders were dealt with severely, and old rivals at court were cleared away in the same purge. The palace air grew tighter day by day; a man chose his words before speaking and lightened his step when walking, because no one could be sure what the king would think that day.
 
-What keeps The Zulu Blade alive is often not the grand scene but a small thing later tellers add: a calabash. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+After Nandi was buried, Shaka often sat alone in his mother's old dwelling for days at a time and saw no one. Envoys sent by neighboring chiefs to mourn waited outside the kraal; the petition went in and an answer came back only after a long while. Some at court used the moment to report old grudges, and the king approved most of what was laid before him; those who stayed kept three parts of every sentence to themselves.
 
-## V
+Dingane and Mhlangano watched it all. As half-brothers of Shaka, each had a claim of blood to the succession. After the mourning for their mother, the king's temper grew harder to read; a man favored today could be found guilty tomorrow. The two of them spoke in low voices beside the cattle pen: as things stood, there was no telling whose name would come up next. The household servants sensed it too. When they gathered they kept their voices down, and when asked what arrangements the king had made, they only shook their heads; the night guards exchanged a single look at the changing of posts and walked away each to his own watch.
 
-The turn in The Zulu Blade is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+Dingane noticed that the outer fence had gone slack in several places of late, and that its guards were rotated often; when asked, they said only that the rotation was by order. Mhlangano asked an old servant privately who the regiments would obey if anything happened to the king. The servant kept polishing his spear and after a long while said that each regiment had its own officers. The two brothers set the answer aside and weighed it over again.
 
-## VI
+＊
 
-Long afterward, the Zulu still sing of him. Later, people found their own ways to put The Zulu Blade away: Someone sings his name at the funeral; someone works the story into a drum pattern. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Zulu Blade, the street keeps its name but not its meaning.
+On the day of the killing, Shaka waits in the royal enclosure for visitors expected from outside. The air is heavy; a clay water jug stands under the veranda, its outer wall beaded with moisture. Dingane and Mhlangano draw close to him, their attendants following. Once inside reach, the short spears are driven forward together. Shaka turns his head, sees his own brothers, and only half a word comes up from his throat before he falls. Those standing around freeze; no one steps between them.
 
-## VII
+Afterward Dingane took the throne. Before long Mhlangano was removed by Dingane himself, and between the brothers neither one left any debt of kindness unpaid. The Zulu kingdom lasted on for years: after Dingane came Mpande, then Cetshwayo, until British troops marched into Zululand and the kingdom scattered in the wars that followed.
 
-Later tellers turn The Zulu Blade into a historical account. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a name inside a drum pattern is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
+Later, in Dingane's reign, relations with the British settlers went sour; defeated, he fled north and died on the run. Once Mhlangano was removed, rivalry within the royal house never truly stopped.
 
-## VIII
+＊
 
-Reread The Zulu Blade, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The Zulu Blade survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Zulu Blade end another way? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Zulu Blade alive.
-
-## XI
-
-The Zulu Blade leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Zulu Blade is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The short spear Shaka favored had a plain form: a wide blade, a short haft, made for close stabbing. Later Zulu speakers who told of this king still named that kind of spear when they described him. On the old ground of the royal homesteads, iron spears and cowhide shields have long rotted away; only ornaments such as bead-woven necklaces remain, kept under glass in museum cases.

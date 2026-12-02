@@ -1,60 +1,75 @@
 {
   "id": "vows-betrayal-king-yunan-duban",
   "title_zh": "医师的头",
-  "title_en": "The Physician’s Head",
+  "title_en": "The Physician's Head",
   "door": "vows",
   "collection": "betrayal",
   "collection_order": 9,
   "culture": "middle-east-persia",
   "place": "波斯·某座城",
   "era": "medieval",
-  "year_label": "约 9 世纪",
+  "year_label": "民间故事传统",
   "bond": "friendship",
   "form": "folktale",
   "motifs": [
     "king",
     "physician",
-    "poison",
-    "revenge"
+    "poisoned book",
+    "jealous counselor",
+    "misplaced trust"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "The Arabian Nights, “The Tale of King Yunan and the Sage Duban”",
-      "url": "https://archive.org/search?query=The%20Arabian%20Nights%2C%20%E2%80%9CThe%20Tale%20of%20King%20Yunan%20and%20the%20Sage%20Duban%E2%80%9D",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "The Book of the Thousand Nights and One Night, trans. Richard Burton, 'The Tale of King Yunan and the Sage Duban'",
+      "url": "https://www.fulltextarchive.com/book/The-Book-Of-The-Thousand-Nights-And-One/",
+      "note": "故事的一手文本：国王患癣、杜班以槌球发汗治愈、权臣进谗判斩、毒书翻页与头颅诵诗等情节与物件依此核对。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Physician’s Head",
-      "url": "https://www.britannica.com/search?query=The%20Physician%E2%80%99s%20Head",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'The Arabian Nights'",
+      "url": "https://www.britannica.com/topic/Arabian-Nights",
+      "note": "核对《一千零一夜》故事集的口传背景、叙事传统与这类君王—医师—谗臣母题在阿拉伯民间故事中的位置。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Portrait of Nushirwan the Just (verso) from a Shahnama of Firdausi, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/135808",
+      "note": "波斯君王画像与王者书卷传统，用于国王在殿中议事、翻阅医书段落的图像参照。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Fragment with Equestrian Falconer King, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/146033",
+      "note": "骑马王室残片，对应国王上马持槌、在场地奔走发汗的段落参照。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Ram-Head Drinking Vessel, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/139702",
+      "note": "波斯地区金属饮器，用于宫中陈设与宴饮环境的器物参照。"
     }
   ],
   "image_ids": [
-    "cma-139702-king-yunan-duban",
+    "cma-135808-king-yunan-duban",
     "cma-146033-king-yunan-duban",
-    "cma-135808-king-yunan-duban"
+    "cma-139702-king-yunan-duban"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Ram-Head Drinking Vessel",
+    "Cleveland Museum of Art, CC0: Portrait of Nushirwan the Just (verso) from a Shahnama of Firdausi",
     "Cleveland Museum of Art, CC0: Fragment with Equestrian Falconer King",
-    "Cleveland Museum of Art, CC0: Portrait of Nushirwan the Just (verso) from a Shahnama (Book of Kings) of Firdausi (940–1019 or 1025)"
+    "Cleveland Museum of Art, CC0: Ram-Head Drinking Vessel"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及暴力与死亡，相关情节以概述处理，不描写血腥细节。",
-  "content_note_en": "The story involves violence and death; these episodes are summarized rather than described graphically.",
+  "content_note_zh": "故事涉及处决、毒杀与死亡，相关情节以概述处理，不描写血腥细节。",
+  "content_note_en": "The story involves execution, poisoning, and death; these episodes are summarized rather than described graphically.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }
