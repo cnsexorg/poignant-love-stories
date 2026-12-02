@@ -1,7 +1,7 @@
 {
   "id": "parting-elopement-hongfu-lijing",
   "title_zh": "红拂夜奔",
-  "title_en": "Hongfu’s Night Ride",
+  "title_en": "Hongfu's Night Ride",
   "door": "parting",
   "collection": "elopement",
   "collection_order": 2,
@@ -22,46 +22,39 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "杜光庭《虬髯客传》",
-      "url": "https://openlibrary.org/search?q=%E6%9D%9C%E5%85%89%E5%BA%AD%E3%80%8A%E8%99%AC%E9%AB%AF%E5%AE%A2%E4%BC%A0%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "杜光庭《虬髯客传》（《紅拂》篇），识典古籍收录文本",
+      "url": "https://www.shidianguji.com/zh/book/SDZJ0100/chapter/1jwlpvv7qqnmu",
+      "note": "李靖布衣谒杨素、红拂张氏夜叩旅舍自荐、丝萝托乔木之语、灵石旅舍遇虬髯客，依本篇核对；夜奔路线与盘查细节传文未载，正文未作补写。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Hongfu’s Night Ride",
-      "url": "https://www.britannica.com/search?query=Hongfu%E2%80%99s%20Night%20Ride",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "A Large Painted Striding Horse, 700–800s, pottery with white slip and mineral colors, Cleveland Museum of Art (84457)",
+      "url": "https://www.clevelandart.org/art/84457",
+      "note": "唐代陶马，作长安城外夜奔坐骑的器物参照；墓俑不绘真人真马。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: stranger",
-      "url": "https://www.metmuseum.org/art/collection/search?q=stranger",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Horse, late 600s–800, glazed earthenware sancai, Cleveland Museum of Art (132819)",
+      "url": "https://www.clevelandart.org/art/132819",
+      "note": "唐三彩马，与上一条同为唐代骑乘器物参照。"
     }
   ],
   "image_ids": [
     "cma-84457-hongfu-lijing",
-    "cma-147063-hongfu-lijing",
-    "met-51081-plowing-weaving"
+    "cma-132819-wang-zhaojun",
+    "cma-145339-meng-jiangnu"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: A Large Painted Striding Horse",
-    "Cleveland Museum of Art, CC0: Mortuary Figure of the Zodiac Sign: Horse (Libra)",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Horse (Sancai Ware)",
+    "Cleveland Museum of Art, CC0: Camel with Rider (Tomb Figure)"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

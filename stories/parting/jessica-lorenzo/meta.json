@@ -22,46 +22,39 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "William Shakespeare, The Merchant of Venice",
-      "url": "https://openlibrary.org/search?q=William%20Shakespeare%2C%20The%20Merchant%20of%20Venice",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "William Shakespeare, The Merchant of Venice, Acts II–III, Project Gutenberg EBook #1515",
+      "url": "https://www.gutenberg.org/ebooks/1515",
+      "note": "杰西卡男装出逃、窗口下递钱匣、随洛伦佐上船赴贝尔蒙特成婚，以及母亲莉娅之戒被换猴一节，依剧本第二、三幕核对；对白为情境重构，未伪造原话。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Torch at the Window",
-      "url": "https://www.britannica.com/search?query=The%20Torch%20at%20the%20Window",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight, c. 1870, albumen print, Cleveland Museum of Art (167673)",
+      "url": "https://www.clevelandart.org/art/167673",
+      "note": "月夜威尼斯水景照片，作本篇夜窗、火把与运河背景的同文化圈场景参照；画面不绘杰西卡一行。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: window",
-      "url": "https://www.metmuseum.org/art/collection/search?q=window",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "View of Venice, 1500, woodcut from six blocks, Cleveland Museum of Art (127250)",
+      "url": "https://www.clevelandart.org/art/127250",
+      "note": "早期威尼斯城市全景木刻，作本篇街巷与码头环境参照。"
     }
   ],
   "image_ids": [
-    "cma-170436-jessica-lorenzo",
-    "cma-132367-jessica-lorenzo",
-    "met-435713-medea-disillusioned"
+    "cma-167673-othello-desdemona",
+    "cma-127250-lena-mukhina-diary",
+    "cma-152765-victoria-albert-wedding"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Portrait of Philip II, King of Spain ",
-    "Cleveland Museum of Art, CC0: Virgin and Child Enthroned",
-    "The Metropolitan Museum of Art, CC0: The Disillusioned Medea"
+    "Cleveland Museum of Art, CC0: Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight",
+    "Cleveland Museum of Art, CC0: View of Venice",
+    "Cleveland Museum of Art, CC0: The Doge's Palace, Venice"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

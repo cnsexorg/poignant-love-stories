@@ -22,46 +22,39 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Bhasa, Svapnavasavadatta",
-      "url": "https://openlibrary.org/search?q=Bhasa%2C%20Svapnavasavadatta",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Bhāsa, Svapnavāsavadattam (The Dream of Vasavadatta), M. R. Kale & L. S. Bhandare edition with Sanskrit commentary and English translation, Motilal Banarsidass",
+      "url": "https://www.motilalbanarsidass.com/products/svapnavasavadatta-of-bhasa-edited-with-a-short-sanskrit-commentary-english-translation-and-critical-notes",
+      "note": "剧本人物：犊子王优陀衍那、阿般提王女婆苏婆达多、大臣约甘达拉衍那；林火失散、梦境重逢的剧作框架依此本核对。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Bound Lover",
-      "url": "https://www.britannica.com/search?query=The%20Bound%20Lover",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Svapnavasavadattam, DBpedia entry on the Sanskrit play by Bhāsa",
+      "url": "https://dbpedia.org/page/Svapnavasavadattam",
+      "note": "核对剧作年代、六卷结构与优陀衍那—婆苏婆达多故事归属，作为文本背景参照。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: horse",
-      "url": "https://www.metmuseum.org/art/collection/search?q=horse",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "The Elephant of Maharana Jai Singh of Mewar Catches a Horse by the Tail, c. 1680, Cleveland Museum of Art (314442)",
+      "url": "https://www.clevelandart.org/art/314442",
+      "note": "印度宫廷绘画中的马与象，作本篇夜逃坐骑与巡夜象队的同文化圈器物参照；画面绘拉杰普特题材，不绘剧中人物。"
     }
   ],
   "image_ids": [
     "cma-314442-vasavadatta-udayana",
     "cma-314232-vasavadatta-udayana",
-    "met-37955-rama-hermitage"
+    "cma-314378-savitri-satyavan"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The Elephant of Maharana Jai Singh of Mewar (r. 1680–98) Catches a Horse by the Tail",
+    "Cleveland Museum of Art, CC0: Elephant Catches a Horse by the Tail",
     "Cleveland Museum of Art, CC0: Caparisoned Elephant and Horses",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Bharata and Shatrughna set out from Ayodhya"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

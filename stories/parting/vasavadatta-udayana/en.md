@@ -1,45 +1,19 @@
 # The Bound Lover
 
-## I
+Night lay over the walls of Ujjayini. Vasavadatta pressed a lute into Udayana's hands. The instrument was old, its pegs polished bright; her fingertips rested on its rim a moment before letting go. The watch drum sounded once outside the window; no one moved in the colonnade. She wore a man's short tunic, her hair drawn tight and covered by a hood; he carried a short sword at his waist and traveling sandals on his feet. A lamp burned on the table, its flame pushed sideways by a draft through the hall, and their shadows overlapped once on the wall.
 
-The Bound Lover is a play, set in South Asia around the 5th century. It begins with an ordinary moment: In the palace of Ujjain, Princess Vasavadatta loves Udayana; her father promises her to another man. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+Udayana was king of Kaushambi. As the drama tells it, he had been brought by a stratagem to the capital of Avanti and kept in the palace, a guest in name, his movements watched in fact. Vasavadatta, daughter of King Pradyota, watched him often from the court. He could play the lute; when a piece ended, the attendants in the hall fell quiet, and even the birds outside the window could be heard. She listened behind a curtain, once and again, and the attachment settled in her before she named it. She knew how it looked: he a captive prince from abroad, she a princess of a neighboring realm, the treaties between the two states standing between them, and every maid in the palace her father's ears. On the rare occasions they met, it was across a banquet table, their eyes touching and moving apart again.
 
-## II
+Messages passed between them for some days. The words she sent out were short: if they were to go, it must be at night. His reply was plain: which wood they would rest in outside the city, who would meet them there. His old minister Yaugandharayana had the horses waiting beyond the walls; dry bread and water skins were made ready one by one. None of this calculation was noticed inside the palace. She sorted through what she could take from the household, and in the end kept only a few close garments; the rest of her jewelry stayed under the dressing chest, untouched.
 
-To understand The Bound Lover, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+They left by the side gate of the rear garden. The hinge had been oiled beforehand, so it gave no sound. They went along the wall, past an abandoned well, gravel crunching underfoot. At a breach in the garden wall, a patrol of guards passed outside with lanterns, their boots on the stone road, half a sentence of talk drifting over, as though checking tonight's door keys. The two of them crouched in the shrubbery at the wall's base; the lantern light swept the top of the wall, and they did not rise until the footsteps had drawn away. Her palms were wet; she wiped them on her skirt.
 
-## III
+The horses were readied at a bamboo thicket outside the city. Two horses, one with an old saddle, the other carrying two cloth bags: dry bread, water skins, a few changes of clothes. Vasavadatta swung onto her horse and tested the reins, steadier than he had expected. Five or six li out, they met a night patrol's elephant column; the tread shook the ground, lamps hanging from the hooks on the elephants' trunks. They reined aside into a dry ditch by the road; the elephants passed one after another, the copper bells on their backs swaying. She held her breath, hearing her own heart beat hard, until the last elephant's shadow had rounded the slope.
 
-She dresses as a man and rides out of the city; Udayana waits in the forest. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Bound Lover, that is where the ordinary and the irreversible meet.
+They rode through the night for several dozen li. At dawn they unsaddled at the edge of a forest and let the horses graze. She leaned against a tree, dew on her shoe soles, her fingers cold. Udayana took the lute from his shoulder and laid it on his knee, plucking one string; the sound scattered through the woods. Neither spoke much, only listened to the birds and the wind. He asked if she regretted it; she shook her head and bit a grass stem. The drama notes that they changed horses once on the road, and the cloth bags never left the saddle.
 
-## IV
+At noon they rested at a ruined pavilion outside which ran a small stream. She squatted by the water to wash her hands when distant hoofbeats sounded; both fell silent at once, watching from behind a pillar. The passersby were a merchant caravan with pack mules, who paid no attention to the pavilion. Only after the caravan had gone did he hand over the water skin; they drank from the mouth in turn, the water tasting of the hide.
 
-What keeps The Bound Lover alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Afterward came the separation. Both legend and play carry a forest fire: when the blaze rose, the two were parted in the confusion. She was carried out of the fire by others; on his side, the news that reached him was only that she had vanished, and the word went that she had died in the flames. Udayana married again afterward, and the affairs of state went on, but in the still of night he often dreamed of her. The play opens on just such a dream: she is still in the court, the curtain half rolled, and he plays that piece once more, the notes exactly as they had sounded in the hall of Avanti.
 
-## V
-
-The turn in The Bound Lover is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-They marry; later he is captured by an enemy king, and she goes to rescue him. Then the narrative closes the door quietly: a sung episode at a temple fair keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Bound Lover was later told as a play, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a sung episode at a temple fair preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread The Bound Lover, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The Bound Lover survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Bound Lover end another way? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Bound Lover alive.
-
-## XI
-
-The Bound Lover leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Bound Lover is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+He woke with the lamp burning. He sat on the edge of the bed, his hand on the lute. The words he had nearly spoken in the dream stayed in his throat after waking; he said them to no one. The old lute was left in a corner of the palace; its strings went slack for lack of playing. What passed in that forest fire survives only in the verses and dialogue of the play.

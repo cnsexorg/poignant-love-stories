@@ -1,45 +1,21 @@
 # The Bridge of the Seventh Night
 
-## I
+The loom had just fallen silent when the Weaver Princess set her shuttle on the cloth and smoothed the hair falling to her shoulder. The celestial river ran past the loom, its water moving evenly, stars scattered across the surface like broken light. On the opposite bank the pasture lay dim; the Cowherd leaned beside his cattle, reins in hand, looking across the river. The two kept their distance, neither speaking first.
 
-In East Asia beyond China in a period the sources leave deliberately vague, The Bridge of the Seventh Night begins to be told. It does not pretend to be a document: By the river of heaven, the Weaver weaves and the Cowherd tends cattle; they see each other across the water. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The Weaver Princess was the daughter of the Heavenly Ruler. Her daily work was weaving heavenly cloth by the river's edge. The weft passed inch by inch through the warp, the loom sounding day and night, the finished cloth spreading across the sky with the cloud cover. Her father found her a husband: the Cowherd, a young man who drove his herd across the pasture each day. At first the marriage went well. The princess put aside her loom to keep house, and the cowherd grew careless of his cattle; the animals strayed into neighbors' fields and he did not hurry to bring them back. In time dust gathered on the loom, and the herd grazed scattered on the slope, no one to gather them in.
 
-## II
+When the Ruler saw how things stood, he was angered. He called the two before him and said that at this rate both their duties would be neglected. So he drew a celestial river between them, parting the pair: the princess went back to her loom on the west bank, the cowherd returned to his pasture on the east. There was no bridge across the water, no boat either; through the light on the waves they could only make out each other's distant shadow. The sun rose and set, the stars changed once and again, the grass on both banks turned green and yellow.
 
-The world inside The Bridge of the Seventh Night has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+The princess worked the weave as she had always done: the weft drawn through the warp thread by thread, stray ends trimmed from the cloth, a line pulled apart and restarted when it went wrong. River clams opened and shut in the shallows, fish slid along the bottom, and sitting at her frame she could hear the water over pebbles. The cowherd on his side rode the pasture fence from one end to the other, counting his herd, watching the grass thin where the cattle had grazed it down.
 
-## III
+Often the princess sat at her loom, shuttle in hand, her gaze drifting to the water. She remembered the days before the marriage: the loom sounding from dawn into night, one cloth after another coming off the frame. Now the shuttle rested on the loom, a thin film of star dust settling over it. The cowherd across the river did not speak either; he wound the reins around his wrist and watched the water. What lay between them was no courtyard wall, no difference of birth, but a whole stretch of celestial current that neither could swim across.
 
-They marry and stop working; the Heavenly Emperor separates them and allows one meeting a year, on the seventh night of the seventh month. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Bridge of the Seventh Night is not whether they dared, but whether there was anywhere left to stand after daring. For The Bridge of the Seventh Night, that is where the ordinary and the irreversible meet.
+The tradition says the Ruler relented at last and allowed them one meeting a year, fixed for the night of the seventh day of the seventh month. On that night the stars burn brighter than usual, the river wind carrying the chill of dew off the water. The princess walked to the bank early, her skirt lifted by the breeze. The cowherd waited on the opposite side, the cattle behind him, breath steaming in the air.
 
-## IV
+To keep the appointment they had to cross the river. There were no stones in the water, no planks of a boat; the bridge for them was a flock of magpies. The birds flew in from every direction and settled above the water, wing against wing, tail feather against tail feather, stacking into a bridge now long, now short. The princess lifted her skirt and stepped onto the first bird's back; the bridge swayed, and she steadied herself, stepping toward the far shore one bird at a time. The water sounded beneath her feet, the stars hanging low, close enough to touch.
 
-What keeps The Bridge of the Seventh Night alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Halfway across, a river gust drove over, and her foot slipped; she nearly went down into the water. The cowherd reached from the other side and caught her wrist, pulling her upright. The two stood on the magpie bridge a moment, breath short. He said that he had waited through another year to reach this night. She nodded, her eyes warm, and asked whether the herd had kept well this year. Neither spoke of the days spent across the river.
 
-## V
+The night was not long. They sat at the edge of the bridge and talked: of the new cloth the princess had woven, of the calf the cowherd had raised, of the rain on the pasture opposite. The river wind passed in waves, the stars slowly slanting west. Before dawn broke, the magpie bridge scattered again, the birds flying off one by one, leaving only water light and star shadow on the surface. They turned apart and went back to their own banks, waiting for the next seventh night of the seventh month.
 
-Nothing breaks all at once. In The Bridge of the Seventh Night, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-That night magpies build a bridge; if it rains, the bridge cannot form. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Bridge of the Seventh Night was later told as a folktale, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What an entry in a temple death register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Bridge of the Seventh Night to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Bridge of the Seventh Night survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Bridge of the Seventh Night end another way? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Bridge of the Seventh Night alive.
-
-## XI
-
-What stays from The Bridge of the Seventh Night is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Bridge of the Seventh Night is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Today, when Tanabata is kept in Japan, colored slips of paper are hung by rivers and under trees; wishes are written on them, and in the wind the papers rustle against the bamboo branches. After dark people walk along the river and look up for the two stars that face each other across the sky. The river flows as before; the bridge rises only on that one night of the year, built from the magpies' wings.

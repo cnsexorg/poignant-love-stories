@@ -1,45 +1,19 @@
 # The Torch at the Window
 
-## I
+Late at night, Jessica leaned on the window sill, listening to footsteps in the street. Torchlight came round the end of the lane, one lamp after another, warming the stone paving. Wind off the canal carried the smell of water and singing from a tavern far off. She pushed the casement open a crack and felt in her sleeve for the men's clothes folded there: a short doublet, a soft cap, altered through the night. Below in the alley, someone called her name in a low voice; she answered, the sound little more than a breath.
 
-In Europe, in 1596—this is the setting of The Torch at the Window, not a date in an archive. The narrative begins with a small moment: On a Venetian night, Jessica stands at her window; below, Lorenzo holds a torch. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+She was Shylock's only daughter. Her father sat indoors reckoning accounts, the abacus beads clicking, and kept a tight watch over her; the maids and servants in the house were all under his hand. She saw few outsiders, and when guests called she could only watch from behind a curtain. Meals were sent up from the kitchen, needlework done in her room, and her days passed like someone shut in a cage. Her father, in letters and in talk alike, taught her to distrust Christians: smooth words from strangers, and nothing of the household's goods must fall into their hands. Jessica listened, but another thought had been growing in her all the while.
 
-## II
+The one she had fixed on was Lorenzo, a friend of Bassanio, an open-spoken Christian. Messages passed between them through the household servant Launcelot, who carried a letter from Jessica. She wrote in it that her father was going out to a banquet that night, which would be the best chance; which window, which wall, and where the ship waited, all set out plainly. Lorenzo sent word back that he would come with friends and torchbearers to take her off, telling her to be ready and carry no heavy load.
 
-The Torch at the Window is a play, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+Much stood between them: her father's temper, the house's rules, the faiths on each side, and the hard question of where a woman could go once she left. She knew that once she took this step, her father would come home to an empty room; yet staying in the house, the days would only grow more close. In daylight she picked the jewelry one piece at a time into the bottom of a casket, counted a jar of ducats, wrapped them in cloth, and pressed the bundle on top. A few valuable stones were wrapped separately and sewn into the lining of the men's doublet. Before leaving, she tied her hair tight before the mirror and pulled on the doublet; the figure in the glass could not be read as a woman in disguise.
 
-## III
+The appointed hour came. Lorenzo gathered his friends below her window, along with servants carrying torches. The torchlight swayed on the wall, figures moving in shadow, some laughing in low voices. Jessica lowered a heavy casket out of the window first, ducats and jewels inside; someone below caught it, put it into a traveling bag, and weighed it in his hand. Then she climbed over the sill and slid down; her hand scraped on the stone wall, and her boot struck the paving in the alley, a small sound, and she flinched at it all the same.
 
-She dresses as a boy and takes her father’s gold and jewels; they board a boat for Belmont. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Torch at the Window, that is where the ordinary and the irreversible meet.
+Just past the alley mouth, a servant from the neighboring house came out with a lamp to empty a basin. The two of them pressed into the shadow at the wall's base and waited until the servant shuffled back indoors and the door shut, before they went along the wall toward the street corner. The noise of the torch party covered their footsteps; guests returning from a banquet were still abroad, shouting and laughing in waves, and no one paid the two half-grown "boys" any mind. Lorenzo walked ahead, glancing back now and then to see she was following.
 
-## IV
+Halfway along, another near thing happened. Some guests at Shylock's house broke up earlier than expected, and servants saw them out with lamps, coming across the opposite corner. Lorenzo pulled Jessica into a doorway; she heard the party pass before them, wine on their breath, farewells exchanged. She gripped his sleeve, knuckles white, and did not let go until the lamp shadow had rounded the corner of the house. Her heart was still beating hard in her chest.
 
-Tellers of The Torch at the Window often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+They went around to the mooring where the ship waited. Night mist lay on the water; the boat was ready, its rope coiled on deck, the boatman waiting by the side. Once aboard, Jessica looked back at the rooftops of the city, torches scattered like sparks through the lanes. The pole pushed off the bank; the night wind slid her soft cap backward. She held the cap down and did not look again at her father's house. Water divided along the hull, and the harbor lamps withdrew one by one behind them.
 
-## V
-
-Nothing breaks all at once. In The Torch at the Window, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-Her father rages in the city; she is already another man’s wife. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a parish register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Torch at the Window are rarely the people who lived it. They shape it into a play and choose details according to their own time; a line in a parish register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Reread The Torch at the Window, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Torch at the Window today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Torch at the Window have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Torch at the Window alive.
-
-## XI
-
-What stays from The Torch at the Window is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Torch at the Window is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Later she went with Lorenzo to Belmont, and the two were married, settling their life there. A colonnade ran through the garden, where they could walk at dusk; she no longer kept to a single room. Shylock came home to an empty room, found the daughter gone and a chest left bare, angry and bereft, and asked after her whereabouts on every side. Jessica rarely spoke of those days afterward. She still kept a ring that had belonged to her mother, Leah, an old piece stored at the bottom of her chest. The tradition says this ring was later traded for a monkey, and never bought back. Where the ring ended, the town gossip stopped short and would not say more.

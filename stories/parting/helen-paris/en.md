@@ -1,45 +1,21 @@
 # Helen Boards the Ship
 
-## I
+In the harbor at night there was only the creak of rope against timber. Helen stood at the ship's side, one hand clenched on the handle of a jewel chest, inside which were her own woven cloths and a few pieces of jewelry. The wind came off the sea in cross gusts, slapping the sail's loose corners against the yard. A handful of oil lamps lay scattered along the wharf, their light swallowed by the damp air so that it did not carry far. She looked back toward the shore of Sparta: the palace lay dark on the slope, no lamp in any window.
 
-In Europe, in a period the sources leave deliberately vague—this is the setting of Helen Boards the Ship, not a date in an archive. The narrative begins with a small moment: On the Spartan coast, Paris hides his ship in a small bay; he comes to Helen with the judgment of the golden apple. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+She was the wife of Menelaus, queen of Sparta. Paris, also called Alexandros, was son of Priam, king of Troy, sent across the sea on his father's errand. In the legend, the goddess Aphrodite had promised him the most beautiful of mortal women. His party stayed in Sparta for many days; the palace feasted, the hippodrome was watched for the horse races, and the host received them as guests should be received. Menelaus had treated her well. Every person in the city knew her face; oaths and the standing of a guest weighed between the two of them.
 
-## II
+The turning came in a high chamber of the palace. The epic sings that the goddess called Helen down from the wall to Paris's room and set a chair for her before him. Helen sat, her eyes turned aside, and reproached him first: a man who had come back from the fighting ought to have died under spear and arrow, why had he returned here. Her words were cold, but she did not rise to leave. Paris said something low beside her, and the ship was fixed to leave at first light next day.
 
-The world inside Helen Boards the Ship has rules, but they are the rules of a an epic, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+She had slept lightly for several nights before this. The maid brought honeyed wine; she tasted only a sip, and whenever someone passed under the window she let the words stop. She knew which step she was crossing would close the door behind her: husband, city, the standing of half a lifetime, all of it would have to stay on shore. Yet sitting in her room, hearing Paris and his servants packing their gear in the next chamber, she had gripped her hands tight on her knees and never sent anyone to raise the alarm.
 
-## III
+They moved before the sky had cleared. The jewel chest was carried aboard first, followed by a bundle of tied packs; Paris's gifts and spare robes took up half the cabin. Helen wore a plain outer wrap, a single hairpin in her hair. The gangplank was narrow; she lifted her skirt and crossed, the boards giving a soft sound underfoot. At the far end of the wharf, a night patrol of guards passed with lanterns, their boots on the stone quay. Helen stepped back into the shadow of the awning and stood there until the light had walked off along the quay before she put her wind-tousled hair back behind her ear.
 
-Menelaus is away; Helen boards the ship and looks back once at the palace. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Helen Boards the Ship is not whether they dared, but whether there was anywhere left to stand after daring. For Helen Boards the Ship, that is where the ordinary and the irreversible meet.
+Another near thing came before they cast off. A dog on the neighboring vessel heard the movement and gave a low bark. The coxswain checked it under his breath, and the rope coils were laid one by one on the deck. The wind lifted a corner of the tarpaulin, revealing the tied packs inside. Helen shifted the jewel chest closer to her feet; its corner knocked the plank, loud in the still night. She held her breath, listening for any answering voice on shore. There was only the wave against the hull, once, then again.
 
-## IV
+The ship drew away as the sky paled. The oars entered the water in ranks, and the harbor pillars slipped backward. The wind at sea was harder than on land, its salt filling the collar of her robe. She sat down against the rail, and the mountains of Sparta settled into a gray ridge in the morning fog. Her household would not find her room empty until the maids came in to dress her. The surviving account says nothing of anyone riding after them along the coast, nothing of which fast ship first caught sight of this sail.
 
-Tellers of Helen Boards the Ship often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The crossing was not short. The tales say Paris carried off treasure from the Spartan palace; the ship put in at several islands before turning toward the harbor of Troy. The sun was harsh at sea, the deck boards hot enough to burn the feet, and the night brought a chill; she pulled her wrap tight and curled up beside the packs. Only after they had reached Troy did Menelaus learn the news. He first sent envoys to demand his wife back, then traveled through the Greek states, calling the chiefs who had sworn the oath to gather an army. Fleets assembled, a city was besieged, many died in the fighting; in the sung tradition these are kept as an outline, not told one by one.
 
-## V
+When the ship made the Trojan harbor, welcoming voices rose from the shore. Helen sat at the cabin opening with her arms around her knees, her outer wrap damp with sea spray. She did not look back toward Greece again.
 
-Nothing breaks all at once. In Helen Boards the Ship, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-The ship sails, and the kings of Greece begin to gather. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Helen Boards the Ship was later told as an epic, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a parish register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread Helen Boards the Ship, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Helen Boards the Ship today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Helen Boards the Ship have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Helen Boards the Ship alive.
-
-## XI
-
-What stays from Helen Boards the Ship is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Helen Boards the Ship is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+That harbor still faces the open sea. At dusk the late tide comes in over the stone beach on time, the wind driving off the water with its salt smell. Now and then a small boat leaves the harbor, its sail moving low across the water, as it did long ago; and no one can tell whether the person aboard is going to an appointment or running away.

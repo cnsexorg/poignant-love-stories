@@ -1,45 +1,19 @@
 # The Night Flight
 
-## I
+Deep in the night, Zhuo Wenjun tied a small bundle shut in her chamber. Two padded jackets and a cloth skirt were folded inside, and she had slipped a pair of earrings from her dressing box into her sleeve. The lamp on the table had burned down to a thin thread of oil; the flame sat low, and the paper window was frosted at the edges by shadows moving in the courtyard. She listened: no step in the corridor, her maid asleep in the outer room, breathing evenly. That day the Zhuo household had entertained guests, and Sima Xiangru had sat among them with a qin in his arms, playing two pieces. The wood was paulownia, the strings quiet, yet each line wound its way into the listener's chest.
 
-In the 2th century BCE, in China, The Night Flight begins without ceremony: On a night in Linqiong, Zhuo Wenjun leaves her home with a single bundle. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+Zhuo Wangsun was among the richest men in Linqiong, his granaries and shop holdings filled to the rafters. Wenjun, his daughter, had been married once; her husband had died, and she had come home to her parents' house to mourn. Matchmakers had called several times, sitting in the front hall and laying out family standing, bride-price, and prospects for her father one by one. No one had come to ask her what she herself wanted. In a house like that, a daughter's destination had to satisfy her father's face first and the clan's rules next; what a widow carried in her own heart came last.
 
-## II
+Xiangru was a traveler from Shu, a guest of the local magistrate. On the day of the banquet, the two inner courtyards were full of guests. After the wine had gone round, the magistrate asked him to play. He made no excuse, tuned the strings, and set his fingers down. Wenjun stood behind a screen, watching through the crack: a long, plain-clothed stranger, bent over his instrument, his eyes not drifting once to the roomful of wealthy men. The second piece softened, as though someone were speaking across a courtyard to a single listener. She held the screen frame with both hands, and her palms were wet.
 
-The world around The Night Flight was not neutral. Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Night Flight begins there, not in feeling but in permission.
+After the banquet, Xiangru stayed at an inn in town. Wenjun waited until the maid in the outer room had fallen asleep, then pushed her door open and went along the wall to the corner gate. It had not been bolted fast during the day. She put her head out first, listened to the lane, and slipped through. The alley was deep; the night dew on the stone slabs made them slick. At the second turning, a lantern swung toward her—a night watchman, his clapper in the other hand. She pressed herself into a doorway, and the lantern light slid over the stone wall; the steps drew near, passed, and faded away with the clapper striking the third watch.
 
-## III
+The inn door was knocked three times. Xiangru opened it in his robe, saw her, and glanced back first toward the servants' quarters. They packed in low voices: his qin was wrapped in a cloth sack, the bundle was gathered up, and several scrolls from the table went into a bag. The horse had been hired from the inn and stood saddled in the stable. They left by the rear yard, where firewood was stacked along the wall, the moon cut into a narrow strip by the eaves. Near the stable, a servant who had risen for the night came out with a wooden basin. The two of them crouched behind the woodpile until he had splashed the water out and gone back shuffling indoors; only then did they lead the horse out.
 
-Sima Xiangru waits at the inn; they ride back to Chengdu with little money. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Night Flight, that is where the ordinary and the irreversible meet.
+They passed the city gate of Linqiong before dawn. The horse carried both of them along the post road toward Chengdu. Morning mist rose off the fields and beaded the horse's tail. She looked back; the walls of Linqiong lay buried in the fog, a single black outline. The household would not discover she was gone until daylight. The record that survived says nothing of anyone riding after them, nothing of a family party calling them back at a pass. The ride had been hurried; the bundle jolted on the horse's back, the cord of the qin sack worked loose once, and she had to retie it with fingers gone stiff with cold.
 
-## IV
+In Chengdu, Xiangru's home held four walls and nothing else. Gray dust lay on the beams, the stove was cold, a mat was spread on the floor, and there was not one decent chest in the corner. They lived off what they had brought; the money was soon nearly gone. Wenjun took the earrings from her sleeve and pawned them for rice. After a long stretch of this, she spoke at last: he ought to take her back to Linqiong, where borrowing a little capital from the brothers would keep them going, instead of starving here. He agreed.
 
-Tellers of The Night Flight often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+They went back to Linqiong, sold every carriage and horse they had, and rented a wine shop on the street. Wenjun stood behind the counter selling wine, an apron tied at her waist, passing bowls and cups out to customers; the smell of wine mixed with the earthy reek of the gutter down the half street. Xiangru put aside his long gown and wore a coarse loincloth, washing cups and vessels in the market square alongside the hired hands. When Zhuo Wangsun heard the news, he shut his doors in anger, feeling that his daughter and her husband had thrown the family name onto the street. Local men of standing and the clansmen came round again and again, persuading him that things had gone this far and he might as well let her have her way. He yielded: he gave her a hundred servants, a million cash, and the bridal clothes and goods that should have been hers at marriage.
 
-## V
-
-Nothing breaks all at once. In The Night Flight, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-Later they open a wine shop in Linqiong; she stands behind the counter, and her father refuses to see visitors. Afterward, the world of The Night Flight goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Night Flight, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell The Night Flight are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a line in a local gazetteer keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Night Flight again, and the ending matters less than the reason they found in the 2th century BCE, in that particular place. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The Night Flight survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Night Flight end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Night Flight alive.
-
-## XI
-
-What stays from The Night Flight is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Night Flight is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+With these, Wenjun returned to Chengdu, bought fields and built a house, and the two lived as people of means. The qin stayed on the table in the new house; when the strings slackened, they were tightened again. The small bundle she had carried out of the Zhuo house went under the dressing chest; the jackets were replaced once, the skirt's hem worn thin and stitched again, and the empty space in the box filled with the cloth her father had sent. The qin and the chest remained with the house in the old Chengdu residence. Where they passed on to afterward, no record says.

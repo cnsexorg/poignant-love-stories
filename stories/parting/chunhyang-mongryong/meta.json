@@ -22,23 +22,23 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "《春香传》",
-      "url": "https://archive.org/search?query=%E3%80%8A%E6%98%A5%E9%A6%99%E4%BC%A0%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "《春香歌》（Chunhyangga），朝鲜盘索里传统曲目，DBpedia 曲目记录",
+      "url": "https://dbpedia.org/page/Chunhyangga",
+      "note": "春香为妓生之女、李梦龙为两班子弟，园中相识、夜下定盟、别离、拒侍受刑、御史归来团圆，依盘索里口传传统核对；原始唱词无单一写定作者，正文传说细节按曲目通行情节处理。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Tale of Chunhyang",
-      "url": "https://www.britannica.com/search?query=The%20Tale%20of%20Chunhyang",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Gathering among the Members of Office Censor-General, 1700s, hanging scroll with calligraphy, Cleveland Museum of Art (159835)",
+      "url": "https://www.clevelandart.org/art/159835",
+      "note": "朝鲜王朝官场人物题材卷轴，作本篇两班子弟与官场背景的同文化圈参照；画面不绘春香一行。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Bridal Robe (Hwarot), late 1800s, silk satin weave, Cleveland Museum of Art (98884)",
+      "url": "https://www.clevelandart.org/art/98884",
+      "note": "朝鲜王朝后期婚服，作本篇婚礼与女子服饰的同文化圈参照。"
     }
   ],
   "image_ids": [
@@ -55,6 +55,6 @@
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

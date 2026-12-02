@@ -1,7 +1,7 @@
 {
   "id": "parting-elopement-yennenga-riale",
   "title_zh": "耶嫩加的逃亡",
-  "title_en": "Yennenga’s Flight",
+  "title_en": "Yennenga's Flight",
   "door": "parting",
   "collection": "elopement",
   "collection_order": 8,
@@ -22,39 +22,39 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "Mossi oral tradition, Yennenga legend",
-      "url": "https://archive.org/search?query=Mossi%20oral%20tradition%2C%20Yennenga%20legend",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Mossi oral tradition: legend of Princess Yennenga, DBpedia legend record",
+      "url": "https://dbpedia.org/page/Yennenga",
+      "note": "耶嫩加为达贡巴王纳巴·内德加之女、善骑射，与父争执后骑公马北走，遇猎人里亚莱，生子韦德拉奥果，为莫西人始祖；口传情节依此记录核对，传说细节正文以“传说里讲”标注。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Yennenga’s Flight",
-      "url": "https://www.britannica.com/search?query=Yennenga%E2%80%99s%20Flight",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Joseph Ki-Zerbo, The Oral Tradition as a Source of African History, Cambridge University Press",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/669BFB1CC918E306AD31E11BA3F98EFA/S0392192100307386a.pdf/oral_tradition_as_a_source_of_african_history.pdf",
+      "note": "作为非洲口述传统与王国起源叙事的学术背景参照，用于区分传说层与可考史事；本篇不把神话人物当作信史人物处理。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Head of a Hobbyhorse (korèdugaso), late 1800s–early 1900s, wood and iron, Cleveland Museum of Art (115160)",
+      "url": "https://www.clevelandart.org/art/115160",
+      "note": "西非木雕马首，作本篇坐骑与骑乘母题的同文化圈器物参照；雕刻不绘耶嫩加本人。"
     }
   ],
   "image_ids": [
-    "cma-152343-yennenga-riale",
-    "cma-165164-yennenga-riale",
-    "cma-163075-yennenga-riale"
+    "cma-115160-village-of-ancestors",
+    "cma-168759-bayajidda-daurama",
+    "cma-168757-bayajidda-daurama"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Male Figure",
-    "Cleveland Museum of Art, CC0: Altar figure (onílé)",
-    "Cleveland Museum of Art, CC0: Wall Hanging (msimsim)"
+    "Cleveland Museum of Art, CC0: Head of a Hobbyhorse (korèdugaso)",
+    "Cleveland Museum of Art, CC0: Female Figure of a Pair",
+    "Cleveland Museum of Art, CC0: Pair of Figures"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《耶嫩加的逃亡》以布基纳法索·达贡巴的战乱与离散为背景，相关段落只作概述，不描写战斗与死亡细节。",
-  "content_note_en": "In \"Yennenga’s Flight\", conflict and migration frame the story. The narrative does not dwell on battle or death.",
+  "content_note_en": "In \"Yennenga's Flight\", conflict and migration frame the story. The narrative does not dwell on battle or death.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

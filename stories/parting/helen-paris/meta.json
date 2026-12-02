@@ -22,46 +22,39 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "Homer, Iliad; Apollodorus, Library",
-      "url": "https://archive.org/search?query=Homer%2C%20Iliad%3B%20Apollodorus%2C%20Library",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Homer, Iliad, Book III, Theoi Classical Texts Library (Murray translation)",
+      "url": "https://www.theoi.com/Text/HomerIliad3.html",
+      "note": "伊利亚特第三卷海伦在城楼、被女神引至帕里斯房间、海伦当面责备帕里斯一场，本文宫廷相见与对话态度依此核对。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Helen Boards the Ship",
-      "url": "https://www.britannica.com/search?query=Helen%20Boards%20the%20Ship",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Pseudo-Apollodorus, The Library, Epitome 3, English translation (Thanos Apollo edition)",
+      "url": "https://bebliotheca.thanosapollo.org/en/epitome--apollodorus.html",
+      "note": "核对帕里斯访斯巴达、劝海伦同走、携财物渡海往特洛伊，及墨涅拉奥斯聚兵远征的情节走向；传说异文在正文中标注。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: ship",
-      "url": "https://www.metmuseum.org/art/collection/search?q=ship",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Box Mirror with Head of Athena, Greek, Cleveland Museum of Art (147041)",
+      "url": "https://www.clevelandart.org/art/147041",
+      "note": "希腊古典时期铜镜，作斯巴达宫室妆奁器物的同文化圈参照；画面不绘海伦本人。"
     }
   ],
   "image_ids": [
     "cma-147041-helen-paris",
-    "cma-156754-helen-paris",
-    "met-338013-dido-departure"
+    "cma-136898-european-emigrant",
+    "cma-156754-helen-paris"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Box Mirror with Head of Athena",
-    "Cleveland Museum of Art, CC0: Dancing Satyr Group",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "Cleveland Museum of Art, CC0: Navicella; Two Drawings of Ships",
+    "Cleveland Museum of Art, CC0: Dancing Satyr Group"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《海伦上船》的背景是希腊·斯巴达的冲突与迁徙，涉及死亡的部分以概述处理。",
   "content_note_en": "\"Helen Boards the Ship\" takes place amid war and loss; the violent passages are summarized rather than depicted.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

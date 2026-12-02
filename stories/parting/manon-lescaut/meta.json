@@ -22,46 +22,39 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Abbe Prevost, Manon Lescaut",
-      "url": "https://openlibrary.org/search?q=Abbe%20Prevost%2C%20Manon%20Lescaut",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Abbé Prévost, Manon Lescaut (1731), Project Gutenberg EBook #468, English translation",
+      "url": "https://www.gutenberg.org/ebooks/468",
+      "note": "格里厄与玛侬在亚眠相识、连夜乘车赴巴黎、巴黎数年的挥霍与赌局、两度入狱、发配路易斯安那及沼泽中病逝，依小说情节核对；对白为情境重构，未伪造原话。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Carriage",
-      "url": "https://www.britannica.com/search?query=The%20Carriage",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Manon Lescaut, Antoine François Prévost, Alma Classics / Bloomsbury edition page",
+      "url": "https://www.bloomsbury.com/us/manon-lescaut-9781847498144/",
+      "note": "核对小说 1731 年初版即遭查禁、1753 年修订本的文本背景与现代学界版本信息。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: carriage",
-      "url": "https://www.metmuseum.org/art/collection/search?q=carriage",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Prisoner of War Writing a Letter, 1910s, lithograph, Cleveland Museum of Art (107063)",
+      "url": "https://www.clevelandart.org/art/107063",
+      "note": "狱中写信题材版画，作本篇监禁与离散段落的同文化圈参照；画面不绘格里厄或玛侬。"
     }
   ],
   "image_ids": [
     "cma-107063-manon-lescaut",
-    "cma-126769-manon-lescaut",
-    "met-360210-pyramus-thisbe"
+    "cma-135262-napoleon-josephine",
+    "cma-166699-eleanor-louis"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Prisoner of War Writing a Letter",
-    "Cleveland Museum of Art, CC0: Fight Between a Tiger and a Buffalo",
-    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe"
+    "Cleveland Museum of Art, CC0: Before the Race",
+    "Cleveland Museum of Art, CC0: Cross Section of the Hôtel de Ville, Ball of August 30–31, 1739"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《马车》写的是法国·巴黎的一段关系，丧亲与哀悼在其中若隐若现；叙述只保留情感轮廓，不描写死亡细节。",
   "content_note_en": "In \"The Carriage\", farewell and mourning shape the story. Passages involving death are summarized rather than depicted.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

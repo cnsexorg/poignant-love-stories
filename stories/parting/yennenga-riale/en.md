@@ -1,45 +1,19 @@
-# Yennenga’s Flight
+# Yennenga's Flight
 
-## I
+Before dawn had fully broken, Yennenga led her horse out through a side gate of the royal compound. A spear lay across the saddle, a bow slung at her shoulder, and a leather bag held water and dry bread. The hooves made little sound on the hard red earth. Inside the compound behind her, guards were changing the watch, torches flaring and dimming. She mounted, looked back once at the courtyard where her father lived, then pressed her heels into the horse and rode into the scrub to the north.
 
-In Africa, around the 12th century—this is the setting of Yennenga’s Flight, not a date in an archive. The narrative begins with a small moment: In the palace of Dagomba, Princess Yennenga mounts her horse and rides out of her father’s army; she will not marry the man he chose. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Morning at the court was spent reviewing the horses, afternoons listening to the elders recount the wars of the ancestors, evenings grinding blades beside the riders' fire. She was used to coarse grain and rough cloth, and her skill on horseback was not allowed to slip. Yet one thing sat tight in her chest: this life stretched out ahead with nothing new in it; the women around her would marry off one by one, and she ought to have a place of her own too. The more care her father lavished on her, the more she felt like an animal penned in, with every gate out of someone else's hand.
 
-## II
+She was the daughter of Naa Gbewaa, king of the Dagomba, raised in the royal court around Gambaga. As a girl she had not clung to the women's quarters to learn household work; she followed the cavalry instead, watching how they formed ranks and cast their spears. When she grew up she was the woman of the court who could lead riders: she handled a spear cleanly and could outride the swiftest hound. Her father relied on her and took her to councils and campaigns, yet the more he relied on her, the tighter he kept her at his side.
 
-Yennenga’s Flight is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+When the age for marriage came, matchmakers called one after another, and the king turned them all away. The tradition says he could not bring himself to part with a daughter who could fight, and would not give her to anyone else. Yennenga had her own wish: a household of her own, fields and cattle of her own, instead of staying forever in her father's court. She had raised it with him several times, and each time the conversation stalled between them. The rift between father and daughter deepened day by day.
 
-## III
+After that last quarrel, she made up her mind to go. Through the night she checked her arms: the spear point was sharpened, a fresh string on the bow, a few garments rolled into a small bundle and bound on the saddle. She said goodbye to no one in the household. Before dawn she pushed the side gate open a crack, led the horse out, and let the door close softly behind her.
 
-In the forest she meets the hunter Riale; he treats her wound, and she stays. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Yennenga’s Flight is not whether they dared, but whether there was anywhere left to stand after daring. For Yennenga’s Flight, that is where the ordinary and the irreversible meet.
+Not far from the capital lay a waste of acacia and tall grass. Morning mist hugged the ground, and dew on the blades wet the horse's hooves. About an hour on, dust rose in the distance, as though riders were coming along the track. She reined into a thicket and crouched over the horse's back, holding her breath. The party passed along the edge of the wood, hoofbeats drawing near and moving on, without stopping. Only when the dust settled did she take the road again, keeping north.
 
-## IV
+A second time a patrol crossed her path; she lay flat in a dry riverbed and let the footsteps and hooves pass along the bank, only raising her head when the silence settled. She slept under large trees on the way, riding by day and eating dry bread by the campfire at night, an animal hide wrapped around her against the cold. The plain was open; only antelope and birds passed close by. After several days the woods thickened, and by a spring she met a young hunter. His name was Rialé, a Mandé hunter who set traps and tracked elephants alone in the forest. At first he took the rider in the trim travel gear for a young man, and spoke to her, asking which road she had come by. Yennenga studied him from the horse: his manner was open, his hunting bow well kept. She told him where she came from, and only then did Rialé learn that the rider before him was a princess.
 
-If one object is to be found in Yennenga’s Flight, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+They made camp in the hunter's clearing. Rialé built her a shelter, and they hunted together and dried meat. In time the clearing became a household for the two of them. The tradition says they later had a son named Ouédraogo, a name meaning "male horse," in honor of the stallion on which his mother had fled. The boy grew up and visited his grandfather in Dagbon; his descendants multiplied and became the Mossi people of later times.
 
-## V
-
-In Yennenga’s Flight, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-Their son later founds the Mossi kingdoms. Then the narrative closes the door quietly: a name inside a drum pattern keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn Yennenga’s Flight into a folktale. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a name inside a drum pattern is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read Yennenga’s Flight to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Yennenga’s Flight today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Yennenga’s Flight be different? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Yennenga’s Flight alive.
-
-## XI
-
-What stays from Yennenga’s Flight is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Yennenga’s Flight is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Yennenga never returned to her father's court. She settled in the northern land, her spear and horse kept beside the shelter, and her people grazed and farmed across that plain. In what is now Burkina Faso she is still counted as the mother of the Mossi, and her story is told by the elders of the village to children sitting in a circle. The stallion that carried her across the waste lives on in the family name borne widely to this day.

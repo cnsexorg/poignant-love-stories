@@ -1,7 +1,7 @@
 {
   "id": "parting-elopement-krishna-rukmini",
   "title_zh": "鲁克米尼的马车",
-  "title_en": "Rukmini’s Chariot",
+  "title_en": "Rukmini's Chariot",
   "door": "parting",
   "collection": "elopement",
   "collection_order": 4,
@@ -22,46 +22,39 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "Bhagavata Purana, Book 10",
-      "url": "https://archive.org/search?query=Bhagavata%20Purana%2C%20Book%2010",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Bhagavata Purana, Canto 10, Chapter 53: Rukmini's Marriage, Rukmini carried away by Krishna, Wisdom Library",
+      "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128927.html",
+      "note": "鲁克米尼致信克里希纳、神庙途中被劫上马车、鲁克弥与诸王追击被击退、婚后居德瓦尔卡，依本章核对；信中求告大意出自本章。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Rukmini’s Chariot",
-      "url": "https://www.britannica.com/search?query=Rukmini%E2%80%99s%20Chariot",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Srimad Bhagavatam Canto 10 Chapter 53 Summary, Bhaktivedanta VedaBase",
+      "url": "https://www.vedabase.net/sb/10/53/summary.htm",
+      "note": "对校克里希纳应婆罗门信使之请赴昆丁那、当众携走鲁克米尼的情节顺序，用于核对人物关系与去向。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: chariot",
-      "url": "https://www.metmuseum.org/art/collection/search?q=chariot",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Jatayu hinders Ravana's chariot trying to prevent Sita's abduction, c. 1890, woodcut, Cleveland Museum of Art (162445)",
+      "url": "https://www.clevelandart.org/art/162445",
+      "note": "印度版画中的战车与劫夺场面，作本篇车马追逐的同文化圈参照；画面为罗摩衍那题材，不绘克里希纳一行。"
     }
   ],
   "image_ids": [
     "cma-137630-krishna-rukmini",
-    "cma-95470-krishna-rukmini",
-    "met-37955-rama-hermitage"
+    "cma-162445-krishna-arjuna",
+    "cma-137864-arjuna-draupadi-wedding"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The Raja’s son vows to sever his head and offer it to the image if he is united with the princess he has seen in the temple, from a Tuti-nama (Tales of a Parrot): Thirty-fourth Night",
-    "Cleveland Museum of Art, CC0: Rumal with Vishnu temple and subsidiary shrines",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Raja's son vows before the image to win the princess he saw in the temple, Tuti-nama",
+    "Cleveland Museum of Art, CC0: Jatayu hinders Ravana's chariot, Kalighat woodcut",
+    "Cleveland Museum of Art, CC0: The king gives his daughter in marriage, Tuti-nama"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

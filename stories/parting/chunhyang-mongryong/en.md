@@ -1,45 +1,17 @@
 # The Tale of Chunhyang
 
-## I
+In the garden of Kwanghallu on a spring day, peach blossoms lay scattered on the ground. Sung Chunhyang squatted by the stone path, breaking off a late azalea, petals caught on her sleeve. Beyond the garden wall a horse's hooves sounded and stopped before the tower. She looked up: a young nobleman stood in the willow shade, a page behind him. Wind rippled the pond, willow strands brushing his robe. Their eyes met in the garden; she looked down first, clutching the flower stem.
 
-In East Asia beyond China around the 18th century, The Tale of Chunhyang begins to be told. It does not pretend to be a document: At the Gwanghallu Pavilion in Namwon, Chunhyang sees Yi Mongryong; he is the magistrate’s son. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+Chunhyang was the daughter of Wolmae, a gisaeng of Namwon. Her mother moved in the entertainers' quarter, greeting guests one after another, but Chunhyang had learned letters and manners from a tutor as a girl, quiet in bearing, fine with needle and thread: she could embroider paired lotuses and write a neat small hand. The young man was Yi Mongryong, eldest son of the newly arrived magistrate of Namwon, a man of the yangban class. A hard rule stood between such a family and hers: yangban sons might travel and make friends, but a formal marriage had first to weigh the woman's birth. In the garden the two spoke a few paces apart; he asked what books she read, and she answered slowly, yet each word clear. He asked how she spent her days; she said embroidery, feeding the fish, sitting with her mother.
 
-## II
+When the talk reached Wolmae's ears, she called her daughter to the inner room and questioned her first. She had seen too many young masters in this place grow bored after a few days and drop the matter, leaving not even a word behind; she urged Chunhyang to think it through, not to stake both body and heart. Chunhyang kept her head down and did not change her answer. Wolmae sighed and turned to prepare wine. Mongryong sent a matchmaker, and the two pledged themselves in private by night. That night the lamp stood on the table, the paper window pale with moonlight; she slipped a gold ring onto his finger, and he gave her one of his own, saying they would know each other by it: wherever they went afterward, the ring stood for the person.
 
-The world inside The Tale of Chunhyang has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+For a while after, Mongryong came over under cover of night. The maid kept watch at the gate, coughing once when footsteps drew near. The two sat opposite each other by the lamp; he told her of the things he had seen in Seoul, she of the flowers in the garden. Once, as they talked in the yard, the lantern in the colonnade swayed in the wind and Chunhyang's mother came out of the inner room. The three stood in the lamplight a moment, no one speaking first. In the end she did not turn him away; she only told them to bolt the door at night, lest the watchman catch them.
 
-## III
+The turn came quickly. The magistrate's term ended and he was transferred to Seoul; Mongryong had to leave with the household. The departure was fixed at dawn. The night before, they sat until the lamp burned low. He said that once he was settled in Seoul, he would send for her, and asked her to wait patiently. Chunhyang packed his traveling bag, putting dry bread and a water skin into the bundle, folding a padded jacket on top. She saw him to the alley mouth; morning dew wet her shoe soles. Before the sky had cleared, the carriage and horse waited; he mounted, looked back at her once, and the horse turned the corner, the hoofbeats scattering.
 
-They pledge themselves; he goes to the capital with his father, and the new magistrate demands Chunhyang’s company; she refuses and is jailed. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Tale of Chunhyang, that is where the ordinary and the irreversible meet.
+She stayed in Namwon, waiting for that letter. The days passed; the peach blossoms in the garden fell and opened again. The new magistrate, Byeong, had not been long in post when he summoned her to a banquet. Chunhyang pleaded illness and refused to comply. The magistrate was angered; he had her seized and questioned, the whip falling on her, and she would not say one soft word, only that she had given her pledge to another and could not serve anyone else. She was thrown into prison; her mother sent clothes and food through the guards, weeping each time she visited. When the jailers changed shifts, they looked at her through the bars; she leaned against the wall, pale, her lips pressed tight.
 
-## IV
+Mongryong had not put her aside in Seoul. He studied and trained at arms, and the garden in Namwon and that night's lamp stayed with him. He later became a secret royal inspector, sent out from the capital to observe local rule. When he returned to Namwon, he disguised himself as an ordinary man, walking the streets and alleys, first gathering evidence of the new magistrate's abuses: extorting the people, taking serving women by force, passing crooked judgments. He noted one case after another, and only when he held the proof did he reveal his inspector's rank in the public court. The corrupt magistrate was taken down, Chunhyang was brought out of prison, and the two met before the court. This stretch of the ordeal is the longest in the pansori recitation; when the singing reaches her torture and her refusal to bend, the audience often weeps along.
 
-If one object is to be found in The Tale of Chunhyang, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
-
-## V
-
-Nothing breaks all at once. In The Tale of Chunhyang, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-Mongryong returns as a royal inspector, disguised as a beggar, and reveals himself in her cell. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Tale of Chunhyang are rarely the people who lived it. They shape it into a folktale and choose details according to their own time; an entry in a temple death register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Reread The Tale of Chunhyang, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The Tale of Chunhyang survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Tale of Chunhyang end another way? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Tale of Chunhyang alive.
-
-## XI
-
-The Tale of Chunhyang leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Tale of Chunhyang is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+When spring comes to Namwon, the peach blossoms outside Kwanghallu fall on the stone path as before. Whenever a performance of the Chunhyangga opens, the storyteller beats the drum and sings it segment by segment: the first meeting in the garden, the pledge by night, the parting at the ferry, the loyalty kept in prison, until the inspector returns and the two are reunited. What became of that pair of rings the lyrics do not say in detail; the blossoms in the garden open year after year.

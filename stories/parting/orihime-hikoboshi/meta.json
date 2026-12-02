@@ -22,39 +22,39 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "Japanese Tanabata tradition; 《万叶集》",
-      "url": "https://archive.org/search?query=Japanese%20Tanabata%20tradition%3B%20%E3%80%8A%E4%B8%87%E5%8F%B6%E9%9B%86%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Manyōshū: The Nippon Gakujutsu Shinkokushi Translation of One Thousand Poems, Tanabata poems, MUA Collection record",
+      "url": "http://www.themua.org/collections/items/show/1477",
+      "note": "日本最古和歌集中的七夕牵牛织女歌作，核对双星隔银河、七月七日相会的口传母题；本文情节按日本七夕传说通行讲法处理，不混入中国牛郎织女的羽衣情节。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Bridge of the Seventh Night",
-      "url": "https://www.britannica.com/search?query=The%20Bridge%20of%20the%20Seventh%20Night",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Tsukudajima from Eitai Bridge, 1858, color woodblock print, Cleveland Museum of Art (156858)",
+      "url": "https://www.clevelandart.org/art/156858",
+      "note": "江户时代桥与河的浮世绘，作天河渡口与桥架水面的同文化圈场景参照；画面为江户实景，不绘双星。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Pleasure Boats on the Sumida River beneath Shin-Ōhashi Bridge, c. 1792, woodblock print, Cleveland Museum of Art (95400)",
+      "url": "https://www.clevelandart.org/art/95400",
+      "note": "江户河畔桥影与舟船题材版画，作本篇河上夜会的场景参照。"
     }
   ],
   "image_ids": [
     "cma-156858-orihime-hikoboshi",
-    "cma-156792-orihime-hikoboshi",
-    "cma-95400-orihime-hikoboshi"
+    "cma-95400-orihime-hikoboshi",
+    "cma-161671-genji-yugao"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Tsukudajima from  Eitai Bridge, from the series One Hundred Views of Famous Places in Edo",
-    "Cleveland Museum of Art, CC0: Night Mooring at Maple Bridge",
-    "Cleveland Museum of Art, CC0: Leftmost Print from Pleasure Boats on the Sumida River beneath Shin-Ōhashi Bridge"
+    "Cleveland Museum of Art, CC0: Tsukudajima from Eitai Bridge",
+    "Cleveland Museum of Art, CC0: Pleasure Boats on the Sumida River beneath Shin-Ōhashi Bridge",
+    "Cleveland Museum of Art, CC0: Autumn Evening with Full Moon on Musashino Plain"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }
