@@ -1,45 +1,21 @@
 # Because It Was He, Because It Was I
 
-## I
+The assembly hall in Bordeaux was full, and candle wax ran down the brass holders in slow trails. Étienne de La Boétie stood before the gathering and read from what he had written. Michel de Montaigne, who had come along with an elder of his father's circle only to make the rounds, moved two steps forward when the reading reached its middle. The fireplace held the warmth; the corners the fire did not reach still kept the chill of late autumn. The voice of the man reading was not loud, but his sentences held the room.
 
-The story of Because It Was He, Because It Was I starts in Europe in 1557. Nothing announces it: In a Bordeaux court, Montaigne and La Boetie meet for the first time; they talk all night. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+La Boétie was not yet thirty. He served as a magistrate in the Bordeaux Parlement, and his essay "Discourse on Voluntary Servitude" laid out how a people hands its freedom over to one ruler. Montaigne was two years younger, reading on his family estate and learning from his father how to manage land and lawsuits. They had known each other by reputation only. After the gathering broke up, they spoke in the passageway, then stopped at the door, neither hurrying to leave.
 
-## II
+In the years that followed, they met often. Sometimes at a tavern near the Parlement, a pot of local red wine, moving from lawsuits to Roman historians. Sometimes in Montaigne's tower study, parchment spread on the desk, an essay passed back and forth, annotated in red at the margins. La Boétie was known in the court for uprightness and eloquence, and his fellow magistrates respected him. Montaigne had read widely in the Latin classics at home; when Tacitus or Lucretius came up, either man could take the other's thought and carry it further. They exchanged letters, writing of the books they had read and of the thoughts that had nowhere else to go. In the evenings they sometimes walked along the Garonne, the river wind carrying dampness off the bank, picking up the half-sentence left unfinished in daylight. When La Boétie finished the essay attacking servitude, he showed it to Montaigne first. Montaigne read it through and marked the few points where he disagreed; the two argued over wording until the dark came on. Montaigne wrote later that their wills had joined into one, each melted into the other until the seam where the two had met could no longer be found. People who saw them keep close company could not say why; the two men themselves could not say it either. The usual reasons of family standing and matched tastes did not reach to this.
 
-The world around Because It Was He, Because It Was I was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, friendship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Because It Was He, Because It Was I begins there, not in feeling but in permission.
+Someone asked Montaigne what it was that he prized in this friend. His answer, recorded later, was short: because it was he, because it was I. The words gave no reason and listed no virtue. That bond, he said, had drawn the two toward each other before they ever met, as though each had been searching for the other for a long time.
 
-## III
+＊
 
-La Boetie dies, and Montaigne writes “On Friendship”; if pressed for a reason, he says, “Because it was he, because it was I.” One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Because It Was He, Because It Was I, that is where the ordinary and the irreversible meet.
+Such days lasted only five or six years. In 1563 La Boétie fell seriously ill on his family estate at Germignan, vomiting and held by a high fever. Montaigne reached the estate and kept watch at the bedside. The room was heavy with medicine; outside the window lay the vineyard, late-autumn leaves dropping one by one. La Boétie entrusted his manuscripts to him: the writings had never been printed, and if a chance came, Montaigne was to gather them together.
 
-## IV
+He lived to thirty-three. Montaigne settled the funeral and carried the friend's poems, letters, and political essay back to Bordeaux. His fellow magistrates mourned the loss of an upright judge; Montaigne saw through the condolence calls and shut himself in to sort through the volumes. He himself later took up the office of mayor of Bordeaux; when his term ended he withdrew into the tower study and wrote his own essays. He did not set down their friendship as a funeral oration. He set aside one chapter in the Essays, titled "Of Friendship," and recorded in turn the impression of that night in the hall, the talk in the passageway, the trust given at the bedside. As he wrote, the ordinary words for friendship still felt too light to hold those few years.
 
-Tellers of Because It Was He, Because It Was I often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The friend's writings Montaigne prepared for the press. A preface explained whose words they were and that they had not seen publication in his lifetime. Before the paper yellowed, hand-copied volumes circulated among acquaintances. Once the printed book appeared, it was shelved in bookshops of Bordeaux and Paris, apart from Montaigne's own essays.
 
-## V
+＊
 
-Nothing breaks all at once. In Because It Was He, Because It Was I, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-The essay becomes the most famous page ever written on friendship in the West. Afterward, the world of Because It Was He, Because It Was I goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Because It Was He, Because It Was I, the street keeps its name but not its meaning.
-
-## VII
-
-Because It Was He, Because It Was I was later told as a historical account, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a parish register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread Because It Was He, Because It Was I, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Because It Was He, Because It Was I today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would Because It Was He, Because It Was I end another way? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps Because It Was He, Because It Was I alive.
-
-## XI
-
-Because It Was He, Because It Was I leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Because It Was He, Because It Was I is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+In his later years Montaigne read and wrote in the tower, the round window looking out over the plain beyond the town. The stone walls were thick; in winter the wind sounded outside, and the candle on his desk never leaned to one side. His later essays grew longer, ranging over travels, law, plants, and his own thoughts, but that one chapter kept its place near the beginning. On one side of the desk lay his own unfinished essays; on the other, the friend's collected volume, its spine rubbed soft where fingers had turned the pages. Whoever reaches the chapter "Of Friendship" meets the words "because it was he, because it was I" and stops to go back through the earlier paragraphs. The study passed through several owners. The volume later entered a library, where the catalogue noted the author's birth and death years, the page resting in the year the manuscripts were entrusted.

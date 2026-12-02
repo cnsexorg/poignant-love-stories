@@ -1,45 +1,17 @@
 # Six Records of a Floating Life
 
-## I
+One oil lamp burned under the Suzhou window, and the wick sparked once. Chen Yun bent over the embroidery frame, her needle moving through the cloth, while Shen Fu closed the sheaf of poetry in his hand and looked up at her. The plum rain had only just passed; damp still seeped through the paper window, and the shadow of a banana leaf shook across the paper. Where the stitching grew fine, she touched the thread end with a little paste on her fingertip and pressed it flat.
 
-In 1808, in China, Six Records of a Floating Life begins without ceremony: Under a Suzhou window, Shen Fu sees Chen Yun embroidering; she is his cousin and can recite “Pipa Xing.” Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+Shen Fu was a man of Suzhou. In his youth he worked as a clerk in someone's household staff and could turn out a landscape or two with a brush. Chen Yun was the daughter of his maternal uncle, Xin Yu, and the two had grown up visiting in each other's homes. At four she had learned characters alongside her aunt; hearing the lines of "The Pipa Player," she could recite them once they reached her. When she was older she saved until she bought a worn edition and, under the lamp, matched her pronunciation to each line. The Shen family had first betrothed him to a girl of the Yu house, who died at eight; the match then passed to the Chen family.
 
-## II
+On the wedding night the red candle had burned past its middle. Shen Fu drew back the bed curtain and saw Yun sitting inside, still clutching a sheaf of poetry. Next morning they straightened the flowers and trees in the courtyard. Yun said she wanted the cluster of orchids at the west corner moved under the window, where it could scent the summer. Shen Fu agreed. Household funds were tight; her dowry had been slender, but her needlework never stopped. By day she embroidered fans and handkerchiefs for others, and the money went to rice and firewood. At night, under the lamp, they sat over one book and capped each other's verses line by line.
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which Six Records of a Floating Life must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+What they understood of each other lived in small things. Shen Fu loved to wander in hills and waters. When he came home, Yun did not need to ask. She put away the tea bowl he had drunk from on the road and set a bowl of warmed porridge before him. She knew he was too tired to talk after walking, so she left the porridge by his desk and sat aside with her own book. Shen Fu, for his part, knew she would not let herself read less than any man; whenever he picked up a damaged volume at a bookstall, he first checked for the collection she had mentioned. Once, at a temple fair, Yun put on men's clothing and bound up her hair, and followed him into the crowd to see the lanterns. A man bumped her shoulder, and she hurried back behind him.
 
-## III
+Knowing one another did not make life easier. Shen Fu's clerk's pay came and went. The household held many people; his father's errands and his younger brother's expenses all passed through this one room. Yun managed domestic affairs for her parents-in-law. Once she wrote a letter on their behalf and helped arrange a secondary match, and the words traveled through the clan with added meanings. The elders grew angry and blamed her for meddling. The couple moved out of the family home and rented a side room in an alley. Their daughter was sent to her maternal grandmother, their son placed with distant relatives. The old furniture would not all fit, but the books were bundled into one load and carried over first.
 
-They marry, she dresses as a man to see the lantern fair, and his parents drive them out; she falls ill, and he sells paintings. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Six Records of a Floating Life, that is where the ordinary and the irreversible meet.
+For a while in the straitened years there was a stretch of ease. A small vegetable plot lay outside the rented room's window. They planted hyacinth beans and jasmine. On summer evenings a small table stood under the trellis; Yun brewed a pot of coarse tea, and Shen Fu told her the notes he had brought back from the road. When the jasmine in the yard dropped its flowers, she gathered and dried them and sewed them into a cloth sachet. That period did not last long. Later Shen Fu had to take work in another county. Before he left, he sorted the poetry drafts into a sheaf; Yun wrapped them in a blue cloth and put the packet at the bottom of the chest.
 
-## IV
+Yun's health never recovered after they moved out. She brooded, slept poorly at night, and ate less day by day. Shen Fu came back from the outer county when the letter reached him; she had wasted until she was hardly recognizable. The lodging window faced a narrow lane, and the smell of medicine lay over the damp. Leaning on the pillow, she still asked whether those damaged volumes had caught damp. Shen Fu held her hand and did not answer at once. In the spring of the thirteenth year of the Jiaqing reign, Yun died in the rented lodging. What she left behind was needlework, old books, and that packet of poetry.
 
-If one object is to be found in Six Records of a Floating Life, later tellers often add a locked wooden box. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
-
-## V
-
-In Six Records of a Floating Life, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-After her death he writes their life together in Six Records of a Floating Life. The place around Six Records of a Floating Life does not pause: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Six Records of a Floating Life, the street keeps its name but not its meaning.
-
-## VII
-
-Six Records of a Floating Life was later told as a historical account, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread Six Records of a Floating Life, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read Six Records of a Floating Life today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Six Records of a Floating Life have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Six Records of a Floating Life alive.
-
-## XI
-
-So what Six Records of a Floating Life leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Six Records of a Floating Life is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Shen Fu later wrote their life into six records: the pleasures of the inner room, the objects of leisure, the sorrows of hardship, the sights of travel, and two more on overseas places and on keeping well. After they were written, the records circulated among relatives and friends. Today only four volumes survive; the two missing ones have never been found. The rented alley room in Suzhou has changed hands many times, and the vegetable plot has long been built over. The blue-cloth packet of drafts scattered with the books. The few pages that remain have yellowed at the edges, the characters in Yun's own small regular script.

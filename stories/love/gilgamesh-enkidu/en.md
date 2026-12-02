@@ -1,45 +1,21 @@
 # The Friend of Uruk
 
-## I
+Dew still lay on the steppe when Enkidu drank at the well with the gazelles. His body was covered in long hair; he knew neither bread nor beer, and went wherever the beasts went. A trapper had waited several days beside his pit and watched this man-shaped figure running with the animals. He ran back to the city to report it to the king of Uruk.
 
-In the Middle East and Persia, in 2100—this is the setting of The Friend of Uruk, not a date in an archive. The narrative begins with a small moment: Below the walls of Uruk, Gilgamesh sends a temple priestess to tame Enkidu; Enkidu comes in from the wild. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+The king of Uruk was Gilgamesh, two parts god and one part man, with a strength no one could withstand. In the city he pressed the people into labor and into war; the sons of the old were taken to raise the walls, and wives waited at home for husbands who did not return. The citizens cried out to the gods. Hearing their voice, the gods took clay from the riverbank and fashioned Enkidu, to share Gilgamesh's strength. At the trapper's report, the woman Shamhat of the temple was brought to the steppe. She led Enkidu to eat bread and drink his fill of beer, and taught him speech. The herds scented the changed man on him and slipped away, no longer running beside him. He knew then that he carried a human shape and human thoughts.
 
-## II
+Enkidu stayed at the shepherds' camp, wrapped in a sheepskin, guarding the flocks. The camp taught him to drink from a cup and take food from a bowl, to know the weapons men used. He heard how the king of Uruk treated his people, and he set out in dissent until he stood at the city gate. Gilgamesh came to meet him, and the two grappled at the door of the marketplace. Their shoulders ground against the mud wall, dust rose, and the wooden posts of the gate shook. For a long while neither loosened his grip. In the end Gilgamesh threw Enkidu to the ground. Enkidu looked up and laughed; they rose and embraced, like brothers of one blood. The people of the city watched and knew the king now had one who could match him.
 
-The world inside The Friend of Uruk has rules, but they are the rules of a an epic, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. friendship is shaped by that arrangement.
+＊
 
-## III
+After that they were never apart. Gilgamesh said he would go to the cedar forest, kill Humbaba the guardian, and bring the cedar timbers down the mountain. Enkidu readied axe and sword for him, the axe edge whetted on the stone. The two crossed the open country, walking many days, until they reached the valley where trees blocked out the sky. The scent of resin and cypress leaves was so thick it drowned the human voice; sunlight leaked through the crowns, and the floor was layered with years of pine needles. Humbaba came out of the shade, fire in his eyes, his roar startling every bird in the grove. Together they struck the guardian, felled the tallest cedar, and floated the timber down the river back to Uruk. The goddess Ishtar asked to marry Gilgamesh; he refused her, and she sent the Bull of Heaven to trample the city. Enkidu seized the beast by the horns and, with Gilgamesh, killed it.
 
-They wrestle, become friends, kill Humbaba, and offend a goddess together. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Friend of Uruk is not whether they dared, but whether there was anywhere left to stand after daring. For The Friend of Uruk, that is where the ordinary and the irreversible meet.
+The gods decreed that Enkidu must pay with his life. He took to his bed and dreamed he descended into the dark house, where the people wore earth on their heads and feathers on their bodies; day by day he worsened, cold through the body and then burning with fever. At first he cursed the woman who had brought him into human life, then withdrew the curse and thanked her for the days as a man. Gilgamesh kept watch beside him and would not leave; water and medicine he handed over with his own hands. On the day Enkidu died, the king of Uruk fell over his body and wept, tearing at his own hair, and would not let anyone near to receive the corpse until a fly rose from the dead face.
 
-## IV
+Afterward Gilgamesh walked through the camp looking for someone to speak with, going over the journeys they had taken and the monsters they had killed together. His attendants spread a wild ox hide on the ground; he sat on it for half a day at a stretch. No one in the city dared come and persuade him otherwise; the food was set outside the tent.
 
-If one object is to be found in The Friend of Uruk, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+After losing this man, Gilgamesh could not sit still in the city. He put on skins and crossed the wilderness; where lions met him he killed them and took their pelts. He sought the ancestor who had won eternal life, hoping to bring back deathlessness for himself and for Enkidu. Crossing the waters of death, climbing mountains, falling asleep and waking again, trial followed trial: he could not keep his vigil awake, and the plant of youth he brought back was stolen away. In the end he could not hold onto deathlessness. Back in Uruk he walked the walls again and again, the brickwork firm, the foundations laid on stone. The flocks Enkidu had guarded and the sheepskin he wore were left in the old place, with no one to gather them.
 
-## V
+＊
 
-In The Friend of Uruk, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-Enkidu dies, and Gilgamesh fears death for the first time. The story does not follow everyone afterward; it leaves the camera in that place. What a line of poetry preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Friend of Uruk are rarely the people who lived it. They shape it into an epic and choose details according to their own time; a line of poetry keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Friend of Uruk to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Friend of Uruk survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Friend of Uruk end another way? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Friend of Uruk alive.
-
-## XI
-
-The Friend of Uruk leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Friend of Uruk is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The epic closes at the walls of Uruk. Gilgamesh shows the walls to travelers from afar: the bricks are fired, the rampart walk allows a man to pass along it, the stones at the wall's foot came from the mountains. The city has risen and fallen many times since; on the open ground only long ridges of packed earth remain, and the wind crosses their crests. Where those two axes lie is no longer known. The wrestling at the gate is still sung around firesides, told over and over by the men who carry the poems.

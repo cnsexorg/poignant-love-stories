@@ -12,9 +12,9 @@
   "bond": "friendship",
   "form": "epic",
   "motifs": [
-    "war",
     "chariot",
     "counsel",
+    "bow",
     "duty"
   ],
   "source_type": "oral",
@@ -22,41 +22,34 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "The Bhagavad Gita",
-      "url": "https://archive.org/search?query=The%20Bhagavad%20Gita",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Bhagavad Gita, chapter 2 (Arjuna's despair and Krishna's counsel), Bhagavad-Gita.org full-text verse page",
+      "url": "https://www.bhagavad-gita.org/Gita/verse-02-07.html",
+      "note": "战车立于两军之间、阿周那放下甘狄拔弓不愿作战、黑天以灵魂不灭与武士本分作答、阿周那重新持弓，各节依《薄伽梵歌》第二章核对；黑天立誓不持兵器、只任车夫的设定依《摩诃婆罗多》俱卢篇。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Charioteer at Kurukshetra",
-      "url": "https://www.britannica.com/search?query=The%20Charioteer%20at%20Kurukshetra",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, Bhagavadgita",
+      "url": "https://www.britannica.com/topic/Bhagavadgita",
+      "note": "工具书条目：核对《薄伽梵歌》在《摩诃婆罗多》中的位置、黑天与阿周那的表亲及战友关系，以及后世注疏层积。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: war",
-      "url": "https://www.metmuseum.org/art/collection/search?q=war",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Jatayu hinders Ravana's chariot trying to prevent Sita's abduction (recto), Kalighat album, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/162445",
+      "note": "印度加尔各答 Kalighat 画派战车题材纸画，作为南亚战车与战场叙事的同文化圈视觉参照；画中为《罗摩衍那》情节，非俱卢之野战场。"
     }
   ],
   "image_ids": [
-    "cma-314452-krishna-arjuna",
     "cma-162445-krishna-arjuna",
-    "met-37955-rama-hermitage"
+    "cma-314446-ruru-pramadvara",
+    "cma-170893-shakuntala-recognition"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Maharana Ari Singh II of Mewar (r. 1761–73) with His Consort on a Terrace",
-    "Cleveland Museum of Art, CC0: Jatayu hinders Ravana’s chariot trying to prevent Sita’s abduction (recto), from a Kalighat album",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Jatayu hinders Ravana's chariot trying to prevent Sita's abduction, Kalighat album",
+    "Cleveland Museum of Art, CC0: Krishna Quells the Serpent Kaliya",
+    "Cleveland Museum of Art, CC0: Radha and Krishna meet in the forest during a storm"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《俱卢之野的车夫》写印度·俱卢之野在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",

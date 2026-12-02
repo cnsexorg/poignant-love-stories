@@ -1,45 +1,23 @@
 # Tea and Books
 
-## I
+In the Guilai Hall, books were stacked halfway up the wall, and the tea kettle sang over the stove. After the meal, Li Qingzhao set the cup before the pile of books and turned to Zhao Mingcheng. They had agreed on a game: point to the stacked histories and records, say which book, which juan, which page, which line held a given event, and the one who guessed correctly drank first. The room carried the smell of old paper and ink; bronze vessels stood at the corner of the desk, cool with the night air.
 
-In China, in 1101, the story of Tea and Books begins with a small, ordinary moment. In their Bianjing home, Li Qingzhao and Zhao Mingcheng bet on which book and page a line of poetry comes from. Rain runs down the roof tiles; bamboo shadows move across the paper window. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+Zhao Mingcheng came from a scholarly family. As a young man he studied at the imperial academy and collected ancient vessels and rubbings of stele inscriptions. Li Qingzhao was born into an official household; she had read widely from childhood and had a strong memory, able to retain the titles of classics and histories after one reading. She was eighteen and he twenty-one when their families arranged the marriage. In Bianjing their circumstances were not generous at first. They pawned clothes and jewelry for money, went to the market at the Great Xiangguo Temple to buy rubbings and carved stones, and brought them home to trace the ancient characters under the lamp.
 
-## II
+The tea game came after every meal. When the dishes were cleared, they sat in the Guilai Hall boiling tea, pointing to the piled books and histories to make their bets. Li had the sharper memory, and in ten rounds she won several. She lifted the cup to drink first, but laughed so hard the cup tilted and tea spilled into her lap, so that she could not finish that cup. When Zhao lost, he glanced at the damp corner of her sleeve and went to refill the pot. In her own writing she said she would have been content to grow old among those books.
 
-To understand Tea and Books, begin with the rules of China: Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+At the market stalls old rubbings were spread out, their edges worn soft, the ink now fresh now faded. The two squatted before a stall and went through sheet after sheet. When they set their mind on a stele rubbing and did not have enough money, they went back and pawned an outer garment to make up the sum. On the way home the rubbing was rolled into a tube, tied to the cart beam. Once home they spread it on the long desk, brushed off the dust, and pressed a sheet of cotton paper over it. Zhao studied the shape of vessels; Li read the inscriptions to date them. Over one broken piece they could sit until the lamp oil ran out.
 
-## III
+＊
 
-The winner gets the first cup of tea; the loser protests; they laugh until tea spills on their clothes. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Tea and Books, that is where the ordinary and the irreversible meet.
+Together they compiled a catalogue of bronzes and stone inscriptions. Every vessel and rubbing they acquired was registered, and the rubbings were shelved in chronological order. When the second candle burned down, they were still divided over an inscription on a piece: one read the character one way, the other said the brushstroke on the rubbing did not look like that. They spread the rubbing across the desk to compare; when one reading held, the other yielded. Each catalogue entry noted where the piece had come from, how many lines the inscription held, what cracks it carried. Books piled up until desk, bedside, and chests were stuffed with volumes; when they traveled, the few essential scrolls went with them first.
 
-## IV
+After Zhao took office, his postings moved north and south. Letters passed between the couple: a new rubbing he had seen, how the collection at home was kept. Li stayed in Bianjing to organize the old holdings, renumbering the rubbings and recording the gaps in the register. She sent him verses of her own; he answered in kind, and each stanza was polished back and forth several times. Their shared care lay in these antiquities and texts. Others saw only a poor household of bookish people, not the origins of so many vessels set down in the catalogue.
 
-What keeps Tea and Books alive is often not the grand scene but a small thing later tellers add: a locked wooden box. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The crisis came from the north. Bianjing fell, the court moved south, and the couple fled with their collection in haste. Books and rubbings were shipped in batches; along the way they were scattered, stolen, or sold, until only five or six baskets of paintings, calligraphy, inkstones, and ink remained, which Li kept under her bed and guarded with her own hands. Zhao was ordered to a post and fell ill on the way, malaria mixed with dysentery. By the time she traveled day and night to reach him, he was critically ill. On the eighteenth day of the eighth month in the third year of Jianyan, he took up the brush to write a poem and died with that unfinished stroke.
 
-## V
+Li went south alone, moving through Yuezhou and Taizhou. What remained of the collection was mostly carried off in a night burglary, a hole dug through the wall. Later she arranged Zhao Mingcheng's surviving Jinshi Lu, the catalogue of bronzes and stone, and wrote a postface to it. In that text she set down one by one the days in the Guilai Hall at Bianjing, the laughter over the tea bets, and the losses on the road south. At the end she wrote that gathering and scattering are the ordinary turn of things; she recorded the beginning and the end for others who loved antiquities as they had.
 
-Nothing breaks all at once. In Tea and Books, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+＊
 
-## VI
-
-After the southward flight, Mingcheng dies, and she sorts their collection of inscriptions alone. The place around Tea and Books does not pause: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Tea and Books, the street keeps its name but not its meaning.
-
-## VII
-
-Later tellers turn Tea and Books into a historical account. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread Tea and Books, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Tea and Books today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Tea and Books be different? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Tea and Books alive.
-
-## XI
-
-Tea and Books leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Tea and Books is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The postface circulated and survives today. The tea smoke of the Guilai Hall did not survive, nor the cup spilled on her sleeve. The lines of that postface survive: how after the meal they pointed at the books to bet, how the winner lifted the cup with a laugh, how the tea overturned in her lap. Opening the catalogue at its closing preface, the brush traces she set down then are still legible; the books and bronze vessels on that desk are no longer in their place.

@@ -1,45 +1,25 @@
-# The Griot’s Kora
+# The Griot's Kora
 
-## I
+In the open ground of the village of Niani, children ran around the shade of a tree. Sunjata sat on a clay mound, his legs still not obeying him. Balla Fasséké knelt beside him, plucking a few low notes from a wooden instrument. Dust rolled past their feet, and a little fine sand had settled on the strings. Under Mande custom, a royal child was given a griot in childhood: one who kept records, sang praises, remembered the lineage, and grew up with the master.
 
-In Africa, in 1235—this is the setting of The Griot’s Kora, not a date in an archive. The narrative begins with a small moment: In a Malian courtyard, Sundiata cannot stand; Balla Fasseke is his griot. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Sunjata's father was the chief Naré Maghann Konaté. His mother, Sogolon Kedjou, was of striking appearance, and the clan murmured about her. Balla Fasséké's father, Gnankouman Doua, was the old chief's griot. Before the old chief died, he entrusted the children to one another: the two would be raised together, and wherever Sunjata went in time to come, the griot would go with him.
 
-## II
+When the child reached the age to stand, tradition says he was seven before he rose leaning on an iron bar. In those years the clan, seeing him unable to walk, spoke of him with contempt. Balla Fasséké did not see him that way. He sat by the mound and sang the young chief's ancestors to him, line by line: who opened the land, who forged alliances, who distributed grain to the clan in the dry season. When the tune began, Sunjata grew quiet; after each song he asked what the next ancestor had done.
 
-To understand The Griot’s Kora, do not ask which dynasty it belongs to. Ask how it arranges friendship: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+A griot among the Mande was more than a musician. He kept which clan had covenanted with which, what each chief had promised, and at assemblies he recited these to settle disputes from memory. Balla Fasséké had learned the lineage words from his father; both generations had known the Konaté household. He sang Sunjata the ancestors, and the laws of the clan: how meat was shared with a guest, how a quarrel was judged, how the weak were sheltered. Where the child did not follow, he laid it out again in the tune.
 
-## III
+＊
 
-Balla sings for him and teaches him to walk; Sundiata rises and takes back his kingdom. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Griot’s Kora, that is where the ordinary and the irreversible meet.
+After the old chief died, the first wife, Sassouma Bereté, could not bear Sogolon and her children. Sogolon fled into exile with the children, moving at last to Mema. Around the time of the departure, Balla Fasséké was sent as an envoy to the Sosso country; the king Soumaoro Kanté kept him at his court and would not let him return. To hold the griot was to hold the young chief's lineage and claim. When Sunjata heard that his griot was held in the enemy land, he kept it in mind and swore one day to take him back.
 
-## IV
+The exile was hard. The chief of Mema sheltered the family, mother and children under another's roof. In Mema Sunjata grew into a young man, strong in body, trained in horsemanship and spear work, able to draw the strongest bow. The Mandinka people, crushed under Sosso rule, sent for him to come back. He gathered allies and marched west, his spear line pointed at Sosso. In his ranks were elders and warriors, clan kin who had heard the call; Balla Fasséké was still held in Soumaoro's court, not with the army before the field. Before setting out he told those beside him: when the battle was won, bring his griot back first.
 
-Tellers of The Griot’s Kora often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+At Kirina the two armies faced each other. Drums and horns sounded; Sunjata's forces broke the Sosso line; Soumaoro fled, and tradition says he turned into an eagle and vanished among the rocks. Sosso submitted, and the Mande clans gathered again. After the city fell, Sunjata first sent people to find the griot who had been detained. Balla Fasséké came back to his side. The instrument was old, its strings replaced several times, the clan mark carved on its body still there. At their meeting the griot opened his mouth and sang of the years of separation and the return: the tune by the mound in childhood, the hardships on the exile road, the victory before the field. When the song ended, the warriors around took up the refrain.
 
-## V
+＊
 
-Nothing breaks all at once. In The Griot’s Kora, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+Later Sunjata founded his rule at Niani and became the first king of Mali. At every assembly the griot sat at the king's side, plucking the strings and singing lineage, battle deeds, and covenants to those gathered. Before the council he intoned the ancestors, and the company took up the refrain; in judgments and alliances he recited the old covenants, and no one could deny them. Balla Fasséké's line of griots passed down through generations; the instrument and the memory traveled together. In later reigns, each king still had a man who kept the records and sang them, present at marriages, campaigns, and the naming of an heir.
 
-## VI
+The king's place and the griot's place were kept apart: the king held counsel and arms, the griot kept memory and spoke what was fair. The song sets Sunjata's strength beside Balla Fasséké's strings; without either, this founding would not have come down.
 
-Balla’s son keeps singing his story, and the singing lasts seven hundred years. The story does not explain everything. a name inside a drum pattern preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Griot’s Kora was later told as an epic, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a name inside a drum pattern preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Griot’s Kora to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-To read The Griot’s Kora today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Griot’s Kora have gone elsewhere? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Griot’s Kora alive.
-
-## XI
-
-What stays from The Griot’s Kora is not whether the ending was sad or happy, but how they lived their way to that step. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Griot’s Kora is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+That wooden instrument now rests in a museum case, its body polished smooth by use, its strings replaced. The battles of Sosso and Kirina are sung around firesides by griots, place names, personal names, and covenants staying in the oral keeping of the Mande. The child on the mound who could not walk and the youth kneeling beside him with the instrument remain side by side in the song.

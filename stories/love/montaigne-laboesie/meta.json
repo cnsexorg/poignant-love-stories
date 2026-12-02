@@ -14,53 +14,46 @@
   "motifs": [
     "friendship",
     "essay",
-    "loss",
-    "philosophy"
+    "manuscripts",
+    "loss"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Montaigne, Essays, “On Friendship”",
-      "url": "https://openlibrary.org/search?q=Montaigne%2C%20Essays%2C%20%E2%80%9COn%20Friendship%E2%80%9D",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Michel de Montaigne, Essais I.28, \"Of Friendship\", tr. John Florio (1603), Monadnock Valley Press",
+      "url": "https://monadnock.net/montaigne/friendship.html",
+      "note": "蒙田随笔原章：与拉博埃西相识相得、两人意志相融、\"因为是他，因为是我\"一句、友人早逝后蒙田整理其文稿；本文相识、托付与撰文各节依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Because It Was He, Because It Was I",
-      "url": "https://www.britannica.com/search?query=Because%20It%20Was%20He%2C%20Because%20It%20Was%20I",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, Michel de Montaigne",
+      "url": "https://www.britannica.com/topic/Michel-de-Montaigne",
+      "note": "工具书条目：核对蒙田生平、波尔多市长任期、塔楼写作，以及拉博埃西《论自愿为奴》的作者归属与年代背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: friendship",
-      "url": "https://www.metmuseum.org/art/collection/search?q=friendship",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Benjamin Fillon, Man of Letters, 1862 etching, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/132487",
+      "note": "欧洲文人版画像蚀刻，作为十六世纪法国读书人世界的同地域器物参照；版画人物并非蒙田或拉博埃西。"
     }
   ],
   "image_ids": [
-    "cma-136514-montaigne-laboesie",
     "cma-150055-montaigne-laboesie",
-    "met-338013-dido-departure"
+    "cma-132487-cyrano",
+    "cma-127571-lena-mukhina-diary"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The Fall of the Angels",
     "Cleveland Museum of Art, CC0: Self-Portrait",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "Cleveland Museum of Art, CC0: Benjamin Fillon, Man of Letters",
+    "Cleveland Museum of Art, CC0: Portrait of a Man, Possibly Girolamo Rosati"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《因为是他，因为是我》以法国·波尔多为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
-  "content_note_en": "\"Because It Was He, Because It Was I\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
+  "content_note_en": "\"Because It Was He, Because It Was I\" is grounded in grief for a friend; the telling remains restrained and avoids graphic death scenes.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

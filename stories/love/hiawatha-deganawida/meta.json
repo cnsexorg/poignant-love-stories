@@ -13,43 +13,43 @@
   "form": "folktale",
   "motifs": [
     "peace",
+    "wampum",
     "league",
-    "lake",
-    "council"
+    "lake"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "Iroquois oral tradition, The Great Law of Peace",
-      "url": "https://archive.org/search?query=Iroquois%20oral%20tradition%2C%20The%20Great%20Law%20of%20Peace",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Onondaga Nation, \"History\" — Haudenosaunee oral tradition of the Great Law of Peace",
+      "url": "https://onondaganation.org/history/",
+      "note": "哈伊瓦塔丧女后湖边拾贝串珠、和平使者抚慰仪式、五族行止（莫霍克—奥奈达—奥农达加—卡尤加—塞内卡）、托多达霍受约、和平之树与鹰、哈伊瓦塔腰带五符号等节依奥农达加民族官方口述传统核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Peace by the Lake",
-      "url": "https://www.britannica.com/search?query=Peace%20by%20the%20Lake",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, Iroquois Confederacy",
+      "url": "https://www.britannica.com/topic/Iroquois-Confederacy",
+      "note": "工具书条目：核对五族联盟的构成、长屋与共匙共盘约定的研究背景，以及口述传统各版本间的差异；本篇按口传传说处理。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Basket with Stamped Decoration, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/149427",
+      "note": "北美原住民编织器物，作为易洛魁物质文化的同地域参照；编篮并非哈伊瓦塔腰带原物。"
     }
   ],
   "image_ids": [
     "cma-149427-hiawatha-deganawida",
     "cma-139815-hiawatha-deganawida",
-    "cma-159838-hiawatha-deganawida"
+    "cma-97857-sacagawea-charbonneau-first-meeting"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Basket with Stamped Decoration",
     "Cleveland Museum of Art, CC0: View of a Lake",
-    "Cleveland Museum of Art, CC0: The Sleeping Faun"
+    "Cleveland Museum of Art, CC0: Jar-shaped Basket (Olla) with Rosettes"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

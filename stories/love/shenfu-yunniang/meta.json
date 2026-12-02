@@ -14,53 +14,46 @@
   "motifs": [
     "marriage",
     "garden",
-    "poverty",
-    "memory"
+    "needlework",
+    "lost records"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "沈复《浮生六记》",
-      "url": "https://openlibrary.org/search?q=%E6%B2%88%E5%A4%8D%E3%80%8A%E6%B5%AE%E7%94%9F%E5%85%AD%E8%AE%B0%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "沈复《浮生六记》卷一《闺房记乐》、卷三《坎坷记愁》，古诗文网全文页",
+      "url": "https://www.gushiwen.cn/guwen/book.aspx?id=ea10458ec235",
+      "note": "夫妻共读联句、芸娘针黹补贴家用、男装逛庙会、家计遭疑搬出家门、寄居客舍病故等情节依原书四卷核对；原书六卷今存四卷，缺《中山记历》《养生记道》两卷。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Six Records of a Floating Life",
-      "url": "https://www.britannica.com/search?query=Six%20Records%20of%20a%20Floating%20Life",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Chiu-yi Angela Chen, \"Problems in Translating Culture: The Translated Titles of Fusheng Liuji\", TTR, 2011, Érudit",
+      "url": "https://www.erudit.org/en/journals/ttr/2011-v24-n2-ttr0392/1013399ar.pdf",
+      "note": "译本研究文章：核对沈复生平、书名源流与存佚卷数，以及林语堂、Black、Pratt & Chiang、Sanders 各译本的成书背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: marriage",
-      "url": "https://www.metmuseum.org/art/collection/search?q=marriage",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Mustard Garden Print, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/679373",
+      "note": "明清版画谱里的庭园与家居题材，作为苏州文人院落生活的同文化圈器物参照；版画本身不绘沈复夫妇。"
     }
   ],
   "image_ids": [
-    "cma-149590-shenfu-yunniang",
     "cma-679373-shenfu-yunniang",
-    "met-51081-plowing-weaving"
+    "cma-151033-lu-you-tangwan",
+    "cma-396870-zijin"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: A Vignette of Life on the Frontier",
     "Cleveland Museum of Art, CC0: Mustard Garden Print",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden",
+    "Cleveland Museum of Art, CC0: View of Changmen Gate in Suzhou"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《浮生六记》把中国·苏州的丧亲之痛放在故事背后，相关段落以克制笔触带过，不展开死亡场景。",
-  "content_note_en": "\"Six Records of a Floating Life\" treats the loss of family and friends as background; the narrative stays restrained and does not describe death in detail.",
+  "content_note_en": "\"Six Records of a Floating Life\" treats bereavement as the emotional background; the narrative stays restrained and does not describe death in detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

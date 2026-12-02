@@ -12,44 +12,44 @@
   "bond": "friendship",
   "form": "epic",
   "motifs": [
-    "war",
     "armor",
+    "war",
     "grief",
-    "funeral"
+    "funeral games"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "Homer, Iliad",
-      "url": "https://archive.org/search?query=Homer%2C%20Iliad",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Homer, Iliad, Perseus Digital Library (Tufts University), Greek text with English translation",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0133",
+      "note": "帕特洛克罗斯掷骰子杀人后避难珀琉斯家、与阿喀琉斯一同长大；第十六章披甲出战、杀萨耳珀冬、城下阵亡；第十八章阿喀琉斯抚灰痛哭、忒提斯请赫淮斯托斯造新甲；第二十三章火葬、金瓮收骨与竞技会，各节依史诗核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Same Tent",
-      "url": "https://www.britannica.com/search?query=The%20Same%20Tent",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, Achilles",
+      "url": "https://www.britannica.com/topic/Achilles",
+      "note": "工具书条目：核对阿喀琉斯身世、特洛伊战事脉络，以及帕特洛克罗斯在史诗中的同伴地位；两人关系按《伊利亚特》原文作战友处理。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "\"Hector lying on his funeral pyre\", marble relief, The Metropolitan Museum of Art (20.90.62)",
+      "url": "https://www.metmuseum.org/art/collection/search/209062",
+      "note": "希腊罗马火葬题材浮雕，作为特洛伊战事与葬礼场景的同地域视觉参照；浮雕人物为赫克托耳遗体，并非帕特洛克罗斯。"
     }
   ],
   "image_ids": [
-    "cma-109043-achilles-patroclus",
     "cma-173728-achilles-patroclus",
-    "cma-141648-achilles-patroclus"
+    "met-209062-hector-pyre",
+    "met-467680-hector-priam"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Head of Alexander the Great",
     "Cleveland Museum of Art, CC0: Red-Figure Kylix (Drinking Cup): Dionysos and Satyr (I); Satyrs and Maenads (A, B)",
-    "Cleveland Museum of Art, CC0: Fragment sent with \"Dancing Lady\": Fragment of a Proper Right Hand"
+    "The Metropolitan Museum of Art, CC0: Hector lying on his funeral pyre",
+    "The Metropolitan Museum of Art, CC0: Andromache and Priam Urging Hector Not to Go to War"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《同帐》的背景是希腊·特洛伊的冲突与迁徙，涉及死亡的部分以概述处理。",

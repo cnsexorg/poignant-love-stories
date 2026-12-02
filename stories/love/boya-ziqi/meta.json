@@ -14,31 +14,31 @@
   "motifs": [
     "qin",
     "music",
-    "friendship",
-    "broken strings"
+    "broken strings",
+    "ferry"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "《列子·汤问》；《吕氏春秋》",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E5%88%97%E5%AD%90%C2%B7%E6%B1%A4%E9%97%AE%E3%80%8B%EF%BC%9B%E3%80%8A%E5%90%95%E6%B0%8F%E6%98%A5%E7%A7%8B%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "《列子·汤问》，中国哲学书电子化计划（ctext.org）",
+      "url": "https://ctext.org/liezi/tang-wen",
+      "note": "伯牙鼓琴、钟子期听琴，志在高山则曰峨峨乎若泰山、志在流水则曰洋洋乎若江河；本文听琴两段对白与人物关系依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: High Mountains, Flowing Water",
-      "url": "https://www.britannica.com/search?query=High%20Mountains%2C%20Flowing%20Water",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "《吕氏春秋·本味》，中国哲学书电子化计划（ctext.org）",
+      "url": "https://ctext.org/lvshi-chunqiu",
+      "note": "钟子期死后伯牙破琴绝弦、终身不复鼓琴的记载；坟前绝弦一段的结局依此篇，地点与年代按传说传统处理。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Mingling of Clear and Muddy Water at the Junction of the Jing and Wei Rivers, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/95081",
+      "note": "中国山水手卷，作为高山流水题材的同文化圈视觉参照；画作本身绘两河交汇，不被当作伯牙听琴现场。"
     }
   ],
   "image_ids": [
@@ -53,7 +53,7 @@
   ],
   "sensitivity": "mention",
   "content_note_zh": "《高山流水》以中国·汉阳为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
-  "content_note_en": "\"High Mountains, Flowing Water\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
+  "content_note_en": "\"High Mountains, Flowing Water\" is grounded in grief for a friend; the telling remains restrained and avoids graphic death scenes.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

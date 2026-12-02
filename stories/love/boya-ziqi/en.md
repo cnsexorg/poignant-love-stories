@@ -1,45 +1,21 @@
 # High Mountains, Flowing Water
 
-## I
+The boat lay moored at the Hanyang ferry at night, and the water struck the hull in slow, repeated strokes, the planks swaying a little with the swell. Boya sat with the seven-string qin across his knees. The paulownia surface had grown polished where his hands rested, and his fingertips had scarcely touched the strings when a man on the bank stopped walking. The man wore plain cloth and a bound sash, dust of the road still on his shoulders, a bundle of firewood not yet carried home leaning at his feet. He stood in the shadow of the willow and said nothing, only listened.
 
-In China, in the 4th century BCE, the story of High Mountains, Flowing Water begins with a small, ordinary moment. At the mouth of the Han River, Boya plays the qin on a boat; Zhong Ziqi stops on the bank to listen. Rain runs down the roof tiles; bamboo shadows move across the paper window. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+The first phrase climbed toward mountains. Boya thought of the top of Mount Tai, where clouds welled out between stones, pine boughs held down the wind, and moss clung to the rock. His fingers sank, then rose, and the music moved higher before halting at the edge of a cliff. The man on the bank spoke: "How grand, like Mount Tai rising steep!" Boya's hand stopped on the strings. He did not answer at once. People who had heard him play on the river usually praised his touch and the smoothness of his tunes, said the notes were clean. No one had ever named the mountain in the strings as though it were stone one could see and touch.
 
-## II
+He turned to another phrase. Rivers crossed his mind, wave pressing wave, the sound of shallows now broad, now narrow, water winding round the bends. As the strings shifted, water filled the cabin. The man spoke again: "How vast, like rivers rolling on!" Boya bowed his head and turned the two sentences over in his mind. What he played on the instrument he could not always put into words himself; this man heard it once and said it for him, catching even the circling passage Boya had not brought out clearly.
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which High Mountains, Flowing Water must pass. Friendship was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+They exchanged greetings at the bow. Zhong Ziqi said he was a man of Hanyang who lived by cutting firewood. He had come home late that day and passed the ferry; once the strings reached him, he could not move his feet. Boya invited him aboard, and the servant added hot water; a thin film of tea steam rose from the coarse earthen bowl. Boya asked which passage had been hardest to follow. Ziqi answered that the turn between mountain and water was like two slopes holding one stream, the water winding around the hill, seeming about to fall on the stone before veering away. Boya nodded. That passage he had played while thinking only his own thought; no one nearby had ever noticed where the turn lay.
 
-## III
+They sat on the boat until dew fell that night. Boya played several shorter pieces, sometimes stopping halfway to watch the man's face on the bank. Ziqi could say what he had been remembering each time his hand paused. The wood bundle leaned against the planks, the chopping knife resting on top, its edge catching one line of moonlight. River wind came through the cabin mouth, carrying reed and wet mud. In all the years Boya had played, at formal halls and banquet tables, this was the first time he felt someone received what was on the strings, so that he did not have to explain it again.
 
-When Boya plays mountains, Ziqi says “how lofty”; when he plays water, Ziqi says “how vast.” They agree to meet next year. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For High Mountains, Flowing Water, that is where the ordinary and the irreversible meet.
+They agreed to meet again at the ferry in the autumn. Ziqi said firewood was easy to cut then, and he could wait by the crossing. Boya traveled on along the river, the qin still carried with him wherever he went. In idle moments he played the tunes from that night over again. When he played the mountain, the cloud layer over Tai came before his eyes; when he played the water, the river wind brushed the surface of his mind. The boatmen on the road listened and asked what the piece was called. He shook his head and said it had no name yet. As he played, he thought that by autumn he could work those two passages out in finer detail for the one listener, and the name could be settled on that day.
 
-## IV
+When autumn came he returned to Hanyang. Half the willows at the ferry had turned yellow, the river mist was thicker than in other years, and dew had soaked the boat's awning. Zhong Ziqi was not on the bank. Boya set the qin on the bow and waited half the day before he asked the ferryman. The ferryman held back at first, then said the woodcutter of the Zhong family had died in summer and lay buried on the slope across the river. His family had gathered the firewood; the chopping knife hung behind the door.
 
-Tellers of High Mountains, Flowing Water often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Boya crossed to the fresh grave. The earth was still loose, a bundle of thorn branches cut with the chopping knife stood at the head, and the grass had not yet grown evenly. He sat down before the mound, laid the qin across his knees, and played the mountain piece once, then the water piece. After the strings sounded, nothing moved on the slope but wind turning the grass. No one answered him. When he reached the third passage, his fingertips stopped; the silence was so deep he could hear a drop of water fall into the river, then another.
 
-## V
+After Ziqi's death, Boya felt there was no one in the world left for whom to play. He drew the small knife at his waist, cut the strings, turned the instrument over, and struck it against the boat's side. Six of the seven strings broke. The last one tautened for a while and then drooped. The paulownia frame split into several pieces, the tuning pegs scattering into the seams of the planks. He never played the qin again. The broken remnants were kept by villagers in a corner of their firewood room, the wooden frame split along one long seam, and no one ever took them out to dust them.
 
-Nothing breaks all at once. In High Mountains, Flowing Water, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-Ziqi dies before the next year; Boya smashes his qin and never plays again. Later, people found their own ways to put High Mountains, Flowing Water away: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember High Mountains, Flowing Water, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell High Mountains, Flowing Water are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a line in a local gazetteer keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read High Mountains, Flowing Water to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-To read High Mountains, Flowing Water today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would High Mountains, Flowing Water end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps High Mountains, Flowing Water alive.
-
-## XI
-
-What stays from High Mountains, Flowing Water is not whether the ending was sad or happy, but how they lived their way to that step. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, High Mountains, Flowing Water is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+A stone terrace was later built at the Hanyang ferry and called the Guqin Terrace. Its base rests against the Han River, and the steps have been worn bright by generations of people coming to stand there, a few shallow hollows rubbed into the stone rail. In autumn, when mist rises over the water, travelers on the terrace listen to the river, and the sound of water striking the stone bank comes in waves. No one plays that qin again. The matter of the broken strings stays with the old people at the ferry, who tell it to children at market time and then point toward the slope across the river, where the grass yellows and greens once more each year.
