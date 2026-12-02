@@ -22,41 +22,41 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "Royal Collection Trust; Victorian mourning jewelry",
-      "url": "https://openlibrary.org/search?q=Royal%20Collection%20Trust%3B%20Victorian%20mourning%20jewelry",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Royal Collection Trust, RCIN 4826: Brooch with a miniature of Prince Albert (1819–1861)",
+      "url": "https://col.rct.uk/collection/4826/brooch-with-a-miniature-of-prince-albert-1819-1861",
+      "note": "胸针形制、钻石围边、背面刻 Albert 1841、原为手链搭扣、小像因长年佩戴褪色，以及维多利亚日记中“自四〇年起一直戴着”的记述，均依此馆藏记录。"
+    },
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Royal Collection Trust, RCIN 65293: Bracelet with children's hair lockets",
+      "url": "https://col.rct.uk/collection/65293/bracelet",
+      "note": "九只珐琅心形盒、每只收一个孩子的头发、1840 年 11 月 24 日阿尔伯特所赠、随出生逐只添附；1901 年后这批首饰按遗嘱存入阿尔伯特室，不传给家人，依此馆藏记录。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Mourning Jewels",
-      "url": "https://www.britannica.com/search?query=Mourning%20Jewels",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Portrait of Constantine Phipps, watercolor on ivory in a later gold and woven hair bracelet, Cleveland Museum of Art (128815)",
+      "url": "https://www.clevelandart.org/art/128815",
+      "note": "象牙微绘与编发手镯的器物参照；藏品所绘为另一位人物，不附会为阿尔伯特小像。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: hair",
-      "url": "https://www.metmuseum.org/art/collection/search?q=hair",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Encyclopaedia Britannica, Queen Victoria",
+      "url": "https://www.britannica.com/biography/Victoria-Queen-of-the-United-Kingdom",
+      "note": "1861 年阿尔伯特去世后维多利亚终身着黑、长期居丧的王室背景，用于核对年代与丧礼轮廓。"
     }
   ],
   "image_ids": [
+    "cma-128815-victoria-albert-companionship",
     "cma-122344-victoria-mourning-jewelry",
-    "cma-150538-victoria-mourning-jewelry",
-    "met-338013-dido-departure"
+    "cma-170436-jessica-lorenzo"
   ],
   "image_plan": [
+    "Cleveland Museum of Art, CC0: Portrait of Constantine Phipps, watercolor on ivory in a gold and woven hair bracelet",
     "Cleveland Museum of Art, CC0: Portrait of Mary Anne Jolliffe",
-    "Cleveland Museum of Art, CC0: Psyche Throwing Herself into the River",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "Cleveland Museum of Art, CC0: Portrait of Philip II, citrine in gold and enamel pendant"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《哀悼首饰》发生在1861 年的英国·伦敦，失去亲友是情节的底色；正文只作概述，不描写具体死亡。",

@@ -1,14 +1,14 @@
 {
   "id": "memory-relics-damayanti-bangle",
   "title_zh": "达摩衍蒂的手镯",
-  "title_en": "Damayanti’s Bangle",
+  "title_en": "Damayanti's Bangle",
   "door": "memory",
   "collection": "relics",
   "collection_order": 5,
   "culture": "south-asia",
-  "place": "印度·森林",
+  "place": "印度·毗陀婆",
   "era": "ancient",
-  "year_label": "传说时代",
+  "year_label": "史诗层",
   "bond": "romantic",
   "form": "epic",
   "motifs": [
@@ -22,45 +22,45 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "The Mahabharata, Nala and Damayanti",
-      "url": "https://archive.org/search?query=The%20Mahabharata%2C%20Nala%20and%20Damayanti",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Mahabharata, Vana Parva, Nalopakhyana Section LVII (swayamvara), trans. M.N. Dutt, ibiblio",
+      "url": "https://www.ibiblio.org/sripedia/ebooks/mb/m03057.htm",
+      "note": "选婿大典上五位形貌相同者、达摩衍蒂辨认那罗并授花环，依此史诗章节；天神化身与会的情节为史诗原貌。"
+    },
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Mahabharata, Vana Parva, Nalopakhyana Section LXIV (forest lament and separation), trans. M.N. Dutt, ibiblio",
+      "url": "https://www.ibiblio.org/sripedia/ebooks/mb/m03064.htm",
+      "note": "掷骰失国、林中失散、达摩衍蒂返父国、那罗隐名为御者等经过，依此章节；手镯作为随身信物属于民间传讲层，史诗中识别那罗靠的是对答与车技，而非手镯。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Damayanti’s Bangle",
-      "url": "https://www.britannica.com/search?query=Damayanti%E2%80%99s%20Bangle",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, Damayanti",
+      "url": "https://www.britannica.com/topic/Damayanti",
+      "note": "那罗与达摩衍蒂故事的史诗归属与人物关系，用于核对轮廓；本篇为史诗人物，非可考史实人物。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: bangle",
-      "url": "https://www.metmuseum.org/art/collection/search?q=bangle",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Pair of Bangles, late 1700s, Cleveland Museum of Art (147562)",
+      "url": "https://www.clevelandart.org/art/147562",
+      "note": "南亚手镯器物参照；藏品为近代铜镯，形制与磨损位置可对照，不附会为史诗中那罗夫妇的原物。"
     }
   ],
   "image_ids": [
-    "cma-137648-damayanti-bangle",
     "cma-147562-damayanti-bangle",
+    "cma-137648-damayanti-bangle",
     "met-37955-rama-hermitage"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The magician disguised as a Brahman returns to claim his “daughter-in-law,” from a Tuti-nama (Tales of a Parrot): Thirty-fifth Night",
     "Cleveland Museum of Art, CC0: Pair of Bangles",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: The Brahman Disguised as a Bird, Tuti-nama",
+    "The Metropolitan Museum of Art, CC0: Rama Receiving the Sage Vishvamitra at His Hermitage"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《达摩衍蒂的手镯》依据印度史诗层讲述离散与重逢；流亡与困境只作概述，不铺陈痛苦场面。",
+  "content_note_en": "\"Damayanti's Bangle\" follows an epic layer of exile and reunion; hardship and separation are summarized without dwelling on suffering.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

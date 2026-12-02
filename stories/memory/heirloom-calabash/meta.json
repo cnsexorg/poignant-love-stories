@@ -1,16 +1,16 @@
 {
   "id": "memory-relics-heirloom-calabash",
-  "title_zh": "葫芦",
-  "title_en": "The Calabash",
+  "title_zh": "传家的葫芦",
+  "title_en": "The Heirloom Calabash",
   "door": "memory",
   "collection": "relics",
   "collection_order": 7,
   "culture": "africa",
-  "place": "非洲·村庄",
-  "era": "ancient",
-  "year_label": "口传时代",
-  "bond": "family",
-  "form": "folktale",
+  "place": "南部非洲·村落",
+  "era": "oral",
+  "year_label": "口传层",
+  "bond": "familial",
+  "form": "oral tale",
   "motifs": [
     "calabash",
     "milk",
@@ -22,38 +22,45 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "African oral tradition, heirloom calabash",
-      "url": "https://archive.org/search?query=African%20oral%20tradition%2C%20heirloom%20calabash",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Ursula Nafula, \"Khayanga and her Gourd\", African Storybook (Storybooks Saide, 0345)",
+      "url": "https://global-asp.github.io/storybooks-saide/stories/en/0345/",
+      "note": "葫芦取自父母坟地、随身不离、河边取水时磕裂、唱给父母的歌、母亲声音指点拾片取水洗脚合眼后葫芦复原，均依此已记录的口传故事；原作为水葫芦。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Calabash",
-      "url": "https://www.britannica.com/search?query=The%20Calabash",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Mandolin (wood, calabash, rawhide, string), Cleveland Museum of Art (98692)",
+      "url": "https://www.clevelandart.org/art/98692",
+      "note": "非洲葫芦壳体的器物参照；藏品为乐器，不附会为家用盛器。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Kora (gourd, wood, leather, string), Cleveland Museum of Art (98653)",
+      "url": "https://www.clevelandart.org/art/98653",
+      "note": "西非葫芦共鸣体的形制与壳面打磨参照；与本篇南部非家用葫芦非同一件实物。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Male Figure of a Pair, 19th century, Cleveland Museum of Art (168758)",
+      "url": "https://www.clevelandart.org/art/168758",
+      "note": "非洲木雕人像的文化圈参照；不对应本篇人物。"
     }
   ],
   "image_ids": [
     "cma-98692-heirloom-calabash",
-    "cma-168758-heirloom-calabash",
-    "cma-98458-heirloom-calabash"
+    "cma-98653-sunjata-balla",
+    "cma-168758-heirloom-calabash"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Mandoline",
-    "Cleveland Museum of Art, CC0: Male Figure of a Pair",
-    "Cleveland Museum of Art, CC0: Fragment of a furnishing textile"
+    "Cleveland Museum of Art, CC0: Mandolin of wood, calabash, rawhide and string",
+    "Cleveland Museum of Art, CC0: Kora of gourd, wood, leather and string",
+    "Cleveland Museum of Art, CC0: Male Figure of a Pair"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "safe",
+  "content_note_zh": "《传家的葫芦》为口传母题的标地单例；人名、村落与传家细节按记录故事与家庭日用重构，不对应可考历史人物。",
+  "content_note_en": "\"The Heirloom Calabash\" is a labeled single instance of an oral motif; names, village, and inheritance details are reconstructed from a recorded tale and household practice, not a verifiable historical person.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

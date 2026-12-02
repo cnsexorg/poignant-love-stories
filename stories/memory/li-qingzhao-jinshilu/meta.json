@@ -22,41 +22,41 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "李清照《金石录后序》",
-      "url": "https://openlibrary.org/search?q=%E6%9D%8E%E6%B8%85%E7%85%A7%E3%80%8A%E9%87%91%E7%9F%B3%E5%BD%95%E5%90%8E%E5%BA%8F%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "李清照《金石录后序》全文，古诗文岛",
+      "url": "https://m.gushiwen.cn/gushiwen_047b4832b4.aspx",
+      "note": "本篇第一人称失物清单的文本骨架：建中辛巳嫁入赵家、相国寺典衣市碑文、青州十年校书、徐熙牡丹图二十万、靖康南运十五车、越州夜盗、手泽如新而墓木已拱，均依此原文脉络。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Afterword to the Records of Metal and Stone",
-      "url": "https://www.britannica.com/search?query=Afterword%20to%20the%20Records%20of%20Metal%20and%20Stone",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Zhao Mengfu Writing the Heart Sutra in Exchange for Tea, 1542–43, Cleveland Museum of Art (138688)",
+      "url": "https://www.clevelandart.org/art/138688",
+      "note": "写经手卷与纸册的视觉参照；画作内容为赵孟頫换茶写经，不附会为本篇家中现场。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: books",
-      "url": "https://www.metmuseum.org/art/collection/search?q=books",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Carved Lacquer Scroll Box, 1736–95, Cleveland Museum of Art (144690)",
+      "url": "https://www.clevelandart.org/art/144690",
+      "note": "收卷藏匣的器物参照；雕漆盒用于说明卷轴入箱、系绳、磨损的存放方式。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Calligraphy in Running Style based on Wang Bo's Essay on Tengwang Pavilion, 1811, Cleveland Museum of Art (162091)",
+      "url": "https://www.clevelandart.org/art/162091",
+      "note": "行书手卷，作为书法纸卷的年代与形制参照；卷文与本篇情节无关。"
     }
   ],
   "image_ids": [
-    "cma-711659-li-qingzhao-jinshilu",
-    "cma-149662-li-qingzhao-jinshilu",
-    "met-51081-plowing-weaving"
+    "cma-138688-liqingzhao-zhaomingcheng",
+    "cma-144690-chuang-guandong",
+    "cma-162091-su-shi-wang-runzhi"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Portrait of a Man at Nanking Tombs/Stone Warriors; Stone Horses",
-    "Cleveland Museum of Art, CC0: Rain-coming Pavilion by the Stone Bridge at Mt. Tiantai",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Zhao Mengfu Writing the Heart Sutra in Exchange for Tea",
+    "Cleveland Museum of Art, CC0: Carved Lacquer Scroll Box",
+    "Cleveland Museum of Art, CC0: Calligraphy in Running Style based on Wang Bo's Essay on Tengwang Pavilion"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《金石录后序》写中国·临安在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",

@@ -1,59 +1,66 @@
 {
   "id": "memory-relics-pocahontas-locket",
-  "title_zh": "吊坠",
+  "title_zh": "肖像盒",
   "title_en": "The Locket",
   "door": "memory",
   "collection": "relics",
   "collection_order": 8,
   "culture": "americas",
-  "place": "北美·詹姆斯敦",
-  "era": "early-modern",
-  "year_label": "1614 年",
-  "bond": "family",
+  "place": "英国·格雷夫森德",
+  "era": "colonial",
+  "year_label": "1617 年",
+  "bond": "familial",
   "form": "history",
   "motifs": [
-    "locket",
     "portrait",
     "son",
-    "memory"
+    "engraving",
+    "family"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Pocahontas family papers; Jamestown records",
-      "url": "https://openlibrary.org/search?q=Pocahontas%20family%20papers%3B%20Jamestown%20records",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Historic Jamestowne, \"Ambassador to England\" (Pocahontas)",
+      "url": "https://historicjamestowne.org/history/pocahontas/ambassador-to-england/",
+      "note": "1616 年赴伦敦、引见王室、弗吉尼亚公司委托绘像（现存唯一按本人相貌留存的图像）、1617 年三月病重靠岸格雷夫森德、享年二十二岁、临终遗言“孩子活着就够了”、托马斯留居弗吉尼亚，均依此记述；史密斯被救一节该源亦标注出自史密斯本人、细节有争议。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Locket",
-      "url": "https://www.britannica.com/search?query=The%20Locket",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Smithsonian Magazine, \"How Much Do We Really Know About Pocahontas?\"",
+      "url": "https://www.smithsonianmag.com/history/how-much-do-we-really-know-about-pocahontas-4206184/",
+      "note": "早期殖民记述的可信度争议、波卡洪塔斯生平与被神化过程，用于核对史实边界；本篇不采用被救叙事的定论。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Encyclopaedia Britannica, Pocahontas",
+      "url": "https://www.britannica.com/biography/Pocahontas-Powhatan-woman",
+      "note": "马托阿卡的部族归属、与罗尔夫的婚姻及子嗣后裔脉络，用于核对人物关系与年代。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Locket, 1700s, Cleveland Museum of Art (122381)",
+      "url": "https://www.clevelandart.org/art/122381",
+      "note": "欧洲小金盒嵌肖像的器物参照；藏品为十八世纪欧洲首饰，不附会为波卡洪塔斯原物。"
     }
   ],
   "image_ids": [
     "cma-122381-pocahontas-locket",
-    "cma-141936-pocahontas-locket",
+    "cma-172558-immigrant-letters-descendants",
     "cma-121281-pocahontas-locket"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Locket",
-    "Cleveland Museum of Art, CC0: Portrait of Genio C. Scott",
-    "Cleveland Museum of Art, CC0: Portrait of Susan Coren Towers"
+    "Cleveland Museum of Art, CC0: Somebody's Luggage, miniature wedding album locket",
+    "Cleveland Museum of Art, CC0: Portrait miniature on ivory"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《肖像盒》涉及殖民时期跨族群接触与早逝；正文不渲染冲突，被救情节按争议记录处理。",
+  "content_note_en": "\"The Locket\" touches on colonial-era contact and early death; conflict is not dramatized, and the rescue episode is treated as a disputed record.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

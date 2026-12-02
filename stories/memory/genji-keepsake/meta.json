@@ -1,16 +1,16 @@
 {
   "id": "memory-relics-genji-keepsake",
   "title_zh": "紫的箱子",
-  "title_en": "Murasaki’s Box",
+  "title_en": "Murasaki's Box",
   "door": "memory",
   "collection": "relics",
   "collection_order": 4,
   "culture": "east-asia",
   "place": "日本·京都",
   "era": "medieval",
-  "year_label": "约 11 世纪",
+  "year_label": "约 11 世纪初",
   "bond": "romantic",
-  "form": "novel",
+  "form": "literature",
   "motifs": [
     "box",
     "letters",
@@ -22,38 +22,45 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "《源氏物语》御法卷",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AF%AD%E3%80%8B%E5%BE%A1%E6%B3%95%E5%8D%B7",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Murasaki Shikibu, The Tale of Genji, ch. 41 Maboroshi (幻), Japanese Text Initiative, University of Virginia",
+      "url": "https://jti.lib.virginia.edu/japanese/genji/Mur41GR.html",
+      "note": "紫姬亡故后源氏一年居丧、冬日取出旧日书信付火、衣物与残余物封存于橱中的情节脉络，依《源氏物语》第四十一卷；香道、书信分藏等细节按宫廷生活重构，未坐实为某一件现存实物。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica, Murasaki Shikibu",
+      "url": "https://www.britannica.com/biography/Murasaki-Shikibu",
+      "note": "《源氏物语》成书年代、作者身份与六条院宫廷背景，用于核对时代与人物轮廓；本篇为小说人物，非史实人物。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Murasaki’s Box",
-      "url": "https://www.britannica.com/search?query=Murasaki%E2%80%99s%20Box",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Letter Box, 19th century, Cleveland Museum of Art (146718)",
+      "url": "https://www.clevelandart.org/art/146718",
+      "note": "日本漆函（书信箱）的器物参照；江户至近代形制，不附会为六条院原物。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Writing Box (Suzuribako) with Chapter \"Hatsune\" of the Tale of Genji, Cleveland Museum of Art (145101)",
+      "url": "https://www.clevelandart.org/art/145101",
+      "note": "砚箱与源氏绘纹的参照；盒面纹样取自《源氏物语》初音卷，与本篇所写御法卷、幻卷情节无关。"
     }
   ],
   "image_ids": [
     "cma-146718-genji-keepsake",
     "cma-145101-genji-keepsake",
-    "cma-152514-genji-keepsake"
+    "cma-136664-genji-murasaki-first-meeting"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Letter Box",
-    "Cleveland Museum of Art, CC0: Writing Box (Suzuribako) with the “First Song” (Hatsune) Chapter from the Tale of Genji (lid)",
-    "Cleveland Museum of Art, CC0: Muraogi, from the series The False Murasaki's Rustic Genji (Nise Murasaki Inaka Genji)"
+    "Cleveland Museum of Art, CC0: Writing Box with Chapter Hatsune of the Tale of Genji",
+    "Cleveland Museum of Art, CC0: Album of Illustrations for the Tale of Genji"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《紫的箱子》以日本·京都为背景，涉及哀悼与人物亡故；正文只概述经过，不铺陈病痛与丧礼场面。",
+  "content_note_en": "\"Murasaki's Box\" is framed by bereavement; the narrative summarizes illness and death without graphic detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

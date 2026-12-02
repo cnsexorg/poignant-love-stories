@@ -1,59 +1,66 @@
 {
   "id": "memory-relics-titanic-keepsakes",
-  "title_zh": "沉船上的怀表",
-  "title_en": "The Watch from the Deep",
+  "title_zh": "三块零七分的怀表",
+  "title_en": "The Watch at Three-Seven",
   "door": "memory",
   "collection": "relics",
   "collection_order": 10,
-  "culture": "americas",
+  "culture": "europe",
   "place": "北大西洋",
   "era": "modern",
   "year_label": "1912 年",
-  "bond": "romantic",
+  "bond": "familial",
   "form": "history",
   "motifs": [
-    "ship",
     "watch",
-    "pocket",
-    "deep"
+    "wreck",
+    "relic",
+    "memory"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Titanic wreck archives; museum collections",
-      "url": "https://openlibrary.org/search?q=Titanic%20wreck%20archives%3B%20museum%20collections",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Royal Museums Greenwich, \"The Titanic in our collection\" (Robert Douglas Norman's pocket watch)",
+      "url": "https://www.rmg.co.uk/stories/topics/titanic-our-collection",
+      "note": "诺曼二十七岁遇难、金壳怀表随衣物由打捞船 Mackay-Bennett 寻回、表针锈在三点零七分（入水时刻）、为凯特·巴斯在救生艇寻得位置而自己留船、船沉于两点二十分，均依此馆藏记录。"
+    },
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "National Maritime Museum, Titanic watch object record (shipwreck_objects3_titanic_watch.pdf)",
+      "url": "https://www.rmg.co.uk/sites/default/files/import/pages/files/shipwreck_objects3_titanic_watch.pdf",
+      "note": "怀表形制、材料与入藏登记信息的补充记录；与馆藏条目互证表针所指时辰与打捞经过。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Watch from the Deep",
-      "url": "https://www.britannica.com/search?query=The%20Watch%20from%20the%20Deep",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Smithsonian Magazine, \"Why the Titanic Still Fascinates Us\"",
+      "url": "https://www.smithsonianmag.com/history/why-the-titanic-still-fascinates-us-98137822/",
+      "note": "1912 年海难的伤亡规模与公众记忆背景，用于核对年代轮廓；本篇只写一件遗物，不展开海难场面。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Ship-Building, Gloucester Harbor, 1857–59, Cleveland Museum of Art (121461)",
+      "url": "https://www.clevelandart.org/art/121461",
+      "note": "海港造船场景的文化圈参照；藏品为十九世纪美国港埠风景，不附会为泰坦尼克号本身。"
     }
   ],
   "image_ids": [
     "cma-121461-titanic-keepsakes",
-    "cma-699644-titanic-keepsakes",
-    "cma-296863-titanic-keepsakes"
+    "cma-141641-widower-letters",
+    "cma-136837-trail-of-tears"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Ship-Building, Gloucester Harbor",
-    "Cleveland Museum of Art, CC0: A Mountain Stream",
-    "Cleveland Museum of Art, CC0: Daffodil Table Lamp"
+    "Cleveland Museum of Art, CC0: Memento Mori, \"To This Favour\"",
+    "Cleveland Museum of Art, CC0: Eye miniature in a ring"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《沉船上的怀表》以北大西洋为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
-  "content_note_en": "\"The Watch from the Deep\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
+  "content_note_zh": "《三块零七分的怀表》围绕海难遗物展开；正文不描写落水与伤亡场面，只保留物件经过。",
+  "content_note_en": "\"The Watch at Three-Seven\" centers on a relic of the wreck; drowning and casualties are not described, only the object's passage.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

@@ -1,45 +1,23 @@
 # The Small Window
 
-## I
+In the night of the first month at Mizhou, Su Shi woke from a dream, his sleeve pressed against the corner of the desk. On the desk stood an old dressing case, its brass clasp worn bright; inside were a bronze mirror and a wooden comb. A little moonlight came through the paper window. He reached out and closed the lid of the case, and did not open it again. The night watch passed from the mouth of the lane; the fire in the brazier had sunk to a layer of white ash.
 
-In China in 1075, The Small Window begins to be told. It does not pretend to be a document: In the old house at Meishan, Su Shi opens Wang Fu’s dressing case; inside is an old comb. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+Wang Fu came from Qingshen in Meizhou, the daughter of Wang Fang, a candidate of the local examination. She married into the Su family at sixteen. Her nature was quiet; serving her parents-in-law, she was known for careful reverence. At first she never spoke of having read books, but when he studied she would sit beside him all day and not leave. When he forgot a line now and then, she remembered it. Asked about other books, she knew them in outline, and he came to see that she was quick and still.
 
-## II
+Before her marriage she had served her parents at home, and in the village it was said the Wang daughter was calm and courteous. When the match was proposed, the two families exchanged written notices; in his study at the Su home he had looked at the record of her birth date. She crossed from Qingshen to Meishan in the wedding sedan, a day on the road, and entered the house first to bow to her parents-in-law, then to the elders of the clan, each ceremony in order.
 
-The Small Window is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+When he served at Fengxiang, whatever dealings he had outside the house, she always asked who had come and what had been said. A visitor with fine words was heard out from behind the screen; afterward she would caution him, in substance, that a man could not be judged by what came out of his mouth, and that this one perhaps ought not to be trusted. At first he did not take it to heart, and later events often bore her out. At home by the window she combed her hair each morning, the wooden comb falling in slow strokes; the back of the bronze mirror held the faint marks of his fingers, worn there over years of holding it. In the corner of the case lay the headscarf he wore out of doors; before sleep she folded it for him and pressed it under the pillow.
 
-## III
+On the dinghai day of the fifth month in the second year of Zhiping, she died in the capital, aged twenty-seven. In the sixth month her coffin was laid west of the city; in the sixth month of the following year she was buried back home at Kelongli, Anzhen Township, Pengshan County, northeast of Meishan, eight paces northwest of his parents' grave. The grave lay among the Su family plots; the stele carried her name, set up when she was twenty-seven. On the day the coffin set out, the mirror and comb in the dressing case were not buried with her; he brought the case home and put it at the bottom of a chest. The procession went out through the western gate, paper money scattered over the loess road, and he looked back several times.
 
-He remembers her sitting at the small window, doing her hair, and remembering the names of his guests. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Small Window, that is where the ordinary and the irreversible meet.
+The son, Mai, was still small; he walked behind the coffin procession. When he grew up to study and take office, he never saw the old things his mother had left in the house. His father moved between posts in the north and south; when he wrote family letters, the closing still followed the old forms.
 
-## IV
+For the next ten years he moved between Hangzhou and Mizhou, his face dusted, his temples frosted. The chest was moved several times, and the case always stayed on the top layer. At night, sorting papers, he would sometimes lift the lid and look in: the mirror had gone dim, a few old hairs still lay between the comb's teeth. He picked them out with his fingertip and closed the lid again. Once the baggage was soaked in rain on the road; a damp bloom rose on the case's face, and he wiped it with a dry cloth before putting it back where it had been.
 
-Tellers of The Small Window often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+On the night of the twentieth day of the first month in the yimao year, he dreamed once more that he had returned to the old home. The courtyard was as it had been; water dripped from the eave corners, the shadow of bamboo slanted across the ground. He walked to the window. The small casement stood open, and Wang Fu sat before the mirror doing her hair, the coil half done, the wooden comb in her hand. A small brazier stood on the desk, steam rising in a fine thread.
 
-## V
+She heard the footsteps and turned her head. They stood apart across the window and looked at each other for a long time, and neither spoke. In the mirror her face was as it had been ten years before, no lines at the corners of the eyes. He looked down at the dust on his sleeve, and the words that had reached his throat went back down. Tears fell first, one after another, onto his lapel.
 
-In The Small Window, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+In the dream he meant to step closer, but the light in the passage faded, the bamboo shadow scattered, and the paper window whitened into blankness. He woke; the lamp had not been lit, and in the room there was only the dressing case on the desk. A thousand li away, the moon over the short pine ridge shone on the lone grave. Wind passed through the pine boughs, and he lay on his pillow at Mizhou and listened for a long time.
 
-## VI
-
-He puts the comb back and closes the door. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Small Window was later told as a poem, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Small Window again, and the ending matters less than the reason they found in 1075, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The Small Window survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Small Window end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Small Window alive.
-
-## XI
-
-So what The Small Window leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Small Window is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The lid closed with a soft sound. The mirror and comb stayed in the case, and were never taken out to be used again.

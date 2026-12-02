@@ -1,45 +1,25 @@
 # Mourning Jewels
 
-## I
+On December 14, 1861, at Windsor Castle, Albert died in that room. Victoria sat by the bed until an attendant came in and pushed the window open. Outside lay the December garden, leaves gone, the grass pale gray. From her dressing case she took out a brooch: a gold mount, a border of old diamonds around the edge, his profile miniature in the center, dark coat, white shirt. The image had gone dull. She pinned it to the front of her black dress, the pin passing through the second fold of the skirt.
 
-The story of Mourning Jewels starts in Europe in 1861. Nothing announces it: In a London jeweler’s, Victoria has Albert’s hair woven into a brooch; she asks for black jet. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The brooch had begun as a bracelet clasp; engraved on the back were the words Albert 1841. The miniature was painted after an earlier profile portrait, the diamonds set in a narrow ring. She had been newly married then; her jewels lay in their velvet cases in sets, yet this one she wore on her wrist almost every day, indoors and out, and never took it off.
 
-## II
+For twenty-one years of marriage Albert helped her conduct the affairs of the court; they worked at the same table, and returned to their own rooms in the evening. Papers he drafted passed before her eyes; before she received foreign envoys, he went through the points of her address with her. At court he was called the support of the royal house, and matters from ministers often came to him first.
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which Mourning Jewels must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+They had married in 1840. Three days after their first child was born, Albert gave her a gold chain bracelet: nine enamel heart lockets in a row, each holding a lock of hair from one of the children; with every new child another locket was added, and the chain grew link by link. The chain made a small clicking sound on her wrist; when she lifted a baby she pushed the bracelet up onto her forearm first, so it would not knock against the child. On the back of each locket were engraved the child's name and birth date, the enamel ground a different color for each.
 
-## III
+After he died she changed into deep mourning: a skirt of black crape, coarse in the weave, rustling when she walked; her jewels became jet, onyx, and dark enamel, with no bright stones. Court attendants handed her the dress proper to each stage of mourning, and she wore it according to rule, going through one room and the next on public business. Outside the palace people saw only black, the brim of her hat low, her face hidden behind a veil. The stages from deep mourning to half mourning passed year by year, and her skirt stayed black throughout.
 
-She orders rings, bracelets, and brooches for the women of the court; each contains a strand of his hair. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Mourning Jewels, that is where the ordinary and the irreversible meet.
+During the period of deep mourning the court held no feasts or music; balls and celebrations were put off entirely. Only after half a year were daytime audiences permitted, and jewels had to stay dark. She still read memorials and signed documents; attendants carried papers into the black-dressed inner room, and brought them out sealed with her stamp.
 
-## IV
+The miniature brooch she wore every day. In her journal she wrote that the diamond-set miniature had not left her since '40. The outer diamonds had been rubbed hazy by her sleeve; the color in the center image had faded too, worn against the lapel year after year. An attendant now and then took it off to be cleaned, and afterward pinned it back in the same place; the pin's hole left an old mark on the black cloth, still there after many washings.
 
-What keeps Mourning Jewels alive is often not the grand scene but a small thing later tellers add: a ring cut with a family crest. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The room Albert had lived in was kept as it had been in his lifetime: his clothes hung where they had hung, the hearth was lit as usual, his dressing gown draped over the chair at the foot of the bed at night. She went in each day and sat for a while; those outside heard her speaking softly, too softly to make out the words. Jet earrings swung at her jawline, a point of cold light. On the desk still lay the papers he had been reading, stopped at whatever page he had reached.
 
-## V
+On feast days the grandchildren were led into the room, their steps light, their voices low. The children knew his portrait on the wall, and knew that bed and dressing gown were not to be touched. She sat by the hearth and watched them stand a moment at the door before the nurse led them out.
 
-Nothing breaks all at once. In Mourning Jewels, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+Over forty years the lockets on the bracelet reached nine; the hair changed from fine infant down to the slightly coarser hair of older children, plaited strand by strand onto the back of each enamel heart. She carried the bracelet through Windsor, Osborne, and Balmoral; the chain wore bright, and the clasp was replaced once. She wore it to funerals, audiences, and the opening of Parliament; the small clicking of the chain was the same as it had always been.
 
-## VI
+Before she died in 1901 she left instructions: a group of personal jewels was not to pass to the family, but to be placed in Albert's room at Windsor. The bracelet and the brooch, with their velvet case, were laid together in a drawer of that room.
 
-After her death the jewels are divided among descendants; the hair is still inside. The place around Mourning Jewels does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Mourning Jewels, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell Mourning Jewels are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a line in a parish register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Reread Mourning Jewels, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Memory here is not looking back but labor: the living must finish the sentence the dead could not. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read Mourning Jewels today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Mourning Jewels have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Mourning Jewels alive.
-
-## XI
-
-So what Mourning Jewels leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Mourning Jewels is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The room was not opened often after that. In the drawer, the miniature's coat cuff had worn fuzzy, the diamond ring filmed with a thin dullness; the nine enamel hearts lay side by side, each holding the lock cut when the child was first born. The cabinet inventory recorded each jewel's origin and the terms of her will; the drawer was no longer locked, and the jewels kept their original arrangement.
