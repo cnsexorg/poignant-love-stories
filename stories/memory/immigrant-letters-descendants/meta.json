@@ -18,43 +18,44 @@
     "language"
   ],
   "source_type": "memoir",
+  "note": "合成个案：人物、书信往来与家族关系依纽约公立图书馆馆藏移民家书、日记与口述记录的常见情境写成，未对应某一可具名个人；依据层级为馆藏回忆录/自述记录。",
   "sources": [
     {
       "type": "memoir",
       "primary": true,
-      "citation": "Immigrant family archives; Ellis Island records",
-      "url": "https://openlibrary.org/search?q=Immigrant%20family%20archives%3B%20Ellis%20Island%20records",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Emmy E. Werner, Passages to America: Oral Histories of Child Immigrants from Ellis Island and Angel Island, NYPL Research Catalog (b21239777)",
+      "url": "https://www.nypl.org/research/research-catalog/bib/b21239777",
+      "note": "移民自述与家书类馆藏记录；本文书信中语言混杂、名字简称与家乡话题反复出现的情境据此层级写成。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Grandmother’s Trunk",
-      "url": "https://www.britannica.com/search?query=Grandmother%E2%80%99s%20Trunk",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "New York Public Library, Ellis Island: American Family Immigration History Center (passenger lists, 1892–1957)",
+      "url": "https://www.nypl.org/collections/articles-databases/ellis-island-american-family-immigration-history-center",
+      "note": "纽约港登陆与移民档案的背景参照；年代、航程区间与本文设定相符。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Chest-on-Chest, c. 1800, mahogany, Cleveland Museum of Art (148728)",
+      "url": "https://www.clevelandart.org/art/148728",
+      "note": "美洲收藏用衣柜/箱柜同文化圈器物参照；不对应文中祖母的箱子。"
     }
   ],
   "image_ids": [
+    "cma-148728-immigrant-letters",
     "cma-172558-immigrant-letters-descendants",
-    "cma-171296-immigrant-letters-descendants",
-    "cma-123238-immigrant-letters-descendants"
+    "cma-122732-rainbow-bridge"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Somebody's Luggage (Miniature Wedding Album of Tom Thumb and Lavinia Warren)",
-    "Cleveland Museum of Art, CC0: Vale of Kashmir",
-    "Cleveland Museum of Art, CC0: Dancing Children"
+    "Cleveland Museum of Art, CC0: Chest-on-Chest, c. 1800, mahogany",
+    "Cleveland Museum of Art, CC0: Miniature Wedding Album photographic locket",
+    "Cleveland Museum of Art, CC0: Brooklyn Bridge, New York (drypoint, 1927)"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 85,
   "published_at": "2026-12-02"
 }

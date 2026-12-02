@@ -1,60 +1,61 @@
 {
   "id": "memory-descendants-griot-memory",
-  "title_zh": "格里奥的记忆",
-  "title_en": "The Griot’s Memory",
+  "title_zh": "法达马的科拉琴",
+  "title_en": "The Kora at Fadama",
   "door": "memory",
   "collection": "descendants",
   "collection_order": 3,
   "culture": "africa",
-  "place": "马里·巴马科",
+  "place": "几内亚·法达马",
   "era": "contemporary",
-  "year_label": "约 20 世纪",
+  "year_label": "20 世纪演唱",
   "bond": "family",
   "form": "folktale",
   "motifs": [
-    "griot",
     "kora",
+    "griot",
     "genealogy",
     "epic"
   ],
   "source_type": "oral",
+  "note": "锚定可考个案：曼德杰利 Djanka Tassey Condé（几内亚 Fadama）的一场松贾塔演唱，其选段由 David C. Conrad 整理，Djobba Kamara、Lansana Magasouba 协助翻译，收入 Hackett 2004 年版 *Sunjata: A West African Epic of the Mande Peoples*。谱系首位法拉塞凯（Balla Fasséké）为史诗人物；演唱边界与后补赞辞的区分据整理本注释。",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "Sunjata epic; Mande griot tradition",
-      "url": "https://archive.org/search?query=Sunjata%20epic%3B%20Mande%20griot%20tradition",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "David C. Conrad (ed.), *Sunjata: A West African Epic of the Mande Peoples*, Hackett Publishing, 2004; excerpts from a performance by Djanka Tassey Condé of Fadama, Guinea; translated with assistance of Djobba Kamara and Lansana Magasouba",
+      "url": "https://davidcconrad.com/books/sunjata",
+      "note": "Condé 演唱选段、整理本编纂方式与译者协助署名；本文老段子与后补赞辞分列、师承边界的依据。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Friends of Mali, “Sunjata the Lion King and His Griot,” Timbuktu education series",
+      "url": "https://vafriendsofmali.org/education/teaching-timbuktu/teaching-the-community/sunjata-the-lion-king-and-his-griot/",
+      "note": "核对杰利在曼德社会中的角色：谱系记忆、赞辞与宴席唱诵；与 Conrad 整理本互证。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Griot’s Memory",
-      "url": "https://www.britannica.com/search?query=The%20Griot%E2%80%99s%20Memory",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Kora, Cleveland Museum of Art (98653)",
+      "url": "https://www.clevelandart.org/art/98653",
+      "note": "西非科拉琴同文化圈器物参照；不对应 Condé 所用乐器。"
     }
   ],
   "image_ids": [
+    "cma-98653-sunjata-balla",
     "cma-168426-griot-memory",
-    "cma-311742-griot-memory",
-    "cma-130599-griot-memory"
+    "cma-311742-griot-memory"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Prestige Staff",
-    "Cleveland Museum of Art, CC0: Bow Stand",
-    "Cleveland Museum of Art, CC0: Furnishing textile"
+    "Cleveland Museum of Art, CC0: Kora",
+    "Cleveland Museum of Art, CC0: Prestige Staff, 1800s–1900s",
+    "Cleveland Museum of Art, CC0: Bow Stand, 1800s"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 85,
   "published_at": "2026-12-02"
 }

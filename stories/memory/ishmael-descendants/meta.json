@@ -18,43 +18,44 @@
     "nations"
   ],
   "source_type": "myth",
+  "note": "营地讲述者为合成框架人物；夏甲与以实玛利被逐、井与旷野、十二子十二首领等情节依《创世记》21 章与 25 章写成；伊斯兰传统中麦加渗渗泉（Zamzam）与该故事的关联作为文化背景处理。",
   "sources": [
     {
       "type": "myth",
       "primary": true,
-      "citation": "Genesis 21; Islamic tradition, Zamzam",
-      "url": "https://archive.org/search?query=Genesis%2021%3B%20Islamic%20tradition%2C%20Zamzam",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Genesis 21, New International Version, Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Genesis+21&version=NIV",
+      "note": "夏甲被逐、以实玛利在旷野、天使开眼见井的情节依据；本文井与弓箭手一段据此。"
+    },
+    {
+      "type": "myth",
+      "primary": false,
+      "citation": "Genesis 25:12–18, New International Version, Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=Genesis+25&version=NIV",
+      "note": "以实玛利十二子与十二首领、地界从哈腓拉到书珥的记载；本文十二支名录与地界叙述据此。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Descendants of Ishmael",
-      "url": "https://www.britannica.com/search?query=The%20Descendants%20of%20Ishmael",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Qur'an Manuscript Folio (recto), 800s–900s, ink, gold and color on parchment, Cleveland Museum of Art (114268)",
+      "url": "https://www.clevelandart.org/art/114268",
+      "note": "阿拉伯书法写本同文化圈器物参照；不对应文中井或人物。"
     }
   ],
   "image_ids": [
+    "cma-114268-ishmael-descendants",
     "cma-146022-ishmael-descendants",
-    "cma-122979-ishmael-descendants",
-    "cma-114268-ishmael-descendants"
+    "cma-122979-ishmael-descendants"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Fragment with Senmurvs",
-    "Cleveland Museum of Art, CC0: Saluting Protective Spirit",
-    "Cleveland Museum of Art, CC0: Qur'an Manuscript Folio (recto)"
+    "Cleveland Museum of Art, CC0: Qur'an Manuscript Folio (recto), 800s–900s",
+    "Cleveland Museum of Art, CC0: Fragment with Senmurvs, silk lampas",
+    "Cleveland Museum of Art, CC0: Saluting Protective Spirit, 883–859 BCE, gypsum"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 85,
   "published_at": "2026-12-02"
 }

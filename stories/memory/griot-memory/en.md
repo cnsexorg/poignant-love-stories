@@ -1,45 +1,23 @@
-# The Griot’s Memory
+# The Kora at Fadama
 
-## I
+The kora leaned against the mud wall, its hide darkened by the night air. Djanka Tassey Condé sat on the mat and drew the instrument onto his knees, plucking one long note first; the string sound circled the compound before it settled. It was the dry season in Fadama, Guinea, and after sunset the walls still gave off heat; the teapot bubbled in the corner of the yard. Listeners sat in a half circle, women holding children, men gripping short staffs.
 
-In Africa, around the 20th century—this is the setting of The Griot’s Memory, not a date in an archive. The narrative begins with a small moment: In a Bamako courtyard, a griot holds a kora; he is to sing the names of a family. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Condé was a jeli, and his household's duty, handed down the line, was to keep the lineages, praise names, and paths of campaigns in memory and sing them at weddings, naming ceremonies, and feasts. The Sunjata epic was the foundation of his calling: how the hero left his homeland, how he gathered his following, how he founded his state across the Mande lands. The repertory began with Balla Fasséké, the first griot beside Sunjata, and ran through later lords and feasts.
 
-## II
+That night he opened with the upper stretches of the lineage. Which ancestor had served as jeli at which court, which had married a woman of which clan, which had received cattle and cloth at which feast, the names came one after another. Two young men by the door hummed along; by the sixth stretch one of them had swapped an ancestor's praise name, calling him "the bow holder." Condé raised a hand and stopped the strings.
 
-The world inside The Griot’s Memory has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. kinship is shaped by that arrangement.
+"That title is wrong," he said. "He was the camel driver."
 
-## III
+The young man asked how it had come out as bow holder. Condé said that at a wedding in a neighboring village some time before, a younger jeli had sung "the bow holder," and the guests had applauded; among the listeners by the door the line had been carried away. Swap one word in a praise name and it still sounded smooth, but the road the ancestor had traveled leading camels was rubbed out. He sang the original form once more, the strings lowered, and waited until the two young men said the word back as it had come down.
 
-He sings for three hours, from ancestors to grandchildren; name after name, none written down. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Griot’s Memory, that is where the ordinary and the irreversible meet.
+Further down, the lineage held an added line: in a certain year an ancestor had received the gift of a bull, and the praise called him "master of the cattle pen." This line was not in the old pieces Condé's own teacher had passed to him. He told the listeners he had added it himself when he was thirty. After he sang at a wealthy merchant's naming ceremony, the household had given him a bull; back home he had worked the gift into his own praise, so that his line would remember the offering. The added sentence had its own reason, but that reason came later than the ancestors and could not be mixed into the old pieces.
 
-## IV
+A wind crossed the yard, and dry grass rustled at the wall's foot. The kora hide felt coarse under the hand, the strings sticky with finger sweat; the tea poured from the pot was strong, bitter on the first sip, sweet only on the second. Veins stood out on Condé's hand as he plucked; each stroke left a fine trembling tail on the string. The twenty-one strings were tied to the neck with leather thongs; in tuning he loosened the thickest first, then tightened one after another.
 
-If one object is to be found in The Griot’s Memory, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+He thought back to his own years with his teacher. The old man had fed the pieces to him one line at a time as well, making clear which word in a praise name could not be moved and which line had been added later. When Condé was young he had found the old pieces long and wanted to sing only the short ones; his teacher had taken the kora away for three days, saying that a man who could not hold the road behind the names had no right to open his mouth at a feast. He had not told this part to outsiders before; tonight, as the singing warmed, he said it all.
 
-## V
+After the feast the repertory did not stay only in oral circulation. The scholar David C. Conrad traveled through the Mande region collecting performance records, listened through Condé's session, and took the excerpts away for preparation. Djobba Kamara and Lansana Magasouba assisted with the translation, working the Mande lyrics line by line into readable English. In the preparation, the boundaries Condé had spoken of were kept in the notes: the old pieces came first, the bull-gift line standing separately behind them; the camel driver was still called the camel driver.
 
-The turn in The Griot’s Memory is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+In 2004 the excerpts appeared as *Sunjata: A West African Epic of the Mande Peoples*. The cover carried a photograph of two Mande men, one holding a staff of office, one seated beside his instrument. The lyrics in the book were arranged along the line of Condé's performance, and the notes marked which sentences belonged to the ancient lineage and which to a later feast-day addition, with the reason for each.
 
-## VI
-
-A child sits beside him and repeats; he will be the next. Then the narrative closes the door quietly: a name inside a drum pattern keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Griot’s Memory was later told as a folktale, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a name inside a drum pattern preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Griot’s Memory to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Memory here is not looking back but labor: the living must finish the sentence the dead could not. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Griot’s Memory survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Griot’s Memory have gone elsewhere? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Griot’s Memory alive.
-
-## XI
-
-So what The Griot’s Memory leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Griot’s Memory is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Back in the Fadama compound, Condé grew old and no longer went out to sing at night. His student carried the kora into the yard each morning; the leather thongs on the neck had hardened in the sun, and before plucking he rubbed them soft with his thumb. He tuned the strings first, then began with the stretch about Balla Fasséké, one after another. A neighbor led a cow out next door, the bell swinging, keeping pace behind the strings for a stretch of the way.

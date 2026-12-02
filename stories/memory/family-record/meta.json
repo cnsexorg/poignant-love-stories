@@ -1,60 +1,61 @@
 {
   "id": "memory-descendants-family-record",
-  "title_zh": "家谱",
-  "title_en": "The Family Record",
+  "title_zh": "蓝纸金书的过去帐",
+  "title_en": "The Blue-Paper Register",
   "door": "memory",
   "collection": "descendants",
   "collection_order": 4,
   "culture": "east-asia",
-  "place": "日本·京都",
+  "place": "日本",
   "era": "early-modern",
-  "year_label": "约 18 世纪",
+  "year_label": "17—18 世纪",
   "bond": "family",
   "form": "history",
   "motifs": [
-    "scroll",
-    "names",
+    "register",
+    "posthumous name",
     "temple",
-    "ancestor"
+    "folio"
   ],
   "source_type": "history",
+  "note": "锚定可考册籍：切斯特·比蒂图书馆藏净土真宗过去帐（kakocho），编号 CBL J 1049.5，别藏叶页 J 1049.1–4、29–48，十七至十八世纪，金书蓝染纸、嵌绢画夹页，主册三十叶，Europeana 数字化著录。执笔者僧人无可考，文中守册场景为依该册体例写成的标地单例；登记制度背景据日本宗门改帐与户籍研究。",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Japanese temple family records, koseki",
-      "url": "https://openlibrary.org/search?q=Japanese%20temple%20family%20records%2C%20koseki",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Death register (kakocho), Jōdo Shinshū tradition, Japan, 17th–18th century, gold on blue-dyed paper with silk inset paintings, Chester Beatty Library CBL J 1049.5 (separated folios 1049.1–4; 29–48), Europeana record 1100/6522",
+      "url": "https://www.europeana.eu/nl/item/1100/6522?page=5",
+      "note": "册籍形制：三十叶主册、蓝纸金书、绢画夹页、历史散裂与别藏编号；本文条目内容、订正注与叶页分藏的依据。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Family Record",
-      "url": "https://www.britannica.com/search?query=The%20Family%20Record",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "The Shūmon Aratame Chō: Japan's Population Registers, Journal of Family History (Sage Journals, DOI 10.1177/036319908601100401)",
+      "url": "https://journals.sagepub.com/doi/10.1177/036319908601100401",
+      "note": "日本近世寺院依附登记制度背景：条目记录姓名、亲属关系与迁居补注；与册籍实物互证。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "The Family Record, 1875, wood engraving, Cleveland Museum of Art (121582)",
+      "url": "https://www.clevelandart.org/art/121582",
+      "note": "家族名册主题同文化圈图像参照；年代晚于本册设定，不对应册籍本身。"
     }
   ],
   "image_ids": [
     "cma-121582-family-record",
-    "cma-149656-family-record",
-    "cma-519516-family-record"
+    "cma-519516-family-record",
+    "cma-114211-genji-utsusemi"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The Family Record",
-    "Cleveland Museum of Art, CC0: Hanshan and Shide",
-    "Cleveland Museum of Art, CC0: Roller End for Hanging Scroll"
+    "Cleveland Museum of Art, CC0: The Family Record, 1875, wood engraving",
+    "Cleveland Museum of Art, CC0: Roller End for Hanging Scroll, 1893–1914",
+    "Cleveland Museum of Art, CC0: Portion of Text from the Wisps of Cloud Chapter, Tale of Genji"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 85,
   "published_at": "2026-12-02"
 }

@@ -1,45 +1,29 @@
-# The Generation to Come
+# Fifteen Sheets
 
-## I
+Ink thickened at the quill's point, and Washington set the pen beside the inkstone, rubbing the fingers of his right hand. On July 9, 1799, at Mount Vernon, the study window looked out over a bend in the Potomac; July cicadas rose in waves, leather-bound books lining the shelf to the wall corner. Fifteen sheets of specially prepared thick paper lay on the desk, watermarked; he meant to write the will by his own hand, subscribing his name at the end of every page.
 
-The Generation to Come is a myth, set in the Middle East and Persia in a period the sources leave deliberately vague. It begins with an ordinary moment: At night outside Jerusalem, Abraham stands in the field; God tells him to look at the stars. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+He was sixty-seven that year, two years out of the presidency. The estate held fields, herds, and servants; how the property would be divided and how the people around him would be provided for after his death had to be set down in this instrument. In the morning he listed the debts: few in number, none large, to be paid promptly after his death, the legacies discharged in the order directed. At the next sheet he allocated shares to his nephews Bushrod Washington and Lawrence Lewis; his ward, his wife's grandson George Washington Parke Custis, stood among the legatees.
 
-## II
+A single oil lamp burned in the study; the July nights were still close and warm. Washington wrote a passage, stopped, and turned over the earlier lists of estate holdings and servant rolls to check names and figures. The entries on the paper ran in order: debts first, legacies next, provisions for those around him last. He wrote slowly; where a share was uncertain, he noted it in the draft margin and copied it fair in the final text.
 
-To understand The Generation to Come, do not ask which dynasty it belongs to. Ask how it arranges kinship: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+The study door stood open a crack, the steward waiting in the outer room. A servant brought in a cup of warm water and set it at the desk corner without a sound. Washington bent back to writing, the scratch of the pen over paper covering the cicada noise outside. The paper was freshly cut, its edges stiff, and the ink did not spread on it.
 
-## III
+Coming to the household servants, he set down a separate clause for William Lee, his body servant, who had followed him through the Revolutionary War. The will stated that Lee would receive his freedom on the day Washington died, with an annuity of thirty dollars in recognition of faithful service during the war years. He wrote this clause slowly, keeping the long-used name and form of address, without changing the wording.
 
-God says his descendants will be as many as the stars; he has no son yet. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Generation to Come, that is where the ordinary and the irreversible meet.
+Further on came the provision for the people he owned. The instrument stated that all those in his own right would receive their freedom upon the decease of his wife; those too old, ill, or young were to be supported by the legatees; the younger ones were to be assisted to age twenty-five and taught to read, write, and pursue a trade; the clause prohibited selling or transporting them away from the locality. The Custis people held under his wife's name were outside his disposal, and he marked that boundary in the text, arranging nothing beyond it.
 
-## IV
+"Should these provisions all be written in one place?" the steward asked from the doorway.
 
-If one object is to be found in The Generation to Come, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+"In one place," Washington said. "Those who come after will follow the writing, and there will be no need to dispute it."
 
-## V
+He read these pages through once more, checking names and shares against one another, before signing at the end of each sheet. The fifteen sheets lay one over another, the signature hand steady, matching the form used on official papers. Witnesses signed at the end, recording the date and place. Outside the sun moved over the river, and the light in the study darkened one layer.
 
-Nothing breaks all at once. In The Generation to Come, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+When the will was done, he straightened the pages and laid a paperweight on them. Life at the plantation went on as before: rides over the fields at dawn, correspondence and estate accounts through the day. He kept the instrument with him, not setting it aside elsewhere. He did not walk the household through each share; he said that after his death the document would be acted upon.
 
-## VI
+He had written by hand all his life, official papers, letters, and accounts alike. The steward sent monthly reports on livestock and harvest; he read them and wrote his comments back in reply. After the will was done, he still rode out at dawn and finished the day's correspondence in the study at evening; the pages lay under the paperweight, kept apart from the letters.
 
-He believes; later Isaac is born, and the story continues. Then the narrative closes the door quietly: a line of poetry keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+Washington died at Mount Vernon in December 1799. The will was carried through the required process to the Fairfax County Court. On January 20, 1800, the instrument was proved in the county court, entered and recorded by the clerk, George Deneale. Mrs. Martha arranged the affairs under her own name in accordance with the terms; in December 1800 she signed the deed of manumission, and the people held by Washington received their freedom on January 1, 1801.
 
-## VII
+The fifteen-sheet manuscript now belongs to the Fairfax County Circuit Court records. The Mount Vernon online materials hold a transcript of the will, from the opening words "In the name of God, amen" to the closing signature, section by section; Lee's freedom and annuity, and the clauses on freeing and supporting the others, stand under their own entries.
 
-The people who tell The Generation to Come are rarely the people who lived it. They shape it into a myth and choose details according to their own time; a line of poetry keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Generation to Come again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Generation to Come today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Generation to Come have gone elsewhere? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Generation to Come alive.
-
-## XI
-
-What stays from The Generation to Come is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Generation to Come is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The names written into the will—Bushrod, Lawrence, Custis, William Lee—along with the name he subscribed at the end of each page, remain on this stack of sheets. When the estate's inheritance was settled later, the document was turned to first, then set against the rolls of land and people.

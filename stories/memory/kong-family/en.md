@@ -1,45 +1,29 @@
 # The Kong Genealogy
 
-## I
+The genealogy lay open on the desk, silk-bound boards holding down the curled corners; turning the pages raised a smell of old ink and paste. Kong Wenli sat behind the desk, three old hand-copied volumes stacked before him, the fair copy of the renewed genealogy beside them. It was late spring in Qufu under the Jiajing reign, fine leaves fallen from the cypress in the courtyard. His task this round was to match the branch reports sent in by each household against the old register; whatever agreed went into the draft, whatever did not was marked with its reason.
 
-The story of The Kong Genealogy starts in China around the 16th century. Nothing announces it: In the Kong mansion at Qufu, a child is brought before the genealogy; his name is to be entered. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+Since the Song conferral of rank, the Kong lineage had been renewed generation after generation; in the Hongzhi years of this dynasty it was reprinted, and every collateral branch and household was taken into the register. Some of the old copies were worm-eaten, the edge characters blurred; the name slips reported by the households varied in their writing. Wenli began with the main line, checking upward from the sixtieth generation: given name, courtesy name, wife's clan, each item ticked onto the draft.
 
-## II
+On the desk piled the name slips sent in by households, red paper mixed with plain note sheets, edges curled. Wenli sorted the slips by house first, aligning one stack after another under a brass paperweight. The cypress shadow crossed the brick floor outside; the sun was still low and the room cool. He washed his hands and opened the oldest volume, its pages giving a fine crackle at a touch.
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which The Kong Genealogy must pass. Kinship was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+Reaching a branch that had migrated west, the old copy held the name "Kong Hong" and a final character half eaten by insects. The name slip gave "Kong Hongyi." Wenli set the volume down, turned to the stone-rubbings kept in the hall, and took out the remnant branch record brought by that line. Comparing the two, he noted in the draft margin: old copy defective, read "yi" by the branch record.
 
-## III
+"Which branch did this household go out from?" his elder uncle, senior in the compiling hall, asked from across the desk, turning the draft.
 
-The keeper checks for three days and confirms he is of the seventieth-something generation; then he writes. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Kong Genealogy is not whether they dared, but whether there was anywhere left to stand after daring. For The Kong Genealogy, that is where the ordinary and the irreversible meet.
+"The house of the forty-ninth generation after the Restoring Progenitor," Wenli said. "The branch that stayed in Quzhou during the southern crossing is another line, not this household."
 
-## IV
+His uncle nodded and pressed the page flat.
 
-Tellers of The Kong Genealogy often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+When this branch migrated, it had carried a copy of the household genealogy with it, recopied along the road, and only in this dynasty was it matched against the main line's register. Turning the branch record, Wenli found an old slip tucked inside noting which year a bridge had been built at the ferry, its hand different from the main text. He copied the slip's words into the draft margin, not merging them into the main entry but listing them separately as a note.
 
-## V
+The names in the register had not all been written at one time. Which generation settled where, which house adopted a son from another family, each carried a small note after the entry. Checking, Wenli found one annotation added later, its ink newer than the main text, recording that in a certain year this house had donated ritual farmland. The one who added it had not signed, only drawn a small circle at the note's end. He asked an elder; it had been supplied by a compiling scholar at the previous renewal, so that the gift would not be forgotten.
 
-In The Kong Genealogy, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+Outside a clansman passed, cloth shoes brushing the brick floor in two soft rustles. The tea on the desk had gone cold, a brown ring around the bowl's rim. Wenli rubbed his wrist and laid the brush by the inkstone rest. The pages were yellow and white by turns; newly copied paper pale, old copies greyed. Two lines of names stood side by side, the older one's characters deep-cut, the newer one's ink sitting light.
 
-## VI
+Midway through the check, two close-sounding names turned up in different households, once conflated into one person in the old copy. Wenli set out the two households' marriages and migration years, compared them forward and back, and confirmed they were two men; he added a small line under each entry, explaining they could not be merged. His uncle came over to look and said that an earlier renewal had once tangled these two houses together, the fault of skipping the comparison when the brush was set down.
 
-The genealogy runs from Confucius to the present; every generation has a name. The place around The Kong Genealogy does not pause: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Kong Genealogy, the street keeps its name but not its meaning.
+The renewed genealogy ran to twenty-four volumes: the main line first, collateral branches after, a record of dispersed households at the end. When the households under Wenli's charge were checked, the draft sheets were stacked and pressed under the boards. He put the old copies back into the wooden chest and rolled the rubbings into the cabinet shelf. The window light moved across the desk; a thin skin had formed on the ink in the stone.
 
-## VII
+Before stopping work, his uncle took the draft to review once more. By the window light they checked the doubtful names a second time: which household recorded an adopted son, which had a daughter married in to stay at home, each noted beside the entry. The lamp was not yet lit and the room had dimmed; Wenli rose and lifted a corner of the door curtain to let the passage wind in.
 
-The Kong Genealogy was later told as a historical account, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread The Kong Genealogy, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Memory here is not looking back but labor: the living must finish the sentence the dead could not. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Kong Genealogy today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Kong Genealogy end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Kong Genealogy alive.
-
-## XI
-
-So what The Kong Genealogy leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Kong Genealogy is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Later the printed edition of this register was kept on the Kong household archive shelf, leafed through year by year until the page edges wore fuzzy. Beside the western-migration branch's name, the note on the character "yi" remained; the later-added note about the donated farmland stayed on the same page as the main text. In several renewals afterward, the new editions continued from this old register, name following name in a line, running from the sixtieth generation down to later ranks.

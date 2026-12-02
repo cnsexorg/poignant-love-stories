@@ -1,67 +1,61 @@
 {
   "id": "memory-descendants-family-portrait",
-  "title_zh": "全家福",
-  "title_en": "The Family Portrait",
+  "title_zh": "母子双人像",
+  "title_en": "Mother and Son",
   "door": "memory",
   "collection": "descendants",
   "collection_order": 7,
-  "culture": "europe",
-  "place": "英国·乡村",
-  "era": "modern",
-  "year_label": "约 1900 年",
+  "culture": "americas",
+  "place": "英国·伦敦",
+  "era": "early-modern",
+  "year_label": "约 1770 年",
   "bond": "family",
   "form": "history",
   "motifs": [
-    "photograph",
-    "children",
-    "war",
-    "empty chair"
+    "portrait",
+    "mother",
+    "son",
+    "naming"
   ],
   "source_type": "history",
+  "note": "锚定可考画作：Benjamin West, Elizabeth Shewell West and Her Son, Raphael, c.1770, oil on canvas, Cleveland Museum of Art 1927.393。画中人身份据 1765 年圣马丁教堂婚姻记录、长子 Raphael Lamar West（1769–1850）履历与画史构图比对认定；命名来由与《椅中圣母》构图仿法据画家传记资料。",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "English family photograph collections; WWI archives",
-      "url": "https://openlibrary.org/search?q=English%20family%20photograph%20collections%3B%20WWI%20archives",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "The Art Story, “Benjamin West Paintings, Bio, Ideas”: marriage to Elizabeth Shewell at St Martin-in-the-Fields (1765), eldest son named after Raphael, Madonna della Sedia pose",
+      "url": "https://www.theartstory.org/amp/artist/west-benjamin/",
+      "note": "婚姻时间地点、长子命名来由与构图出处；本文母子身份核对线索的传记依据。"
+    },
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Benjamin West, Elizabeth Shewell West and Her Son, Raphael, c.1770, oil on canvas, Cleveland Museum of Art (1927.393)",
+      "url": "https://www.clevelandart.org/print/art/1927.393",
+      "note": "藏品记录：画家、年代、材质与画中母子题名；本文画作形制与入藏编号的依据。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Family Portrait",
-      "url": "https://www.britannica.com/search?query=The%20Family%20Portrait",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: photograph",
-      "url": "https://www.metmuseum.org/art/collection/search?q=photograph",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Portrait of Lisa Colt Curtis, Cleveland Museum of Art (160289)",
+      "url": "https://www.clevelandart.org/art/160289",
+      "note": "同期美洲女性肖像同文化圈图像参照；不对应画中人物。"
     }
   ],
   "image_ids": [
-    "cma-120850-family-portrait",
-    "cma-168765-family-portrait",
-    "met-340717-hector-farewell"
+    "cma-109245-zelda-scott",
+    "cma-160289-pocahontas-rolfe-wedding",
+    "cma-94966-pocahontas-rolfe"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Portrait of Charlotte Bertie, née Warren, 4th Countess of Abingdon",
-    "Cleveland Museum of Art, CC0: Portrait of William Michael Rossetti",
-    "The Metropolitan Museum of Art, CC0: Hector taking leave of Andromache: the Fright of Astyanax"
+    "Cleveland Museum of Art, CC0: Elizabeth Shewell West and Her Son, Raphael, c.1770",
+    "Cleveland Museum of Art, CC0: Portrait of Lisa Colt Curtis",
+    "Cleveland Museum of Art, CC0: Catherine Greene"
   ],
-  "sensitivity": "mention",
-  "content_note_zh": "《全家福》以英国·乡村的战乱与离散为背景，相关段落只作概述，不描写战斗与死亡细节。",
-  "content_note_en": "In \"The Family Portrait\", conflict and migration frame the story. The narrative does not dwell on battle or death.",
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 85,
   "published_at": "2026-12-02"
 }

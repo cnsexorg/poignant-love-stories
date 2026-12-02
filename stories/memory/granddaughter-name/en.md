@@ -1,45 +1,29 @@
-# The Granddaughter’s Name
+# Two Names
 
-## I
+A recorder lay on the interview table, its lamp on. Nancy Cornelia Wheeler sat in the chair and spelled out her name as asked: Nancy, N-A-N-C-Y; Cornelia, C-O-R-N-E-L-I-A; Wheeler, W-H-E-E-L-E-R. It was 2022 in Ann Arbor, Michigan, the late-October tree shadows outside the window. She was retired by then, had worked as an attorney and later served as a judge on the state bench.
 
-The Granddaughter’s Name is a folktale, set in the Americas in 1990. It begins with an ordinary moment: In a Southern kitchen, a granddaughter asks her grandmother who named her. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+The interviewer began with the family's naming history: where the first name and the middle name had come from, and which line the surname ran through. Wheeler leaned back in her chair and went through it one piece at a time. She was born in Ann Arbor on October 4, 1944; both her parents were then at the University of Michigan. Her father had come from St. Louis, her mother from South Carolina. She had no memory of the day she was named; all of it her mother had told her afterward.
 
-## II
+"My first name comes from my great-great-grandmother," Wheeler said.
 
-The world inside The Granddaughter’s Name has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. kinship is shaped by that arrangement.
+That ancestor had been born enslaved and later gained her freedom. After release she lived by raising crops to sell, married, and had twelve children, though some said sixteen. The family said she had a hard temper; Wheeler said she hoped her mother had not chosen the name because she thought the child would be mean too. The name Nancy came down from that great-great-grandmother and moved onto her own generation.
 
-## III
+The middle name was a different negotiation. Her godmother wanted her to be named after herself; the godmother's name was Alice. Her mother did not want any of her children named Alice. Each side gave a little, and Cornelia was settled on as the middle name. In the interview Wheeler said she did not know why that particular name had been picked, but she had grown to like it more as the years went on. The surname ran through her father's family.
 
-The grandmother says it was the great-grandmother, who bought the name from a woman who could not read. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Granddaughter’s Name is not whether they dared, but whether there was anywhere left to stand after daring. For The Granddaughter’s Name, that is where the ordinary and the irreversible meet.
+The interviewer asked whether the household kept a fixed naming tradition. Wheeler said not really; the family tended to pick up names from the history of their own line. Names used by those before were taken up again and used once more; which name landed on which generation was mostly decided by the mothers' side in discussion.
 
-## IV
+The room was quiet, the air vent giving off a thin stream of sound. Wheeler went on about her mother's people: a town near a plantation in South Carolina, where the mother's grandmother and that branch were born and raised. She did not know much about the plantation years; her mother had told only fragments while alive. The only name she could place firmly was that of her ancestor Nancy on this line.
 
-Tellers of The Granddaughter’s Name often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+She thought back to her own childhood: two older sisters ahead of her, she the later child. The sisters had taken names from the family's older generation, while her own first and middle names each had a separate source, not arranged in one set with her sisters'. On the school roll the form printed Nancy Cornelia Wheeler; when the teacher called, both names came out and she answered.
 
-## V
+Growing up in Ann Arbor, she and her sisters shared a bookshelf; an old album held group photographs of the children of the household. She once asked her mother which street the great-great-grandmother Nancy had lived on; her mother said those were South Carolina matters, hard to place on a map by then. The name remained, the address did not.
 
-In The Granddaughter’s Name, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+"Did you come back to this later on?" the interviewer asked.
 
-## VI
+Wheeler nodded. After she became a judge she handled many cases touching names and household records, and looking back at her own name she understood each half kept a trail: one tied to the freed great-great-grandmother, the other to the compromise between her mother and her godmother. About Cornelia, the people who chose it could say no more; what remained was her mother's refusal to call the child Alice.
 
-The granddaughter writes the story for school, and the teacher asks whether it is true. The story does not follow everyone afterward; it leaves the camera in that place. What a line in an immigration register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+The recorder on the table kept running. The tree shadow moved across the wall outside, and the interview outline turned to the next page. Wheeler went through the surname as well: Wheeler came from her father's family. Her father had come to Ann Arbor from St. Louis for study, stayed, and raised a household. She did not put either name down to one side deciding it alone; the first name had come down from an ancestor, the middle name had been worked out in the present.
 
-## VII
+When the interview ended, the recording and the transcript were filed in the online archive of the Ann Arbor District Library's Legacies Project. The entry recorded the interview year 2022, the interviewee's full name Nancy Cornelia Wheeler, birth date October 4, 1944, birthplace Ann Arbor. In the transcript the two names' origins stood in two sections: the ancestor Nancy, and the godmother Alice with the compromise name Cornelia.
 
-The Granddaughter’s Name was later told as a folktale, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in an immigration register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread The Granddaughter’s Name, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Memory here is not looking back but labor: the living must finish the sentence the dead could not. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Granddaughter’s Name today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Granddaughter’s Name be different? if the ticket had been bought a day earlier, if the border had not moved, if the fever had not come. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Granddaughter’s Name alive.
-
-## XI
-
-The Granddaughter’s Name leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Memory here is not looking back but labor: the living must finish the sentence the dead could not. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Granddaughter’s Name is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Turned to the record years later, the two names still sit side by side: one moved down from a freed ancestor, the other chosen after her mother set aside the godmother's wish. At the end of the interview Wheeler said she liked Cornelia; the name stayed in the transcript, spelled as she had spelled it that day.

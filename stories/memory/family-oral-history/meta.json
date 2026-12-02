@@ -1,67 +1,61 @@
 {
   "id": "memory-descendants-family-oral-history",
-  "title_zh": "口述的家谱",
-  "title_en": "The Spoken Genealogy",
+  "title_zh": "念出来的名字",
+  "title_en": "Names Taken Down",
   "door": "memory",
   "collection": "descendants",
   "collection_order": 1,
-  "culture": "china",
-  "place": "中国·江南",
-  "era": "contemporary",
-  "year_label": "约 20 世纪",
+  "culture": "americas",
+  "place": "美国·北卡罗来纳·泽布伦",
+  "era": "modern",
+  "year_label": "1937 年访谈",
   "bond": "family",
   "form": "folktale",
   "motifs": [
-    "genealogy",
     "names",
-    "migration",
-    "memory"
+    "interview",
+    "kin",
+    "transcript"
   ],
   "source_type": "oral",
+  "note": "锚定可考个案：联邦作家计划受访者 Ophelia Whitley（1841 年生于韦克县沃克菲尔德），1937 年 5 月 12 日由 Mary A. Hicks 在北卡罗来纳州泽布伦访谈；逐字稿记有母亲 Eliza、父亲 Thomas 与十一兄妹姓名。人名、日期、地点均据 Gutenberg #31219 所收北卡卷第二部分转录稿；庄园处境只作概述，不展开暴力细节。",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "Family oral history, Jiangnan",
-      "url": "https://archive.org/search?query=Family%20oral%20history%2C%20Jiangnan",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Slave Narratives: A Folk History of Slavery in the United States from Interviews with Former Slaves, Vol. XI, North Carolina Narratives, Part 2 (FWP, 1936–1938), Project Gutenberg eBook No. 31219",
+      "url": "https://www.gutenberg.org/ebooks/31219",
+      "note": "Whitley 访谈逐字稿：母亲 Eliza、父亲 Thomas、十一兄妹名单与口音拼法；本文名字核对、空处留略与转录保留口语形的依据。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Federal Writers' Project: Slave Narrative Project, Vol. 11, North Carolina, Part 2, Jackson–Yellerday, Library of Congress Manuscript Division (mesn.112)",
+      "url": "https://www.loc.gov/resource/mesn.112/?sp=16&st=list",
+      "note": "核对访谈编号、记录员 Mary A. Hicks、日期 1937-05-12 与地点 Zebulon, Wake Co.；与 Gutenberg 转录稿互证。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Spoken Genealogy",
-      "url": "https://www.britannica.com/search?query=The%20Spoken%20Genealogy",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: genealogy",
-      "url": "https://www.metmuseum.org/art/collection/search?q=genealogy",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Portrait of William Leete Stone, Cleveland Museum of Art (136610)",
+      "url": "https://www.clevelandart.org/art/136610",
+      "note": "十九世纪美洲男性肖像同文化圈图像参照；不对应 Whitley 本人。"
     }
   ],
   "image_ids": [
-    "cma-150036-family-oral-history",
-    "cma-142642-family-oral-history",
-    "met-51081-plowing-weaving"
+    "cma-136610-granddaughter-name",
+    "cma-121281-pocahontas-locket",
+    "cma-141936-pocahontas-locket"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Ascetic Holding a Skull",
-    "Cleveland Museum of Art, CC0: Spring Landscape",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Portrait of William Leete Stone",
+    "Cleveland Museum of Art, CC0: Portrait of Susan Coren Towers",
+    "Cleveland Museum of Art, CC0: Portrait of Genio C. Scott"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《念出来的名字》背景为美国南方奴隶制下的家族记忆，相关处境以概述处理，不描写暴力细节。",
+  "content_note_en": "\"Names Taken Down\" is set against the background of enslavement in the American South; the circumstances are summarized without dwelling on violence.",
   "status": "published",
-  "score": 90,
+  "score": 85,
   "published_at": "2026-12-02"
 }

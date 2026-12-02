@@ -1,45 +1,25 @@
-# The Spoken Genealogy
+# Names Taken Down
 
-## I
+The notebook lay open on her knees, the pencil sharpened twice, its point worn blunt. On May 12, 1937, in Zebulon, North Carolina, the roadside kapok had dropped one last round of flowers. Mary A. Hicks sat across from Ophelia Whitley and wrote down each name the old woman spoke. Ophelia was ninety-six that year; the skin on her hands had thinned to a wrinkled layer, and as she talked she kept her hands folded over her lap, her knuckles slowly rubbing the cloth of her dress.
 
-In China, around the 20th century—this is the setting of The Spoken Genealogy, not a date in an archive. The narrative begins with a small moment: In an old house in Jiangnan, a grandmother recites the family genealogy in dialect; she stops at her great-grandfather’s name. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+She had been born in 1841 at Wakefield, inside Wake County. The first thing she held onto was that her mother was named Eliza and her father Thomas. Hicks began with the household, asking one person at a time and writing as each name came. An enamel water jug stood on the windowsill, dust along its side; outside, chickens scratched the dirt, and a carriage passed down the lane, the wheels over gravel moving from near to far.
 
-## II
+"My mammy was Eliza," Ophelia said. "My pappy was Thomas."
 
-The Spoken Genealogy is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+Hicks wrote the two names down and looked up, waiting for her to go on. The old woman counted her siblings slowly, eleven in all: Frances, Sally Ann, Jane, Pattie, Louisa, Alice, Firginia, Sam, Haywood, Boobie, and herself. The names came out with the sound of her own speech; the recorder wrote them by ear. On the line for Firginia the spelling kept her swallowed ending; Boobie stood with its two round o's. Hicks did not correct them to standard written forms but kept the words as the old woman pronounced them.
 
-## III
+The household had belonged to Mr. Augustus Foster, who held around a hundred other people in bondage. Ophelia remembered the log cabins on the place, the chimney smoke rising thick as a quilt. She told how covered wagons passed the road and carried children away; how the overseer was the master's son Billy, not cruel to the hands but keeping the work tight. Babies went to Aunt Hannah's house to be raised; the women went back to the fields the same day, and the children were fed by others. Here she paused. She could not recall which children had later been sold; only that selling had happened, and where any child went she had been too small to follow.
 
-She says he came from north of the river with a carrying pole; she never met him, and only knows he was called “A-Si.” After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Spoken Genealogy, that is where the ordinary and the irreversible meet.
+These places in the notebook stayed blank. Hicks did not fill them in for her. One question, one answer; where the answer did not come, the page stayed empty.
 
-## IV
+The eleven siblings later scattered. Some stayed in Wake County to farm, others moved north to work in the towns, and letters between them went out of use over the years. Ophelia remembered which one had married into a neighboring county and whose children had grown up in the village; where they had gone farther she could not say. This part of the notebook came out in fragments, one or two place names trailing after a name, and where the entries did not line up she shook her head, saying those years she had not kept track.
 
-Tellers of The Spoken Genealogy often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+She remembered the marriage rite: the master held up a broom, the couple stepped over it twice, kissed, and were counted married. She remembered hams hanging in the smokehouse; after the surrender the master hid the hams in the ceiling of her mother's cabin and buried barrels of brandy in the ground. When the hands were released after the surrender, her own family stayed on in the father's little cabin and did not move off. She said these things in a level voice, as if recalling another household's old affairs; outside the sun slid past the wall, and the window paper brightened one more layer.
 
-## V
+Hicks turned back and read the sibling list aloud for a second check. At Sally Ann, the old woman said she remembered Sally, and Ann had been added later as a familiar name. At Louisa, she said the ending sounded different from what it had been on the first asking. Hicks set both spellings beside the name with a thin line between them, crossing neither out.
 
-In The Spoken Genealogy, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+The page edges had curled, and a few pencil marks had gone grey where a sweaty hand had brushed them. The notebook was a ruled pad, the paper yellowed, a little dust from the window drifting onto its edge. Hicks wrote quickly, her words slanting across the page; where a sound did not settle, she put a small parenthesis after the word. When she reached the years after her mother's marriage, she forgot the year halfway and waved her hand, saying those she could not keep. Hicks wrote out the sentences she could hear clearly and left the unclear ones in a parenthesis marked, "speech indistinct."
 
-## VI
+After the interview, the typed transcript went into the Federal Writers' Project volume for North Carolina, Part 2, filed alphabetically between Jackson and Yellerday. On Ophelia Whitley's page the heading named the worker Mary A. Hicks, the date May 12, 1937, the place Zebulon, Wake County. The eleven names stood there in the pronunciations of that day; the spellings Firginia and Boobie were not changed to common written forms.
 
-Her granddaughter records it and later plays it for her own child. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Spoken Genealogy into a folktale. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread The Spoken Genealogy, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Memory here is not looking back but labor: the living must finish the sentence the dead could not. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The Spoken Genealogy survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Spoken Genealogy have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Spoken Genealogy alive.
-
-## XI
-
-What stays from The Spoken Genealogy is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Spoken Genealogy is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Later the interviews were photographed from the Manuscript Division at the Library of Congress and prepared as Project Gutenberg eBook No. 31219, North Carolina Narratives, Part 2. Turned to Whitley's section online, the mother Eliza, the father Thomas, and the eleven siblings still sit on the typescript, row upon row in the sounds spoken on that May afternoon in 1937.

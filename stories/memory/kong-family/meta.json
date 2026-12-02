@@ -18,50 +18,44 @@
     "archive"
   ],
   "source_type": "history",
+  "note": "合成个案：修谱校勘场景依《孔子世家谱》历次刊刻与孔府档案制度写成；执笔人物为综合形象，未对应可具名个人。世系卷次、支庶收录与流寓记体例据馆藏谱牒记录。",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "《孔子世家谱》",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E5%AD%94%E5%AD%90%E4%B8%96%E5%AE%B6%E8%B0%B1%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "孔子博物馆藏《孔子世家谱》（清康熙二十三年孔氏刻朱印本，二十四卷，孔毓圻鉴定、孔尚任编次）藏品记录",
+      "url": "https://www.kzbwg.cn/wwjj/2020-07-02/1317.html",
+      "note": "谱牒体例：姓源、年表、世系、中兴，二十派六十户繁衍及流寓记；本文卷次结构与条目小注据此。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Kong Genealogy",
-      "url": "https://www.britannica.com/search?query=The%20Kong%20Genealogy",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "至圣孔子基金会：孔子嫡长孙表（第六十一代孔振至第七十代孔广棨）",
+      "url": "https://confuciusfoundation.org.cn/newsinfo/953758.html",
+      "note": "核对明代嫡孙名讳、字与袭封次序；与馆藏谱牒世系互证。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: genealogy",
-      "url": "https://www.metmuseum.org/art/collection/search?q=genealogy",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Portrait of a Man at Nanking Tombs / Stone Warriors, c. 1870, albumen print, Cleveland Museum of Art (711659)",
+      "url": "https://www.clevelandart.org/art/711659",
+      "note": "中国陵前石仪同文化圈图像参照；年代晚于本文设定，不对应孔氏人物。"
     }
   ],
   "image_ids": [
-    "cma-173659-kong-family",
-    "cma-150061-kong-family",
-    "met-51081-plowing-weaving"
+    "cma-711659-li-qingzhao-jinshilu",
+    "cma-162091-su-shi-wang-runzhi",
+    "cma-173659-kong-family"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Landscape with Poet Tao Yuanming (365–472 CE)",
-    "Cleveland Museum of Art, CC0: Teapot with Landscape and Imperial Poem (lid)",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Portrait of a Man at Nanking Tombs / Stone Warriors, c. 1870, albumen print",
+    "Cleveland Museum of Art, CC0: Calligraphy in Running Style, 1811, handscroll",
+    "Cleveland Museum of Art, CC0: Landscape with Poet Tao Yuanming, 1200s–1400s, album leaf"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 85,
   "published_at": "2026-12-02"
 }

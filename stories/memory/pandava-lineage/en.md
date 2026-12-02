@@ -1,45 +1,31 @@
 # The Line of the Pandavas
 
-## I
+The prayer beads passed one by one through the old man's fingers, each polished bright. Under the banyan by the Ganges sat seven or eight people, half-grown boys and elders on staffs. Vijay kept the epic recitation of that stretch of country, and at festivals he sang the conflict between the Kauravas and the Pandavas from the beginning. This evening he did not tell the battle itself; he told only the bloodline left after the war.
 
-In South Asia, in a period the sources leave deliberately vague—this is the setting of The Line of the Pandavas, not a date in an archive. The narrative begins with a small moment: In Hastinapura, Arjuna’s grandson is lifted onto the throne; he is still a child. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+When the fighting ended, most of both armies had fallen on the field of Kurukshetra. The five Pandava brothers survived, yet their heirs had been nearly cut off in the war. Arjuna's son Abhimanyu died in the ranks, leaving a son not yet born; the child came into the world after his father's death and was named Parikshit. At this name Vijay's beads stopped between his fingers.
 
-## II
+"Whose son is this child?" a boy below asked.
 
-The Line of the Pandavas is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+"Abhimanyu's," Vijay said. "Arjuna's son. He did not live to see the child born."
 
-## III
+The boy asked then who would take the throne. Vijay started the beads again and told the succession after the war: Yudhishthira took the crown and ruled Hastinapura; many years later he passed the kingdom to this posthumous grandson, and Parikshit received the Kuru realm. The lineage came stretch after stretch, name following name. Vijay recited slowly, pausing at each name to let those under the tree keep up.
 
-After the great war, only this descendant of the Pandavas remains; his name is Parikshit. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Line of the Pandavas is not whether they dared, but whether there was anywhere left to stand after daring. For The Line of the Pandavas, that is where the ordinary and the irreversible meet.
+At Abhimanyu he added one line: the young warrior went into battle at sixteen, his chariot driving into the enemy ranks. This he had heard from his own teacher when he was young, and the teacher had kept it from an earlier generation. In oral tradition the details of who was how old and which weapon he carried were many; he chose only what he held to firmly. Someone under the tree asked what Abhimanyu's chariot looked like. Vijay paused and said the canopy was dark and the horses fast; this detail he had never seen himself, an image left behind through rounds of recitation.
 
-## IV
+Vijay himself had once slipped a name when he was young. In the years his teacher taught him the lineage, he had taken one of Yudhishthira's brothers' names for a near-sounding form; his teacher made him recite by the river through a whole night until his tongue no longer knotted. He did not tell this often; tonight an old man mentioned the hardships of learning to sing, and he went along and said a little of it.
 
-What keeps The Line of the Pandavas alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Wind came off the river, banyan leaves rubbing against one another in a dry rustle. The beads were sandalwood, a faint scent close to the hand; the grass mat on the ground was damp at its edges with night dew. Farther down the bank someone drew water, the wooden bucket striking the stone landing twice, two dull thuds.
 
-## V
+The years of Yudhishthira's reign Vijay recited as the epic set them down; after Parikshit came to the throne, a son was born to him, named Janamejaya. What came later he left for the next telling. A woman asked after the end of the five Pandava brothers. He said that in the end they laid aside the kingdom and walked off toward the Himalayas, never to return; what remained in the country to carry the lineage was this branch of grandsons.
 
-The turn in The Line of the Pandavas is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+Among those sitting under the tree, a few had listened for years with their elders. They knew the outline of the war but could not keep the posthumous grandson's stretch straight; tonight Vijay set out the order of Abhimanyu, Parikshit, and his son, who came before and who after, and checked it once against itself. The boy bent over the ground and traced the names with a finger, then wiped them away.
 
-## VI
+Among the listeners was an old woman whose mother's village stood near Kuru. At the place-name of one branch in the lineage, she put in that she had been there in her youth, an old tree by the well. Vijay nodded, let her speak two lines, then took the thread back to the succession. The night dew was heavy; she drew her shawl tight.
 
-When he grows up, he hears the story of the war and asks how his father died. Then the narrative closes the door quietly: a sung episode at a temple fair keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+The night deepened and the dew grew heavy. Vijay put the beads into a cloth bag and tied the cord. The listeners rose one after another, brushing grass from their clothes. He spoke the posthumous grandson's name once more before he left, then took his staff and walked back.
 
-## VII
+Parikshit had grown up in the palace after the war. The campaigns of the older generation he knew only from what others told him; elders at his side taught him the lineage and the names of the ancestors. Before he came to the throne he had memorized the ordering of Arjuna's branch; after his accession, at each great sacrifice he spoke the opening names first.
 
-Later tellers turn The Line of the Pandavas into an epic. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a sung episode at a temple fair is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
+A thin mist had risen on the river by the time the gathering broke; lights on the far bank were reduced through the fog to a few yellow points. Someone led his cattle home first, hooves pressing shallow hollows in the wet sand. Vijay walked last, the bead bag against his side, its mouth tied tight. The next day he would go to a neighboring village and sing the same lineage once more.
 
-## VIII
-
-Read The Line of the Pandavas again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The Line of the Pandavas survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Line of the Pandavas end another way? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Line of the Pandavas alive.
-
-## XI
-
-The Line of the Pandavas leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Memory here is not looking back but labor: the living must finish the sentence the dead could not. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Line of the Pandavas is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Parikshit grew up at Hastinapura and took the throne; the years of his rule elders in the country often set beside Yudhishthira's reign. His son later held a great serpent sacrifice, and when the lineage was counted further down, it still began from this branch. The boy beneath the banyan, when he heard the recital the next year, could already supply Abhimanyu's name.
