@@ -1,45 +1,23 @@
 # The Pink Dolphin
 
-## I
+On the festival clearing by the riverbank torches are lit, drums sounding one after another, wooden soles pounding the wet mud. An old woman sits on the threshold of the palm shelter, twisting a strand of palm fiber in her fingers, and points downstream at the dark water. "He goes in at that bend," she says. "Back to the water before daylight; no footprints left on the bank." River wind carries fish smell and damp grass; lantern light breaks into a scattered band on the surface.
 
-In the Americas in a period the sources leave deliberately vague, The Pink Dolphin begins to be told. It does not pretend to be a document: On the Amazon at night, a man in white comes out of the water; he wears a hat to hide the blowhole on his head. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+Her village stands on the middle Amazon, beside the water. On festival nights the pink river dolphin comes ashore and takes the shape of a young man in white clothes, wearing a hat, sitting in the dance ground until dawn. He is courteous, asks the girls to dance, passes a cup of sweet wine, speaks softly; no one at the dance asks which tributary he lives on, what household he has. The hat never comes off, pressed above his forehead wherever he sits.
 
-## II
+He dances through the whole night. The girl he has chosen he leads toward the river. Dew falls, the sky just short of light; at the water's edge he does not turn back but steps into the river. Below the surface a pink back rises, flicks its tail, and swims into the deep bend; on the bank the footprints end at the waterline, no second row beyond. When the girl returns to the village, some things she cannot explain, and her household knows who the night visitor was.
 
-The world inside The Pink Dolphin has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+What is told to outside merchants at the dance ground is this passage: the white-clad gentleman, the hat, the all-night dance, the entry into water at dawn. Behind closed doors by the home hearth, the account weighs heavier. Older people say that underwater lies a place called the Encante; those taken inside do not come back, the person wasting day by day, raving, thinning. Another branch tells that the one coming ashore is not always male: at times a blonde woman appears to draw the men from the boats. The two shapes are told along different tributaries and kept apart.
 
-## III
+Her granddaughter once saw the white-clad man at a festival and asked at home what lay under the hat. The old woman set down the palm fiber. "The hat must not come off." Beside her, the matron who had delivered generations of children took up the thought: "If you took it off, you would see the blowhole." The two elders exchanged a look and said no more; the cassava porridge bubbled on the hearth, the lid tapping softly with the steam.
 
-He walks into a riverside dance and dances with a girl; before dawn he returns to the water. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Pink Dolphin is not whether they dared, but whether there was anywhere left to stand after daring. For The Pink Dolphin, that is where the ordinary and the irreversible meet.
+In the days before the festival, cloth banners hang between the shelters, cassava-flour cakes set on the long table, the drummer tuning his strings on the bank. Women married upstream come back to their birth village; children put on washed jackets. The side of the dance ground facing the river hangs no curtain, leaving the wind passage; elders sit in the shelter out of the wind, young people turn in the middle. The old woman reminds whoever will listen: if a stranger's face joins the ground at night, look at the hat first, then the feet — if he has not come ashore, the footprints should stop at the water.
 
-## IV
+The girl led away keeps her household's silence on the dance ground; she is kept indoors to recover for days. Milk, cassava porridge, a mat in the shade; meals looked after three times a day, the women of the kin sitting with her in rotation. When a child comes, some households will not name who the father was, only that he was a visitor from the river. Such things occur along upstream tributaries too, told more gently: the woman dreams of the white-clad man at night, and wakes with dampness on the pillow.
 
-Tellers of The Pink Dolphin often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The village keeps taboos around the water creature. The dolphin must not be killed; if a net tangles, it is loosened and let go. On the road, if eyes meet the river, elders tell the children to look down. These taboos are not carved on a board; before each festival the elders pass them one by one to the young. Which bend no boat enters at night, which backwater no net is set in, each has a place an elder has pointed to.
 
-## V
+That bend lies half a mile downstream, bank trees trailing into the water, the river dark year-round. Children fish near the shore by day but do not go to that bend; after dark even the washing trough is carried back under the shelter. When an outside boatman asks, villagers point only to the upstream ferry and do not take up the dark bend. The old woman says the underwater place does not care for shore people's questions, and shore people do not pry too deep.
 
-The turn in The Pink Dolphin is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+River names differ along the tributaries; the old pronunciation for the pink dolphin is short in elders' mouths, while those who write keep another spelling in their notebooks. The old woman cannot read the notebook characters; she knows the bend, the white hat, the pink back on the water before dawn. Which night he comes ashore she counts by the drums and lanterns; which night he does not, the river stays dark, frogs rising from the grass.
 
-## VI
-
-The girl later has a child; people say the father is the pink dolphin. The story does not explain everything. a line in an immigration register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Pink Dolphin are rarely the people who lived it. They shape it into a folktale and choose details according to their own time; a line in an immigration register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Reread The Pink Dolphin, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Memory here is not looking back but labor: the living must finish the sentence the dead could not. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read The Pink Dolphin today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Pink Dolphin be different? if the ticket had been bought a day earlier, if the border had not moved, if the fever had not come. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Pink Dolphin alive.
-
-## XI
-
-What stays from The Pink Dolphin is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Pink Dolphin is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Each June festival, if a stranger dressed all in white with a hat pulled low joins the dance, the old folk at the tables watch him longer. When the drums turn through another round, someone leans in to refill wine and watches whether he uncovers his head; toward dawn, young people keep the river ferry and watch which stretch of water the white figure walks toward. This watching action passes down year after year, held more firmly than the festival tunes. A few lanterns go out, the drums rest; the river settles dark again. The ferry watchers wrap their shawls tight and do not sleep until the sun comes up over the far treeline.

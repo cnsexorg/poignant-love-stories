@@ -6,62 +6,55 @@
   "collection": "legend",
   "collection_order": 9,
   "culture": "south-asia",
-  "place": "印度·喜马拉雅",
+  "place": "印度·恒河",
   "era": "ancient",
-  "year_label": "传说时代",
-  "bond": "devotion",
+  "year_label": "史诗时代",
+  "bond": "filial",
   "form": "myth",
   "motifs": [
     "river",
     "shiva",
     "hair",
-    "earth"
+    "austerity"
   ],
   "source_type": "myth",
   "sources": [
     {
       "type": "myth",
       "primary": true,
-      "citation": "The Ramayana, Bala Kanda; Puranic tradition",
-      "url": "https://archive.org/search?query=The%20Ramayana%2C%20Bala%20Kanda%3B%20Puranic%20tradition",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Valmiki Ramayana, Bala Kanda, Sarga 43（Bhagiratha 苦行与恒河降临）",
+      "url": "https://www.valmikiramayan.net/utf8/baala/sarga43/balasans43.htm.orig",
+      "note": "史诗原文：跋吉罗陀修苦行一年、湿婆接河于发髻、水分七汇入宾杜萨罗瓦湖、净渡萨加拉子孙；本文人物、数目与水程依此 sarga 核对。"
+    },
+    {
+      "type": "myth",
+      "primary": false,
+      "citation": "Ramayana, Bala Kanda, Sarga 43, hindbiswas 译本",
+      "url": "https://ramayana.hindbiswas.com/baala-kanda/sarga/43",
+      "note": "另一译本平行核对七水分流与地下界净渡一节；用于交叉确认史诗骨架，不引入译本以外的异文。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Descent of the Ganges",
-      "url": "https://www.britannica.com/search?query=The%20Descent%20of%20the%20Ganges",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: river",
-      "url": "https://www.metmuseum.org/art/collection/search?q=river",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Descent of the Ganges (Gangavataran), Cleveland Museum of Art (314247)",
+      "url": "https://www.clevelandart.org/art/314247",
+      "note": "17 世纪印度恒河女神石雕，作为河坛与女神信仰环境的同圈器物参照；不充当史诗现场。"
     }
   ],
   "image_ids": [
     "cma-314247-ganges-descent",
     "cma-142284-ganges-descent",
-    "met-37955-rama-hermitage"
+    "cma-111811-uttara-abhimanyu"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Descent of the Ganges",
+    "Cleveland Museum of Art, CC0: Descent of the Ganges (Gangavataran)",
     "Cleveland Museum of Art, CC0: River Goddess Ganga",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Shiva Nataraja as Lord of the Dance"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《恒河降临》写印度·恒河的一段祈念与净渡；涉及焚烧成灰的祖先，只作概述，不描写火焚过程。",
+  "content_note_en": "\"The Descent of the Ganges\" frames mourning and purification around a river ritual; the burning of ancestors is summarized rather than depicted.",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

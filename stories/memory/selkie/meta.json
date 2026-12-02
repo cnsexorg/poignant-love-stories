@@ -15,53 +15,46 @@
     "seal",
     "skin",
     "sea",
-    "return"
+    "chest"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "Orkney folktale, The Selkie",
-      "url": "https://archive.org/search?query=Orkney%20folktale%2C%20The%20Selkie",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "D. L. Ashliman, \"Mermaid Wife\" (Shetland and Orkney silkie tales), University of Pittsburgh folklore collection, type 4080",
+      "url": "https://sites.pitt.edu/~dash/type4080.html",
+      "note": "奥克尼/设得兰口传记录：岩岸草皮脱皮、渔夫取皮留妻、皮藏之处、妻子寻皮入海；本文取皮成婚与寻皮离去一节依此汇编，岛际异文并记。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "USC Digital Folklore Archives, \"The Selkie\" (student-collected oral account)",
+      "url": "http://folklore.usc.edu/the-selkie/?print=1",
+      "note": "另一篇采录本：满月上岸、皮被藏于烟囱、妻子留居生子；用于核对藏皮地点与满月上岸母题，不与 Pitt 汇编细节混写。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Selkie",
-      "url": "https://www.britannica.com/search?query=The%20Selkie",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: seal",
-      "url": "https://www.metmuseum.org/art/collection/search?q=seal",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Landscape with Tower at Seashore, Cleveland Museum of Art (132114)",
+      "url": "https://www.clevelandart.org/art/132114",
+      "note": "1600—1614 年海岸塔影素描，作为奥克尼岩岸与海边小屋环境的同圈参照；不充当故事现场。"
     }
   ],
   "image_ids": [
     "cma-132114-selkie",
-    "cma-129875-selkie",
-    "met-340717-hector-farewell"
+    "cma-107269-european-emigrant",
+    "cma-152322-odysseus-calypso"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Landscape with Tower at Seashore",
-    "Cleveland Museum of Art, CC0: The Submersion of Pharaoh's Army in the Red Sea",
-    "The Metropolitan Museum of Art, CC0: Hector taking leave of Andromache: the Fright of Astyanax"
+    "Cleveland Museum of Art, CC0: Views: Three Columns and a Statue on the Sea Coast",
+    "Cleveland Museum of Art, CC0: Tritoness or Scylla Relief Applique"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

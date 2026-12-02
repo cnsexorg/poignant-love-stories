@@ -6,39 +6,39 @@
   "collection": "legend",
   "collection_order": 8,
   "culture": "east-asia",
-  "place": "韩国·山村",
+  "place": "朝鲜半岛·山村",
   "era": "medieval",
-  "year_label": "传说时代",
+  "year_label": "口传时代",
   "bond": "romantic",
   "form": "folktale",
   "motifs": [
     "fox",
-    "disguise",
+    "tail",
     "marriage",
-    "revelation"
+    "taboo"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "Korean folktale, The Fox Wife",
-      "url": "https://archive.org/search?query=Korean%20folktale%2C%20The%20Fox%20Wife",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "아카데미한국정신문화연구원 디지털 한글 박물관 위키백과 「구미호」",
+      "url": "https://dh.aks.ac.kr/Edu/wiki/index.php/%EA%B5%AC%EB%AF%B8%ED%98%B8",
+      "note": "学术整理本记九尾狐化女、与人类通婚、原形被照破后归山等母题；本文狐妻成家、禁忌被照破、归山的骨架依此条目，村中劝诫说与家常说两说并记。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "국가유산진흥원 「구미호」 민속자료 항목",
+      "url": "https://www.kh.or.kr/board/view.do?grpCat=00002&cat=0000202&no=20243278",
+      "note": "官方民俗机构条目记狐形女子与村落异文分布；用于核对九尾、化形等通行母题，不取未载的人名地名。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Fox Wife",
-      "url": "https://www.britannica.com/search?query=The%20Fox%20Wife",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Kuzunoha Dancer, Cleveland Museum of Art (103281)",
+      "url": "https://www.clevelandart.org/art/103281",
+      "note": "日本江户舞乐图中狐女舞姿，作为东亚狐妻题材的同圈绘画参照；画作不充当朝鲜山村现场。"
     }
   ],
   "image_ids": [
@@ -47,14 +47,14 @@
     "cma-153672-fox-wife"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Dancer as Kuzunoha, Fox Spirit Disguised as a Woman",
+    "Cleveland Museum of Art, CC0: Kuzunoha Dancer",
     "Cleveland Museum of Art, CC0: Dancing Fox",
-    "Cleveland Museum of Art, CC0: An Illustrated Marriage of Apparitions"
+    "Cleveland Museum of Art, CC0: Marriage of Apparitions"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《狐妻》写朝鲜半岛山村一段关系，涉及妖异与食人母题；正文只作概述，不描写食用内脏等具体情节。",
+  "content_note_en": "\"The Fox Wife\" keeps the supernatural and man-eating motifs at outline level; no visceral eating scene is depicted.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

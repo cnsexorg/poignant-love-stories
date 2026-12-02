@@ -15,46 +15,46 @@
     "volcano",
     "snow",
     "warrior",
-    "sleep"
+    "smoke"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "Mexican oral tradition, Popocatepetl and Iztaccihuatl",
-      "url": "https://archive.org/search?query=Mexican%20oral%20tradition%2C%20Popocatepetl%20and%20Iztaccihuatl",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "INAH, \"Iztaccíhuatl, la mujer dormida\"（墨西哥国家人类学与历史研究所地方传说记录）",
+      "url": "https://inah.gob.mx/foto-del-dia/iztaccihuatl-la-mujer-dormida",
+      "note": "官方机构记录的纳瓦传说骨架：公主与武士、出征许诺、误传死讯、公主哀伤而亡、武士抱遗体上山、诸神覆雪化为两山；本文人物与结局依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Two Volcanoes",
-      "url": "https://www.britannica.com/search?query=The%20Two%20Volcanoes",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Ciencia UNAM, \"Mitos y ceremonias alrededor de los volcanes: una cosmovisión que perdura\"",
+      "url": "https://ciencia.unam.mx/leer/1414/mitos-y-ceremonias-alrededor-de-los-volcanes-una-cosmovision-que-perdura",
+      "note": "记录火山周边并存的多组地方口传（包括 Malinche 相关异文）；用于核对同一地貌在不同村镇的讲法差异，不取未载细节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Mural Fragment with Elite Male and Maguey Cactus Leaves, Cleveland Museum of Art (138881)",
+      "url": "https://www.clevelandart.org/art/138881",
+      "note": "500—550 年墨西哥壁画残片，谷地贵族与龙舌兰题材，作为墨西哥谷前西班牙时代氛围的器物参照。"
     }
   ],
   "image_ids": [
-    "cma-144221-two-volcanoes",
-    "cma-93015-two-volcanoes",
-    "cma-172962-two-volcanoes"
+    "cma-155411-la-malinche-cortes",
+    "cma-155406-la-malinche-cortes",
+    "cma-138881-la-malinche-cortes"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Vesuvius and the Bay of Naples from a Cave",
-    "Cleveland Museum of Art, CC0: The Park-Winter",
-    "Cleveland Museum of Art, CC0: Pond Lily Table Lamp"
+    "Cleveland Museum of Art, CC0: Two-headed Female Figurine",
+    "Cleveland Museum of Art, CC0: Female Figurine with Headdress",
+    "Cleveland Museum of Art, CC0: Mural Fragment with Elite Male and Maguey Cactus Leaves"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

@@ -6,15 +6,15 @@
   "collection": "legend",
   "collection_order": 10,
   "culture": "africa",
-  "place": "非洲·月亮",
+  "place": "南部非洲",
   "era": "ancient",
   "year_label": "口传时代",
-  "bond": "devotion",
+  "bond": "romantic",
   "form": "folktale",
   "motifs": [
     "moon",
     "rabbit",
-    "sacrifice",
+    "message",
     "fire"
   ],
   "source_type": "oral",
@@ -22,39 +22,39 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "African oral tradition, moon rabbit",
-      "url": "https://archive.org/search?query=African%20oral%20tradition%2C%20moon%20rabbit",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Linda Frederick-Malanson, \"Three African Trickster Myths/Tales — Primary Style\", Unit 98.02.04, §3, Yale Teachers Institute",
+      "url": "https://teachersinstitute.yale.edu/curriculum/units/1998/2/98.02.04/3",
+      "note": "课程单位整理的南部非洲兔—月口传：月亮遣兔传递回生讯息、兔传错、月掷棍击裂兔唇；本文信使、讯息颠倒、裂唇记号依此采录段落，不混入印度兔本生的火供情节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Rabbit in the Moon",
-      "url": "https://www.britannica.com/search?query=The%20Rabbit%20in%20the%20Moon",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "TIU Unit 98.02.04, §5 Teacher Bibliography（Rattray, Akan-Ashanti Folk-Tales; Courlander, Treasury of African Folklore 等整理本）",
+      "url": "https://teachersinstitute.yale.edu/curriculum/units/1998/2/98.02.04/5",
+      "note": "参考文献目录列出非洲口传整理本与地区分布；用于核对兔形 trickster 在西非、南非的流传范围，本文不超出该单位已采录的母题。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Female Bowl-Bearing Figure, Cleveland Museum of Art (168750)",
+      "url": "https://www.clevelandart.org/art/168750",
+      "note": "西非木雕捧盆女性像，作为村落火塘与奉物环境的同圈器物参照；不充当月兔形象。"
     }
   ],
   "image_ids": [
     "cma-168750-moon-rabbit",
-    "cma-148158-moon-rabbit",
-    "cma-159002-moon-rabbit"
+    "cma-168752-sunjata-balla",
+    "cma-148158-moon-rabbit"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Female Bowl-Bearing Figure",
-    "Cleveland Museum of Art, CC0: Head",
-    "Cleveland Museum of Art, CC0: Man's Bwami Prestige Cap (sawamazembe)"
+    "Cleveland Museum of Art, CC0: Female Bowl-Bearing Figure (lid)",
+    "Cleveland Museum of Art, CC0: Head"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及牺牲、献祭或自焚情节，以概述处理。",
-  "content_note_en": "The story involves sacrifice, offering, or self-immolation, handled in summary.",
+  "content_note_zh": "《月兔》写南部非洲一段关于死亡与讯息的口传；涉及离别与哀悼，正文只保留情感轮廓，不描写牺牲或自焚。",
+  "content_note_en": "\"The Rabbit in the Moon\" keeps mourning and loss at outline level; no sacrifice or self-immolation is depicted.",
   "status": "published",
-  "score": 90,
+  "score": 85,
   "published_at": "2026-12-02"
 }

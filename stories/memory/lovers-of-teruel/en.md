@@ -1,45 +1,23 @@
 # The Lovers of Teruel
 
-## I
+In the mausoleum two stone sarcophagi stand side by side in their niches; on each lid a couple is carved in profile, two hands reaching toward the middle across a narrow gap. The guide stands beyond the rail and points at the stone forearms. "Just this little distance," she says. "What you have come to see is the place where these two hands never meet." The stone has been polished bright by years of touching; the niche stays cool, the air holding old stone and candle wax.
 
-In Europe around the 13th century, The Lovers of Teruel begins to be told. It does not pretend to be a document: In a church in Teruel, the bodies of Isabel and Diego lie side by side; they have been dead seven hundred years. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+Her name is Marta; her people have always lived on the street where the church of Saint Peter stands. The pair she tells about lived in Teruel in the early thirteenth century: Juan Diego de Marcilla and Isabel de Segura. They knew each other as children, and as young people their affection grew. Marcilla was a second son, with little property coming to him; Isabel's father weighed name and fortune and would not consent.
 
-## II
+What stood between them was a term. When the young man asked, the girl's household agreed: give him five years to make a fortune on campaign, then he could renew his suit. He left Teruel with the army; through those five years news reached him in broken stretches. The Segura household waited out the deadline, he counted days far ahead, and the two sides kept the books differently: he omitted the day he had first asked, the Seguras counted that day into the five.
 
-The Lovers of Teruel is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+When the term ran out, Isabel was already married to Pedro de Azagra, a brother of the lord of Albarracín. Marcilla came back to Teruel with the fortune he had earned, and only learned what had been settled once he entered the town. He did not call at the house to argue. That night he went into her bedroom and stood by her bed, asking only for a kiss. Isabel did not grant it. He died that night, the breath stuck in his chest, his treasure still packed on the animals that had come into town.
 
-## III
+The next day the funeral was held at the church of Saint Peter. The coffin lay in the church, mourners lined outside. A woman in mourning walked to the coffin: Isabel. She gave the kiss she had refused in life to the person inside; after that kiss she sank beside the coffin and did not rise again. The two coffins were later laid side by side in this mausoleum, the carved hands on the lids reaching to this same gap.
 
-Legend says they were separated by rank; he returned to find her married, and died. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Lovers of Teruel is not whether they dared, but whether there was anywhere left to stand after daring. For The Lovers of Teruel, that is where the ordinary and the irreversible meet.
+To outsiders Marta brings the two passages together: the plea in the bedroom, the return kiss at the coffin, told straight through to the stone sarcophagi. Old neighbors do not tell it this way. The olive seller beside the church, overhearing her lead visitors, shakes her head and tells those beside her: "It was not at the grave that the kiss happened. First, in the bedroom, she would not give it. The one at the coffin was the making-up." The two occasions are kept clearly apart; the olive basket in the old woman's hand sways, and she will not knead the two into one.
 
-## IV
+Where the bedroom stood, townspeople can place the quarter: the old Segura house not far from the church, a narrow alley, the flagstones grooved by cart tracks. The house has been rebuilt more than once, its facade changed, but the old stone footing under the window still remains. At the alley mouth Marta points only to the footing, not to any particular window; what went on inside that door is spoken among the family behind shut doors, not carried into the lane. Laundry hangs in the alley; water sounds from the well; neighbors pass, glance up, and go on their way.
 
-If one object is to be found in The Lovers of Teruel, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+Later the town staged plays about the pair, adding speeches and songs, the five-year term spoken plainly on the stage. People who saw the performance came back and shortened the bedroom night, lengthened the kiss at the coffin. Old neighbors do not follow the stage's order: they remember how he rode into town with his treasure, the name of her married husband's house; the coffin kiss belongs only to that funeral day. Lines from the stage do not enter the alley, and the olive basket by the lane is never carried onto the stage.
 
-## V
+How the five years are counted, the town keeps two accounts. Old men who can sit long in the tavern say the young man counted five full years abroad, while the woman's household counted from the day of his first suit; that extra day was enough to marry her off. Others say only that his campaign ran too long, news died away, and the family chose another match. Which is reckoning and which is neighborhood guesswork, Marta keeps apart: to outsiders she tells the agreed five years; among neighbors she raises the dispute over the missed day.
 
-Nothing breaks all at once. In The Lovers of Teruel, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+The treasure Marcilla brought back left no named object. No jewelry, no token was buried with the coffins; what can be shown to visitors are these two sarcophagi and the carved hands on their lids. Isabel's wedding dress, the Azagra standing, none of it is displayed in the mausoleum; the wall text keeps only the two names and the fact that they died in the same funeral. On festival processions past the church, children look up at the niches and count the narrow gap between the stone hands.
 
-## VI
-
-She kissed him at his grave and fell dead; people buried them together. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a parish register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Lovers of Teruel are rarely the people who lived it. They shape it into a folktale and choose details according to their own time; a line in a parish register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Lovers of Teruel to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Memory here is not looking back but labor: the living must finish the sentence the dead could not. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Lovers of Teruel survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Lovers of Teruel be different? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Lovers of Teruel alive.
-
-## XI
-
-So what The Lovers of Teruel leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Lovers of Teruel is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The hands on the sarcophagi still do not touch. Visitors have long pointed at the gap; the outer sides of the stone forearms wear a soft sheen. Petals left by pilgrims have settled in the crack, swept away at cleaning. The stone platform under the coffins is kept clean; a short candle burns in the niche, its tears congealed along the stone edge. At the end of her shift Marta straightens the rope beyond the rail and looks back once more at the two hands reaching outward.

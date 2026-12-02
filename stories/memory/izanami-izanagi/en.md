@@ -1,45 +1,23 @@
 # The Slope to Yomi
 
-## I
+Dry grass on either side of the slope is pressed flat by the wind; stones work under the soles of straw sandals. The woman leading the way stops at a pass and points to a flat boulder in the middle of the path. The stone face is pale, dry pine needles lodged in the cracks; a fingertip pressed to it comes away cold. "A stone like this is what blocked the slope," she says. "Our village keeps to the pass that stone closed."
 
-In East Asia beyond China in a period the sources leave deliberately vague, The Slope to Yomi begins to be told. It does not pretend to be a document: At the gate of Yomi, Izanagi calls Izanami to come back; she says she has eaten the food here. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+She lives in a wooden house below the slope; split firewood stacked behind, a string of dried mugwort hanging under the eaves. What she tells begins with a brother-and-sister pair of deities: Izanami-no-Mikoto went first to the land of Yomi, and Izanagi-no-Mikoto, unable to let go, followed her across the border. She came out through the closed door of the great hall to greet him, saying the country they had not finished making still needed to be completed together. She pauses here, so that the visitor hears the door was closed before she goes on.
 
-## II
+From behind the door she gave one instruction: do not look at her. She had already eaten food cooked in the hearths of Yomi; she would go and speak with the deity there, then return with him. Izanagi waited outside, waited until impatience overtook him, and pried the door open a crack. No daylight reached inside; the smoke of the hearth still curled around the pillars, the smell heavy. At that glance he stepped back changed: decay lay over her body, worms and matter, and eight thunder deities stood up from her, one each on shoulder, back, belly.
 
-To understand The Slope to Yomi, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+He turned and fled up the slope, not stopping to retie his sandal lace. She called after him that the glance had shamed her, and sent pursuers down the path. On the road he threw down the comb he carried; it rooted and sprouted bamboo, a thick stand that held the pursuit back for a stretch. Then he plucked fruit from a peach tree and hurled it after them; the fruit bounced away over the stones. At the top of the slope he rolled a great boulder across the incline and sealed the pass; the grinding of stone on stone rolled down after him.
 
-## III
+The branch below the slope keeps the sealing stone. A household across the river tells it differently: their home keeps a willow branch dipped in purifying water, and after the meal they dwell on the words the two spoke across the stone once the pass was shut. Izanami said that each day hence she would strangle a thousand of his people; Izanagi answered that each day he would cause fifteen hundred to be born. Across the stone, neither could cross to the other's side; the gap in the numbers stayed in each oral account.
 
-She asks him to wait and not look; he lights a fire and sees her rotting face. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Slope to Yomi, that is where the ordinary and the irreversible meet.
+Her aunt came over with water and, hearing her name the eight thunder deities as the first pursuers, set down the ladle and shook her head. "It did not begin that way," the aunt said. "The ugly woman of the slope came out first in pursuit; the thunder gods rose from her body afterward." The two stood by the threshold, each keeping her own account; neither changed her words. The woman kept to the village telling; the aunt kept to the household record. The water in the ladle grew cold, and neither added wood to the fire.
 
-## IV
+One side keeps the stone, the other keeps the words. On shrine festival days, outsiders climb the slope and the woman points at the boulder; back in the riverside house, elders speak the exchange of one thousand and fifteen hundred to the children. Whether the first thing thrown was the comb or the peach also differs between the two places: below the slope the comb comes first, by the river the peach. Both objects remain in her telling, but their order follows each household's own custom. What she offers pilgrims are stone and road; shut inside the door, she speaks the words across the sealed rock.
 
-What keeps The Slope to Yomi alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+On harvest nights in the village, men sit under the eaves sharpening sickles, women mending nets, and the woman takes the story from the beginning by the hearth. Children huddle close to the fire, voices dropping at the pursuit, lifting again at the sealing stone. A log crackles, a spark leaps up and falls back into the ash. Which passage moves quickly, where she waits for the next line, the regular listeners all know: at the exchange across the stone she always rests first, and pours a bowl of hot water for the child.
 
-## V
+The names fixed in books are set: Izanagi-no-Mikoto, Izanami-no-Mikoto, the pass Hirasaka, the purification river at Ahihara. Village oral account does not recite the titles character by character; the old call him "the one of the slope," her "the one behind the door." Of the place names in the books, the village keeps only river and stone; the rest is left for those who read to check. The two sides never dispute the count: one thousand and fifteen hundred are remembered just as clearly, though one tells the death number first and the other the birth number.
 
-In The Slope to Yomi, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+After the pass was sealed, the two never faced each other again. Izanagi returned to the human world and purified himself at the river mouth in Ahihara's Tachibana grove: washing his left eye gave birth to the sun god, his right eye to the moon god, his nose to the wind god. River water was scooped up and poured down; the pebbles along the bank shone bright, white waves rolling back one after another. The woman says this section belongs to after he came back to the land of the living; it stands apart from that day on the slope, and the two are not told together.
 
-## VI
-
-She chases him; he throws down peaches and his staff; at last he blocks the slope with a boulder. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Slope to Yomi are rarely the people who lived it. They shape it into a myth and choose details according to their own time; an entry in a temple death register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Slope to Yomi again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read The Slope to Yomi today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Slope to Yomi end another way? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Slope to Yomi alive.
-
-## XI
-
-What stays from The Slope to Yomi is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Slope to Yomi is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The boulder still lies where the pass opens. Pilgrims reaching out to touch the stone face press dry pine needles into the cracks. In the wooden house, beside the shrine shelf, an old comb is kept, its teeth worn smooth, wrapped in cloth; taken out to air on festival days, then put back. The slope runs down to the river beach; water sound rises under the dry grass roots. Spring melt runs down the stone face, the old marks wearing shallower year by year.

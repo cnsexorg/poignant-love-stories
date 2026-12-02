@@ -1,45 +1,23 @@
 # Two Butterflies
 
-## I
+Ten li west of the city wall, the old foundations of the Reception Court leave nothing but a low earthen ridge. An old man squats by the ridge, a rubbed copy of a weathered inscription between his fingers, his fingertip on the worn title block. Winter wheat below the path has just turned green; wind comes off the river carrying damp mud and grass. Two visitors stand behind him, mud on their shoes. "This handful of earth," he says. "The shared grave you asked about is here."
 
-In China, around the 4th century—this is the setting of Two Butterflies, not a date in an archive. The narrative begins with a small moment: At the grave in Ningbo, Zhu Yingtai takes off her red shoes and steps into the opened tomb; it closes, and it begins to rain. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+The old man is surnamed Zhu; his village lies three li behind the ridge. His household has kept to the Ningbo claim: the two were buried together, and the temple once stood near this ground. Two orange trees stood entwined before the temple; in spring butterflies circled them. When he speaks of these, he does not mention Shangyu, nor the school in Hangzhou. How those places tell it is none of his business. The rubbing came from his grandfather; the paper edge is frayed, most of the characters eroded, and only the two words "righteous woman" are still legible.
 
-## II
+On the oldest paper that survives, the early Tang writer Liang Zaichen's Shidao Sifan Zhi leaves a single line: "The righteous woman Zhu Yingtai and Liang Shanbo share a grave; this is the affair." Shared grave — buried in one place. School days, the farewell road, the betrothal to the Ma family are not in that line. The book itself is lost; this clause survived only because a Song-era local topography quoted it. The old man cannot name the book. He knows his household speaks of the grave; outsiders come asking about the butterflies.
 
-The world inside Two Butterflies has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+By the late Tang, Zhang Du's Xuanshi Zhi records a fuller account: three years as fellow students, and he never knew the person sharing his room was a woman. In the Southern Song, Zhang Jin's Qiandao Siming Tujing sets the grave precisely: ten li west of the county, behind the Reception Court, the temple still standing. The topography quotes the shared-grave line from the Shidao Sifan Zhi and adds that they studied together as youths for three years. Characters on the stone press down in layers: the grave first, then the temple record, then details added later.
 
-## III
+Beyond Ningbo, other places keep their own claim. Shangyu people point to her birthplace; Hangzhou people point to the academy outside the city; Yixing also shows a study site. Far north in Jining and south in Runan, each has a grave or a temple and its own local oral account. When people from two counties meet at the ferry, neither yields their own site. A visitor from Shangyu says, "The girl left our county." The Ningbo old man pockets his rubbing in its cloth wrap and answers, "The grave is here."
 
-When the rain stops, two butterflies rise from the grass, one yellow, one white. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Two Butterflies, that is where the ordinary and the irreversible meet.
+The butterfly divides the branches even further. At home they say: the day of the grave visit the wind rose, the grave closed, and the two stayed in the earth. Whether anything flew up from the grave — when the old man was young, his elders spoke of orange-tree moths: butterflies bred from the insects inside the entwined temple oranges, and women and children called them by Liang Shanbo's name. The Ming writer Xu Shupi's Xiaolu Ji records exactly this: butterflies hatched from orange borers, called after Liang. To call the butterflies the two souls is a stage convention of later operas. In the household account, the butterfly is only an insect that rose from the tree before the grave.
 
-## IV
+Which passage is offered to strangers, which kept indoors, the household keeps apart. To visitors who arrive to sketch or ask directions, the old man points only at the ridge, the temple base, where the orange trees stood. Back inside, the door shut, he tells his grandchildren the branches beyond the shared grave: three years of study, the eighteen-mile farewell, the Ma family's betrothal gifts. These branches are not in the early written record; they have passed mouth to mouth across generations. What the paper holds, he states flatly; what oral memory holds, he tells slowly, line by line with pauses.
 
-If one object is to be found in Two Butterflies, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+A schoolteacher from the neighboring village has come to the ridge twice. He holds that the Ningbo site may claim only the shared grave; butterflies and souls returning were added later and ought not to be mixed into the ancient account. The old man does not argue. After the teacher leaves, he tells his family, "He keeps to his books; we keep to our grave." Each stands on his own ground; neither points the other's stone onto his own soil.
 
-## V
+In the Northern Song, Li Maocheng wrote the Record of the Loyal Righteous King Temple, setting down title and marvels attached to the temple. Then the Yuan Qiantang Yishi, Ming prefectural and county gazetteers, and the Qing Wu Qian's Taoxi Ke Yu: place names, titles, marvels were added or trimmed along the way. Which clause appeared first, which was supplied later, students of the gazetteers order along the paper. Oral memory does not rank by date; it keeps what the present moment needs.
 
-The turn in Two Butterflies is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+The two words on the rubbing are all the firm proof this handful of earth left on paper. The stone is gone; the temple base has been leveled into a field ridge; the orange trees have been replaced several times over. Butterflies return each spring; no one can tell which one flew the year before. When grandchildren ask who lies in the grave, the old man spreads the rubbing on the table and points once more at the eroded title block.
 
-## VI
-
-People say they are together at last. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Two Butterflies was later told as a folktale, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read Two Butterflies again, and the ending matters less than the reason they found around the 4th century, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read Two Butterflies today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would Two Butterflies end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps Two Butterflies alive.
-
-## XI
-
-So what Two Butterflies leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Two Butterflies is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The rubbing is folded into the old booklet his grandfather left, stored at the bottom of the wooden chest in the main room, a blue cloth apron pressed over the lid. Before each Qingming Festival he takes it out to air; ink smell mixes with dampness, and after airing it goes back, the creases in the pages unchanged. Besides the rubbing, the booklet holds only half a page copied from a prefectural gazetteer entry, in an earlier hand; the entry ends: "The Righteous Woman Grave: ten li west of the county, behind the Reception Court."

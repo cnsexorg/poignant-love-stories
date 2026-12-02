@@ -1,45 +1,23 @@
 # The Two Volcanoes
 
-## I
+Wind at the pass carries frost, driving people to tuck their shawls tighter. An old farmer below the pass stands by the lookout stone, lifting a hand across the whole valley to the two distant snow caps. "The one lying down is the princess; the one standing and smoking is the warrior." His palm moves north to south, knuckles coarse, field mud under the nails. The valley spreads below, plots yellow and green, the distant town pressed along the old lake bed.
 
-The Two Volcanoes is a folktale, set in the Americas in a period the sources leave deliberately vague. It begins with an ordinary moment: Between two volcanoes in the Valley of Mexico, Popocatepetl stands and Iztaccihuatl lies down. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+His name is Alfonso; his village lies downhill from the pass. The pair he tells about lived in the Valley of Mexico before it carried its present name. The princess Iztaccíhuatl was daughter of the tlatoani; the warrior Popocatépetl served in her father's forces. As young people they knew each other; the warrior walked below the palace wall often, and she watched him drill from behind the curtain. The chief did not favor the match: brave as the warrior was, he led troops, he did not inherit a household.
 
-## II
+What stood between them was a campaign. The chief sent the warrior south to war and promised his daughter if he came back victorious. The warrior marched south with his company; the enemy leader's head had to come back on his spear. The princess waited in the valley for word; one garrison after another returned, his band alone came back without news.
 
-To understand The Two Volcanoes, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+The message that arrived was wrong. Another suitor on the road reported the warrior had fallen in battle. Hearing this, the princess ate less day by day, thinned day by day, and at last died of grief. Work stopped around the courtyard; she was wrapped in a reed mat and laid in the shade of the inner yard.
 
-## III
+The warrior returned victorious, the enemy chief's head on his spear. Only when he entered the valley did he learn the princess was gone. He did not press the match or blame the one who had carried the word; he lifted her body and carried it to a high ridge outside the valley, kneeling beside her. The gods, seeing him remain there, laid snow over both and turned them into two ridges: she became the mountain lying down, he the mountain standing guard beside her, smoke rising from his summit like the torch he never let go out.
 
-Legend says she was a princess and he a warrior; he promised to return and marry her, but she died waiting. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Two Volcanoes is not whether they dared, but whether there was anywhere left to stand after daring. For The Two Volcanoes, that is where the ordinary and the irreversible meet.
+Villages on either side of the valley do not tell it the same way. The village on this slope says the princess died of grief, the warrior knelt until dawn, and only then did the gods lay snow. The village beyond says he drew a short knife at her side and drove it into his own heart, and the two fell together. Alfonso will not accept the knife. Squatting on the lookout stone, he draws the ridge outline in the earth with a root; on the warrior's side he leaves the place where the knife would be empty.
 
-## IV
+"It was not that way," he says. "He knelt there keeping watch over her; the smoke is his torch." A man from the neighboring village, come to market, answers by the stall: "Where I am from, we have always told the knife." Each keeps his word; neither yields. Market bells pass under the awning; a pack animal flicks its tail down the dirt road.
 
-Tellers of The Two Volcanoes often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+At night around the hearth the household tells finer details: the grass rope the princess twisted while waiting for word, the shield the warrior fixed to the doorpost before marching, the hollow his knees pressed in the high ridge when he set her down. These details are not shown to travelers passing through; what outsiders hear at the pass is how the two mountains took shape, how the snow came down. Corn simmers in the hearth; children crouch at the edge of the fire and only go back to sleep when the lifting of the body is told.
 
-## V
+The shape of the ridges, each village points out in its own terms. On the lying mountain the snow line slants down over forehead, breast, and knee; old people show children where the face is, where the drawn-up legs rest. On the smoking mountain, grey smoke coils under the white cap. Both villages acknowledge the two peaks, but which melts first, which keeps watch until now, the account follows the village. In a mural on a wall in the southern town the episode is painted; market visitors detour to see it and bring back an added line or two from their own village's telling.
 
-In The Two Volcanoes, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+Which year the war began, what title the princess bore, oral account in the villages keeps no date. Alfonso tells of the southern campaign, the enemy head on the spear, the kneeling on the high ridge; the year is left to those who read to check. The warrior's Nahuatl name means "smoking mountain," the princess's "white woman"; valley people still call them by these old names.
 
-## VI
-
-When he returned he carried her into the mountains; the gods turned them into volcanoes, one smoking, one snow-covered. Then the narrative closes the door quietly: a line in an immigration register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Two Volcanoes into a folktale. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in an immigration register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Two Volcanoes again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Two Volcanoes today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Two Volcanoes have gone elsewhere? if the ticket had been bought a day earlier, if the border had not moved, if the fever had not come. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Two Volcanoes alive.
-
-## XI
-
-The Two Volcanoes leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Memory here is not looking back but labor: the living must finish the sentence the dead could not. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Two Volcanoes is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The two ridges still stand along the valley's edge. Snow presses the lying mountain's back and knees, melting and settling back year after year; grey smoke rises from the warrior's summit now and then, wind carrying it across the valley sky. Before spring sowing, villagers look up first at the two mountains: how high the snow line, how thick the smoke, each household with its own reading. The lookout stone wears a shallow hollow, pressed there over years by people standing to point at the peaks.

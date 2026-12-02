@@ -14,38 +14,38 @@
   "motifs": [
     "butterfly",
     "tomb",
-    "rain",
-    "reunion"
+    "rubbing",
+    "local-claim"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "《梁山伯与祝英台》民间传说",
-      "url": "https://archive.org/search?query=%E3%80%8A%E6%A2%81%E5%B1%B1%E4%BC%AF%E4%B8%8E%E7%A5%9D%E8%8B%B1%E5%8F%B0%E3%80%8B%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "梁祝传说（第一批国家级非物质文化遗产名录），中国非物质文化遗产网",
+      "url": "https://www.ihchina.cn/project_details/12187/",
+      "note": "官方非遗条目：梁祝传说自晋代形成，流传于宁波、上虞、杭州、宜兴、济宁、汝南等地；本文地方分野与同冢口传内核依此条目，不把戏曲化蝶当作早期记载。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Two Butterflies",
-      "url": "https://www.britannica.com/search?query=Two%20Butterflies",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "绍兴文理学院越文化研究院《从梁祝文本到梁祝产业的思考》",
+      "url": "https://ywh.usx.edu.cn/info/1031/2155.htm",
+      "note": "列出《十道四蕃志》《宣室志》《乾道四明图经》《义忠王庙记》《钱塘遗事》《识小录》等记载先后；本文纸面层累次序与各书所记细节依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: butterfly",
-      "url": "https://www.metmuseum.org/art/collection/search?q=butterfly",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "中国作家网《寻找祝英台》",
+      "url": "https://www.chinawriter.com.cn/n1/2023/0509/c442005-32681557.html",
+      "note": "引《乾道四明图经》义妇冢条目与《十道四蕃志》同冢引文；核对鄞县西十里位置、接待院庙基及早期记载阙文。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Lily and Butterflies, Cleveland Museum of Art (145907)",
+      "url": "https://www.clevelandart.org/art/145907",
+      "note": "元代蝴蝶花卉立轴，作为坟前橘蝶意象的同圈绘画参照；画作不充当梁祝人物现场。"
     }
   ],
   "image_ids": [
@@ -62,6 +62,6 @@
   "content_note_zh": "《化蝶》以中国·宁波为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
   "content_note_en": "\"Two Butterflies\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

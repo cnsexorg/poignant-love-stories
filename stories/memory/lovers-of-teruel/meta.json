@@ -22,46 +22,46 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "Teruel local tradition; Amantes de Teruel",
-      "url": "https://archive.org/search?query=Teruel%20local%20tradition%3B%20Amantes%20de%20Teruel",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Fundación Amantes de Teruel, \"Mausoleum of the Amantes\"（地方传统记录）",
+      "url": "https://amantesdeteruel.es/en/what-to-see/mausoleum-of-the-amantes/",
+      "note": "官方基金会条目记两人姓名、五年期限、出征、返回时伊莎贝尔已嫁阿萨拉格拉、卧房求吻被拒、次日圣佩德罗教堂棺前回吻而亡；本文人物关系与结局依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Lovers of Teruel",
-      "url": "https://www.britannica.com/search?query=The%20Lovers%20of%20Teruel",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Hartzenbusch study of the Teruel legend, digitized book, Library of Congress (amantesdeteruel00hart)",
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/amantesdeteruel00hart/amantesdeteruel00hart.text.txt",
+      "note": "校勘 1837 年 Hartzenbusch 戏剧改编与口传母题的异同；用于区分舞台增饰台词与地方口传骨架，不把戏剧场次当作十三世纪事实。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: kiss",
-      "url": "https://www.metmuseum.org/art/collection/search?q=kiss",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Columbarium Tomb Plaque with the Monogram of Christ, Cleveland Museum of Art (117499)",
+      "url": "https://www.clevelandart.org/art/117499",
+      "note": "晚期古代陶质墓碑饰板，作为欧洲墓葬石刻氛围参照；不充当特鲁埃尔石棺原貌。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Angel from a Tomb, Cleveland Museum of Art (107365)",
+      "url": "https://www.clevelandart.org/art/107365",
+      "note": "1330—1350 年大理石墓天使雕像，与陵园石棺题材同圈；非本篇人物形象。"
     }
   ],
   "image_ids": [
     "cma-117499-lovers-of-teruel",
     "cma-142643-lovers-of-teruel",
-    "met-338013-dido-departure"
+    "cma-107365-romeo-juliet-tomb"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Columbarium Tomb Plaque with the Monogram of Christ",
     "Cleveland Museum of Art, CC0: Celestial banquet hanging, from the tomb of Bishop Gurb",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "Cleveland Museum of Art, CC0: Angel from a Tomb"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《特鲁埃尔的情人》发生在约 13 世纪的西班牙·特鲁埃尔，失去亲友是情节的底色；正文只作概述，不描写具体死亡。",
   "content_note_en": "In \"The Lovers of Teruel\", bereavement and mourning form the emotional background. The narrative keeps to the outline and does not describe death in detail.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

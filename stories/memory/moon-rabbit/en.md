@@ -1,45 +1,25 @@
 # The Rabbit in the Moon
 
-## I
+Dusk presses over the grassland; the village hearth holds a layer of red coals. An old woman squats by the fire, pointing first at the rising moon in the east, then at a row of hare tracks in the dust, worn shallow by wind. "The messenger was him," she says. "That split in his nose is the mark the moon left." Night wind moves over the hearth, ash swirling up; a hyena calls once in the far bush, and the embers press low.
 
-In Africa in a period the sources leave deliberately vague, The Rabbit in the Moon begins to be told. It does not pretend to be a document: The shadow on the moon looks like a rabbit; an African elder says it jumped into the fire. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The moon hangs above the grassland, watching the people below finish one life after another. The moon itself wanes and fills; it wanted to pass this way to the people: as the moon fades and returns, so a person who has gone will come back. But the moon cannot come down, and the affairs of earth need a runner. A group of beasts gathered at the hollow; the moon had to choose a messenger from among them.
 
-## II
+The hare stepped forward. His legs were fast; threading the grass was no slower than any other beast. The moon handed him the message to repeat as it was: how the moon hides and comes back out; so too people, once gone, will return. The hare took the word, carrying the grass stem used for the message, and ran toward the settlement.
 
-The world inside The Rabbit in the Moon has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. devotion is shaped by that arrangement.
+Where people gathered, the hare told the message backward. He said the moon's waxing and waning were the moon's own affair; people were different: once dead, they scatter and do not return. Those listening around the fire believed it, and from then on took departure as a final parting, their grief heavier than before. The moon overhead heard the account that reached that side and knew the word had been misdelivered.
 
-## III
+It grew angry and threw a stick down from the sky, striking the hare's nose. The stick knocked up a patch of dust as it landed; a split opened across the hare's muzzle, and in pain he bounded high and darted into the long grass, never coming near people again. That split stayed on his line; every hare since carries that seam on its upper lip. The dark patches on the moon, elders say, are marks scraped off when the stick was thrown; they shift position with the waxing and waning, year after year.
 
-God tests the animals; the rabbit has no meat, so it lets the fire cook it. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Rabbit in the Moon, that is where the ordinary and the irreversible meet.
+The hearth matters are told at night. By day people work the fields, herd the animals, children chase insects along the grass edge; at dusk they return to shell maize and weave baskets around the fire, and the elder speaks one matter of the sky after another. Firelight holds the faces; at the passage where people take permanent farewell, the circle falls quiet a while and adds one more log. The clay pot beside the hearth keeps millet porridge warm; smoke drifts through the grass roof and mixes with the dark.
 
-## IV
+Besides the hare, other beasts gathered at the hollow. The tortoise walked slowly, the hyena was greedy, the lizard crawled close to the ground; the moon needed a runner who could carry the word whole to the settlement. No one says clearly how the beasts made way that night; only the hare set out in the end. He ran through dwarf trees, dry grass, and a stony slope, the grass stem held in his mouth, never repeating the word on the way.
 
-If one object is to be found in The Rabbit in the Moon, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+The two villages do not tell this episode the same way. The hollow side says the moon chose the hare for his speed and gave him the errand; the ridge side says the hare pushed forward himself, eager to show off before the other beasts. A third branch says the moon first asked the tortoise and the hyena; neither could take the task, and only then did the hare accept. Who was asked first, who declined, the two villages argued several times by the market water, and neither persuaded the other.
 
-## V
+"The tortoise would not take the long road," the woman from the ridge says. The hollow elder, poking the coals, shakes her head: "The moon had marked the hare; the fast legs are what can be relied on." The woman walks off with her water pot, its base knocking a stone; those at the hearth add wood and do not press the quarrel.
 
-In The Rabbit in the Moon, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+Where the message slipped, each household remembers in detail. By the hearth the elder tells children to keep their words steady: a word passing through one hand can turn, and a single wrong character leaves people weeping in vain. Children afterward ask whether the moon still holds people; the elder prods an ember and says the moon still wanes and fills, but the word of return has been taken back. To outsiders coming to the village, what is told of the moon side is only that the moon once wished to bring back the hope of return; the misdelivery stays beside the home hearth, not carried to the road.
 
-## VI
+Hare tracks in the sand do not last; one night's rain washes them clean. The hearth ash is renewed each day. The village keeps these two marks: the split lip of the hare, the dark patches on the moon. Children chase hares across the grass; elders call after them not to harm the animal — the cut on his nose came from carrying the message.
 
-God puts it back in the moon, to be seen forever. The story does not follow everyone afterward; it leaves the camera in that place. What a name inside a drum pattern preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Rabbit in the Moon into a folktale. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a name inside a drum pattern is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Rabbit in the Moon to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Memory here is not looking back but labor: the living must finish the sentence the dead could not. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Rabbit in the Moon survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Rabbit in the Moon end another way? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Rabbit in the Moon alive.
-
-## XI
-
-What stays from The Rabbit in the Moon is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Rabbit in the Moon is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The collector wrote this episode into a notebook; on the paper only two phrases remain: how the moon wanes and fills, and how people were likewise meant to return; the other phrase is what the hare brought to earth: the dead do not come back. The two lines stand side by side, a gap between them like the seam on the hare's lip. The grass stem rotted long ago; the stick was not left on the earth. Only these two lines in the notebook remain, and the moon's light over the grassland. A night wind passes; the hare tracks are covered another layer by loose sand.

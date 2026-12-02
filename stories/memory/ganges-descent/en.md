@@ -1,45 +1,23 @@
 # The Descent of the Ganges
 
-## I
+Before full dawn the ghat steps stand in the river water. The priest squats at the bank and sweeps a hand over the several water branches scattered across the sand. "When she came down, she split into these courses first," he says. "Which way the water went, the sand kept that channel." The river laps the steps, carrying mud and leftover incense; the wood across the bank still dark, an early woman carrying a copper pot to the water.
 
-In South Asia in a period the sources leave deliberately vague, The Descent of the Ganges begins to be told. It does not pretend to be a document: In the Himalayas, the goddess Ganges is to come down to earth; the land cannot bear her waters. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The line the priest tells begins with an ancient king. His sixty thousand sons were burned to ash in fire, their souls stranded in the nether world, with no water to purify them. When the throne passed to the branch of Bhagiratha, he vowed to bring the heavenly Ganga down, so the water could reach the nether world and gather his ancestors' ashes.
 
-## II
+Those sixty thousand sons, searching for the sacrificial horse, dug down toward the nether world and disturbed a hermit in his cave; one opening of his eyes burned them all to ash. Elders of the village tell only that the fire rose quickly, without dwelling on the search for the horse. Bhagiratha was the remaining heir of the line; he stood by the river carrying his ancestors' tablets and knew only heavenly water could wash the ash clean.
 
-To understand The Descent of the Ganges, do not ask which dynasty it belongs to. Ask how it arranges devotion: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+The hill households do not keep the number sixty thousand; they remember ancestors turned to ash and a bloodline nearly cut off. When they tell the family matter, they begin at Bhagiratha's branch: why he left home for the mountain, where he held his austerity, what vow he made at the ghat. Numbers and titles are the city priest's account; the family's hardship is the account by the hill hearth. Each side takes what it needs and does not correct the other.
 
-## III
+What stood in the way was the river itself. The Ganga flowed in the sky; let her fall straight to earth, her weight would split the soil and harm both land and people. Someone had to receive her halfway and break the force. Bhagiratha performed austerity to win Shiva's consent to this task; the heavenly boon and the earthly reception both had to be earned first.
 
-Shiva lets her fall into his hair; the water winds there for seven years before reaching the ground. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Descent of the Ganges, that is where the ordinary and the irreversible meet.
+The ghat remembers the austerity clearly: Bhagiratha stood on the tips of his toes, not shifting for a full year, taking no extra food. In the dry season when the river drew back he stood on the sand; when the rains came, water ran down his back. Ants climbed his feet; he did not brush them away. Sunrise and sunset, his shadow turned a full circle on the sand and returned. After that year of holding fast, Shiva consented and would loosen his locks to receive the river. When the priest tells this passage he reports the numbers first: sixty thousand, one year, toes, in fixed order.
 
-## IV
+The Ganga descended from heaven. Shiva loosened his matted locks and received her into the hair. The water coiled and wandered in the braided strands, unable to leave at once; knot over knot, the force softened in the hair before she was released. Once out of the locks, she had divided on the earth into seven courses, gathered in the Bindusara lake, then drifted down into the nether world. The ancestors' ashes were carried away in the water, the sixty thousand souls purified; where the river passed, pale marks remained on the sand.
 
-Tellers of The Descent of the Ganges often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The households on the hill tell it differently. They do not dwell on the heavenly boon; they dwell on Shiva's hair: how the river twisted in the locks, how it circled several turns before being released. One branch says even Shiva did not consent alone — the elders say the braids first held the water, and Shiva only loosened his hair. The city priest will not allow this: the one won by austerity was Shiva, the one who received the river was Shiva; the hair was only the place that held it.
 
-## V
+On market day, women from the lower village hear the priest at the ghat, then tell it their own way back up the slope. The two accounts meet at the ferry, neither yielding. The priest says: "Austerity first, then the river received." The woman, her copper pot full, answers: "If the braids had not held the water, the austerity could not have caught her." The pot swayed on her shoulder; the mooring rope lay in the water. Ferry passengers looked down at the river and did not take sides.
 
-In The Descent of the Ganges, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+Above and below the ghat people point to old traces: the place of the seven channels in the sand, a spring on the hilltop where the river gathered after being released from the locks. The spring is thin now, seeping from stone cracks in the dry season; elders still bend there to wash hands. In the city temple Shiva stands with his locks coiled; households below the hill remember only the braids, leaving the temple titles for the priests to recite.
 
-## VI
-
-Ever since, the Ganges flows down from the mountains, washing the dead and watering the fields. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Descent of the Ganges was later told as a myth, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a sung episode at a temple fair preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Descent of the Ganges to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Memory here is not looking back but labor: the living must finish the sentence the dead could not. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-To read The Descent of the Ganges today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Descent of the Ganges be different? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Descent of the Ganges alive.
-
-## XI
-
-What stays from The Descent of the Ganges is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Descent of the Ganges is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Each early morning the ghat steps fill above and below. Believers bathe in the river, fill their copper pots, lift a handful to their foreheads; water runs from the pot rim into the sand, the paths worn deep. Copper pots knock against the steps; offerings of flowers are set by the water, petals drifting down the channels. This act passes down day after day: water comes from upstream, people receive it at the ghat, and send a handful back to the river. The sun crosses the wood across the bank; the wet marks on the steps lie one over another, last night's drying to a pale stain.

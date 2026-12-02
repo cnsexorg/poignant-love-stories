@@ -15,46 +15,53 @@
     "underworld",
     "comb",
     "fire",
-    "separation"
+    "boulder"
   ],
   "source_type": "myth",
   "sources": [
     {
       "type": "myth",
       "primary": true,
-      "citation": "《古事记》",
-      "url": "https://archive.org/search?query=%E3%80%8A%E5%8F%A4%E4%BA%8B%E8%AE%B0%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "《古事记》卷九至十一「黄泉之国」，国学院大学古典文化学事业英译本",
+      "url": "https://kojiki.kokugakuin.ac.jp/en/kojiki-en/",
+      "note": "伊邪那岐追入黄泉、门后不可窥视、八雷神、追讨、掷栉与桃、坂石堵塞、千人/一千五百人之约等情节依此三章核对；人名与神名以译本为准。"
+    },
+    {
+      "type": "myth",
+      "primary": false,
+      "citation": "Nihongi: Chronicles of Japan, Vol. 1, Maricopa Open Digital Press, World Mythology",
+      "url": "https://open.maricopa.edu/worldmythologyvolume1godsandcreation/chapter/from-nihongi-chronicles-of-japan-from-the-earliest-times-to-a-d-697-vol-1/",
+      "note": "《日本书纪》中伊邪那岐、伊邪那美兄妹神成婚与分离的平行记载；用于核对两书人名与创世骨架，不混入异文细节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Slope to Yomi",
-      "url": "https://www.britannica.com/search?query=The%20Slope%20to%20Yomi",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "The White Path Between Two Rivers, Cleveland Museum of Art (133012)",
+      "url": "https://www.clevelandart.org/art/133012",
+      "note": "日本十二世纪挂轴，两道河水间的白径，作为黄泉坂道与分界意象的同圈绘画参照；不充当神话现场。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Shinto Deity, Cleveland Museum of Art (149369)",
+      "url": "https://www.clevelandart.org/art/149369",
+      "note": "九世纪日本神道木雕神像，作为神龛旧栉与村落奉神环境的器物参照。"
     }
   ],
   "image_ids": [
     "cma-133012-izanami-izanagi",
-    "cma-120225-izanami-izanagi",
+    "cma-149369-kiyomori-tokuko",
     "cma-143879-izanami-izanagi"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: The White Path Between Two Rivers",
-    "Cleveland Museum of Art, CC0: Fireworks at Ryōgoku, from the series One Hundred Views of Famous Places in Edo",
+    "Cleveland Museum of Art, CC0: Shinto Deity",
     "Cleveland Museum of Art, CC0: Eight Views of Xiao-Xiang"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《黄泉比良坂》写的是日本·黄泉的一段关系，丧亲与哀悼在其中若隐若现；叙述只保留情感轮廓，不描写死亡细节。",
   "content_note_en": "In \"The Slope to Yomi\", farewell and mourning shape the story. Passages involving death are summarized rather than depicted.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }
