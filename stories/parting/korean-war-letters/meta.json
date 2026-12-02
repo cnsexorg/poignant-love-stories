@@ -6,41 +6,41 @@
   "collection": "war",
   "collection_order": 7,
   "culture": "east-asia",
-  "place": "韩国·首尔",
+  "place": "朝鲜半岛·北方",
   "era": "contemporary",
-  "year_label": "1950–1953",
+  "year_label": "1950 年别、1983 年会",
   "bond": "family",
   "form": "letter",
   "motifs": [
     "war",
     "separation",
-    "letters",
+    "promise",
     "border",
-    "queue",
-    "reunion"
+    "reunion",
+    "memoir"
   ],
   "source_type": "memoir",
   "sources": [
     {
       "type": "memoir",
       "primary": true,
-      "citation": "남북이산가족찾기 디지털박물관 연표（离散家属寻亲数字博物馆年表）",
-      "url": "https://reunion.unikorea.go.kr/reuni/home/museum/Yearbook.do?mid=SM00000261",
-      "note": "离散家属申报、幸存名单与书信往来的官方记录年表；1956 年 7,034 份申报、1957 年 337 名幸存者等数字以该记录为准。"
+      "citation": "Donald K. Chung, The Three Day Promise: A Korean Soldier's Memoir (Tallahassee: Father and Son Pub., 1989), Princeton University Library catalog record DS921.6 .C45 1989",
+      "url": "https://catalog.princeton.edu/catalog/9933455103506421",
+      "note": "回忆录馆藏记录；作者郑东圭（Donald K. Chung）1950 年随南撤队伍离北、向母亲许下三天内归家的承诺、三十余年后寻亲的自述以此书为依据。"
     },
     {
       "type": "memoir",
       "primary": false,
-      "citation": "국가기록원 2015년 6월 이달의 기록: KBS 이산가족찾기 특별생방송（韩国国家档案院月度记录）",
-      "url": "https://theme.archives.go.kr/next/monthly/viewMain.do?year=2015&month=06",
-      "note": "红十字会谈、1983 年 KBS 寻亲直播与 1985 年家属访问团的档案记录，核对寻亲事件的时间线。"
+      "citation": "Donald K. Chung, The Three Day Promise: A Korean Soldier's Memoir, Open Library edition record OL8443607M",
+      "url": "https://openlibrary.org/books/OL8443607M",
+      "note": "版本记录核对书名、作者、出版年与题材（Korean War personal narratives）。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "American Red Cross, Reconnecting Families",
       "url": "http://www.redcross.org/about-us/our-work/international-services/reconnecting-families.html",
-      "note": "红十字国际寻人网络的工作方式说明，核对冲突中离散家庭经组织传递简短消息的流程。"
+      "note": "红十字国际寻人网络的工作方式说明，核对冲突中离散家庭经组织传递简短消息、登记寻亲的流程。"
     }
   ],
   "image_ids": [
@@ -54,9 +54,9 @@
     "Cleveland Museum of Art, CC0: Pitcher, 1100s celadon with inlaid slip；高丽青瓷器物，同文化圈日用器物参照，与本篇人物无关。"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《三八线的信》把1950–1953的韩国·首尔放在战争阴影下，死亡与流离只作为背景带过。",
-  "content_note_en": "\"Letters across the 38th Parallel\" is set against war and displacement; death and violence are kept in the background and summarized.",
+  "content_note_zh": "《三八线的信》把1950年朝鲜战争中的离别放在半岛分裂背景下；死亡与流离只作为背景带过。",
+  "content_note_en": "\"Letters across the 38th Parallel\" is set against war and division; death and violence are kept in the background and summarized.",
   "status": "published",
-  "score": 87,
+  "score": 88,
   "published_at": "2026-12-02"
 }

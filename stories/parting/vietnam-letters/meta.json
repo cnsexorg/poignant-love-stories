@@ -6,57 +6,57 @@
   "collection": "war",
   "collection_order": 8,
   "culture": "americas",
-  "place": "越南·丛林",
+  "place": "越南·边和",
   "era": "contemporary",
-  "year_label": "1968 年",
+  "year_label": "1965–1966",
   "bond": "romantic",
   "form": "letter",
   "motifs": [
     "war",
-    "jungle",
-    "tape",
+    "letters",
+    "field hospital",
     "waiting",
-    "last letter",
-    "effects"
+    "daughters",
+    "parcel"
   ],
   "source_type": "memoir",
   "sources": [
     {
       "type": "memoir",
       "primary": true,
-      "citation": "National Archives press release: “Dear America: Letters Home from Vietnam” documentary, HBO 1987, letters by serving men and women",
-      "url": "https://www.archives.gov/press/press-releases/2018/nr18-19",
-      "note": "国家档案馆公告，记录 Bernard Edelman 为纽约越战纪念碑委员会编选的士兵真实家书合集；家书致家人与恋人、末章“最后家书”的体例以该记录为参照。"
+      "citation": "Medical Historical Library, Cushing/Whitney Medical Library, Yale University: Kristaps J. Keggi Vietnam War service papers, Ms Coll 29, Series 1 Correspondence — letters between Kristaps J. Keggi and Julia Q. Keggi, 1965–1966",
+      "url": "https://hdl.handle.net/10079/fa/med.ms.0029",
+      "note": "耶鲁医学史图书馆藏品目录；凯吉上尉在边和第三机动外科医院期间与妻子朱莉娅往返书信、家庭照片与后方记录以该档案为依据。"
     },
     {
       "type": "memoir",
       "primary": false,
-      "citation": "Larry R. Johannessen, Illumination Rounds: Teaching the Literature of the Vietnam War, ERIC ED363883",
-      "url": "https://files.eric.ed.gov/fulltext/ED363883.pdf",
-      "note": "教学文献，核对 Edelman 家书合集的收录范围（士兵至红十字工作人员）与“Last Letters”章节结构。"
+      "citation": "Yale Alumni Magazine, In Memoriam: Kristaps J. Keggi ’55, ’59MD",
+      "url": "https://www.yalealumnimagazine.com/obituaries/6048-kristaps-j-keggi-55-59md",
+      "note": "校刊讣闻，核对其 1965–1966 年任第三 MASH 骨科主任、归国后回耶鲁行医等生平时间线。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica: Vietnam War",
       "url": "https://www.britannica.com/event/Vietnam-War",
-      "note": "工具书条目，核对 1968 年前后美军驻越规模、战争年代与后方伤亡名录等背景史实。"
+      "note": "工具书条目，核对 1965–1966 年美军驻越规模、战争年代与后方家庭处境等背景史实。"
     }
   ],
   "image_ids": [
-    "cma-156000-widower-letters",
-    "cma-141641-widower-letters",
-    "cma-121461-titanic-keepsakes"
+    "cma-119027-roosevelt-eleanor",
+    "cma-102578-vietnam-letters",
+    "cma-169187-vietnam-letters"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Military Bridge, Across the Chickahominy, Virginia, 1862 albumen print；美国内战战地桥梁照片，北美战争家书题材参照，非越南战争现场。",
-    "Cleveland Museum of Art, CC0: Memento Mori, “To This Favour”, 1879 oil canvas；死亡纪念题材绘画，遗物与哀悼氛围参照。",
-    "Cleveland Museum of Art, CC0: Ship-Building, Gloucester Harbor, 1873 wood engraving；北美港口造船版画，家乡等待与远行题材参照，与本篇人物无关。"
+    "Cleveland Museum of Art, CC0: Pair of Portrait Miniatures, c. 1810 watercolor on ivory；夫妻肖像微型画，两地书信中彼此样貌的参照；图片池内无 1960 年代越战影像。",
+    "Cleveland Museum of Art, CC0: Portrait of Dora Wheeler；女性肖像，后方家中妻子等候形象参照，与本篇人物无关。",
+    "Cleveland Museum of Art, CC0: Indian Combat；北美战争题材绘画，前线氛围参照，非越南战争现场。"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《丛林里的信》写越南·丛林在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",
-  "content_note_en": "In \"Letters from the Jungle\", war, death, and displacement form the background. The narrative summarizes these passages and does not describe combat in detail.",
+  "content_note_zh": "《丛林里的信》写越南·边和野战医院一对分居两地的夫妻；正文不展开暴力场面，只保留情感线索。",
+  "content_note_en": "In \"Letters from the Jungle\", war and separation form the background. The narrative summarizes these passages and does not describe combat in detail.",
   "status": "published",
-  "score": 87,
+  "score": 88,
   "published_at": "2026-12-02"
 }

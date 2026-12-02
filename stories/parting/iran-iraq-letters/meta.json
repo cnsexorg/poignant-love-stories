@@ -6,27 +6,27 @@
   "collection": "war",
   "collection_order": 9,
   "culture": "middle-east-persia",
-  "place": "伊朗·霍拉姆沙赫尔",
+  "place": "伊朗·西线法克",
   "era": "contemporary",
-  "year_label": "1980–1988",
+  "year_label": "1983 年",
   "bond": "family",
   "form": "letter",
   "motifs": [
     "war",
     "trench",
     "letters",
-    "martyr",
-    "parcel",
-    "last letter"
+    "anonymous martyr",
+    "photograph",
+    "mother"
   ],
   "source_type": "memoir",
   "sources": [
     {
       "type": "memoir",
       "primary": true,
-      "citation": "Tehran Peace Museum, Iran-Iraq War Oral History Project: Brief Overview",
-      "url": "https://www.tehranpeacemuseum.org/index.php?option=com_content&view=article&id=1298:brief-overview-of-the-iran-iraq-war-oral-history&catid=194&Itemid=490&lang=en",
-      "note": "德黑兰和平博物馆口述史项目记录；前线士兵与家属的处境、八年战争对后方家庭的影响以该口述记录为参照。"
+      "citation": "Peace Be on Ibrahim: The Biography and Memories of the Martyr Ibrahim Hadi, trans. Sayyid Haydar Jamaludeen (AIM Foundation / Tales of Valour), English PDF",
+      "url": "http://ebrahimhadi.ir/download/english.pdf",
+      "note": "据亲友与姊妹口述汇编的回忆录英译本；伊布拉欣·哈迪的家庭出身、西线作战、1983 年失踪未寻回遗体、母亲与姊妹的记述以该书为依据。"
     },
     {
       "type": "memoir",
@@ -40,7 +40,7 @@
       "primary": false,
       "citation": "Encyclopaedia Britannica: Iran-Iraq War",
       "url": "https://www.britannica.com/event/Iran-Iraq-War",
-      "note": "工具书条目，核对战争起止日期（1980-09-22 至 1988-08-20）、霍拉姆沙赫尔被占与阿巴丹被围等史实。"
+      "note": "工具书条目，核对战争起止日期（1980-09-22 至 1988-08-20）与西线边境战事等背景史实。"
     }
   ],
   "image_ids": [
@@ -54,9 +54,9 @@
     "Cleveland Museum of Art, CC0: Bowl with Flying Birds, Sultanabad ware 1280–1400；波斯釉陶碗，同文化圈日用器物参照。"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《战壕里的信》写伊朗·霍拉姆沙赫尔在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",
-  "content_note_en": "In \"Letters from the Trench\", war, death, and displacement form the background. The narrative summarizes these passages and does not describe combat in detail.",
+  "content_note_zh": "《战壕里的信》写伊朗西线一名士兵与母亲、姊妹在战火中的离别；正文不展开暴力场面，只保留情感线索。",
+  "content_note_en": "In \"Letters from the Trench\", war, death, and disappearance form the background. The narrative summarizes these passages and does not describe combat in detail.",
   "status": "published",
-  "score": 87,
+  "score": 88,
   "published_at": "2026-12-02"
 }
