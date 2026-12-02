@@ -1,45 +1,21 @@
-# The King’s Marriage
+# The King's Marriage
 
-## I
+In May 1533, in the courtyard of the royal manor at Dunstable, two criers stood at the doorway and read out the summons. Catherine did not appear. The record noted her contumacy; indoors, only the damp rising off the flagstones could be smelled, along with the beeswax caught in the councillors' cloth. The clerk wrote the entry into the roll, his brush pausing on the paper for a moment.
 
-In 1533, in Europe, The King’s Marriage begins without ceremony: In the palace at London, Henry VIII tells Catherine that their marriage is unlawful. Ivy turns its leaves on the stone wall; church bells carry across the river. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+The case had been talked about at court for years; servants carried tea and meals around the study rather than through it. Anyone could see that the words between queen and king were finished, and what remained was only paperwork.
 
-## II
+Catherine was the daughter of Ferdinand of Aragon and Isabella of Castile. In 1501 she married Arthur, Henry's elder brother; Arthur died five months after the wedding. In 1509 she married Henry himself, the ceremony taking place that June. For more than twenty years she held the home line while he campaigned in France, acting as regent, keeping the rear secure, and receiving the envoys who passed through the court. Those around the palace remembered her devotion to prayer, yet she would speak up for the servants when she could. When Henry crossed the Channel to campaign in 1513 and the Scots moved south in his absence, she governed at home, seeing supplies and orders through to the front line. In those years the court had no fault to find with its queen.
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which The King’s Marriage must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+Between 1510 and 1518 she was pregnant six times. Two sons died in infancy; the rest were stillborn or died early. One daughter, Mary, survived. Henry required a legitimate male heir. From 1527 he petitioned Rome to have the marriage annulled, citing the Book of Leviticus: a man who takes his brother's wife shall be childless. Catherine's defense was a single point: her marriage to Arthur had never been consummated, and the verse did not apply to her. She repeated this before courtiers and ambassadors many times, her tone even throughout.
 
-## III
+Pope Clement VII delayed his ruling. Catherine's nephew was Charles V, Holy Roman Emperor, and the Pope could not afford to offend that connection. The case dragged from Rome to England and back again, seven years in all. During that time Henry married Anne Boleyn in secret; she was pregnant, and the exact date of the wedding remains a matter of differing accounts. Clergy in England split between those who sought scriptural grounds for the king's cause and those who still took their orders from Rome. Over those years papal envoys came to England several times; councillors took turns receiving them, and documents traveled back and forth between London and Rome. Henry called theologians into consultation and asked the bishops to declare themselves in Parliament. Catherine's side held to the validity of the marriage and would not give ground on any paper.
 
-They have been married twenty-four years; she has ruled while he fought; he wants a divorce, and the Pope refuses. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The King’s Marriage, that is where the ordinary and the irreversible meet.
+On May 10, 1533, Archbishop of Canterbury Thomas Cranmer opened his court at Dunstable. Catherine was summoned twice and did not appear. On the twenty-third the court pronounced the marriage of the king and Catherine null from the beginning. The sentence was copied by the clerk and sealed with the archbishop's seal. When the word reached Catherine's household, she refused to accept the ruling and had her own plate set out to queenly rank as before.
 
-## IV
+She declined the title of queen and would call herself only the widow of the Prince of Wales. In the royal rolls her name was struck from the queen's column; her household, plate, and clothing were listed on a separate inventory under the rank of a prince's widow. She had been removed from court in 1531, staying in turn at several country houses, and in her last years she lived in a quiet house, no longer seen in public.
 
-What keeps The King’s Marriage alive is often not the grand scene but a small thing later tellers add: a ring cut with a family crest. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Her attendants changed several times; her letters were read before they reached her. She kept to Spanish household customs, and in cold weather the hearth burned bright, cloth stuffed into the window seams against the wind. In the evenings she read in her room, the candle burning late; a maid came in once to trim the wick. Her health failed year by year. A cough came on often, and her appetite was poor; the food the servants brought was usually left almost untouched. Those who guarded her went through the routine without comment, provisions, firewood, medicine, each item entered in the register. She died in her house on January 7, 1536, and was buried in Peterborough Cathedral. Her daughter Mary was not at her bedside for the last meeting. Mary had been raised at court, and after the mother and daughter were separated they saw each other less and less; in the final years even their letters passed through other hands first.
 
-## V
+Many papers survived the marriage: the papal dispensation from the earlier years, the successive summonses, the testimony taken in court, the annulment sentence, filed away among church archives and royal records. The king married several more wives after her; some were executed, some set aside, each entry set down in the rolls.
 
-Nothing breaks all at once. In The King’s Marriage, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-He breaks with Rome, shuts her in a convent; she calls herself queen until she dies. Afterward, the world of The King’s Marriage goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The King’s Marriage, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell The King’s Marriage are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a line in a parish register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Reread The King’s Marriage, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read The King’s Marriage today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The King’s Marriage end another way? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The King’s Marriage alive.
-
-## XI
-
-The King’s Marriage leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The King’s Marriage is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Today at Peterborough Cathedral, a ledger stone on one side of the nave bears Catherine's name. The slab is polished bright by the feet of passersby. A label beside it identifies her as the queen of Henry VIII and the mother of Mary I. The verger wipes the base once a week, and in spring visitors leave a small bunch of white flowers on the grave.

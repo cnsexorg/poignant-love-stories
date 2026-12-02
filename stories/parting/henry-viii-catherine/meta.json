@@ -1,7 +1,7 @@
 {
   "id": "parting-divorce-henry-viii-catherine",
   "title_zh": "国王的婚姻",
-  "title_en": "The King’s Marriage",
+  "title_en": "The King's Marriage",
   "door": "parting",
   "collection": "divorce",
   "collection_order": 3,
@@ -22,46 +22,60 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "Letters and Papers of Henry VIII",
-      "url": "https://openlibrary.org/search?q=Letters%20and%20Papers%20of%20Henry%20VIII",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Letters and Papers, Foreign and Domestic, of the Reign of Henry VIII, Vol. 6, Preface, British History Online",
+      "url": "https://www.british-history.ac.uk/letters-papers-hen8/vol6/i-xli",
+      "note": "王室档案汇编；支持 1533 年 5 月克兰默在邓斯坦伯勒开庭、凯瑟琳拒不到庭、5 月 23 日宣判婚姻无效的经过，以及安妮·博林秘密成婚的背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The King’s Marriage",
-      "url": "https://www.britannica.com/search?query=The%20King%E2%80%99s%20Marriage",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "The National Archives, 'Reformation on the Record: Suzannah Lipscomb on Henry VIII and the Break with Rome'",
+      "url": "https://media.nationalarchives.gov.uk/index.php/reformation-record-suzannah-lipscomb-henry-viii-break-rome/",
+      "note": "核对离婚诉求的《利未记》依据、教皇迟滞的政治原因，以及克兰默、克伦威尔在其中的角色与英国与罗马决裂的背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: king",
-      "url": "https://www.metmuseum.org/art/collection/search?q=king",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Encyclopaedia Britannica, 'Catherine of Aragon'",
+      "url": "https://www.britannica.com/biography/Catherine-of-Aragon",
+      "note": "核对两次婚姻经过、六次生育仅玛丽存活、1531 年分居及晚年被隔离于公开生活之外的事实。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Portrait of Philip II, King of Spain, mid-1550s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/170436",
+      "note": "十六世纪欧洲王室人物肖像（黄水晶金珐琅挂坠）；作为王权与宫廷语境的器物图像参照，画面不绘亨利八世。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Pope Pius VI Descending the Throne to Take Leave of the Doge in the Hall of Saints Giovanni e Paolo, 1782, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/126770",
+      "note": "教会与世俗政权厅堂仪式场景；对应故事中教会法庭与王国文书往来的语境。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Marriage Beaker, late 1400s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/133336",
+      "note": "晚期中世纪欧洲珐琅玻璃婚用杯；作为婚姻信物与仪节器物的参照。"
     }
   ],
   "image_ids": [
-    "cma-668057-henry-viii-catherine",
-    "cma-169924-henry-viii-catherine",
-    "met-338013-dido-departure"
+    "cma-170436-jessica-lorenzo",
+    "cma-126770-othello-desdemona",
+    "cma-133336-nora-helmer"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Shimla. View of the Church from Mount Jakko Looking West with Part of the Mall in Winter",
-    "Cleveland Museum of Art, CC0: Egypt and Nubia, Volume III, No. 26, Cairo, Looking West",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "Cleveland Museum of Art, CC0: Portrait of Philip II, King of Spain",
+    "Cleveland Museum of Art, CC0: Pope Pius VI Descending the Throne to Take Leave of the Doge",
+    "Cleveland Museum of Art, CC0: Marriage Beaker"
   ],
-  "sensitivity": "content_note",
-  "content_note_zh": "故事涉及处决与政治迫害，以概述处理。",
-  "content_note_en": "The story involves execution and political persecution, handled in summary.",
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

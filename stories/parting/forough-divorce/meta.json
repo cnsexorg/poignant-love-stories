@@ -22,39 +22,60 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Forough Farrokhzad, Another Birth; letters",
-      "url": "https://openlibrary.org/search?q=Forough%20Farrokhzad%2C%20Another%20Birth%3B%20letters",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Encyclopaedia Iranica, 'Furugh Farroḵzād'",
+      "url": "https://poets.iranicaonline.org/article/furugh-farrukhzad/",
+      "note": "学术传记条目，汇录生平、书信与诗集年表；支持 1950 年婚姻、1952 年生子、1954–55 年分居离婚、抚养权安排，以及《囚徒》《重生》等作品的出版经过。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Another Window",
-      "url": "https://www.britannica.com/search?query=Another%20Window",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Forough Farrokhzad, lifetime chronology (forughfarrokhzad.org)",
+      "url": "https://www.forughfarrokhzad.org/lifetime.htm",
+      "note": "核对生卒日期、迁居阿瓦士、儿子卡米亚的抚养归属，以及诊所治疗、拍片与车祸去世的年表顺序。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Kayhan Life, profile of Forough Farrokhzad",
+      "url": "https://kayhanlife.com/forough-farrokhzad/",
+      "note": "核对她在文艺圈子中的活动、《黑屋》短片与后期诗歌的评价，以及作品在伊朗之外的译介流传。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Episode from Khamsa of Nizami, 1550s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/125573",
+      "note": "波斯细密画手抄本页；对应波斯诗歌与手抄本传统的文化语境，画面不绘当事人。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Floral striped silk on a golden ground, 17th–18th century, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/163101",
+      "note": "波斯织锦；同文化器物参照。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Jug, 10th–12th century, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/94964",
+      "note": "波斯釉陶壶；同文化日用器物参照。"
     }
   ],
   "image_ids": [
+    "cma-125573-yusuf-zuleikha",
     "cma-163101-forough-divorce",
-    "cma-139447-forough-divorce",
     "cma-94964-forough-divorce"
   ],
   "image_plan": [
+    "Cleveland Museum of Art, CC0: Episode from Khamsa of Nizami",
     "Cleveland Museum of Art, CC0: Floral striped silk on a golden ground",
-    "Cleveland Museum of Art, CC0: Sasanian King Hunting Lions",
     "Cleveland Museum of Art, CC0: Jug"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及离婚、家庭破裂或亲子分离，以克制笔触处理。",
-  "content_note_en": "The story involves divorce, family rupture, or parent-child separation, handled with restraint.",
+  "content_note_zh": "《另一扇窗》涉及离婚、家庭破裂与亲子分离，以克制笔触处理，不渲染冲突。",
+  "content_note_en": "'Another Window' touches on divorce, family rupture, and parent-child separation, handled with restraint and without dwelling on conflict.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

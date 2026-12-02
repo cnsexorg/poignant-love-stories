@@ -22,46 +22,60 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "Valmiki, Ramayana, Uttara Kanda",
-      "url": "https://archive.org/search?query=Valmiki%2C%20Ramayana%2C%20Uttara%20Kanda",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Valmiki, Ramayana, Uttara Kanda, tr. Ralph T. H. Griffith, Sacred Texts archive",
+      "url": "https://www.sacred-texts.com/hin/rama/index.htm",
+      "note": "史诗文本；支持阿约提亚城中的议论、罗摩派罗什曼那弃置悉多于蚁垤道院、双胞胎罗婆俱舍长大、马祭唱诗、集会请誓与大地收回悉多的情节。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica, 'Ramayana'",
+      "url": "https://www.britannica.com/topic/Ramayana-Indian-epic",
+      "note": "核对史诗整体结构、罗摩与悉多的人物关系，以及后篇（Uttara Kanda）所载被弃与大地收母的传统情节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Second Fire",
-      "url": "https://www.britannica.com/search?query=The%20Second%20Fire",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "World History Encyclopedia, 'Ramayana'",
+      "url": "https://www.worldhistory.org/Ramayana/",
+      "note": "核对蚁垤编成史诗、教给罗摩双子的传承脉络，以及史诗在南亚文化中的流传背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: fire",
-      "url": "https://www.metmuseum.org/art/collection/search?q=fire",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Rama and Sita enthroned with Lakshmana and Hanuman, 1875–1900, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/162510",
+      "note": "加尔各答画派（Kalighat）水粉画，罗摩与悉多并坐朝堂；对应阿约提亚宫廷场景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Jatayu hinders Ravana's chariot trying to prevent Sita's abduction, c. 1800, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/162445",
+      "note": "史诗版画，楞伽掳走悉多的前史情节；作为议论所由起的背景图像。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Bharata and Shatrughna set out from Ayodhya to fetch Rama back, c. 1800, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/314378",
+      "note": "史诗版画，阿约提亚王族出行场景；同文化圈人物与城邑题材参照。"
     }
   ],
   "image_ids": [
-    "cma-137485-sita-repudiation",
-    "cma-149101-sita-repudiation",
-    "met-37955-rama-hermitage"
+    "cma-162510-pandava-lineage",
+    "cma-162445-krishna-arjuna",
+    "cma-314378-savitri-satyavan"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: As punishment, the jester’s wife and the Zangi are thrown into fire and the emir’s wife and the mahout are trampled by an elephant, from a Tuti-nama (Tales of a Parrot), Twenty-second Night",
-    "Cleveland Museum of Art, CC0: Corner Railing Pillar with Drinking Scenes, Yakshis, and Musicians",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Rama and Sita enthroned with Lakshmana and Hanuman",
+    "Cleveland Museum of Art, CC0: Jatayu hinders Ravana's chariot trying to prevent Sita's abduction",
+    "Cleveland Museum of Art, CC0: Bharata and Shatrughna set out from Ayodhya to fetch Rama back"
   ],
   "sensitivity": "content_note",
-  "content_note_zh": "故事涉及性暴力、强迫关系或女性身体受审的情节，以概述处理，不描写细节。",
-  "content_note_en": "The story involves sexual violence, coercion, or a trial of a woman’s body, handled in summary without graphic detail.",
+  "content_note_zh": "《第二次火审》涉及女性身体受审与被弃的情节，按概述处理，不描写受辱或审判细节。",
+  "content_note_en": "'The Second Fire' touches on the trial and repudiation of a woman, handled in summary without dwelling on humiliation or the details of judgment.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

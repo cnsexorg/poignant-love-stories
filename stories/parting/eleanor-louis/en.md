@@ -1,45 +1,21 @@
 # The Cross and the Divorce
 
-## I
+In March 1152, at the royal castle of Beaugency on the Loire, archbishops and bishops sat in two rows inside the hall. Louis VII and Eleanor were both present, each followed by a company of nobles. The fire snapped on the hearth; stained glass divided the early spring daylight into colored patches. The council had been called for one purpose: to dissolve a marriage. When everyone was assembled, the clerk read the roster from the top. Charcoal braziers burned in the hall, clerical robes reached the floor, and papers rustled as they were turned.
 
-The story of The Cross and the Divorce starts in Europe in 1152. Nothing announces it: In Paris, Eleanor and Louis VII return from the Crusade; their marriage is already empty. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+Eleanor was the daughter of William X, duke of Aquitaine, and had grown up in Bordeaux among knights, troubadours, and envoys from every region. When her father died in 1137, she inherited a domain larger than the French king's own lands. On July 25 that year she married Louis in Bordeaux; before long Louis VII succeeded to the throne, and she became queen of France. The wedding was solemn, and the Aquitanian vassals came forward one by one to swear homage, calling her their duchess.
 
-## II
+In the Bordeaux court she had grown up listening to troubadours, riding out with the knights, and making up her own mind. The Aquitanian domain was ringed by sea and mountains to the south, fertile and prosperous, with vassal lords holding their own fiefs. When she inherited, the vassals acknowledged her as their duchess, not as a piece brought in with a dowry.
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which The Cross and the Divorce must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+In the first years after the marriage, the customs of the Paris court did not match those of her homeland. She brought her own attendants and clothing north and received visitors in her quarters near the Louvre. Louis was a devout man; prayer and fasting took a good part of his day. She was high-spirited, fond of poetry, music, and hunting, and the two temperaments showed their differences little by little.
 
-## III
+From 1147 to 1149 she accompanied Louis on the Second Crusade, traveling all the way to the East. The fleet rolled on the Mediterranean; camps were pitched on foreign roads, and wind passed through the tents at night. At Antioch she stayed for a time at the court of her uncle, Count Raymond, and Louis grew jealous in consequence. The rift between husband and wife came out in the open on the journey. After their return to France there was a brief reconciliation, but the estrangement had not truly healed.
 
-She is older, richer, and better at politics; the church annuls the marriage on grounds of kinship. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Cross and the Divorce, that is where the ordinary and the irreversible meet.
+In all those years they had two daughters, Marie and Alix, and no male heir. Under the inheritance customs of the time, daughters could not take their father's whole domain, and the succession was blocked on that account. Church advisers brought forward the claim of kinship, looking for a ground on which the marriage could be declared invalid. The two had in fact already petitioned the Pope for a dissolution, and Eugenius III had rejected the request at first. In 1151 Suger, Louis's chief minister, died; the figure at court who had most upheld the marriage was gone, and Bernard of Clairvaux now urged the king to accept the annulment. Only then did the matter come back to the table.
 
-## IV
+The council was presided over by Hugh, archbishop of Sens; Archbishop Samson of Reims appeared for Eleanor, who did not contest the action. On March 21, with the approval of Pope Eugenius III, the four archbishops pronounced the marriage null on grounds of fourth-degree consanguinity. The two were distant cousins, sharing common ancestry in King Robert II of France and Queen Constance of Arles. The ruling stated also that the daughters remained legitimate; by custom and law, custody of the girls went to Louis. Louis assured Samson that Eleanor's own lands would be restored to her.
 
-If one object is to be found in The Cross and the Divorce, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+The formalities were then complete. Eleanor left Beaugency and traveled south toward her own domain. On the road, men who coveted the lands her marriage could bring set their hopes on her: Count Theobald of Blois and Geoffrey of Anjou both tried to intercept her along the way. She evaded them, changed her route, and reached Poitiers.
 
-## V
+There she was betrothed to Henry, duke of Normandy and count of Anjou, and they were married on Whit Sunday, May 18, 1152. The second marriage came only eight weeks after the first was annulled. In 1154 Henry took the English throne, and Eleanor became queen once more. Their sons Richard and John were born afterward, the future Richard Lionheart and John Lackland. In the Poitiers years she brought the customs of the southern court back to her own domain; poets, musicians, and knights came and went, and she arranged her own marriage and her territories among them.
 
-In The Cross and the Divorce, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-Six weeks later she marries Henry II, bringing Aquitaine, half of France. Afterward, the world of The Cross and the Divorce goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Cross and the Divorce, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell The Cross and the Divorce are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a line in a parish register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Cross and the Divorce again, and the ending matters less than the reason they found in 1152, in that particular place. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read The Cross and the Divorce today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Cross and the Divorce end another way? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Cross and the Divorce alive.
-
-## XI
-
-So what The Cross and the Divorce leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Cross and the Divorce is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Her two daughters by Louis were raised at the French court. Marie later married the count of Champagne, and Alix the count of Blois. The sons she had with Henry took up broad domains in England and France. Several royal lines, through this one woman, came to be joined across the thrones of Europe. She lived until 1204, spending her later years at Fontevraud Abbey in Anjou, where she was buried beside Henry II. The abbey's effigies of the couple were carved not long after their deaths.

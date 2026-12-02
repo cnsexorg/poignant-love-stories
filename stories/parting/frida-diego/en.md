@@ -1,45 +1,19 @@
 # Two Artists
 
-## I
+In the Coyoacán district of Mexico City, in the sunlight, Frida Kahlo sat at her easel, still carrying the old injury from the bus accident of 1925. At seventeen the streetcar she rode had collided with a bus; her spine, pelvis, and leg were damaged, and she lived with pain for years afterward. The collision tore the bus apart; a metal handrail pierced her body. She lay in hospital a long time, in plaster casts through several operations, bones mending and splitting again, pain staying with her for life. During the long weeks in bed she had a mirror and a board set up at her headboard, painted her own face first, then the people around her, and began putting her days onto canvas.
 
-The story of Two Artists starts in the Americas in 1939. Nothing announces it: In the Blue House in Mexico City, Frida discovers Diego with her sister. Reeds bend by the river; smoke rises from a wooden house. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+Diego Rivera was twenty years older, an established muralist, heavyset and loud-spoken, receiving visitors in his Mexico City studio. Diego had studied painting in Europe and, after returning, turned to large murals, painting history and working people for public buildings. He had been married twice before, moved widely in Mexican artistic circles, and his studio was always open to visitors. Frida brought her paintings to him and asked whether he thought she could make a career of art. He looked through them and advised her on the spot to keep painting. He recognized her talent and the distinctly Mexican quality of her expression. They drew close, and in 1929 they married. Her mother did not approve; the two were far apart in size and age. Her father gave them the nickname the Elephant and the Dove.
 
-## II
+After the marriage she took up the traditional Tehuana dress: embroidered headdress, loose blouse, gold jewelry, long ruffled skirt, an attire that became her trademark. She followed Diego in and out of mural sites, watching him lay out large scenes on walls, while she worked at a small easel on figures and still lifes. The studio always smelled of turpentine and paint; a clay jar held flowers, and an unfinished mural draft leaned against the wall.
 
-To understand Two Artists, begin with the rules of the Americas: Indigenous kin networks collide with colonial law, while steamship tickets and customs forms decide who may stay. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+From 1930 to 1933 they followed Diego's mural commissions to the United States, staying in turn in San Francisco, Detroit, and New York. In San Francisco they rented a studio first, where he worked on drafts for local mural commissions; in Detroit he painted industrial subjects on the gallery wall of the art institute, and she moved in and out of the work site with him; during the New York stay they moved in artistic circles. In those years she went through several difficult pregnancies, none of which held; after her mother died, she painted some of her most harrowing work in Detroit. Between American studios and work sites she moved with her old injuries, held several exhibitions, and critics began to notice the Mexican woman painter. The air in the foreign cities was dry; she often wore her Tehuana dress to events, standing out among the mostly white painters she met.
 
-## III
+Both were fiery-tempered, and each had affairs outside the marriage. Frida had relationships with men and women; Diego tolerated her relations with women but grew jealous of those with men. What tore the marriage open was her discovery that Diego had taken up with her younger sister, Cristina. The two families had known each other for years, and this connection she could not swallow; the two divorced in 1939.
 
-She cuts off her hair and paints herself sitting between two selves; they divorce. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Two Artists is not whether they dared, but whether there was anywhere left to stand after daring. For Two Artists, that is where the ordinary and the irreversible meet.
+In the year of the divorce she painted The Two Fridas. In it, two versions of her sit side by side on a bench, holding hands, one in a Tehuana skirt, the other in European dress, their chests opened and joined by a single vein. She moved back into the old house in Coyoacán, sorting old work and meeting friends who came to talk painting, keeping to bed when her health failed. She pressed these years of pain, the lost children, and the affair with her sister into her canvases. Her condition went up and down that year; when pain seized her she kept to bed.
 
-## IV
+The separation did not last long. In December 1940 they remarried in San Francisco. The second marriage was as turbulent as the first, and their quarters were often separate, at times divided only by a wall. Her health went up and down; when it eased she went back to the easel, painting pain, family, and her own face one canvas after another.
 
-If one object is to be found in Two Artists, later tellers often add a patched cloth bag. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+After the remarriage, a passage was built between their adjacent houses, linking their studios. On fine days Frida crossed from her side to Diego's workshop and watched him paint his large murals on the wall; he came over to hers as well, looking through the small paintings on her table. The passage boards were worn bright by footsteps; coarse water jars stood on both windowsills, the water changed often. She kept her small easel, brushes, and old plaster casts in the house; when illness kept her to bed, the board was set up beside her and she painted whenever her hand could hold a brush.
 
-## V
-
-In Two Artists, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-A year later they remarry on condition that he will not touch her; she still calls him “my child.” Afterward, the world of Two Artists goes on. Someone lights a candle in a church; someone writes a name into an immigration register. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Two Artists, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell Two Artists are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a line in an immigration register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read Two Artists to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-Two Artists survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Two Artists be different? if the ticket had been bought a day earlier, if the border had not moved, if the fever had not come. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Two Artists alive.
-
-## XI
-
-So what Two Artists leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Two Artists is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Frida died in 1954, and Diego in 1957. In his autobiography he wrote that the day she died was the most tragic of his life, and that he had understood too late that the best part of his life had been his love for her.

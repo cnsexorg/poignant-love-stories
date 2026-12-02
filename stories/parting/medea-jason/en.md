@@ -1,57 +1,21 @@
 # Medea's Ship
 
-## I
+The afternoon light was already slanting over Corinth when Medea sat inside her house with the door drawn shut behind her. The two boys were led in by their tutor, their hems brushing the threshold. She drew them onto her lap; her fingers were cold. In the corner stood the leather chests they had carried from place to place, their bronze clasps worn dark, salt marks still on the leather from the sea crossing. The elder set a wooden top beside her hand; the younger held on to her sleeve and would not let go.
 
-Medea first saw Jason in the palace of Colchis.
+She had been born in Colchis, daughter of King Aeetes, who kept the Golden Fleece. When Jason sailed across the water to take it, she helped him yoke the fire-breathing bulls and lull the guardian dragon to sleep, then left her own country with him in the night. She carried away only her jewelry and a pouch of herbs, without leaving a word of farewell. Afterward, driven out of Iolcos, they had been pushed from one town to the next until they settled in Corinth. In the years since, her two sons had grown up beside her. She had learned the local speech and knew her way to the market, yet she remained a stranger here, with no kin of her own to speak for her.
 
-He had come to steal the Golden Fleece. It hung in a sacred grove, guarded by a dragon that never slept. Medea was the daughter of King Aeetes and a priestess of Hecate. She knew which herbs put a creature to sleep, which blood drove a person mad.
+The change began the day Creon, king of Corinth, arranged to marry his daughter to Jason. The new match meant a new family connection, a new foothold in the city. That same day Creon walked into her courtyard, scanned the furnishings from the doorway, and ordered her out of Corinth at once, with the children, with no night left to spend within the walls. Medea rose and begged him for a single day's grace, enough time to settle where the boys would go. He granted it, but as he turned to leave he looked back at her once, as if afraid of what she might do in that one day.
 
-She could have betrayed him. She could have watched the dragon eat him. But she fell in love. She gave him a salve that made him immune to fire and the dragon's breath. She helped him take the fleece. She boarded the Argo with him and left her father's house. Before they escaped, she did one more thing: to delay the pursuing ships, she killed her brother Absyrtus and scattered pieces of his body into the sea.
+Jason came next. He stood in the room and said his marriage to the princess was for her sake and the children's future, that he could send money after her so she would not want on the road, that as a foreigner she ought to know her place. Medea did not answer. She thought of Colchis years before, how she had turned from her father and her homeland to follow a ship. The children were hers, she said; the right to keep them was not something she would hand over. The two could not agree. He left a few formal words and went out through the curtain.
 
-Years later, on the stage at Corinth, Euripides has Medea remember these things. I betrayed my father for you, she says. I left my country. I killed my brother. And now you are leaving me.
+She sat until the lamp was lit, then made her decision. First she went to Aegeus, king of Athens, and asked for shelter if she should have nowhere else to turn; he agreed and swore it on oath. Back in the house, she had her handmaid prepare two gifts: a woven robe and a golden crown, to be carried by the boys to the bride. The gifts were to be placed in the princess's own hands, sent as a mother's keepsake for her daughter-in-law. At her table she ground medicine for a long time, working the ointment into the folds of the robe and the inside of the crown band. A bitter herbal smell rose in the air, mixed with the burnt dryness of lamp oil.
 
-## II
+The messenger from the palace brought back word later: the princess had put on the robe and the crown and fallen into her father's arms. The crown bit into her scalp; the medicine in the robe folds climbed up her sleeves. Creon caught his daughter's body, and the robe clung to his arm; he could not free himself either. Voices and shouts from the street welled into the courtyard in waves. Medea sat on the edge of her bed and listened without rising. She knew there was no road back for her now.
 
-They went to Iolcus. Jason's father had been deposed by his brother Pelias. Medea devised another trick: she convinced Pelias's daughters that if they cut their father into pieces and boiled him, he would come back young. They did it. Pelias died. Jason and Medea were driven out.
+The two children were still in the inner room. She stood and walked in, closing the door behind her. She never told anyone what passed there. When Jason and his men broke the door open, no crying could be heard inside. He stood in the middle of the room; the sword in his hand dropped, and its edge struck the stone floor with a single sound. He bent to lift the children; the bodies his fingers touched were already cold.
 
-They became exiles in Corinth. Medea bore two sons. They had no city, no citizenship, no family to return to. Her entire identity was "Jason's wife" and "the mother of his children."
+Medea mounted the dragon chariot, and it rose from the roof. Jason looked up from below and shouted; his voice rolled along the walls. She did not look down at him. The wind lifted the sleeves of her dress as the shadow climbed higher, past the ridges of Corinth's roofs, past the ships lined up in the harbor, their rigging tapping softly in the wind.
 
-Then Jason decided to marry Glauce, the daughter of Creon, king of Corinth.
+She went on to Athens afterward, where King Aegeus gave her shelter. The children's bodies went up with her in the chariot and were not left to the Corinthians. Different manuscripts record these details in different ways, and the accounts that survive to this day do not fully agree.
 
-He did not marry in secret. He told Medea it was for the best. The princess was young; the king had power; the children would have a better standing. You are a foreigner, he said; you must understand. Medea said: you are trading my sacrifices for your future. Jason said: you are too emotional; women are like this.
-
-## III
-
-Creon came to expel her. He feared poison, witchcraft, her presence in the city. He gave her one day.
-
-Medea begged for a little more time. I have two children, she said; where can I go? Creon softened and allowed her to stay until the next day. She turned to the chorus and said: you see, he has given me one day. One day is enough.
-
-She began to arrange things. She found Aegeus, king of Athens, and asked for refuge; he agreed. She summoned Jason and pretended to reconcile. You are right, she said. I should think of the children. Let the princess accept these gifts from me: a robe and a golden crown, a blessing for the new marriage.
-
-Jason believed her. He sent the children to the palace with the gifts.
-
-## IV
-
-Glauce put on the robe and the crown. The crown caught fire. The robe caught fire. Her flesh fell from her bones. Creon ran to hold her and was caught by the poison flame. He died with her.
-
-Medea heard the screaming from the palace. She did not stop. She went into the inner room and killed her two sons. I cannot let Jason have them, she said. I cannot let my enemies laugh at me. I have suffered too much to lose everything.
-
-Jason arrived to find two small bodies. Medea stood on the roof, beside the dragon chariot lent to her by Helios, the sun god. Go, she said. You will never touch me again.
-
-She flew away with the bodies of the children and went to Athens. Jason was left in an empty city: no wife, no sons, no throne. Euripides gives him a last line: let me weep for myself.
-
-## V
-
-The story is often told as "the most poisonous woman." But if we see only the poison, we miss the ship.
-
-Medea's tragedy began the moment she boarded it. For one man, she cut off every road back: father, homeland, priesthood, reputation. She thought love could replace them. In Corinth she discovered that love could not give her citizenship, property, or a place to return to. She was a woman without a city. Her only security was her husband's conscience. And his conscience disappeared when he decided to marry a princess.
-
-Jason is not a simple villain either. He is a recognizably Greek hero: he wants reputation, status, a respectable marriage. He calls betrayal "for your own good" and his wife's anger "a woman's emotion." Euripides lets him argue on stage, and the more reasonable he sounds, the colder he becomes.
-
-Medea's revenge is terrible. She kills Glauce, Creon, and her own children. She knows what she is doing. As she does it, she says: I know this is evil, but my rage is stronger than my judgment. Euripides does not excuse her. He lets the chorus say: you are cruel. He also lets Medea say: I have suffered too much. Both voices are present, and neither cancels the other.
-
-Divorce today is a legal process: property, custody, visitation. In Medea's world, a woman had none of that. To be divorced was to be thrown out of the city. The only way she could prove she was not a thing to be discarded was to destroy what her husband valued. The ship that carried her away from Colchis also carried her into a sea with no shore.
-
-## Sources
-
-The primary narrative follows Euripides' Medea in the Coleridge translation, with reference to the Encyclopaedia Britannica entry on Medea and three objects in The Metropolitan Museum of Art. The story exists in many versions in Greek myth, drama, and later opera. The killing of the children predates Euripides, but his treatment is the most famous. This essay summarizes the violence rather than describing it in detail. Medea is a figure of myth and drama, not a documented historical person.
+Jason stood below the walls until the sky turned gray. The chariot's noise had long since died away, yet he still held the purse he had never handed over. The last words left between the two of them were spoken by neither.

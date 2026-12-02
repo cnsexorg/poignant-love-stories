@@ -1,45 +1,27 @@
 # The Second Fire
 
-## I
+After fourteen years in exile, Rama returned to Ayodhya with Sita and Lakshmana. People poured into the streets to watch the royal procession enter the city, strewing flowers along the way. The hard years in the forest were over; lamps were lit again in the palace, priests resumed the sacrifices, fields were sown by the seasons, trade routes ran clear, and the city settled into year after year of peace. After Rama's enthronement, affairs of state were handled with the elders and ministers beside him.
 
-In South Asia in a period the sources leave deliberately vague, The Second Fire begins to be told. It does not pretend to be a document: In Ayodhya, Rama hears the people question Sita’s purity; he sends her to the forest. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The queen, Sita, was pregnant, and the palace had prepared her layette and lying-in clothes, with attendants taking turns at her side. She had grown used to the plain life of the forest and, back in the palace, kept to her quiet routine, sitting in her own chambers morning and evening.
 
-## II
+Yet talk in the streets slowly turned. People brought up the days she had been carried off by Ravana in Lanka, and the words grew uglier as they passed mouth to mouth. Some in the city drew comparisons from their own households, saying a woman who had spent a night away from her husband ought to be sent back to her family. The murmuring spread from street lanes to the edge of the palace, passing among attendants and growing wider.
 
-The world inside The Second Fire has rules, but they are the rules of a an epic, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+In Lanka earlier, Sita had passed through a trial by fire, walking into the flames and out again, proving her purity to all who watched. Back in Ayodhya, the verdict of that fire trial could not silence every murmur. Townspeople questioned whether the queen was clean, layer on layer of speculation, and Rama could hear the wind of it even in his chambers. Elders and ministers came forward one after another, saying the queen's name bore on the dignity of the royal house, and that the people watched how the king would handle the matter. Rama stood between his duty as king and his heart as husband, and for days reached no decision. The attendants in the palace saw his difficulty and moved softly when they passed.
 
-## III
+As the kingdom's lord, he could not ignore what his subjects said.
 
-She is pregnant and lives in Valmiki’s hermitage; when her sons are grown, she walks into the fire before the assembly. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Second Fire, that is where the ordinary and the irreversible meet.
+He called his brother Lakshmana and ordered him to take the pregnant Sita to the forest by the Ganges and leave her at the hermitage of the sage Valmiki. Lakshmana took the command, drove the chariot out of the city, and followed the river a long way before leaving the queen near the hermitage. He said little, turned the chariot, and rode back to the city, wheels grinding over the river stones. Sita stood on the bank and watched the dust of the procession disappear around the river bend.
 
-## IV
+The sage Valmiki took her in. The hermitage held ascetics and the women who helped them; huts stood along the riverbank, vegetable plots and fields spreading behind, the water flowing slowly past the houses. Sita lived there, and before long she gave birth to twin boys, Lava and Kusha. The two were raised among the hermitage people, learning to speak and walk, carrying water and gathering firewood with the rest.
 
-If one object is to be found in The Second Fire, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+Valmiki taught the twins, line by line, the story of Rama that he had composed. The boys were quick; by the age when they could recite, the whole long poem was in their memory, sung to the other students in the hermitage. The sage watched the two young men grow, and watched Sita pass day after day between the hut and the vegetable plot. Those in the hermitage did not ask where she came from, treating her only as a woman dwelling among practitioners.
 
-## V
+Years later Rama held the horse sacrifice. A consecrated horse was let loose to wander through the lands, with generals and army following behind. A golden statue of Sita was cast for the rite and placed beside Rama to receive the offerings. The horse was intercepted by the twins grown up in the hermitage; after the armies met, the brothers followed the sacrificial horse back to Ayodhya.
 
-In The Second Fire, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+After intercepting the horse, the two sides drew up in array; the young men would not release the horse, and the generals could not prevail against them, so they followed the brothers into the city. At the assembly in the palace, they sang the long poem Valmiki had composed, telling from the beginning the story of Rama's birth and deeds, and those in the hall listening began to recognize the figures in the verses. Rama recognized the two young men in the hall as his own sons, and sent for Sita to be brought back from the hermitage.
 
-## VI
+Before the assembled ministers and townspeople, he asked Sita once more to declare her purity in public, so that the talk in the city might be stopped. Sita stood in the crowd and did not argue her own case; she only called on Mother Earth to bear witness. She herself was a daughter of the earth, found as a child in a furrow of the field.
 
-The fire does not burn her; the earth opens and takes her back. The story does not explain everything. a sung episode at a temple fair preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+When her words ended, the ground split open beneath her feet. The goddess Earth rose from the fissure and received Sita into herself. The crack closed at once, leaving only the empty ground where the crowd stood. Rama stood in the hall and could not keep her back.
 
-## VII
-
-The people who tell The Second Fire are rarely the people who lived it. They shape it into an epic and choose details according to their own time; a sung episode at a temple fair keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Second Fire to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Second Fire survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Second Fire have gone elsewhere? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Second Fire alive.
-
-## XI
-
-The Second Fire leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Second Fire is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The hermitage by the Ganges was inhabited by practitioners long afterward; the river flowed past the huts, and reeds grew on the mud flats. Travelers rested on the bank and heard local people tell how Sita had been left in the forest and taken back by the earth, the accounts differing from place to place.

@@ -1,45 +1,21 @@
 # The Marriage Paper
 
-## I
+On June 10, 1947, in a village outside Wenzhou, Hu Lancheng received a registered letter posted from Shanghai. The envelope was thin; inside were a page of letter paper and a check for 300,000 yuan. The note was short, in Eileen Chang's handwriting. He walked a circuit of the vegetable plot behind the house; the words on the paper had already said that the matter ended here.
 
-The story of The Marriage Paper starts in China in 1947. Nothing announces it: In a Shanghai apartment, Eileen Chang writes to Hu Lancheng: I no longer like you. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+Chang had been born in Shanghai in 1920. She was tutored in the classics as a child and later studied at a university in Hong Kong; when the war interrupted her studies in 1942 she returned to Shanghai. She wrote stories and essays, sending her pieces to local magazines, and began to make her name on the literary scene from 1943 onward. Her short prose was cool and her sentences sharp, and readers of the work soon remembered the young woman writer. From 1943 to 1945 her stories and essays appeared one after another, passed around among readers in the foreign concessions. The desolation and shrewdness of her prose stood apart among Shanghai writers of the time.
 
-## II
+Through Su Qing she met Hu Lancheng, who was then holding office in the Wang Jingwei regime. After reading her story "Blockade," he called on her at home, and their meetings grew frequent afterward. They talked writing when they met and kept up by letter when apart, a letter going and coming within a day. She was twenty-three; he was thirty-five, separated from her by age and background alike. He spoke easily and understood what was good in her prose, and there were few people in Shanghai she could talk with at length. He had been married before and was never short of women around him. By background and age the two were no match, yet he understood her writing and gave his time to her, which was rare in her life at that point.
 
-The world around The Marriage Paper was not neutral. Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Marriage Paper begins there, not in feeling but in permission.
+In August 1944 they married without a legal ceremony, setting down four lines on a single marriage paper: Hu Lancheng and Eileen Chang bind themselves for life, joined as husband and wife, wishing for quiet years and a peaceful present. Their friend Yan Ying was present as witness. After the marriage they moved through Shanghai's literary circles, talking about writing and the times, their days packed tight. In the days they lived together he came to her apartment often for meals and talk, the two discussing books and the ways of the world. Shanghai's literary circle was small, and whoever wrote what was known to the rest before long.
 
-## III
+In November 1944 Hu went to Wuhan to run the newspaper Da Chu Bao, and there took up with a nurse surnamed Zhou. Word reached Shanghai, and Chang held it in. In August 1945 the war ended. Hu was wanted under the postwar purge and made his way into hiding in the countryside around Wenzhou, changing lodging several times on the road. Chang stayed in Shanghai, and the two kept in touch by letter, writing about their days and about old people and affairs. During his years on the run he moved from place to place, from Wuhan to Wenzhou and for a time to Japan. News of him reached Shanghai in fragments, and the letters traveled slowly on the road.
 
-They married with only a piece of paper, no ceremony; he went to Wuhan and fell in love with someone else. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Marriage Paper, that is where the ordinary and the irreversible meet.
+Later Chang traveled to Wenzhou to find him and asked him to choose between her and the other woman. He would not choose. She asked him: the marriage paper wrote of a peaceful present, why would he not give her that peace? His answer was recorded in his own writing; in substance, there was no choosing between them, and any choice would wrong one or the other. She stayed a few days in Wenzhou, understood what he meant, and left in a fine rain, the river shrouded in mist.
 
-## IV
+Back in Shanghai she wrote while waiting for him to settle his affairs. In these years she wrote the screenplays Unending Sorrow and The Greatest Love, both directed by Sang Hu and successful at the box office. After household expenses, the fees from those scripts made up the 300,000-yuan check. She held back until 1947, waiting until he was out of danger, before sending the breakup letter.
 
-Tellers of The Marriage Paper often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+It read: I do not like you anymore. You stopped liking me long ago. This decision was reached after a year and a half of long consideration. Do not come looking for me; even if you write, I will not read it. The check went with the letter, to settle accounts between them.
 
-## V
+After the letter was sent, Hu wrote again, asking Yan Ying to mediate, but there was no reply. Later he sent his own writing to Shanghai, trying to rebuild the connection; the letters and manuscript came back to him as though never opened. The two never met again.
 
-Nothing breaks all at once. In The Marriage Paper, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-She sends him her royalties with the divorce letter; he later writes essays remembering her. The place around The Marriage Paper does not pause: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Marriage Paper, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell The Marriage Paper are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a line in a local gazetteer keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Marriage Paper again, and the ending matters less than the reason they found in 1947, in that particular place. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read The Marriage Paper today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Marriage Paper have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Marriage Paper alive.
-
-## XI
-
-So what The Marriage Paper leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Marriage Paper is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Chang left Shanghai in 1952, going to Hong Kong and later to the United States, where she settled in California and kept writing; she died in Los Angeles in 1995. She said little about the marriage to outsiders, leaving scattered fragments only in her later writing. The marriage paper, the registered letter, and the check that went with it were later dispersed among different hands; with the years passing, no one could say which piece remained where it had been.

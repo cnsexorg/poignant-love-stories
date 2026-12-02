@@ -1,45 +1,19 @@
 # Tender Is the Night
 
-## I
+In 1918, at a country club dance in Montgomery, Alabama, Zelda Sayre met Fitzgerald, an officer stationed nearby. Scott wore his hair neatly combed and spoke with the accent of a writer. They kept up by letters afterward; he wrote to her one after another, about army life and the novels he meant to write. She answered with letters about her family and the people at dances, her hand light on the page. On April 3, 1920, they were married in New York. Their daughter, Scottie, was born in 1921. Zelda had grown up in Montgomery, in an old Southern household where daughters learned manners, dancing, and club parties. She was high-spirited and stood out among the young people of the town. When Scott courted her by letter from the army, she hesitated among several suitors before choosing this Northerner who wrote novels.
 
-In the Americas, in 1934—this is the setting of Tender Is the Night, not a date in an archive. The narrative begins with a small moment: At a New York ball, Zelda sees Scott; he is in uniform, and she dances the highest. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Through the nineteen-twenties in New York and Europe, they followed the parties. As evening came on, one chandelier after another lit up the ballroom; champagne foam rose in the glasses, and music drifted up from below. They moved between apartments, hotels, and seaside towns, among writers, actors, and journalists. Scott wrote and drank, moving between bars and hotels; Zelda danced, painted, and wrote her own things. Both were strong-willed, and when they fought neither would lower her voice first. Scott's first novel was published in 1920, and the two became new figures on the New York literary scene almost at once. Reviewers' appointments, dinners, and dances filled the schedule; newspapers printed their photographs and rumors of their quarrels. Money came fast and went fast, and unpaid bills piled up in the apartment.
 
-## II
+Both were writing in those years. Scott published novel after novel; Zelda wrote stories and play sketches, practiced ballet, and left drafts on canvas. Manuscripts from both sides lay around the house, and sometimes a single experience went into each of their texts in turn. They earned a good deal and spent it quickly, with debts pressing on them often.
 
-The world inside Tender Is the Night has rules, but they are the rules of a a chapter of a novel, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+In the spring of 1930 Zelda had her first breakdown. She was admitted in turn to clinics at Malmaison near Paris, at Valmont, and at Prangins in Switzerland, changing doctors and going through rest and treatment. On November 22, Dr. Bleuler's diagnosis recorded schizophrenia. After that she moved from one clinic to another; Scott wrote, entertained, and paid debts abroad, visiting at intervals and bringing clothes and news back with him. Clinic days were arranged around a routine of rest, walks, and doctors' visits. Zelda kept up her ballet practice there and painted as well; what she wrote was sent to Scott for review. Scott raised money wherever he could to cover treatment costs, his letters reporting reassurance on one side and reckoning expenses on the other.
 
-## III
+In 1932, at the Phipps Clinic in Baltimore, she wrote her own experiences into a novel, Save Me the Waltz, which was published. Both drew on their shared life in those years: she on her sickbed and her dancing, he on his patient and his patient's husband. For a time they argued over which material belonged to whom. Scott's own novel, Tender Is the Night, was finished and published in 1934. It tells of a doctor who marries one of his patients; as the patient slowly recovers, the husband's own vitality is drained away. Save Me the Waltz received little commentary, but she did not stop writing. When her health allowed, she showed small works in the clinic and painted watercolors and stage-set drafts. Their daughter Scottie was raised among relatives and schools while the parents' life came apart. Scott took script work in Hollywood, his pay going toward old debts, and the letters between them grew shorter.
 
-They marry, spend, and fight; she breaks down mentally, and he drinks. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Tender Is the Night is not whether they dared, but whether there was anywhere left to stand after daring. For Tender Is the Night, that is where the ordinary and the irreversible meet.
+The rest of the thirties was spent trying to keep their life together, and the effort failed. Scott said he had left whatever capacity he still had for hoping on the small roads that led to Zelda's sanitarium. In 1936 Zelda entered Highland Hospital in Asheville, North Carolina; in 1937 Scott went to Hollywood to write scripts, and they saw each other less and less, letters traveling from the West Coast to the sanitarium in the East. On December 21, 1940, Scott died in Hollywood; Zelda was not at his side.
 
-## IV
+They never obtained a legal divorce. The formalities of ending the marriage were left hanging; they lived apart, yet in name remained husband and wife. In the clinic she went on writing a second novel, gathering page after page of draft, its subjects still drawn from her own life, a woman's experience between family and illness.
 
-Tellers of Tender Is the Night often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+On March 10, 1948, a fire at Highland Hospital took Zelda's life. The second novel she left behind was never finished. Its pages were kept in separate fascicles, margins marked with corrections and retyping; some chapters had only a beginning and could not be joined to what followed.
 
-## V
-
-The turn in Tender Is the Night is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-He puts her in his novels, she hides his manuscripts; they never divorce. The story does not explain everything. a line in an immigration register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn Tender Is the Night into a chapter of a novel. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in an immigration register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread Tender Is the Night, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read Tender Is the Night today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Tender Is the Night be different? if the ticket had been bought a day earlier, if the border had not moved, if the fever had not come. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Tender Is the Night alive.
-
-## XI
-
-Tender Is the Night leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Tender Is the Night is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+These unbound manuscript pages went afterward into the archive of their letters and papers, kept with the correspondence written before and after the marriage. The paper has yellowed, the words remain as they were typed; no one ever mended the places where her text broke off.

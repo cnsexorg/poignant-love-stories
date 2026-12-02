@@ -1,45 +1,21 @@
 # The Night Before the Coronation
 
-## I
+At the end of November 1809, in an inner room of the Tuileries Palace in Paris, Napoleon at last said the word to Josephine: he wanted a divorce. Her cry carried through the whole palace. Then she collapsed onto the floor. Napoleon and another attendant lifted her and carried her back to her apartments; outside the door, the servants heard weeping in waves and none dared enter. Cold rain stood outside; the eaves dripped off the stone steps, drop by drop.
 
-In 1809, in Europe, The Night Before the Coronation begins without ceremony: At the Tuileries in Paris, Napoleon tells Josephine: I need an heir. Ivy turns its leaves on the stone wall; church bells carry across the river. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+The two had married by civil ceremony on March 9, 1796. Napoleon was then still a young general, and Josephine brought two children from her first marriage, Eugène and Hortense. When he campaigned abroad, letter after letter came back to Paris, speaking of the war and of his longing for her. She moved through the Paris salons, building his connections and managing the household's dealings. On December 1, 1804, ahead of the coronation, they added a religious wedding in Paris, with Pope Pius VII present. In all the years after, Josephine bore no heir.
 
-## II
+Josephine had earlier married the Viscount de Beauharnais, who was guillotined in the upheavals of the Revolution; she had brought their two children through those years alone. She held her own place in Paris society, and when she met Napoleon both had known marriage and loss. On December 2, 1804, at the coronation in Notre-Dame, Napoleon placed the empress's crown on Josephine's head himself. Court etiquette then circled her in one ritual after another: her own attendants, jewelry register, and travel lists, envoys from home and abroad received with empress-level honors.
 
-The world around The Night Before the Coronation was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Night Before the Coronation begins there, not in feeling but in permission.
+What stood between them was the succession. The empire required a legitimate male heir, and Napoleon could not pass the throne to a collateral line. Councillors came forward one after another, saying the empire needed an empress who could give it a crown prince. He already had children by other women, and on that account it was said the fault could not lie with him; his brothers refused to give him a son to adopt. With these things coming together, he decided to end the marriage. For months afterward, cabinet ministers went to the emperor in turn, saying matches with Austria or Russia could be discussed and that the empire could not be without an heir. After weighing the options, Napoleon first turned to the thought of separating from his first wife. When the rumor reached Josephine's chambers, she was arranging her hair before a mirror and her hand stopped halfway.
 
-## III
+On December 15, in the throne room at the Tuileries, the imperial family and ministers lined the hall. The act dissolving the marriage was read first by the emperor, then by the empress. Josephine's hands shook and her voice trembled; halfway through she could not go on, and Councillor of State Regnault finished the reading for her. When it was done, both signed the record of the proceedings, and Napoleon stepped forward and kissed her forehead. The candles in the hall flared once in the draft; no one spoke, and only the soft friction of cloth could be heard.
 
-They have been married thirteen years; she cannot bear a child; he decides on divorce but keeps her title of empress. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Night Before the Coronation, that is where the ordinary and the irreversible meet.
+On December 16 the Senate passed its decree, formally pronouncing the civil marriage dissolved. In January of the following year, the ecclesiastical court of Paris annulled the religious marriage on the grounds of defective consent and the absence of witnesses. The two procedures followed one after another, and twelve years of marriage were wiped off the law's books. The papers were filed separately among the civil rolls and the church records, each sealed.
 
-## IV
+Rank and property were settled separately. Josephine kept the honorary title of empress, received the châteaux of Malmaison and Navarre, and a substantial annuity. The day she left the Tuileries it was pouring rain. Her attendants and women servants formed a column; her parrot sat on its perch, her dogs followed beside the carriage, and the luggage went onto cart after cart, the long procession passing through the palace gates, wheels splashing through the puddles.
 
-Tellers of The Night Before the Coronation often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Napoleon married the Austrian archduchess Marie Louise by proxy in April 1810; a son, the King of Rome, was born the next year. Josephine withdrew to Malmaison and appeared rarely in Paris society again. She received a handful of old friends at the château and managed the garden and livestock on the estate, her day laid out item by item by the steward. At Malmaison she laid out the grounds to her own taste, raising foreign plants in the greenhouse; visitors left calling cards first. Correspondence with the imperial household continued, and festival rites were observed one by one, though her seat and rank had long since been changed.
 
-## V
+In the years she stayed at Malmaison, the grounds were worked over several times, the rose beds running in rows beside the greenhouse. She died at the château on May 29, 1814. Her jewelry, clothing, and letters were bequeathed in her will to the people around her.
 
-The turn in The Night Before the Coronation is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-She cries as she signs, and so does he; he later marries an Austrian princess. The place around The Night Before the Coronation does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Night Before the Coronation, the street keeps its name but not its meaning.
-
-## VII
-
-Later tellers turn The Night Before the Coronation into a historical account. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Night Before the Coronation to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Night Before the Coronation today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Night Before the Coronation have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Night Before the Coronation alive.
-
-## XI
-
-What stays from The Night Before the Coronation is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Night Before the Coronation is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The signed record of the proceedings went afterward into the imperial archives, and both signatures remain on the file. The rose garden at Malmaison was kept on; the roses she had planted bloomed year after year, cut and arranged in the château's rooms.

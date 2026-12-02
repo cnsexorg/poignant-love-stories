@@ -22,46 +22,60 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "张邦梅《小脚与西服》；张幼仪回忆录",
-      "url": "https://openlibrary.org/search?q=%E5%BC%A0%E9%82%A6%E6%A2%85%E3%80%8A%E5%B0%8F%E8%84%9A%E4%B8%8E%E8%A5%BF%E6%9C%8D%E3%80%8B%EF%BC%9B%E5%BC%A0%E5%B9%BC%E4%BB%AA%E5%9B%9E%E5%BF%86%E5%BD%95",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "张幼仪口述、张邦梅记录《小脚与西服》（后改名《安之如仪：张幼仪回忆录》），澎湃新闻转载摘录",
+      "url": "https://m.thepaper.cn/newsDetail_forward_1665490",
+      "note": "回忆录口述记录，支持两人婚姻经过、离异后的态度，以及她在德国求学、回国后从业自立的叙述；文中只取可与其他记载互证的事实。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Divorce Notice",
-      "url": "https://www.britannica.com/search?query=The%20Divorce%20Notice",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "《环球人物》：小脚与西服不搭调，人民日报海外版",
+      "url": "http://paper.people.com.cn/hqrw/html/2012-07/06/content_1080917.htm?div=-1",
+      "note": "核对 1921 年前后两人在欧洲的处境、徐志摩托人传话要求离婚的经过，以及亲友在中间传话的细节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: arranged marriage",
-      "url": "https://www.metmuseum.org/art/collection/search?q=arranged%20marriage",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "光明网：和徐志摩离婚后，她迎来开挂大女主人生",
+      "url": "https://m.gmw.cn/2023-09/13/content_1303513069.htm",
+      "note": "核对回忆录成书版本，以及张幼仪出任上海女子商业储蓄银行副总裁、后与人合开服装行的后半生经历。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Bird on Pomegranate, 1700–1750, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/679347",
+      "note": "清代苏州套色木版画，花鸟题材；作为本批中国故事的器物图像参照，画面不绘当事人。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Transitional Blue-and-White Square Bottle, 1628–1722, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/318493",
+      "note": "过渡期青花瓷方瓶；同文化器物参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Chest for Storing Garments, 15th century, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/148009",
+      "note": "螺钿漆器衣箱；对应故事中随身箱笼、携带衣物离家的器物线索。"
     }
   ],
   "image_ids": [
     "cma-679347-zhang-youyi-xuzhimo",
     "cma-318493-zhang-youyi-xuzhimo",
-    "met-51081-plowing-weaving"
+    "cma-148009-kongque-dongnan-fei"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Bird on Pomegranate",
     "Cleveland Museum of Art, CC0: Transitional Blue-and-White Square Bottle",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Chest for Storing Garments"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

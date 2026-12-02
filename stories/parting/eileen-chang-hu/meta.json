@@ -12,56 +12,70 @@
   "bond": "romantic",
   "form": "history",
   "motifs": [
-    "writer",
-    "marriage",
-    "divorce",
-    "letter"
+    "writers",
+    "marriage paper",
+    "letter",
+    "breakup"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "张爱玲《对照记》；胡兰成《今生今世》",
-      "url": "https://openlibrary.org/search?q=%E5%BC%A0%E7%88%B1%E7%8E%B2%E3%80%8A%E5%AF%B9%E7%85%A7%E8%AE%B0%E3%80%8B%EF%BC%9B%E8%83%A1%E5%85%B0%E6%88%90%E3%80%8A%E4%BB%8A%E7%94%9F%E4%BB%8A%E4%B8%96%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "《环球人物》：张爱玲与胡兰成，人民日报海外版",
+      "url": "http://paper.people.com.cn/hqrw/html/2015-07/06/content_1662863.htm",
+      "note": "传记与回忆录材料汇编；支持温州见面时的诘问、1947 年分手信的原文摘录，以及随信三十万元支票来自《不了情》《太太万岁》剧本稿费的来由。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Marriage Paper",
-      "url": "https://www.britannica.com/search?query=The%20Marriage%20Paper",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "中国新闻网：一本书与一段缘——张爱玲与胡兰成对情的态度",
+      "url": "https://www.chinanews.com.cn/cul/news/2009/04-14/1644260.shtml",
+      "note": "核对 1943 年相识、1944 年成婚、婚书四行文字的归属，以及 1947 年 6 月 10 日诀别信与三十万元款项的记载。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: writer",
-      "url": "https://www.metmuseum.org/art/collection/search?q=writer",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "澎湃新闻：真相｜张爱玲给了胡兰成 30 万分手费？",
+      "url": "https://m.thepaper.cn/newsDetail_forward_1258485",
+      "note": "核对胡兰成战后蛰居浙江温州的处境、三十万元款项的背景，以及《今生今世》中的相关记述与后来的辨析。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Story of the Western Chamber — The Delivery of the Love Letter, 1700–1800, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/679094",
+      "note": "戏曲版画，传书场景；对应故事中婚书与分手信的书信线索。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Zhao Mengfu Writing the Heart Sutra in Exchange for Tea, 1300s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/138688",
+      "note": "书法写经长卷；对应两人都以文字为业、稿纸往来的文化语境。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "River Landscape, 1644–1911, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/152832",
+      "note": "清代山水立轴；同文化器物图像参照，画面不绘当事人。"
     }
   ],
   "image_ids": [
     "cma-679094-eileen-chang-hu",
-    "cma-152832-eileen-chang-hu",
-    "met-51081-plowing-weaving"
+    "cma-138688-liqingzhao-zhaomingcheng",
+    "cma-152832-eileen-chang-hu"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Story of the Western Chamber – The Delivery of the Love Letter",
-    "Cleveland Museum of Art, CC0: River Landscape",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Story of the Western Chamber — The Delivery of the Love Letter",
+    "Cleveland Museum of Art, CC0: Zhao Mengfu Writing the Heart Sutra in Exchange for Tea",
+    "Cleveland Museum of Art, CC0: River Landscape"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《一纸婚书》涉及战时政治处境与婚外情，按概述处理，不展开人物立场评判。",
+  "content_note_en": "'The Marriage Paper' touches on wartime political circumstances and an affair, summarized without taking sides on the figures.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

@@ -22,46 +22,60 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "Chronicles of William of Newburgh; Eleanor’s biographies",
-      "url": "https://openlibrary.org/search?q=Chronicles%20of%20William%20of%20Newburgh%3B%20Eleanor%E2%80%99s%20biographies",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Ralph Diceto, Chronica; Ralph of Coggeshall, Chronicon Anglicanum, 21 March 1152 annals entry, reproduced on All About History",
+      "url": "https://allabouthistory.co.uk/History/m3/1130-1154-Anarchy",
+      "note": "十二世纪编年体记事，载 1152 年 3 月 21 日法王路易七世与王后埃莉诺婚姻解除；作为原始纪年记录核对事件日期与经过。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Cross and the Divorce",
-      "url": "https://www.britannica.com/search?query=The%20Cross%20and%20the%20Divorce",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'Eleanor of Aquitaine'",
+      "url": "https://www.britannica.com/biography/Eleanor-of-Aquitaine",
+      "note": "核对埃莉诺的领地继承、1137 年与路易成婚、第二次十字军中的疏离，以及 1152 年婚姻被宣告无效、改嫁亨利二世的整体脉络。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: queen",
-      "url": "https://www.metmuseum.org/art/collection/search?q=queen",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Spartacus Educational, 'Eleanor of Aquitaine'",
+      "url": "https://spartacus-educational.com/Eleanor_of_Aquitaine.htm",
+      "note": "核对博让西会议的主持大主教、代表埃莉诺出庭的兰斯大主教、四等血亲依据、女儿合法身份与监护权归属，以及领地归还的保证。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Portrait of a Woman, c. 1748, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/125951",
+      "note": "欧洲女性肖像油画；作为王后身份的人物图像参照，画面不绘埃莉诺本人。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Queen of Sheba, 1911, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/119940",
+      "note": "王室女性人物素描；同文化圈的人物题材参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Belt for a Lady's Dress, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/112320",
+      "note": "女性服饰带具；作为中世纪贵族女性随身装束的器物参照。"
     }
   ],
   "image_ids": [
-    "cma-166699-eleanor-louis",
     "cma-125951-eleanor-louis",
-    "met-435713-medea-disillusioned"
+    "cma-119940-lancelot-guinevere",
+    "cma-112320-dante-beatrice-first-sight"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Cross Section of the Hôtel de Ville Seen in Perspective Showing the Decoration and Illumination of the Courtyard and Rooms Created on the Occasion of the Ball Given the Night of August 30 and 31, 1739",
     "Cleveland Museum of Art, CC0: Portrait of a Woman",
-    "The Metropolitan Museum of Art, CC0: The Disillusioned Medea"
+    "Cleveland Museum of Art, CC0: The Queen of Sheba",
+    "Cleveland Museum of Art, CC0: Belt for a Lady's Dress"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《十字架与离婚》把1152 年的法国·巴黎放在战争阴影下，死亡与流离只作为背景带过。",
-  "content_note_en": "\"The Cross and the Divorce\" is set against war and displacement; death and violence are kept in the background and summarized.",
+  "content_note_zh": "《十字架与离婚》把 1152 年的法兰西放在十字军与王室联姻的背景下，战争与流离只作为背景带过。",
+  "content_note_en": "'The Cross and the Divorce' is set against the background of crusade and royal marriage in 12th-century France; war and displacement are kept in the background and summarized.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

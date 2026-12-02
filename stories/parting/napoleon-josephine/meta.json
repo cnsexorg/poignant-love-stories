@@ -22,46 +22,60 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "Memoirs of Napoleon; Josephine’s correspondence",
-      "url": "https://openlibrary.org/search?q=Memoirs%20of%20Napoleon%3B%20Josephine%E2%80%99s%20correspondence",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Société Historique de Rueil-Malmaison, Joséphine de Beauharnais (1763–1814)",
+      "url": "https://histoire-rueilmalmaison.fr/josephine-de-beauharnais-1763-1814/",
+      "note": "地方史学会档案整理；支持离婚日期、财产与名分安排（保留皇后头衔、马尔迈松与纳瓦尔城堡、年金）以及她晚年退居马尔迈松的叙述。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Night Before the Coronation",
-      "url": "https://www.britannica.com/search?query=The%20Night%20Before%20the%20Coronation",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "History Today, 'Napoleon divorces Josephine' (Richard Cavendish)",
+      "url": "https://www.historytoday.com/archive/napoleon-divorces-josephine",
+      "note": "核对 1809 年 11 月底杜伊勒里摊牌、12 月王座厅宣读解除婚姻文书、两人签字、拿破仑吻别，以及她冒雨带侍从与行李离开的经过。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: emperor",
-      "url": "https://www.metmuseum.org/art/collection/search?q=emperor",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Empire Napoléon, 'Divorce de Joséphine — 15 décembre 1809'",
+      "url": "https://empirenapoleon.com/evenements/divorce-josephine",
+      "note": "核对 12 月 15 日仪式上皇帝与皇后依次读令、12 月 16 日上院决议，以及次年 1 月巴黎宗教法庭宣布婚姻作废的手续链条。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Sleepless Night, 1893, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/617620",
+      "note": "彩色石版画，夜不成眠的室内场景；对应摊牌前后两人长夜难眠的情绪氛围。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Before the Race, c. 1887–89, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/135262",
+      "note": "粉彩素描，赛前等候的人物侧影；作为同一文化圈的氛围图像参照，画面不绘当事人。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Wedding Cup, before 1949, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/127090",
+      "note": "漆器婚用杯；作为婚姻信物与仪节器物的参照。"
     }
   ],
   "image_ids": [
-    "cma-135262-napoleon-josephine",
     "cma-617620-napoleon-josephine",
-    "met-360210-pyramus-thisbe"
+    "cma-135262-napoleon-josephine",
+    "cma-127090-anna-karenina"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Before the Race",
     "Cleveland Museum of Art, CC0: Sleepless Night",
-    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe"
+    "Cleveland Museum of Art, CC0: Before the Race",
+    "Cleveland Museum of Art, CC0: Wedding Cup"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

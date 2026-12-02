@@ -12,49 +12,70 @@
   "bond": "romantic",
   "form": "novel",
   "motifs": [
-    "party",
-    "drinking",
-    "mental illness",
-    "marriage"
+    "writers",
+    "breakdown",
+    "letters",
+    "hospital"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "Nancy Milford, Zelda; F. Scott Fitzgerald, letters",
-      "url": "https://openlibrary.org/search?q=Nancy%20Milford%2C%20Zelda%3B%20F.%20Scott%20Fitzgerald%2C%20letters",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Estate of F. Scott and Zelda Fitzgerald, timeline and recorded correspondence",
+      "url": "https://www.scottandzelda.com/timeline/",
+      "note": "书信与生平记录档案；支持 1918 年相识、婚前通信、1920 年成婚、1930 年起辗转就诊、两人作品往来以及 1940 年斯科特去世的经过。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Tender Is the Night",
-      "url": "https://www.britannica.com/search?query=Tender%20Is%20the%20Night",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'Zelda Fitzgerald'",
+      "url": "https://www.britannica.com/biography/Zelda-Fitzgerald",
+      "note": "核对泽尔达的家庭背景、1930 年起的精神病史、《拯救我的华尔兹》的写作出版，以及与斯科特婚姻破裂的整体脉络。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Encyclopaedia Britannica, 'F. Scott Fitzgerald'",
+      "url": "https://www.britannica.com/biography/F-Scott-Fitzgerald",
+      "note": "核对两人 1920 年成婚、派对与酗酒生活、《夜色温柔》1934 年出版及医生与女病人的情节设置。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Family Party Playing at Fox and Geese, 1640s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/121506",
+      "note": "家庭聚会风俗画；对应两人早年派对与家庭生活的氛围。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Poppy Filigree Table Lamp, 1906–12, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/89212",
+      "note": "新艺术风格桌灯；对应夜间写作、灯下稿页的场景器物。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Locket, 19th century, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/122381",
+      "note": "金饰水晶纪念盒；作为随身信物与纪念物的参照。"
     }
   ],
   "image_ids": [
     "cma-121506-zelda-scott",
-    "cma-109245-zelda-scott",
-    "cma-89212-zelda-scott"
+    "cma-89212-zelda-scott",
+    "cma-122381-pocahontas-locket"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Family Party Playing at Fox and Geese",
-    "Cleveland Museum of Art, CC0: Elizabeth Shewell West and Her Son, Raphael",
-    "Cleveland Museum of Art, CC0: Poppy Filigree Table Lamp"
+    "Cleveland Museum of Art, CC0: Poppy Filigree Table Lamp",
+    "Cleveland Museum of Art, CC0: Locket"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及精神疾病、酗酒或成瘾，以克制笔触处理。",
-  "content_note_en": "The story involves mental illness, heavy drinking, or addiction, handled with restraint.",
+  "content_note_zh": "《夜色温柔》涉及精神疾病、长期住院与火灾去世，均按概述处理，不展开病情与临终细节。",
+  "content_note_en": "'Tender Is the Night' touches on mental illness, long-term hospitalization, and a death by fire, all summarized without dwelling on symptoms or final moments.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

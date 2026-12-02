@@ -1,45 +1,23 @@
 # The Divorce Notice
 
-## I
+Berlin, spring 1922. Zhang Youyi sat at a friend's table, where a divorce document already drawn up lay spread out, its edge held down by a porcelain cup. Outside, the cobbled street gave back the cold, hard sound of carriage wheels. She had left the hospital only days before, after the birth of her second son, Peter, and her body still felt loose from the lying-in. Her hand rested on the table edge, knuckles pale.
 
-In China, in 1922, the story of The Divorce Notice begins with a small, ordinary moment. In a Berlin hotel, Zhang Youyi receives Xu Zhimo’s letter; he wants a divorce. Rain runs down the roof tiles; bamboo shadows move across the paper window. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+The match had been arranged between the two families. She entered the Xu household at fifteen. Her husband, Xu Zhimo, had studied abroad and read the new books; in the wider world he knew many people whose company he enjoyed. The two had met only a few times before the wedding, and after it he was often away from home. Their elder son, Ah Huan, was born in 1918. She raised the boy in the old Xu house, waited on his parents, ran the household, and kept every account in the family ledger clear.
 
-## II
+In the winter of 1920 he wrote asking her to join him in Europe. She landed at Marseille, paused in Paris, and went on to England, settling in a village near Cambridge. She could not speak the language; in the market she made herself understood with notes and gestures, writing on paper and handing it to the shopkeepers. He was away all day, and when he came home there was little between them. Often she sat alone in the room with the fire.
 
-To understand The Divorce Notice, begin with the rules of China: Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+When she found she was pregnant again, he told her to have the abortion, saying she could not travel with a pregnancy. She was afraid; she said the procedure could kill her. He left a few cold words and disappeared. Alone in the English village, with no one to consult, she made her way to Paris to join her second brother, Zhang Junmai, and then followed a younger brother to Berlin. She changed trains several times on the way, her luggage light: one leather chest and a few changes of clothes. On February 24, 1922, Peter was born there.
 
-## III
+Once the baby was born, Xu Zhimo came to find her and brought the divorce document. He said the Xu parents had agreed; all that was needed was her signature on the paper. She wanted to write home first and ask her own parents' opinion. He said they could not wait; the matter had to be settled at once. His school friends Jin Yuelin and Wu Jingxiong were in the room as witnesses. The water in the porcelain cup was changed once; a thin ring of tea stain lay on its surface.
 
-She has just given birth to their second child; he brings a document and asks her to sign. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Divorce Notice is not whether they dared, but whether there was anywhere left to stand after daring. For The Divorce Notice, that is where the ordinary and the irreversible meet.
+The paper set the terms plainly: husband and wife separate, each free to marry again, custody of the children to be arranged later. There was no large property to divide. She carried with her only the leather chest and a few changes of clothes. She took up the brush and signed her name at the foot of the document. The brush scratched across the paper for a while. When she set it down, she said to him: go find yourself a better wife.
 
-## IV
+After the signing, Xu went with her to the hospital to see the baby Peter, pressing his face to the window glass and watching for a long time. He never asked how she would raise the child, or what the boy would live on. They left the hospital and parted on the Berlin street; neither walked the other any farther. The wind came down the crossing, and she drew her collar tight, watching his back turn the corner.
 
-If one object is to be found in The Divorce Notice, later tellers often add a locked wooden box. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+The marriage came to be called the first Western-style divorce in China processed under civil law. When word reached home, relatives on both sides argued among themselves. Some called her resolute; some said she had failed to keep her husband. She did not answer the talk. In Berlin she stayed on with the small boy, enrolled in school, learned German from the beginning, and picked up a trade that would keep a household going. She turned the textbook page after page, memorizing words, practicing spelling; at night, after the child slept, she kept her lessons under the lamp.
 
-## V
+After her schooling in Berlin she stayed on in Europe with the boy for several more years. Peter was small, and she carried him on one arm and her book bag on the other, leaving early on winter mornings and coming home after dark. Those around her saw her holding up alone; she offered little explanation, only settled one thing after another, rent, school fees, the child's clothes, all entered in her own account book.
 
-The turn in The Divorce Notice is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+Back in Shanghai she worked at the Shanghai Women's Commercial Savings Bank, rising from clerk to vice president. Later she opened a clothing business with partners: cutting cloth, choosing materials, waiting on customers. She rarely spoke of that document in Berlin. She kept the light of that signing day, the warmth of the cup, the rattle of wheels on cobblestones, somewhere inside her.
 
-## VI
-
-She signs, studies in Germany, and returns to become a banker. The place around The Divorce Notice does not pause: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Divorce Notice, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell The Divorce Notice are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a line in a local gazetteer keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Divorce Notice to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-To read The Divorce Notice today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Divorce Notice end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Divorce Notice alive.
-
-## XI
-
-The Divorce Notice leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Divorce Notice is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Years later she still arrived at the shop early each morning. She wiped the counter first, then spread out the material to be cut that day and smoothed it flat. When the staff came in, she was already seated at her table with the scissors in her hand, as the street outside filled with its morning noise.
