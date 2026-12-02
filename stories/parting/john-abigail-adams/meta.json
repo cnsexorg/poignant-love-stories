@@ -23,8 +23,8 @@
       "type": "memoir",
       "primary": true,
       "citation": "Adams Family Papers, Massachusetts Historical Society",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Adams%20Family%20Papers%2C%20Massachusetts%20Historical%20Society",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,18 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
-  "image_plan": [
-    "image pending"
+  "image_ids": [
+    "cma-155659-john-abigail-adams",
+    "cma-162745-john-abigail-adams",
+    "cma-296868-john-abigail-adams"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Desk and Bookcase ",
+    "Cleveland Museum of Art, CC0: Moses Seymour Jr.",
+    "Cleveland Museum of Art, CC0: Pansy Border Table Lamp"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "《独立战争的信》以美国·波士顿的战乱与离散为背景，相关段落只作概述，不描写战斗与死亡细节。",
+  "content_note_en": "In \"Letters of the Revolution\", conflict and migration frame the story. The narrative does not dwell on battle or death.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

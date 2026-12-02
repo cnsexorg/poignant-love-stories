@@ -2,15 +2,15 @@
 
 ## I
 
-In South Asia, in a period the sources leave deliberately vague—this is the setting of Damayanti Chooses, not a date in an archive. The narrative begins with a small moment: In the palace of Vidarbha, Damayanti is to choose a husband; gods and kings assemble. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+In South Asia in a period the sources leave deliberately vague, Damayanti Chooses begins to be told. It does not pretend to be a document: In the palace of Vidarbha, Damayanti is to choose a husband; gods and kings assemble. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-To understand Damayanti Chooses, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+The world inside Damayanti Chooses has rules, but they are the rules of a an epic, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
-She sees only Nala; the gods take his form, and four identical figures stand before her. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Damayanti Chooses, that is where the ordinary and the irreversible meet.
+She sees only Nala; the gods take his form, and four identical figures stand before her. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Damayanti Chooses is not whether they dared, but whether there was anywhere left to stand after daring. For Damayanti Chooses, that is where the ordinary and the irreversible meet.
 
 ## IV
 
@@ -22,11 +22,11 @@ The turn in Damayanti Chooses is quiet enough that no one recognizes it at the t
 
 ## VI
 
-She recognizes his feet and garlands him; after the wedding, their exile begins. Then the narrative closes the door quietly: a sung episode at a temple fair keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+She recognizes his feet and garlands him; after the wedding, their exile begins. The story does not explain everything. a sung episode at a temple fair preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 
-Later tellers turn Damayanti Chooses into an epic. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a sung episode at a temple fair is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
+Damayanti Chooses was later told as an epic, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a sung episode at a temple fair preserves is usually that version, not the days they actually lived.
 
 ## VIII
 
@@ -34,7 +34,7 @@ Reread Damayanti Chooses, and they are not people who failed to see consequences
 
 ## IX
 
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Damayanti Chooses today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
+To read Damayanti Chooses today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
 
 ## X
 
@@ -42,4 +42,6 @@ One question remains: if the year were different, if the street were different, 
 
 ## XI
 
-So what Damayanti Chooses leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Damayanti Chooses is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Damayanti Chooses leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Damayanti Chooses is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+
+The letter carried by the swan had no signature, only a tiny bird drawn at its edge. Damayanti read it three times before letting the day of the swayamvara be set. She did not know that four gods had put on mortal clothes and were waiting to take their seats in the same row.

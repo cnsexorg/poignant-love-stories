@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "纳兰性德《饮水词》",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=%E7%BA%B3%E5%85%B0%E6%80%A7%E5%BE%B7%E3%80%8A%E9%A5%AE%E6%B0%B4%E8%AF%8D%E3%80%8B",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: wife",
       "url": "https://www.metmuseum.org/art/collection/search?q=wife",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-160128-nalan-xingde",
+    "cma-135021-nalan-xingde",
+    "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Drinking in the Moonlight",
+    "Cleveland Museum of Art, CC0: Wine Cup",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "《饮水词》以中国·北京为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
+  "content_note_en": "\"Drinking Water\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

@@ -23,8 +23,8 @@
       "type": "oral",
       "primary": true,
       "citation": "African oral tradition, widow’s lament",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=African%20oral%20tradition%2C%20widow%E2%80%99s%20lament",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -36,18 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
-  "image_plan": [
-    "image pending"
+  "image_ids": [
+    "cma-153765-widow-song",
+    "cma-168747-widow-song",
+    "cma-130310-widow-song"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Commemorative figure (lefem)",
+    "Cleveland Museum of Art, CC0: Male Figure (nkishi)",
+    "Cleveland Museum of Art, CC0: Pendant"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "《寡妇的歌》把非洲·村庄的丧亲之痛放在故事背后，相关段落以克制笔触带过，不展开死亡场景。",
+  "content_note_en": "\"The Widow’s Song\" treats the loss of family and friends as background; the narrative stays restrained and does not describe death in detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

@@ -2,7 +2,7 @@
 
 ## I
 
-In the Middle East and Persia, around the 12th century—this is the setting of The Portrait in the Persian Court, not a date in an archive. The narrative begins with a small moment: Khusrow sees a portrait of Shirin and sends for her; she arrives first, but he has been deposed. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+The Portrait in the Persian Court is a poem, set in the Middle East and Persia around the 12th century. It begins with an ordinary moment: Khusrow sees a portrait of Shirin and sends for her; she arrives first, but he has been deposed. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
@@ -10,23 +10,23 @@ The Portrait in the Persian Court is a poem, and it offers no recoverable legal 
 
 ## III
 
-Farhad also loves her and cuts a channel through the mountain; Khusrow kills him with a false letter. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Portrait in the Persian Court, that is where the ordinary and the irreversible meet.
+Farhad also loves her and cuts a channel through the mountain; Khusrow kills him with a false letter. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Portrait in the Persian Court, that is where the ordinary and the irreversible meet.
 
 ## IV
 
-Tellers of The Portrait in the Persian Court often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+What keeps The Portrait in the Persian Court alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
-Nothing breaks all at once. In The Portrait in the Persian Court, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+The turn in The Portrait in the Persian Court is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
 
 ## VI
 
-Shirin marries Khusrow at last, and loses him to his son. Then the narrative closes the door quietly: a line of poetry keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+Shirin marries Khusrow at last, and loses him to his son. The story does not explain everything. a line of poetry preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 
-The people who tell The Portrait in the Persian Court are rarely the people who lived it. They shape it into a poem and choose details according to their own time; a line of poetry keeps only the chosen part. The completeness we read today is an edge someone else repaired.
+The Portrait in the Persian Court was later told as a poem, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line of poetry preserves is usually that version, not the days they actually lived.
 
 ## VIII
 
@@ -42,4 +42,8 @@ Stories have no “if,” but readers keep one: if the letter had arrived, if th
 
 ## XI
 
-What stays from The Portrait in the Persian Court is not whether the ending was sad or happy, but how they lived their way to that step. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Portrait in the Persian Court is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The Portrait in the Persian Court leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Portrait in the Persian Court is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+
+The iron chisel Farhad used on the mountain was later picked up and sold to a passing caravan. Shirin never saw the chisel; she knew only the marks in the portrait. She asked the painter who had carved the words into the cliff. The painter said: the wind, the rain, a man who refused to leave his name.
+
+A crack later opened in the frame of the portrait, passing exactly beside Shirin’s eye.

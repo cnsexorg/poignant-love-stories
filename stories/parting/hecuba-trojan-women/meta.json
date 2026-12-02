@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "Euripides, Hecuba; The Trojan Women",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Euripides%2C%20Hecuba%3B%20The%20Trojan%20Women",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: war",
       "url": "https://www.metmuseum.org/art/collection/search?q=war",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-435713-medea-disillusioned",
-    "met-787840-medea-embarks",
-    "met-787846-medea-flees"
+    "cma-139817-hecuba-trojan-women",
+    "cma-536591-hecuba-trojan-women",
+    "met-435713-medea-disillusioned"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Model for a Fallen Warrior",
+    "Cleveland Museum of Art, CC0: The Manner of Transporting Wares on Barges Drawn by a Bellows",
+    "The Metropolitan Museum of Art, CC0: The Disillusioned Medea"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "《特洛伊的女人》以特洛伊·废墟的战乱与离散为背景，相关段落只作概述，不描写战斗与死亡细节。",
+  "content_note_en": "In \"The Women of Troy\", conflict and migration frame the story. The narrative does not dwell on battle or death.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

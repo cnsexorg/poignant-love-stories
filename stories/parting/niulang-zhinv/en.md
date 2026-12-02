@@ -49,6 +49,8 @@ Today, Qixi is often marketed as “Chinese Valentine’s Day.” In the *Record
 
 That may be the most overlooked part of the story: the Weaver Girl’s value is not that someone loves her. It is in her hands. She weaves cloud brocade and heavenly clothes; she works until she has no time for her own face. Later versions stop her loom, move her to a husband’s house, and make her cross a river once a year. The story is rewritten many times, but the loom remains.
 
+## 6
+
 Late at night, the river climbs overhead. It is still clear and shallow. Two stars cross it once a year; two people on earth may be separated by other things—a family, a border, a war, a train ticket, a job that cannot be left. None of these looks as high as the Heavenly River. Yet standing on the bank, one cannot cross.
 
 The story does not solve the river. It sends magpies, once a year, to make a bridge. The bridge is narrow and brief; it disappears at dawn. But every seventh month, someone looks up and counts the days for them.

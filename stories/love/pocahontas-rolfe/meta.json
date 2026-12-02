@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "Ralph Hamor, A True Discourse of the Present Estate of Virginia",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Ralph%20Hamor%2C%20A%20True%20Discourse%20of%20the%20Present%20Estate%20of%20Virginia",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,18 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
+  "image_ids": [
+    "cma-151017-pocahontas-rolfe",
+    "cma-94966-pocahontas-rolfe",
+    "cma-93101-pocahontas-rolfe"
+  ],
   "image_plan": [
-    "image pending"
+    "Cleveland Museum of Art, CC0: Bandolier (Shoulder) Bag",
+    "Cleveland Museum of Art, CC0: Catherine Greene",
+    "Cleveland Museum of Art, CC0: Head of Woman"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "故事涉及囚禁、奴役或人口贩卖的历史，以概述处理。",
+  "content_note_en": "The story involves captivity, slavery, or trafficking, handled in summary.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

@@ -23,8 +23,8 @@
       "type": "myth",
       "primary": true,
       "citation": "《古事记》",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=%E3%80%8A%E5%8F%A4%E4%BA%8B%E8%AE%B0%E3%80%8B",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -36,18 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
-  "image_plan": [
-    "image pending"
+  "image_ids": [
+    "cma-133012-izanami-izanagi",
+    "cma-120225-izanami-izanagi",
+    "cma-143879-izanami-izanagi"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: The White Path Between Two Rivers",
+    "Cleveland Museum of Art, CC0: Fireworks at Ryōgoku, from the series One Hundred Views of Famous Places in Edo",
+    "Cleveland Museum of Art, CC0: Eight Views of Xiao-Xiang"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "《黄泉比良坂》写的是日本·黄泉的一段关系，丧亲与哀悼在其中若隐若现；叙述只保留情感轮廓，不描写死亡细节。",
+  "content_note_en": "In \"The Slope to Yomi\", farewell and mourning shape the story. Passages involving death are summarized rather than depicted.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "Dante, Inferno, Canto V",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Dante%2C%20Inferno%2C%20Canto%20V",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: book",
       "url": "https://www.metmuseum.org/art/collection/search?q=book",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-338013-dido-departure",
-    "met-335932-dido-farewell",
-    "met-460190-dido-welcome"
+    "cma-118253-paolo-francesca",
+    "cma-143665-paolo-francesca",
+    "met-338013-dido-departure"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Embroidered Border: The Making of Unleavened Bread and the Israelites Sent Away",
+    "Cleveland Museum of Art, CC0: The Fountains of Rome (Le fontane di Roma), Book IV, plate 21: View of the Cascade below the Organ from the Garden (Veduta della Cascata Sotto L'Organo nel Piano del Giardino)",
+    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "故事涉及暴力与死亡，相关情节以概述处理，不描写血腥细节。",
+  "content_note_en": "The story involves violence and death; these episodes are summarized rather than described graphically.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

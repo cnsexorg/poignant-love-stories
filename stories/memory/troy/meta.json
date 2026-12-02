@@ -23,8 +23,8 @@
       "type": "oral",
       "primary": true,
       "citation": "Heinrich Schliemann, Troy and Its Remains; Homer, Iliad",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=Heinrich%20Schliemann%2C%20Troy%20and%20Its%20Remains%3B%20Homer%2C%20Iliad",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: ruins",
       "url": "https://www.metmuseum.org/art/collection/search?q=ruins",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-338013-dido-departure",
-    "met-335932-dido-farewell",
-    "met-460190-dido-welcome"
+    "cma-135483-troy",
+    "cma-160060-troy",
+    "met-338013-dido-departure"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Ruins in a Rocky Landscape",
+    "Cleveland Museum of Art, CC0: Farm with Trees in a Hilly Landscape",
+    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《特洛伊的土》写土耳其·希萨利克在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",
+  "content_note_en": "In \"The Earth of Troy\", war, death, and displacement form the background. The narrative summarizes these passages and does not describe combat in detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

@@ -23,8 +23,8 @@
       "type": "oral",
       "primary": true,
       "citation": "《白蛇传》民间传说",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=%E3%80%8A%E7%99%BD%E8%9B%87%E4%BC%A0%E3%80%8B%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -36,20 +36,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: snake",
-      "url": "https://www.metmuseum.org/art/collection/search?q=snake",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-107418-baishe",
+    "cma-711647-baishe",
+    "cma-149606-baishe"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Panel from Model Cooking Stove:  Raven Flanked by Snake-Entwined Tortoises",
+    "Cleveland Museum of Art, CC0: The Island Pagoda",
+    "Cleveland Museum of Art, CC0: Paintings after Ancient Masters: Landscape in the Style of Ni Zan"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

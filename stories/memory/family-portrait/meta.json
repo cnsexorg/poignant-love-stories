@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "English family photograph collections; WWI archives",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=English%20family%20photograph%20collections%3B%20WWI%20archives",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: photograph",
       "url": "https://www.metmuseum.org/art/collection/search?q=photograph",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-340717-hector-farewell",
-    "met-467680-hector-priam",
-    "met-209062-hector-pyre"
+    "cma-120850-family-portrait",
+    "cma-168765-family-portrait",
+    "met-340717-hector-farewell"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Portrait of Charlotte Bertie, née Warren, 4th Countess of Abingdon",
+    "Cleveland Museum of Art, CC0: Portrait of William Michael Rossetti",
+    "The Metropolitan Museum of Art, CC0: Hector taking leave of Andromache: the Fright of Astyanax"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《全家福》以英国·乡村的战乱与离散为背景，相关段落只作概述，不描写战斗与死亡细节。",
+  "content_note_en": "In \"The Family Portrait\", conflict and migration frame the story. The narrative does not dwell on battle or death.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

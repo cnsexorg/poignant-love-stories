@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "Frida Kahlo, diary; Hayden Herrera, Frida",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Frida%20Kahlo%2C%20diary%3B%20Hayden%20Herrera%2C%20Frida",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,14 +36,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
+  "image_ids": [
+    "cma-170235-frida-diego",
+    "cma-155466-frida-diego",
+    "cma-104753-frida-diego"
+  ],
   "image_plan": [
-    "image pending"
+    "Cleveland Museum of Art, CC0: The Artist's Studio",
+    "Cleveland Museum of Art, CC0: Seated Figure",
+    "Cleveland Museum of Art, CC0: Water Jar (Olla)"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

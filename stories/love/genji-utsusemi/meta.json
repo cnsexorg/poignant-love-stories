@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "《源氏物语》空蝉卷",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AF%AD%E3%80%8B%E7%A9%BA%E8%9D%89%E5%8D%B7",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,14 +36,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
+  "image_ids": [
+    "cma-114211-genji-utsusemi",
+    "cma-150171-genji-utsusemi",
+    "cma-137057-genji-utsusemi"
+  ],
   "image_plan": [
-    "image pending"
+    "Cleveland Museum of Art, CC0: Portion of Text from the \"Wisps of Cloud\" (Usugumo) Chapter of The Tale of Genji",
+    "Cleveland Museum of Art, CC0: The Geisha Motozuru (?) of Kaideya as a Dancer in Court Robes (from the series The Parade in the Shimmachi District of Osaka)",
+    "Cleveland Museum of Art, CC0: Sun Bodhisattva (Nikkō Bosatsu)"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

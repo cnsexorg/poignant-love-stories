@@ -23,8 +23,8 @@
       "type": "oral",
       "primary": true,
       "citation": "Ferdowsi, Shahnameh",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=Ferdowsi%2C%20Shahnameh",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -36,24 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: white hair",
-      "url": "https://www.metmuseum.org/art/collection/search?q=white%20hair",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-455041-layla-school",
-    "met-446291-layla-desert",
-    "met-843752-layla-kalighat"
+    "cma-128073-rudabeh-elegy",
+    "cma-148006-rudabeh-elegy",
+    "cma-137298-rudabeh-elegy"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Inscribed Tombstone of Shaikh al-Husain ibn Abdallah ibn al-Hasan (died 1110)",
+    "Cleveland Museum of Art, CC0: Samite fragment with hunters",
+    "Cleveland Museum of Art, CC0: Prayer Niche (Mihrab)"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《扎尔的哀歌》以波斯·锡斯坦为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
+  "content_note_en": "\"Zal’s Elegy\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

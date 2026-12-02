@@ -23,8 +23,8 @@
       "type": "oral",
       "primary": true,
       "citation": "《平家物语》",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=%E3%80%8A%E5%B9%B3%E5%AE%B6%E7%89%A9%E8%AF%AD%E3%80%8B",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -36,18 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
-  "image_plan": [
-    "image pending"
+  "image_ids": [
+    "cma-118819-kiyomori-tokuko",
+    "cma-160470-kiyomori-tokuko",
+    "cma-149369-kiyomori-tokuko"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: The Battle of the Uji River",
+    "Cleveland Museum of Art, CC0: Courtesan Seated on a Bench Enjoying the Evening Cool in Summer",
+    "Cleveland Museum of Art, CC0: Shinto Deity"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "《平家的船》的背景是日本·坛之浦的冲突与迁徙，涉及死亡的部分以概述处理。",
+  "content_note_en": "\"The Ships of the Heike\" takes place amid war and loss; the violent passages are summarized rather than depicted.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

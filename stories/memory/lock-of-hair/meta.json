@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "Victorian hairwork jewelry collections; V&A",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Victorian%20hairwork%20jewelry%20collections%3B%20V%26A",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: hair",
       "url": "https://www.metmuseum.org/art/collection/search?q=hair",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-360210-pyramus-thisbe",
-    "met-362765-pyramus-gouache",
-    "met-200795-pyramus-faience"
+    "cma-97973-lock-of-hair",
+    "cma-150463-lock-of-hair",
+    "met-360210-pyramus-thisbe"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Figure of Spring from the Four Seasons",
+    "Cleveland Museum of Art, CC0: A Portrait of Welby Sherman Asleep in a Chair",
+    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "《发环》发生在约 1850 年的英国·维多利亚时代，失去亲友是情节的底色；正文只作概述，不描写具体死亡。",
+  "content_note_en": "In \"The Hair Ring\", bereavement and mourning form the emotional background. The narrative keeps to the outline and does not describe death in detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "Lena Mukhina, The Diary of a Leningrad Girl",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Lena%20Mukhina%2C%20The%20Diary%20of%20a%20Leningrad%20Girl",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: siege",
       "url": "https://www.metmuseum.org/art/collection/search?q=siege",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-342621-orpheus-engraving",
-    "met-227451-orpheus-tapestry",
-    "met-412364-orpheus-1644"
+    "cma-127250-lena-mukhina-diary",
+    "cma-127571-lena-mukhina-diary",
+    "met-342621-orpheus-engraving"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: View of Venice",
+    "Cleveland Museum of Art, CC0: Portrait of a Man, Possibly Girolamo Rosati",
+    "The Metropolitan Museum of Art, CC0: Orpheus and Eurydice"
   ],
-  "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "sensitivity": "content_note",
+  "content_note_zh": "故事涉及饥荒、围困与平民苦难，以概述处理，不描写饥饿或死亡细节。",
+  "content_note_en": "The story involves famine, siege, and civilian suffering, summarized without graphic detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

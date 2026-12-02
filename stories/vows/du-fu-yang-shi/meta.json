@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "杜甫《月夜》",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=%E6%9D%9C%E7%94%AB%E3%80%8A%E6%9C%88%E5%A4%9C%E3%80%8B",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: moon",
       "url": "https://www.metmuseum.org/art/collection/search?q=moon",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-153729-du-fu-yang-shi",
+    "cma-121469-du-fu-yang-shi",
+    "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Mountain Landscape in Moonlight",
+    "Cleveland Museum of Art, CC0: Tea Bowl:  Jian Ware",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《月夜》写中国·鄜州在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",
+  "content_note_en": "In \"A Night of Moonlight\", war, death, and displacement form the background. The narrative summarizes these passages and does not describe combat in detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

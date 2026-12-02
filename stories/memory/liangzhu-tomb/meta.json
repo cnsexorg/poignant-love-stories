@@ -23,8 +23,8 @@
       "type": "oral",
       "primary": true,
       "citation": "《梁山伯与祝英台》民间传说；宁波地方志",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=%E3%80%8A%E6%A2%81%E5%B1%B1%E4%BC%AF%E4%B8%8E%E7%A5%9D%E8%8B%B1%E5%8F%B0%E3%80%8B%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%EF%BC%9B%E5%AE%81%E6%B3%A2%E5%9C%B0%E6%96%B9%E5%BF%97",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: tomb",
       "url": "https://www.metmuseum.org/art/collection/search?q=tomb",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-145426-liangzhu-tomb",
+    "cma-161427-liangzhu-tomb",
+    "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: River Village in a Rainstorm",
+    "Cleveland Museum of Art, CC0: Tomb Guardian with Animal Head",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《蝴蝶墓》把中国·宁波的丧亲之痛放在故事背后，相关段落以克制笔触带过，不展开死亡场景。",
+  "content_note_en": "\"The Butterfly Grave\" treats the loss of family and friends as background; the narrative stays restrained and does not describe death in detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

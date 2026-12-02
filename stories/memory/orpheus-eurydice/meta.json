@@ -11,7 +11,14 @@
   "year_label": "公元前 1 世纪—公元 8 年文本成形",
   "bond": "romantic",
   "form": "myth",
-  "motifs": ["underworld", "music", "looking-back", "snake", "second-death", "memory"],
+  "motifs": [
+    "underworld",
+    "music",
+    "looking-back",
+    "snake",
+    "second-death",
+    "memory"
+  ],
   "source_type": "myth",
   "sources": [
     {
@@ -50,11 +57,19 @@
       "note": "十七世纪挂毯，表现俄耳甫斯在冥王冥后面前弹琴；用于后世图像叙事。"
     }
   ],
-  "image_ids": ["met-342621-orpheus-engraving", "met-227451-orpheus-tapestry", "met-412364-orpheus-1644"],
-  "image_plan": ["underworld-edge", "hades-court", "the-turn"],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "image_ids": [
+    "met-342621-orpheus-engraving",
+    "met-227451-orpheus-tapestry",
+    "met-412364-orpheus-1644"
+  ],
+  "image_plan": [
+    "The Metropolitan Museum of Art, CC0: Orpheus and Eurydice",
+    "The Metropolitan Museum of Art, CC0: Story of Orpheus and Eurydice",
+    "The Metropolitan Museum of Art, CC0: Orpheus and Eurydice, from the Game of Mythology"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "《回头之前》写的是色雷斯与冥界（传说）的一段关系，丧亲与哀悼在其中若隐若现；叙述只保留情感轮廓，不描写死亡细节。",
+  "content_note_en": "In \"Before the Turning\", farewell and mourning shape the story. Passages involving death are summarized rather than depicted.",
   "status": "published",
   "score": 96,
   "published_at": "2026-12-02"

@@ -23,8 +23,8 @@
       "type": "oral",
       "primary": true,
       "citation": "《竹取物语》",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=%E3%80%8A%E7%AB%B9%E5%8F%96%E7%89%A9%E8%AF%AD%E3%80%8B",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -36,14 +36,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
+  "image_ids": [
+    "cma-146037-kaguya-hime-suitor-tasks",
+    "cma-152432-kaguya-hime-suitor-tasks",
+    "cma-123177-kaguya-hime-suitor-tasks"
+  ],
   "image_plan": [
-    "image pending"
+    "Cleveland Museum of Art, CC0: Moon Viewing, from The Tale of Heike",
+    "Cleveland Museum of Art, CC0: Woman Looking at the Moon",
+    "Cleveland Museum of Art, CC0: Tsukasa and Other Courtesans of the Ogiya Watching the Autumn Moon Rise Over Rice Fields from a Balcony in the Yoshiwara"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

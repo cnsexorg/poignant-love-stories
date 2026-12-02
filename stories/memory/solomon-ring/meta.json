@@ -23,8 +23,8 @@
       "type": "myth",
       "primary": true,
       "citation": "Jewish and Islamic legends of Solomon’s ring; 1 Kings",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=Jewish%20and%20Islamic%20legends%20of%20Solomon%E2%80%99s%20ring%3B%201%20Kings",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -36,24 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: ring",
-      "url": "https://www.metmuseum.org/art/collection/search?q=ring",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-455041-layla-school",
-    "met-446291-layla-desert",
-    "met-843752-layla-kalighat"
+    "cma-148798-solomon-ring",
+    "cma-151053-solomon-ring",
+    "cma-97012-solomon-ring"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Nome Gods Bearing Offerings",
+    "Cleveland Museum of Art, CC0: Ornamental Square from a Tunic",
+    "Cleveland Museum of Art, CC0: Finger Ring with Frog"
   ],
-  "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

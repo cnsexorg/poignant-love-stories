@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "Antara ibn Shaddad, Mu‘allaqa",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Antara%20ibn%20Shaddad%2C%20Mu%E2%80%98allaqa",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,24 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: desert",
-      "url": "https://www.metmuseum.org/art/collection/search?q=desert",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-455041-layla-school",
-    "met-446291-layla-desert",
-    "met-843752-layla-kalighat"
+    "cma-113109-antar-abla",
+    "cma-95152-antar-abla",
+    "cma-135708-antar-abla"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Mirror Case with Lid",
+    "Cleveland Museum of Art, CC0: Lampas fragment with blossoms in ogival lattice",
+    "Cleveland Museum of Art, CC0: Nishapur Figural Bowl"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《沙漠里的安塔拉》把约 6 世纪的阿拉伯·内志沙漠放在战争阴影下，死亡与流离只作为背景带过。",
+  "content_note_en": "\"Antara in the Desert\" is set against war and displacement; death and violence are kept in the background and summarized.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "Abu al-Faraj al-Isfahani, Kitab al-Aghani",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Abu%20al-Faraj%20al-Isfahani%2C%20Kitab%20al-Aghani",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,24 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: desert",
-      "url": "https://www.metmuseum.org/art/collection/search?q=desert",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-455041-layla-school",
-    "met-446291-layla-desert",
-    "met-843752-layla-kalighat"
+    "cma-94963-qays-lubna",
+    "cma-137341-qays-lubna",
+    "cma-118474-qays-lubna"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Luster Wall Tile with a Couple",
+    "Cleveland Museum of Art, CC0: Fragment with Inscription",
+    "Cleveland Museum of Art, CC0: Garden Scene with a Master Instructing a Student in a Pavilion"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "《沙漠里的卢布娜》以阿拉伯·内志为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
+  "content_note_en": "\"Lubna in the Desert\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

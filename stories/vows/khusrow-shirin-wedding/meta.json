@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "Nizami Ganjavi, Khusrow and Shirin",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Nizami%20Ganjavi%2C%20Khusrow%20and%20Shirin",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,24 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: wedding",
-      "url": "https://www.metmuseum.org/art/collection/search?q=wedding",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-455041-layla-school",
-    "met-446291-layla-desert",
-    "met-843752-layla-kalighat"
+    "cma-124015-khusrow-shirin-wedding",
+    "cma-137310-khusrow-shirin-wedding",
+    "cma-150991-khusrow-shirin-wedding"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Velvet Fragment, Khusrau Sees Shirin Bathing",
+    "Cleveland Museum of Art, CC0: King Luhrasp Ascends the Throne: a Processon Arrives at Court, recto of the left folio of a double-page composition from a Shahnama (Book of Kings) of Firdausi (940-1019 or 1025)",
+    "Cleveland Museum of Art, CC0: Fragment of a Caftan"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "《希琳的婚礼》发生在约 12 世纪的波斯·泰西封，失去亲友是情节的底色；正文只作概述，不描写具体死亡。",
+  "content_note_en": "In \"The Wedding of Shirin\", bereavement and mourning form the emotional background. The narrative keeps to the outline and does not describe death in detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

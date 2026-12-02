@@ -11,7 +11,14 @@
   "year_label": "奥维德《变形记》约公元 8 年",
   "bond": "romantic",
   "form": "myth",
-  "motifs": ["wall", "veil", "lioness", "mulberry", "sword", "night"],
+  "motifs": [
+    "wall",
+    "veil",
+    "lioness",
+    "mulberry",
+    "sword",
+    "night"
+  ],
   "source_type": "literature",
   "sources": [
     {
@@ -50,9 +57,17 @@
       "note": "彩陶组雕，表现提斯柏扶住濒死的皮拉摩斯；用于十八世纪物质文化中的接受。"
     }
   ],
-  "image_ids": ["met-360210-pyramus-thisbe", "met-362765-pyramus-gouache", "met-200795-pyramus-faience"],
-  "image_plan": ["discovery", "night", "sculpture"],
-  "sensitivity": "mention",
+  "image_ids": [
+    "met-360210-pyramus-thisbe",
+    "met-362765-pyramus-gouache",
+    "met-200795-pyramus-faience"
+  ],
+  "image_plan": [
+    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe",
+    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe",
+    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe"
+  ],
+  "sensitivity": "content_note",
   "content_note_zh": "故事包含误认死亡与双双自尽的情节。",
   "content_note_en": "The story includes a mistaken death and a double suicide.",
   "status": "published",

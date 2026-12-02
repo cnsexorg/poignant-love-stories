@@ -23,8 +23,8 @@
       "type": "oral",
       "primary": true,
       "citation": "《庄子·盗跖》",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=%E3%80%8A%E5%BA%84%E5%AD%90%C2%B7%E7%9B%97%E8%B7%96%E3%80%8B",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: bridge",
       "url": "https://www.metmuseum.org/art/collection/search?q=bridge",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-136296-weisheng",
+    "cma-95083-weisheng",
+    "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Dream Journey among Rivers and Mountains, no. 90",
+    "Cleveland Museum of Art, CC0: Wrapper for the Tapestry Scroll Mingling of Clear and Muddy Water at the Junction of the Jing and Wei Rivers",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "《桥柱上的等待》写的是中国·桥梁的一段关系，丧亲与哀悼在其中若隐若现；叙述只保留情感轮廓，不描写死亡细节。",
+  "content_note_en": "In \"The Pillar in the River\", farewell and mourning shape the story. Passages involving death are summarized rather than depicted.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

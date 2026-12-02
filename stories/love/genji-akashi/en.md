@@ -2,7 +2,7 @@
 
 ## I
 
-In East Asia beyond China around the 11th century, The Moon at Akashi begins to be told. It does not pretend to be a document: On the coast at Akashi, Genji is in exile; the Akashi Lady plays the koto under the moon. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+In East Asia beyond China, around the 11th century—this is the setting of The Moon at Akashi, not a date in an archive. The narrative begins with a small moment: On the coast at Akashi, Genji is in exile; the Akashi Lady plays the koto under the moon. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
@@ -14,7 +14,7 @@ He follows the music and finds her; she becomes pregnant, and when he returns to
 
 ## IV
 
-What keeps The Moon at Akashi alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Tellers of The Moon at Akashi often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -30,7 +30,7 @@ Later tellers turn The Moon at Akashi into a chapter of a novel. Each telling re
 
 ## VIII
 
-Reread The Moon at Akashi, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
+Read The Moon at Akashi to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
 
 ## IX
 
@@ -38,8 +38,12 @@ The Moon at Akashi survives because of the text that carries it, and that text i
 
 ## X
 
-If the hour were different, if the messenger were different, would The Moon at Akashi have gone elsewhere? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Moon at Akashi alive.
+One question remains: if the year were different, if the street were different, if the person speaking were different, would The Moon at Akashi end another way? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Moon at Akashi alive.
 
 ## XI
 
-So what The Moon at Akashi leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Moon at Akashi is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The Moon at Akashi leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Moon at Akashi is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+
+At low tide, a small black reef appears in the bay at Akashi, shaped like a moon lying on its side. For many years after Genji left, the local people still called it “Murasaki’s Rock.” No one remembered where the name came from; they knew only that every Mid-Autumn someone set a lantern on the water.
+
+The lantern never drifted far; it always circled back to the reef.

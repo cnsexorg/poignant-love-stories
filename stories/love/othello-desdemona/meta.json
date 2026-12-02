@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "William Shakespeare, Othello",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=William%20Shakespeare%2C%20Othello",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: war",
       "url": "https://www.metmuseum.org/art/collection/search?q=war",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-435713-medea-disillusioned",
-    "met-787840-medea-embarks",
-    "met-787846-medea-flees"
+    "cma-167673-othello-desdemona",
+    "cma-126770-othello-desdemona",
+    "met-435713-medea-disillusioned"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight",
+    "Cleveland Museum of Art, CC0: Pope Pius VI Descending the Throne to Take Leave of the Doge in the Hall of Saints Giovanni e Paolo, 1782 and Pontifical Ceremony in Saints Giovanni e Paolo, Venice, 1782 (pair)",
+    "The Metropolitan Museum of Art, CC0: The Disillusioned Medea"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "故事涉及暴力与死亡，相关情节以概述处理，不描写血腥细节。",
+  "content_note_en": "The story involves violence and death; these episodes are summarized rather than described graphically.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

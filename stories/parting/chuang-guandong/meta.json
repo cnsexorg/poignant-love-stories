@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "《闯关东》民间记忆；东北移民史",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=%E3%80%8A%E9%97%AF%E5%85%B3%E4%B8%9C%E3%80%8B%E6%B0%91%E9%97%B4%E8%AE%B0%E5%BF%86%EF%BC%9B%E4%B8%9C%E5%8C%97%E7%A7%BB%E6%B0%91%E5%8F%B2",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: famine",
       "url": "https://www.metmuseum.org/art/collection/search?q=famine",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-160947-chuang-guandong",
+    "cma-144690-chuang-guandong",
+    "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Herdboys and Buffalo in Landscape",
+    "Cleveland Museum of Art, CC0: Carved Lacquer Scroll Box",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "content_note",
+  "content_note_zh": "故事涉及饥荒、围困与平民苦难，以概述处理，不描写饥饿或死亡细节。",
+  "content_note_en": "The story involves famine, siege, and civilian suffering, summarized without graphic detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

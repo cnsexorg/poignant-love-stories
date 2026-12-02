@@ -11,7 +11,14 @@
   "year_label": "1188 年成诗；阿拉伯传说更早",
   "bond": "romantic",
   "form": "poetry",
-  "motifs": ["school", "madness", "desert", "forbidden-love", "verses", "grave"],
+  "motifs": [
+    "school",
+    "madness",
+    "desert",
+    "forbidden-love",
+    "verses",
+    "grave"
+  ],
   "source_type": "literature",
   "sources": [
     {
@@ -57,11 +64,19 @@
       "note": "十九世纪加尔各答 Kalighat 版画，说明故事在南亚的通俗化传播。"
     }
   ],
-  "image_ids": ["met-455041-layla-school", "met-446291-layla-desert", "met-843752-layla-kalighat"],
-  "image_plan": ["school", "desert-meeting", "south-asian-reception"],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "image_ids": [
+    "met-455041-layla-school",
+    "met-446291-layla-desert",
+    "met-843752-layla-kalighat"
+  ],
+  "image_plan": [
+    "The Metropolitan Museum of Art, CC0: Laila and Majnun at School",
+    "The Metropolitan Museum of Art, CC0: Laila Visiting Majnun in the Desert",
+    "The Metropolitan Museum of Art, CC0: Layla Visiting Majnun in the Desert"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "故事涉及强烈痴恋、社会禁制与精神痛苦，以文学隐喻处理，不作医学诊断。",
+  "content_note_en": "The story depicts intense longing, social prohibition, and mental suffering through literary metaphor, not medical diagnosis.",
   "status": "published",
   "score": 94,
   "published_at": "2026-12-02"

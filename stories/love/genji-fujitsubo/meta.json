@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "《源氏物语》桐壶、薄云卷",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AF%AD%E3%80%8B%E6%A1%90%E5%A3%B6%E3%80%81%E8%96%84%E4%BA%91%E5%8D%B7",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,18 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
+  "image_ids": [
+    "cma-154405-genji-fujitsubo",
+    "cma-152505-genji-fujitsubo",
+    "cma-143650-genji-fujitsubo"
+  ],
   "image_plan": [
-    "image pending"
+    "Cleveland Museum of Art, CC0: Section of an Illustrated Tale of Genji Poetry Contest",
+    "Cleveland Museum of Art, CC0: Poem by Emperor Sanjo, from the series One Hundred Poems by One Hundred Poets Explained by an Old Nurse",
+    "Cleveland Museum of Art, CC0: Emperor Yao Visiting Yu Chonghua"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "《藤壶的帘子》以日本·京都为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
+  "content_note_en": "\"The Curtain of Fujitsubo\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

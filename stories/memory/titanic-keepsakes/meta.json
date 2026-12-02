@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "Titanic wreck archives; museum collections",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Titanic%20wreck%20archives%3B%20museum%20collections",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,18 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
-  "image_plan": [
-    "image pending"
+  "image_ids": [
+    "cma-121461-titanic-keepsakes",
+    "cma-699644-titanic-keepsakes",
+    "cma-296863-titanic-keepsakes"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Ship-Building, Gloucester Harbor",
+    "Cleveland Museum of Art, CC0: A Mountain Stream",
+    "Cleveland Museum of Art, CC0: Daffodil Table Lamp"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "《沉船上的怀表》以北大西洋为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
+  "content_note_en": "\"The Watch from the Deep\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

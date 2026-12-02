@@ -23,8 +23,8 @@
       "type": "oral",
       "primary": true,
       "citation": "African oral tradition, moon rabbit",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=African%20oral%20tradition%2C%20moon%20rabbit",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -36,18 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
-  "image_plan": [
-    "image pending"
+  "image_ids": [
+    "cma-168750-moon-rabbit",
+    "cma-148158-moon-rabbit",
+    "cma-159002-moon-rabbit"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Female Bowl-Bearing Figure",
+    "Cleveland Museum of Art, CC0: Head",
+    "Cleveland Museum of Art, CC0: Man's Bwami Prestige Cap (sawamazembe)"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "故事涉及牺牲、献祭或自焚情节，以概述处理。",
+  "content_note_en": "The story involves sacrifice, offering, or self-immolation, handled in summary.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

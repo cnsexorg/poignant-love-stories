@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "苏轼《江城子·乙卯正月二十日夜记梦》",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=%E8%8B%8F%E8%BD%BC%E3%80%8A%E6%B1%9F%E5%9F%8E%E5%AD%90%C2%B7%E4%B9%99%E5%8D%AF%E6%AD%A3%E6%9C%88%E4%BA%8C%E5%8D%81%E6%97%A5%E5%A4%9C%E8%AE%B0%E6%A2%A6%E3%80%8B",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: dream",
       "url": "https://www.metmuseum.org/art/collection/search?q=dream",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-159133-su-shi-jiangchengzi",
+    "cma-148362-su-shi-jiangchengzi",
+    "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Mirror with Auspicious Animals Surrounded by Rings of Squares and Semicircles",
+    "Cleveland Museum of Art, CC0: Dream Journey to Mt. Tiantai",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "《十年生死》写的是中国·密州的一段关系，丧亲与哀悼在其中若隐若现；叙述只保留情感轮廓，不描写死亡细节。",
+  "content_note_en": "In \"Ten Years, Life and Death\", farewell and mourning shape the story. Passages involving death are summarized rather than depicted.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

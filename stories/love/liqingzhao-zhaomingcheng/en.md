@@ -2,19 +2,19 @@
 
 ## I
 
-The story of Tea and Books starts in China in 1101. Nothing announces it: In their Bianjing home, Li Qingzhao and Zhao Mingcheng bet on which book and page a line of poetry comes from. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In China, in 1101, the story of Tea and Books begins with a small, ordinary moment. In their Bianjing home, Li Qingzhao and Zhao Mingcheng bet on which book and page a line of poetry comes from. Rain runs down the roof tiles; bamboo shadows move across the paper window. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
 
 ## II
 
-The world around Tea and Books was not neutral. Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Tea and Books begins there, not in feeling but in permission.
+To understand Tea and Books, begin with the rules of China: Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
 
 ## III
 
-The winner gets the first cup of tea; the loser protests; they laugh until tea spills on their clothes. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Tea and Books, that is where the ordinary and the irreversible meet.
+The winner gets the first cup of tea; the loser protests; they laugh until tea spills on their clothes. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Tea and Books, that is where the ordinary and the irreversible meet.
 
 ## IV
 
-If one object is to be found in Tea and Books, later tellers often add a locked wooden box. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+What keeps Tea and Books alive is often not the grand scene but a small thing later tellers add: a locked wooden box. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In Tea and Books, there is a small concession, then 
 
 ## VI
 
-After the southward flight, Mingcheng dies, and she sorts their collection of inscriptions alone. Afterward, the world of Tea and Books goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Tea and Books, the street keeps its name but not its meaning.
+After the southward flight, Mingcheng dies, and she sorts their collection of inscriptions alone. The place around Tea and Books does not pause: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Tea and Books, the street keeps its name but not its meaning.
 
 ## VII
 
@@ -30,7 +30,7 @@ Later tellers turn Tea and Books into a historical account. Each telling removes
 
 ## VIII
 
-Read Tea and Books to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
+Reread Tea and Books, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
 
 ## IX
 
@@ -42,4 +42,4 @@ Stories have no “if,” but readers keep one: if the letter had arrived, if th
 
 ## XI
 
-So what Tea and Books leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Tea and Books is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Tea and Books leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Tea and Books is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.

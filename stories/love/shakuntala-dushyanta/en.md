@@ -14,11 +14,11 @@ He marries her, but back in the city a sage’s curse makes him forget; she come
 
 ## IV
 
-What keeps The Garland in the Hermitage alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Tellers of The Garland in the Hermitage often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
-Nothing breaks all at once. In The Garland in the Hermitage, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+The turn in The Garland in the Hermitage is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
 
 ## VI
 
@@ -26,20 +26,22 @@ A ring restores his memory, and she bears his child in heaven. The story does no
 
 ## VII
 
-Later tellers turn The Garland in the Hermitage into a play. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a sung episode at a temple fair is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
+The people who tell The Garland in the Hermitage are rarely the people who lived it. They shape it into a play and choose details according to their own time; a sung episode at a temple fair keeps only the chosen part. The completeness we read today is an edge someone else repaired.
 
 ## VIII
 
-Reread The Garland in the Hermitage, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
+Read The Garland in the Hermitage again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
 
 ## IX
 
-To read The Garland in the Hermitage today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
+The Garland in the Hermitage survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
 
 ## X
 
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Garland in the Hermitage be different? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Garland in the Hermitage alive.
+One question remains: if the year were different, if the street were different, if the person speaking were different, would The Garland in the Hermitage end another way? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Garland in the Hermitage alive.
 
 ## XI
 
-So what The Garland in the Hermitage leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Garland in the Hermitage is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The Garland in the Hermitage leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Garland in the Hermitage is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+
+The ring fell into the water while Shakuntala was crossing the river. She did not hear it drop; she only saw her reflection tremble on the surface. Years later, when a fisherman cut it from a fish, the name inside had been worn by the water to a single stroke.

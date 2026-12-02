@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "陆游《钗头凤》；周密《齐东野语》",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=%E9%99%86%E6%B8%B8%E3%80%8A%E9%92%97%E5%A4%B4%E5%87%A4%E3%80%8B%EF%BC%9B%E5%91%A8%E5%AF%86%E3%80%8A%E9%BD%90%E4%B8%9C%E9%87%8E%E8%AF%AD%E3%80%8B",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,18 +38,25 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: garden",
       "url": "https://www.metmuseum.org/art/collection/search?q=garden",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-151033-lu-you-tangwan",
+    "cma-679106-lu-you-tangwan",
+    "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden",
+    "Cleveland Museum of Art, CC0: Drinking Wine in Autumn, Chanting Poems in Winter",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

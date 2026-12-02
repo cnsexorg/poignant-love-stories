@@ -2,35 +2,35 @@
 
 ## I
 
-In China, in 760—this is the setting of The Thatched Cottage, not a date in an archive. The narrative begins with a small moment: By the Huanhua Stream in Chengdu, Du Fu builds a thatched cottage; the wind tears off the roof. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+The Thatched Cottage is a poem, set in China in 760. It begins with an ordinary moment: By the Huanhua Stream in Chengdu, Du Fu builds a thatched cottage; the wind tears off the roof. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-The Thatched Cottage is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+The world inside The Thatched Cottage has rules, but they are the rules of a a poem, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. homeland is shaped by that arrangement.
 
 ## III
 
-He writes, “how can I get a great house of ten thousand rooms,” and writes that he is cold in the rain. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Thatched Cottage is not whether they dared, but whether there was anywhere left to stand after daring. For The Thatched Cottage, that is where the ordinary and the irreversible meet.
+He writes, “how can I get a great house of ten thousand rooms,” and writes that he is cold in the rain. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Thatched Cottage, that is where the ordinary and the irreversible meet.
 
 ## IV
 
-Tellers of The Thatched Cottage often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+What keeps The Thatched Cottage alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
-The turn in The Thatched Cottage is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+Nothing breaks all at once. In The Thatched Cottage, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
 
 ## VI
 
-After he leaves, the cottage is repaired again and again; now it is a park. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+After he leaves, the cottage is repaired again and again; now it is a park. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 
-Later tellers turn The Thatched Cottage into a poem. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
+The people who tell The Thatched Cottage are rarely the people who lived it. They shape it into a poem and choose details according to their own time; a line in a local gazetteer keeps only the chosen part. The completeness we read today is an edge someone else repaired.
 
 ## VIII
 
-Reread The Thatched Cottage, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Memory here is not looking back but labor: the living must finish the sentence the dead could not. Later readers laugh at them because later readers stand in a wider room.
+Read The Thatched Cottage again, and the ending matters less than the reason they found in 760, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
 
 ## IX
 
@@ -38,8 +38,10 @@ To read The Thatched Cottage today is to read an old place reordered by old rule
 
 ## X
 
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Thatched Cottage be different? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Thatched Cottage alive.
+If the hour were different, if the messenger were different, would The Thatched Cottage have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Thatched Cottage alive.
 
 ## XI
 
-The Thatched Cottage leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Memory here is not looking back but labor: the living must finish the sentence the dead could not. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Thatched Cottage is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+What stays from The Thatched Cottage is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Thatched Cottage is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+
+The thatched roof was repaired three times. The last repair used old reeds gathered by the river, darker than the rest. On windy nights Du Fu would move the children toward the inside of the bed and get up to hold down the lifted corner. Once he heard someone in the distance singing a poem he had written years before; the tune had already changed.

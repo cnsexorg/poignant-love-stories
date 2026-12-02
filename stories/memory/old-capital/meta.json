@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "川端康成《古都》",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=%E5%B7%9D%E7%AB%AF%E5%BA%B7%E6%88%90%E3%80%8A%E5%8F%A4%E9%83%BD%E3%80%8B",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,14 +36,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
+  "image_ids": [
+    "cma-707624-old-capital",
+    "cma-148698-old-capital",
+    "cma-147591-old-capital"
+  ],
   "image_plan": [
-    "image pending"
+    "Cleveland Museum of Art, CC0: Viewing Cherry Blossoms at Gotenyama",
+    "Cleveland Museum of Art, CC0: Sunset over Autumn Mountains",
+    "Cleveland Museum of Art, CC0: Seated Buddha (lotus pedestal)"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

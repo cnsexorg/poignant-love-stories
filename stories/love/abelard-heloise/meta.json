@@ -23,8 +23,8 @@
       "type": "memoir",
       "primary": true,
       "citation": "Abelard and Heloise, Letters",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Abelard%20and%20Heloise%2C%20Letters",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,24 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: teacher",
-      "url": "https://www.metmuseum.org/art/collection/search?q=teacher",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-338013-dido-departure",
-    "met-335932-dido-farewell",
-    "met-460190-dido-welcome"
+    "cma-167942-abelard-heloise",
+    "cma-132038-abelard-heloise",
+    "cma-128363-abelard-heloise"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Letters from My Windmill:The Diligence of Beaucaire ",
+    "Cleveland Museum of Art, CC0: Single Leaf from a Decretum by Gratian: Decorated Initial Q[uidam habens filium obtulit] and Quadruple Arcade with Concordance of Greek and Latin Alphabets ",
+    "Cleveland Museum of Art, CC0: Villerville Seen from Le Ratier"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "content_note",
+  "content_note_zh": "故事涉及阉割与宗教迫害，以概述处理，不描写身体细节。",
+  "content_note_en": "The story involves castration and religious persecution, summarized without physical detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

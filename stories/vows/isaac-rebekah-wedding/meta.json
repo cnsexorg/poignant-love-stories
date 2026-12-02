@@ -23,8 +23,8 @@
       "type": "myth",
       "primary": true,
       "citation": "Genesis 24",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=Genesis%2024",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -36,20 +36,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: well",
-      "url": "https://www.metmuseum.org/art/collection/search?q=well",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-455041-layla-school",
-    "met-446291-layla-desert",
-    "met-843752-layla-kalighat"
+    "cma-143796-isaac-rebekah-wedding",
+    "cma-155583-isaac-rebekah-wedding",
+    "cma-144115-isaac-rebekah-wedding"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Fragment",
+    "Cleveland Museum of Art, CC0: \"Foundation Nail\" of Gudea",
+    "Cleveland Museum of Art, CC0: Decorative Plaque: Man; and Griffin in Combat"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

@@ -2,15 +2,15 @@
 
 ## I
 
-In Africa in a period the sources leave deliberately vague, The Ancestors’ Yard begins to be told. It does not pretend to be a document: Behind the village courtyard, the ancestors’ graves stand in a row; each has a stone. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The Ancestors’ Yard is a folktale, set in Africa in a period the sources leave deliberately vague. It begins with an ordinary moment: Behind the village courtyard, the ancestors’ graves stand in a row; each has a stone. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-The world inside The Ancestors’ Yard has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. kinship is shaped by that arrangement.
+The Ancestors’ Yard is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
-After every harvest the village eats here; the first bite is thrown on the ground. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Ancestors’ Yard is not whether they dared, but whether there was anywhere left to stand after daring. For The Ancestors’ Yard, that is where the ordinary and the irreversible meet.
+After every harvest the village eats here; the first bite is thrown on the ground. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Ancestors’ Yard, that is where the ordinary and the irreversible meet.
 
 ## IV
 
@@ -18,7 +18,7 @@ Tellers of The Ancestors’ Yard often add one small, unnamed object at the edge
 
 ## V
 
-Nothing breaks all at once. In The Ancestors’ Yard, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+The turn in The Ancestors’ Yard is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
 
 ## VI
 
@@ -30,7 +30,7 @@ The people who tell The Ancestors’ Yard are rarely the people who lived it. Th
 
 ## VIII
 
-Reread The Ancestors’ Yard, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Memory here is not looking back but labor: the living must finish the sentence the dead could not. Later readers laugh at them because later readers stand in a wider room.
+Read The Ancestors’ Yard to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Memory here is not looking back but labor: the living must finish the sentence the dead could not. This is not an excuse, only a map of the boundary they stood inside.
 
 ## IX
 
@@ -38,8 +38,10 @@ To read The Ancestors’ Yard today is to read an old place reordered by old rul
 
 ## X
 
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Ancestors’ Yard be different? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Ancestors’ Yard alive.
+One question remains: if the year were different, if the street were different, if the person speaking were different, would The Ancestors’ Yard end another way? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Ancestors’ Yard alive.
 
 ## XI
 
 What stays from The Ancestors’ Yard is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Ancestors’ Yard is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+
+The graves in the courtyard do not stand in a neat row. The oldest has half collapsed, and grass grows through its bricks. Each year, the living set out the offerings and then speak the names in order. By the last name, someone has always forgotten the face, and so the story begins again from the beginning.

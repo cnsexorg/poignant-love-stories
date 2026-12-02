@@ -2,19 +2,19 @@
 
 ## I
 
-The Butterfly Grave is a folktale, set in China around the 4th century. It begins with an ordinary moment: At a grave in Ningbo, two butterflies rise from the grass; people say they are Liang Shanbo and Zhu Yingtai. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+In China around the 4th century, The Butterfly Grave begins to be told. It does not pretend to be a document: At a grave in Ningbo, two butterflies rise from the grass; people say they are Liang Shanbo and Zhu Yingtai. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The Butterfly Grave is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+The world inside The Butterfly Grave has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
-The grave is empty; when Zhu Yingtai jumped in, it opened and closed. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Butterfly Grave, that is where the ordinary and the irreversible meet.
+The grave is empty; when Zhu Yingtai jumped in, it opened and closed. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Butterfly Grave is not whether they dared, but whether there was anywhere left to stand after daring. For The Butterfly Grave, that is where the ordinary and the irreversible meet.
 
 ## IV
 
-Tellers of The Butterfly Grave often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+What keeps The Butterfly Grave alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -34,12 +34,16 @@ Read The Butterfly Grave again, and the ending matters less than the reason they
 
 ## IX
 
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Butterfly Grave today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
+The Butterfly Grave survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
 
 ## X
 
-If the hour were different, if the messenger were different, would The Butterfly Grave have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Butterfly Grave alive.
+Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Butterfly Grave be different? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Butterfly Grave alive.
 
 ## XI
 
-So what The Butterfly Grave leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Butterfly Grave is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The Butterfly Grave leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Memory here is not looking back but labor: the living must finish the sentence the dead could not. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Butterfly Grave is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+
+Every spring two thin grasses grow from the crack in the tombstone, one facing east and one west; when the wind rises they twist together. The village children say they are the antennae of two butterflies. The old people do not correct them. They only wipe the dew from the leaves onto their eyelids and say it lets them see people from long ago.
+
+After the rain, the wet marks on the tombstone slowly dried, as if someone had wiped them with a finger.

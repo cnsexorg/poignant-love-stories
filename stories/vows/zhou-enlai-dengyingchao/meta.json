@@ -23,8 +23,8 @@
       "type": "memoir",
       "primary": true,
       "citation": "《周恩来邓颖超通信选集》",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=%E3%80%8A%E5%91%A8%E6%81%A9%E6%9D%A5%E9%82%93%E9%A2%96%E8%B6%85%E9%80%9A%E4%BF%A1%E9%80%89%E9%9B%86%E3%80%8B",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: letters",
       "url": "https://www.metmuseum.org/art/collection/search?q=letters",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-95173-zhou-enlai-dengyingchao",
+    "cma-132908-zhou-enlai-dengyingchao",
+    "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Hollow Tile:  Lintel from Tomb-Chamber Doorway",
+    "Cleveland Museum of Art, CC0: Landscape after Guo Zhongshu",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "《海棠与信》的背景是中国·天津的冲突与迁徙，涉及死亡的部分以概述处理。",
+  "content_note_en": "\"Begonias and Letters\" takes place amid war and loss; the violent passages are summarized rather than depicted.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

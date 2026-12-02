@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "《红楼梦》第九十七回",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=%E3%80%8A%E7%BA%A2%E6%A5%BC%E6%A2%A6%E3%80%8B%E7%AC%AC%E4%B9%9D%E5%8D%81%E4%B8%83%E5%9B%9E",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: wedding",
       "url": "https://www.metmuseum.org/art/collection/search?q=wedding",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-145937-baoyu-baochai-wedding",
+    "cma-127666-baoyu-baochai-wedding",
+    "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Vase with Golden Pheasants",
+    "Cleveland Museum of Art, CC0: Wedding Cap",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "《金玉良缘》把中国·金陵的丧亲之痛放在故事背后，相关段落以克制笔触带过，不展开死亡场景。",
+  "content_note_en": "\"The Golden and Jade Match\" treats the loss of family and friends as background; the narrative stays restrained and does not describe death in detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

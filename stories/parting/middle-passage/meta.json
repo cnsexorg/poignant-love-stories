@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "Olaudah Equiano, The Interesting Narrative; slave ship records",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Olaudah%20Equiano%2C%20The%20Interesting%20Narrative%3B%20slave%20ship%20records",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,18 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
-  "image_plan": [
-    "image pending"
+  "image_ids": [
+    "cma-107006-middle-passage",
+    "cma-147840-middle-passage",
+    "cma-157555-middle-passage"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: The Slavery in the North",
+    "Cleveland Museum of Art, CC0: Figure (kiteki)",
+    "Cleveland Museum of Art, CC0: Royal Belt (yet)"
+  ],
+  "sensitivity": "content_note",
+  "content_note_zh": "故事涉及大西洋奴隶贸易与人口贩卖的历史，以概述和纪念性笔触处理，不描写暴力细节。",
+  "content_note_en": "The story engages the history of the Atlantic slave trade and trafficking, handled in summary and commemorative terms without graphic detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

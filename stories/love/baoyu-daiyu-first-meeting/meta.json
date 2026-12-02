@@ -22,8 +22,8 @@
       "type": "literature",
       "primary": true,
       "citation": "《红楼梦》第三回",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=%E3%80%8A%E7%BA%A2%E6%A5%BC%E6%A2%A6%E3%80%8B%E7%AC%AC%E4%B8%89%E5%9B%9E",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -35,20 +35,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: first-sight",
-      "url": "https://www.metmuseum.org/art/collection/search?q=first-sight",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-679111-baoyu-daiyu-first-meeting",
+    "cma-711653-baoyu-daiyu-first-meeting",
+    "cma-152835-baoyu-daiyu-first-meeting"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Music in the Jade Palace",
+    "Cleveland Museum of Art, CC0: Jade Belt Bridge, Beijing",
+    "Cleveland Museum of Art, CC0: Frieze Fragment with Chariot Procession"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

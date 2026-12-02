@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "孟棨《本事诗》",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=%E5%AD%9F%E6%A3%A8%E3%80%8A%E6%9C%AC%E4%BA%8B%E8%AF%97%E3%80%8B",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,20 +36,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: Peach blossom",
-      "url": "https://www.metmuseum.org/art/collection/search?q=Peach%20blossom",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-161705-cuihu-renmian",
+    "cma-95145-cuihu-renmian",
+    "cma-151987-cuihu-renmian"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Cleansing Medicinal Herbs in the Stream on a Spring Day",
+    "Cleveland Museum of Art, CC0: Hollow Tile:  Column from Tomb-Chamber Doorway",
+    "Cleveland Museum of Art, CC0: Ten Bamboo Studio Painting and Calligraphy Handbook (Shizhuzhai shuhua pu):  Plum Blossoms"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

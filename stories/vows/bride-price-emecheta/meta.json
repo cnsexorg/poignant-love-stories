@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "Buchi Emecheta, The Bride Price",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Buchi%20Emecheta%2C%20The%20Bride%20Price",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,18 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
+  "image_ids": [
+    "cma-172586-bride-price-emecheta",
+    "cma-168429-bride-price-emecheta",
+    "cma-161005-bride-price-emecheta"
+  ],
   "image_plan": [
-    "image pending"
+    "Cleveland Museum of Art, CC0: Shrine Figure (Ikenga)",
+    "Cleveland Museum of Art, CC0: Figure (kgöngwana-tshingwana/Ngwana sehô)",
+    "Cleveland Museum of Art, CC0: Belt (Hizam)"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "《彩礼》以尼日利亚·拉各斯为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
+  "content_note_en": "\"The Bride Price\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

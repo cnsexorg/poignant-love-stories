@@ -23,8 +23,8 @@
       "type": "oral",
       "primary": true,
       "citation": "《孟姜女哭长城》民间传说",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=%E3%80%8A%E5%AD%9F%E5%A7%9C%E5%A5%B3%E5%93%AD%E9%95%BF%E5%9F%8E%E3%80%8B%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: wall",
       "url": "https://www.metmuseum.org/art/collection/search?q=wall",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-679377-meng-jiangnu",
+    "cma-145339-meng-jiangnu",
+    "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Plum and Camellia in a Bronze Vase",
+    "Cleveland Museum of Art, CC0: Camel with Rider (Tomb Figure)",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "《哭长城》写的是中国·长城的一段关系，丧亲与哀悼在其中若隐若现；叙述只保留情感轮廓，不描写死亡细节。",
+  "content_note_en": "In \"The Wall Came Down\", farewell and mourning shape the story. Passages involving death are summarized rather than depicted.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

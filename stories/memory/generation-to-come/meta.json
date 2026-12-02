@@ -23,8 +23,8 @@
       "type": "myth",
       "primary": true,
       "citation": "Genesis 15",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=Genesis%2015",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -36,20 +36,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: promise",
-      "url": "https://www.metmuseum.org/art/collection/search?q=promise",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-455041-layla-school",
-    "met-446291-layla-desert",
-    "met-843752-layla-kalighat"
+    "cma-126740-generation-to-come",
+    "cma-144162-generation-to-come",
+    "cma-154651-generation-to-come"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Fragment with Octagons and Four-Pointed Stars",
+    "Cleveland Museum of Art, CC0: Decorative Plaque: Cow Nursing Its Calf",
+    "Cleveland Museum of Art, CC0: Lioness"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

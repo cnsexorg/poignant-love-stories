@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "Palestinian oral histories, 1948",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Palestinian%20oral%20histories%2C%201948",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,20 +36,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: village",
-      "url": "https://www.metmuseum.org/art/collection/search?q=village",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-455041-layla-school",
-    "met-446291-layla-desert",
-    "met-843752-layla-kalighat"
+    "cma-127924-deserted-village",
+    "cma-117487-deserted-village",
+    "cma-95126-deserted-village"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Fragment with gold leaf lions",
+    "Cleveland Museum of Art, CC0: Balustrade Fragment with Animals from the residence of Hajji Hasan ibn Ibrahim ibn Muhammad",
+    "Cleveland Museum of Art, CC0: Wall Tile with a Man Carrying a Wine Bottle"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

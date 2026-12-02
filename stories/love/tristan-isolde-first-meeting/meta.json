@@ -23,8 +23,8 @@
       "type": "oral",
       "primary": true,
       "citation": "Gottfried von Strassburg, Tristan",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=Gottfried%20von%20Strassburg%2C%20Tristan",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -38,18 +38,25 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: first-sight",
       "url": "https://www.metmuseum.org/art/collection/search?q=first-sight",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-338013-dido-departure",
-    "met-335932-dido-farewell",
-    "met-460190-dido-welcome"
+    "cma-667888-tristan-isolde-first-meeting",
+    "cma-145941-tristan-isolde-first-meeting",
+    "met-338013-dido-departure"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: The Bridge of Boats and Fort from Khairabad",
+    "Cleveland Museum of Art, CC0: Malagan Memorial Festival Pole",
+    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

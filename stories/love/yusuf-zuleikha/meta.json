@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "Jami, Yusuf and Zuleikha; Qur’an 12",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Jami%2C%20Yusuf%20and%20Zuleikha%3B%20Qur%E2%80%99an%2012",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,20 +36,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: dream",
-      "url": "https://www.metmuseum.org/art/collection/search?q=dream",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-455041-layla-school",
-    "met-446291-layla-desert",
-    "met-843752-layla-kalighat"
+    "cma-135579-yusuf-zuleikha",
+    "cma-124071-yusuf-zuleikha",
+    "cma-125573-yusuf-zuleikha"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Roundels with Hunters",
+    "Cleveland Museum of Art, CC0: Luster Dish with Polo Player",
+    "Cleveland Museum of Art, CC0: An Episode from the Story of the Sasanian King Khusrau and His Beloved Shirin, from a Khamsa (Quintet) of Nizami (1141–1209) (verso); Persian verses from a Haft Awrang (Seven Thrones) of Jami (d. 1492) (recto)"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "Abul Fazl, Akbarnama; Mughal court histories",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Abul%20Fazl%2C%20Akbarnama%3B%20Mughal%20court%20histories",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: marriage",
       "url": "https://www.metmuseum.org/art/collection/search?q=marriage",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-37955-rama-hermitage",
-    "met-72821-rama-rumal",
-    "met-38551-rama-ivory"
+    "cma-148767-akbar-jodha",
+    "cma-142033-akbar-jodha",
+    "met-37955-rama-hermitage"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: The Marriage of Pradyumna and Rukmavati, page from a Bhagavata Purana",
+    "Cleveland Museum of Art, CC0: Surya, the Sun God",
+    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "故事涉及跨宗教婚姻与宫廷政治，以历史语境处理。",
+  "content_note_en": "The story involves interfaith marriage and court politics, handled in historical context.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

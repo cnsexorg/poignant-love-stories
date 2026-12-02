@@ -23,8 +23,8 @@
       "type": "memoir",
       "primary": true,
       "citation": "Irish emigrant letters; Great Famine archives",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Irish%20emigrant%20letters%3B%20Great%20Famine%20archives",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: famine",
       "url": "https://www.metmuseum.org/art/collection/search?q=famine",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-340717-hector-farewell",
-    "met-467680-hector-priam",
-    "met-209062-hector-pyre"
+    "cma-523238-irish-emigrant",
+    "cma-124875-irish-emigrant",
+    "met-340717-hector-farewell"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: George Clavering Cowper, 3rd Earl Cowper",
+    "Cleveland Museum of Art, CC0: Diana",
+    "The Metropolitan Museum of Art, CC0: Hector taking leave of Andromache: the Fright of Astyanax"
   ],
-  "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "sensitivity": "content_note",
+  "content_note_zh": "故事涉及饥荒、围困与平民苦难，以概述处理，不描写饥饿或死亡细节。",
+  "content_note_en": "The story involves famine, siege, and civilian suffering, summarized without graphic detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

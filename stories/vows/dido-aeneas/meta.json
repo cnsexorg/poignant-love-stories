@@ -11,7 +11,14 @@
   "year_label": "公元前 1 世纪史诗；传说约公元前 12 世纪",
   "bond": "romantic",
   "form": "epic",
-  "motifs": ["cave", "marriage", "departure", "pyre", "curse", "empire"],
+  "motifs": [
+    "cave",
+    "marriage",
+    "departure",
+    "pyre",
+    "curse",
+    "empire"
+  ],
   "source_type": "literature",
   "sources": [
     {
@@ -50,9 +57,17 @@
       "note": "十六世纪意大利彩陶盘，表现狄多迎接埃涅阿斯父子。"
     }
   ],
-  "image_ids": ["met-338013-dido-departure", "met-335932-dido-farewell", "met-460190-dido-welcome"],
-  "image_plan": ["departure-news", "farewell", "welcome"],
-  "sensitivity": "mention",
+  "image_ids": [
+    "met-338013-dido-departure",
+    "met-335932-dido-farewell",
+    "met-460190-dido-welcome"
+  ],
+  "image_plan": [
+    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?",
+    "The Metropolitan Museum of Art, CC0: Aeneas's Farewell to Dido",
+    "The Metropolitan Museum of Art, CC0: Dish: Queen Dido of Carthage welcomes Aeneas and his son"
+  ],
+  "sensitivity": "content_note",
   "content_note_zh": "故事包含自杀与火葬堆描写；本文以文学分析为主，不描写具体自伤细节。",
   "content_note_en": "This story mentions suicide and a funeral pyre; the essay focuses on literary interpretation rather than graphic detail.",
   "status": "published",

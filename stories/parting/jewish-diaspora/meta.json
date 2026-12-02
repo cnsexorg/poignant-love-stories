@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "Jewish expulsion records; Diaspora memoirs",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Jewish%20expulsion%20records%3B%20Diaspora%20memoirs",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,24 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: expulsion",
-      "url": "https://www.metmuseum.org/art/collection/search?q=expulsion",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-455041-layla-school",
-    "met-446291-layla-desert",
-    "met-843752-layla-kalighat"
+    "cma-123432-jewish-diaspora",
+    "cma-120400-jewish-diaspora",
+    "cma-127145-jewish-diaspora"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Bahram Gur Arrives at the House of a Merchant, text page (recto); Bahram Gur Slays a Dragon (verso), from a Shahnama (Book of Kings) of Firdausi (940–1019 or 1025), known as the Great Mongol Shahnama",
+    "Cleveland Museum of Art, CC0: Ibex Eating",
+    "Cleveland Museum of Art, CC0: Section of Silk Fabric with Falconers Amid Rose Bushes"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "故事涉及宗教或政治迫害，以概述处理。",
+  "content_note_en": "The story involves religious or political persecution, handled in summary.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

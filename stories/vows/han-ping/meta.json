@@ -23,8 +23,8 @@
       "type": "oral",
       "primary": true,
       "citation": "干宝《搜神记》",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=%E5%B9%B2%E5%AE%9D%E3%80%8A%E6%90%9C%E7%A5%9E%E8%AE%B0%E3%80%8B",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -38,22 +38,29 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: tree",
       "url": "https://www.metmuseum.org/art/collection/search?q=tree",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-712133-han-ping",
+    "cma-161428-han-ping",
+    "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Portrait of a Man at Nanking Tombs/Stone Warriors",
+    "Cleveland Museum of Art, CC0: Tomb Guardian with Human Face",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "content_note_zh": "故事涉及暴力与死亡，相关情节以概述处理，不描写血腥细节。",
+  "content_note_en": "The story involves violence and death; these episodes are summarized rather than described graphically.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

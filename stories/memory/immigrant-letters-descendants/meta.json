@@ -23,8 +23,8 @@
       "type": "memoir",
       "primary": true,
       "citation": "Immigrant family archives; Ellis Island records",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=Immigrant%20family%20archives%3B%20Ellis%20Island%20records",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,14 +36,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
+  "image_ids": [
+    "cma-172558-immigrant-letters-descendants",
+    "cma-171296-immigrant-letters-descendants",
+    "cma-123238-immigrant-letters-descendants"
+  ],
   "image_plan": [
-    "image pending"
+    "Cleveland Museum of Art, CC0: Somebody's Luggage (Miniature Wedding Album of Tom Thumb and Lavinia Warren)",
+    "Cleveland Museum of Art, CC0: Vale of Kashmir",
+    "Cleveland Museum of Art, CC0: Dancing Children"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

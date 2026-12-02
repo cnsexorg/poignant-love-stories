@@ -23,8 +23,8 @@
       "type": "oral",
       "primary": true,
       "citation": "North American oral tradition, rainbow bridge tales",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=North%20American%20oral%20tradition%2C%20rainbow%20bridge%20tales",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -36,14 +36,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
+  "image_ids": [
+    "cma-122732-rainbow-bridge",
+    "cma-125058-rainbow-bridge",
+    "cma-103793-rainbow-bridge"
+  ],
   "image_plan": [
-    "image pending"
+    "Cleveland Museum of Art, CC0: Brooklyn Bridge, New York",
+    "Cleveland Museum of Art, CC0: The Clove - A Storm Scene in the Catskill Mountains",
+    "Cleveland Museum of Art, CC0: Portrait of a Man"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

@@ -23,8 +23,8 @@
       "type": "history",
       "primary": true,
       "citation": "John Ehle, Trail of Tears; Cherokee oral history",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=John%20Ehle%2C%20Trail%20of%20Tears%3B%20Cherokee%20oral%20history",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -36,18 +36,24 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access",
-      "url": "https://www.metmuseum.org/",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
-  "image_ids": [],
-  "image_plan": [
-    "image pending"
+  "image_ids": [
+    "cma-93014-trail-of-tears",
+    "cma-109239-trail-of-tears",
+    "cma-136837-trail-of-tears"
   ],
-  "sensitivity": "mention",
-  "content_note_zh": "故事涉及死亡、暴力或战争。",
-  "content_note_en": "The story includes death, violence, or war.",
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: View of Schroon Mountain, Essex County, New York, After a Storm",
+    "Cleveland Museum of Art, CC0: A Winter Sky",
+    "Cleveland Museum of Art, CC0: Eye"
+  ],
+  "sensitivity": "content_note",
+  "content_note_zh": "故事涉及强制迁移、殖民扩张与族群苦难，以概述处理，不描写暴力细节。",
+  "content_note_en": "The story involves forced removal, colonial expansion, and communal suffering, summarized without graphic detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

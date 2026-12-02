@@ -11,7 +11,14 @@
   "year_label": "欧里庇得斯《美狄亚》公元前 431 年首演",
   "bond": "romantic",
   "form": "drama",
-  "motifs": ["golden-fleece", "betrayal", "children", "exile", "sword", "fire"],
+  "motifs": [
+    "golden-fleece",
+    "betrayal",
+    "children",
+    "exile",
+    "sword",
+    "fire"
+  ],
   "source_type": "literature",
   "sources": [
     {
@@ -50,8 +57,16 @@
       "note": "铜版画，表现美狄亚持剑逃离、伊阿宋追赶；用于结局的图像传统。"
     }
   ],
-  "image_ids": ["met-435713-medea-disillusioned", "met-787840-medea-embarks", "met-787846-medea-flees"],
-  "image_plan": ["abandonment", "departure", "flight"],
+  "image_ids": [
+    "met-435713-medea-disillusioned",
+    "met-787840-medea-embarks",
+    "met-787846-medea-flees"
+  ],
+  "image_plan": [
+    "The Metropolitan Museum of Art, CC0: The Disillusioned Medea",
+    "The Metropolitan Museum of Art, CC0: Medea Embarks with Jason",
+    "The Metropolitan Museum of Art, CC0: Medea Flees from Jason"
+  ],
   "sensitivity": "content_note",
   "content_note_zh": "故事包含配偶背叛、投毒与杀害亲生子女的情节，文中有概述但不作细节描写。",
   "content_note_en": "The story includes betrayal, poisoning, and the killing of children. It is summarized, not graphically described.",

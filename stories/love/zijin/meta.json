@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "《诗经·郑风·子衿》",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=%E3%80%8A%E8%AF%97%E7%BB%8F%C2%B7%E9%83%91%E9%A3%8E%C2%B7%E5%AD%90%E8%A1%BF%E3%80%8B",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,18 +38,25 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: waiting",
       "url": "https://www.metmuseum.org/art/collection/search?q=waiting",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
+    "cma-396870-zijin",
+    "cma-132923-zijin",
+    "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: View of Changmen Gate in Suzhou",
+    "Cleveland Museum of Art, CC0: Landscape Album in Various Styles: Shibiao Waiting for the Moon",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

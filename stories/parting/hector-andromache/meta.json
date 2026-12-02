@@ -11,7 +11,14 @@
   "year_label": "约公元前 8 世纪史诗成形；战争传说约公元前 12 世纪",
   "bond": "family",
   "form": "epic",
-  "motifs": ["walls", "helmet", "child", "war", "farewell", "enslavement"],
+  "motifs": [
+    "walls",
+    "helmet",
+    "child",
+    "war",
+    "farewell",
+    "enslavement"
+  ],
   "source_type": "literature",
   "sources": [
     {
@@ -50,11 +57,19 @@
       "note": "十九世纪大理石浮雕，表现赫克托耳火葬与安德洛玛刻哀悼；用于葬礼场景的后世接受。"
     }
   ],
-  "image_ids": ["met-340717-hector-farewell", "met-467680-hector-priam", "met-209062-hector-pyre"],
-  "image_plan": ["farewell", "counsel", "funeral"],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "image_ids": [
+    "met-340717-hector-farewell",
+    "met-467680-hector-priam",
+    "met-209062-hector-pyre"
+  ],
+  "image_plan": [
+    "The Metropolitan Museum of Art, CC0: Hector taking leave of Andromache: the Fright of Astyanax",
+    "The Metropolitan Museum of Art, CC0: Andromache and Priam Urging Hector Not to Go to War",
+    "The Metropolitan Museum of Art, CC0: Hector lying on his funeral pyre"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "《城墙上的告别》写特洛伊（今土耳其希萨利克）在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",
+  "content_note_en": "In \"The Farewell on the Wall\", war, death, and displacement form the background. The narrative summarizes these passages and does not describe combat in detail.",
   "status": "published",
   "score": 95,
   "published_at": "2026-12-02"

@@ -23,8 +23,8 @@
       "type": "literature",
       "primary": true,
       "citation": "William Shakespeare, The Merchant of Venice",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://openlibrary.org/search?q=William%20Shakespeare%2C%20The%20Merchant%20of%20Venice",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
     },
     {
       "type": "history",
@@ -38,18 +38,25 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art collection search: window",
       "url": "https://www.metmuseum.org/art/collection/search?q=window",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-435713-medea-disillusioned",
-    "met-787840-medea-embarks",
-    "met-787846-medea-flees"
+    "cma-170436-jessica-lorenzo",
+    "cma-132367-jessica-lorenzo",
+    "met-435713-medea-disillusioned"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Portrait of Philip II, King of Spain ",
+    "Cleveland Museum of Art, CC0: Virgin and Child Enthroned",
+    "The Metropolitan Museum of Art, CC0: The Disillusioned Medea"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

@@ -23,8 +23,8 @@
       "type": "myth",
       "primary": true,
       "citation": "Genesis 21; Islamic tradition, Zamzam",
-      "url": "",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。"
+      "url": "https://archive.org/search?query=Genesis%2021%3B%20Islamic%20tradition%2C%20Zamzam",
+      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
     },
     {
       "type": "history",
@@ -36,20 +36,20 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: desert",
-      "url": "https://www.metmuseum.org/art/collection/search?q=desert",
-      "note": "图片与物质文化参考；具体藏品信息见图片记录。"
+      "citation": "Cleveland Museum of Art, Open Access",
+      "url": "https://clevelandart.org/",
+      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
     }
   ],
   "image_ids": [
-    "met-455041-layla-school",
-    "met-446291-layla-desert",
-    "met-843752-layla-kalighat"
+    "cma-146022-ishmael-descendants",
+    "cma-122979-ishmael-descendants",
+    "cma-114268-ishmael-descendants"
   ],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "Cleveland Museum of Art, CC0: Fragment with Senmurvs",
+    "Cleveland Museum of Art, CC0: Saluting Protective Spirit",
+    "Cleveland Museum of Art, CC0: Qur'an Manuscript Folio (recto)"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
