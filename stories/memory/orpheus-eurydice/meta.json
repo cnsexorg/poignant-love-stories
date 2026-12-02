@@ -13,7 +13,7 @@
   "form": "myth",
   "motifs": [
     "underworld",
-    "music",
+    "lyre",
     "looking-back",
     "snake",
     "second-death",
@@ -22,39 +22,32 @@
   "source_type": "myth",
   "sources": [
     {
-      "type": "literature",
+      "type": "myth",
       "primary": true,
       "citation": "Ovid, Metamorphoses, Book 10, translated by Sir Samuel Garth, John Dryden, et al., Internet Classics Archive",
       "url": "https://classics.mit.edu/Ovid/metam.10.tenth.html",
-      "note": "俄耳甫斯与欧律狄刻故事的主要文本依据：婚礼凶兆、蛇咬、下冥界、回头的动机与第二次死亡。"
+      "note": "俄耳甫斯与欧律狄刻故事的主要文本依据：婚礼蛇咬、下冥界、冥王条件、洞口回头与第二次死亡。"
     },
     {
-      "type": "literature",
+      "type": "myth",
       "primary": true,
       "citation": "Virgil, Georgics, Book 4, translated by J. W. MacKail, Internet Classics Archive",
       "url": "https://classics.mit.edu/Virgil/georgics.4.iv.html",
-      "note": "另一传统：欧律狄刻责备俄耳甫斯“疯狂”，但说她不再恨他；用于比较两个版本的差异。"
+      "note": "另一传统：欧律狄刻责备俄耳甫斯“疯狂”，但说她不再恨他；用于核对两版情节差异。"
     },
     {
-      "type": "literature",
+      "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Orpheus', Greek mythology",
       "url": "https://www.britannica.com/topic/Orpheus-Greek-mythology",
-      "note": "概述俄耳甫斯的身世、音乐、下冥界与死亡；用于核对基本情节。"
+      "note": "概述俄耳甫斯的身世、音乐、下冥界与死后头颅漂流莱斯博斯岛；用于核对基本情节。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Marcantonio Raimondi, Orpheus and Eurydice, ca. 1500–1506, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/342621",
-      "note": "文艺复兴版画，表现俄耳甫斯与欧律狄刻在冥界边缘；用于视觉传统。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Story of Orpheus and Eurydice, early 17th century tapestry, The Metropolitan Museum of Art",
-      "url": "https://www.metmuseum.org/art/collection/search/227451",
-      "note": "十七世纪挂毯，表现俄耳甫斯在冥王冥后面前弹琴；用于后世图像叙事。"
+      "note": "文艺复兴版画，表现俄耳甫斯与欧律狄刻在冥界边缘；作为同文化圈图像参照。"
     }
   ],
   "image_ids": [
@@ -71,6 +64,6 @@
   "content_note_zh": "《回头之前》写的是色雷斯与冥界（传说）的一段关系，丧亲与哀悼在其中若隐若现；叙述只保留情感轮廓，不描写死亡细节。",
   "content_note_en": "In \"Before the Turning\", farewell and mourning shape the story. Passages involving death are summarized rather than depicted.",
   "status": "published",
-  "score": 96,
+  "score": 92,
   "published_at": "2026-12-02"
 }

@@ -1,45 +1,21 @@
 # Ten Years, Life and Death
 
-## I
+On the twentieth night of the first lunar month, Su Shi woke in his quarters at Mizhou. Wind pushed hard against the window paper; the shadow of a bare tree in the courtyard swayed across it, back and forth. The oil in the lamp was nearly spent, the wick tipped with a dead flower of light, the flame a dull yellow that touched the wall by the bed with a patch of warm red. He reached toward the bundle at his pillow and his fingers found the old bronze mirror. Its rim was rubbed smooth; the auspicious beasts chased across the back had worn almost beyond reading. The warmth had gone out of the bedding, and his back lay cold against the mat. He sat up, felt for his boots on the floor, and the earthen floor drew the night chill up through the soles.
 
-In China, in 1075—this is the setting of Ten Years, Life and Death, not a date in an archive. The narrative begins with a small moment: In Mizhou, Su Shi dreams of Wang Fu; she sits at the small window, dressing her hair. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Wang Fu, whom he married at nineteen, was a girl from his own hometown, Meishan. She came to the household at sixteen. She was quiet by nature. While he read, she sat beside him, and most passages he went through she kept in mind. Sometimes, after he had entertained callers outside and come back repeating what one man had said, she listened and then warned him that the speaker had his own bias and could not be trusted fully. Life in Meishan moved slowly. Trees grew in the courtyard, books lay spread on the desk, the mirror stood at one corner of the dressing table, and each morning when she combed her hair the glass caught the light first. When he came home from office and told what had passed in the yamen, she kept her head down at the mending, lifting her eyes only at the parts that mattered.
 
-## II
+In the second year of Zhiping, Wang Fu died, at twenty-seven. Her coffin was carried home to Meishan and laid in the family plot. He was still young then, carrying his documents from one post to the next, the bedding in his quarters moving with him. In the years that followed he left Sichuan for office elsewhere, his post moving with each dispatch, one place after another: Hangzhou, then Mizhou. By this year, the fifth year of Yimu, he was forty and held the post of prefect of Mizhou. His face had taken the wear of the road; white had come into his temples, and he saw it himself in the mirror. The quarters had new window paper and new curtains, but that bronze mirror traveled in his bundle every time he changed rooms, wrapped in an old cloth and laid at the bottom of the chest.
 
-The world inside Ten Years, Life and Death has rules, but they are the rules of a a poem, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+Not long after he had lain down that night, he dreamed he had gone back to his hometown. The courtyard was the old courtyard; even the tree at the corner stood silent in the dream, and the moss by the wall was damp. Below the small lattice window, Wang Fu was combing her hair at the mirror, her hand tucking a strand behind her ear, the line of her cheek as it had always been. He stood in the doorway watching, and she turned her head, saw him, and the comb stopped in her hand, the softness coming first to her mouth.
 
-## III
+They faced each other, neither speaking first. The journeys of these years, the transfers, the pressure he had borne, the cold he had met, all of it he had meant to tell her in the dream. She had barely known settled years after their marriage, and he wanted to ask how it was with her where she was, whether she ate well, whether the nights were cold. But the words stayed in his throat. His eyes grew hot, and tears ran down his face, dropping on his robe with a small coolness. Her eyes reddened too, the corner of her mouth moving slightly, as if to tell him not to grieve; her hand rose halfway and then dropped again.
 
-He stands at the door, sees her, and cannot speak; he wakes to moonlight. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Ten Years, Life and Death, that is where the ordinary and the irreversible meet.
+The lamp wick popped once. The dream broke. He opened his eyes to the same Mizhou quarters; outside the window there was no old courtyard and no woman combing her hair below it. The mirror lay by his pillow, its face turned up toward the dying flame. He sat up, took the mirror, and wiped it. In the glass was a man with frosted temples, lines at the corners of his eyes, a stubble of beard coming along his jaw.
 
-## IV
+A thousand li away, the family plot in Meishan held her, one handful of earth over another, the grass on the grave turning yellow and green in turn. Across that distance, across the line between living and dead, the bleakness in his heart had no one to hear it. He thought that even if they had met on the road just now, she might not have recognized this travel-worn face. Wind worked through the crack in the window; the lamp swayed, and he drew the outer robe from the chair back over his shoulders.
 
-Tellers of Ten Years, Life and Death often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+At dawn he spread paper, ground the ink, and wrote the dream of that night into a ci poem. He began with the line that ten years had passed, life and death apart, that without thinking of her he could not forget her. The ink dried slowly on the paper. The poem held the woman at her window in the dream, the tears that fell when they looked at each other in silence, and that short pine ridge in Meishan where, under a bright moon, the wind passed through the grave-side pines, one gust after another. When he finished he set down the brush, folded the paper, and laid it under the inkstone.
 
-## V
+Wang Fu did not live to see him return. After this he was posted elsewhere again, then demoted, sent farther and farther south, crossing the sea to the rough borderlands of Danzhou. In the end he fell ill on the journey home and died at Changzhou. Her grave stayed where it was, the pines around it growing taller year by year, pine needles gathering at their roots.
 
-In Ten Years, Life and Death, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-He writes “ten years, life and death, both boundless”; she has been dead ten years. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Ten Years, Life and Death was later told as a poem, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read Ten Years, Life and Death to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Memory here is not looking back but labor: the living must finish the sentence the dead could not. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Ten Years, Life and Death today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Ten Years, Life and Death have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Ten Years, Life and Death alive.
-
-## XI
-
-What stays from Ten Years, Life and Death is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Ten Years, Life and Death is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Today the short pine ridge at Meishan is wooded, the branches crossing to shade half the sky. On moonlit nights a passerby will stop his feet and listen to the wind cross the pine tops, low then high, like someone combing hair at a window in an old house, the wooden brush drawing through once, then again, kept very quiet so as not to startle the man reading by the lamp.

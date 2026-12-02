@@ -1,45 +1,23 @@
 # A Hundred Sons
 
-## I
+When the carriage drew out of the gates of Hastinapura, Gandhari held the rail with both hands, the long veil still bound across her eyes. The wheels rode the dirt road, jolting toward Kurukshetra; wind slipped through the curtain slit, carrying the smell of dry grass from the open plain. Kunti and the royal ladies rode in a second carriage behind, the drapes hanging low, no one speaking first. Gandhari's hands were folded on her knees, her knuckles pressed white, the veil's edge rubbing her temple.
 
-In South Asia in a period the sources leave deliberately vague, A Hundred Sons begins to be told. It does not pretend to be a document: On the field of Kurukshetra, Gandhari removes the blindfold she has worn all her life; she wants to see her dead sons. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+She had married Dhritarashtra, the blind king. After the wedding she bound a long veil over her own eyes, unwilling to see more light than her husband did. The palace years were long. She bore a hundred sons; the eldest was Duryodhana, and the rest grew up one after another, granted lands and riding out in their chariots. As queen she had received court homage, and she had listened behind the palace wall to her sons' shouts as they practiced arms and archery.
 
-## II
+From the wedding year, knowing her husband was blind, she had bound the long veil over her own eyes, unwilling to see more light than he did. Palaces were held for each prince born to her; veiled, she listened to the guests' congratulations. When the sons learned archery and horsemanship she sat along the veranda and identified each one by his step. Duryodhana, the eldest, was headstrong, never willing to come in second; as his mother she carried a constant worry for him.
 
-A Hundred Sons is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+The battle on the Kurukshetra field lasted eighteen days. She stayed in the city and heard the messengers report the news from the field: this prince had fallen, that kinsman was slain. At first she still held out hope; later the voices of those who brought the news dropped lower and lower. Listening, her hand moved from her knee to her chest. Of the hundred sons, beginning with Duryodhana, and the grandsons she had thought well of, every last one was left on that plain.
 
-## III
+The carriage stopped at the edge of the battlefield. She held the rail and stepped down, bare feet meeting wet soil mixed with blood, the mud clinging to her toes. All across the ground bodies lay this way and that, armor caked with mud and blood, vultures and dogs moving among the dead, their wings beating a muffled sound. Wind passed over the broken standards, the dry grass rustling. The ladies who had come with her scattered, walking among the bodies to identify husbands and sons. They could not recognize the dead; some beat their own heads, their cries rising above the wind.
 
-She counts to a hundred and can name every one. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For A Hundred Sons, that is where the ordinary and the irreversible meet.
+The women who had followed the camp searched among the bodies, their loose headscarves left undone. One recognized her husband's belt and threw herself down, only to find she had mistaken the body; another held a stranger's dead in tears, led away by others, then drifted back to the heaps again. Wind lifted a layer of dried blood-soaked soil that brushed the ankles.
 
-## IV
+Gandhari walked toward the shape she remembered as her eldest son. She stopped before a fallen body and knew it for Duryodhana, the broad shoulders, the garland and collar still around his neck. Grief came down all at once and she fell straight forward to the earth, like a plantain torn up by the roots. When she came to, she lay over her son's body, calling him again and again, her tears falling on his blood-stained shoulder.
 
-If one object is to be found in A Hundred Sons, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+Before he marched out, Duryodhana had come to her and asked his mother to bless him with victory. She had seen the great calamity coming even then, and told him, in substance, that victory stood on the side of righteousness; since his heart was set on battle, he would win whatever fate weapons could earn. She had not wept for her son at the time. Now, lying beside his body, she could not stop the tears.
 
-## V
+She turned to Krishna, who stood near, and spoke word by word: these hundred sons of hers, each one a seasoned fighter, had all been struck down on the field. What pained her more than this was the young daughters-in-law: women who had walked only on the high terraces of their houses, their feet heavy with jewelry, now wandered with loosened hair across the blood-wet hard earth, waving off the vultures and crows that would not leave them. She saw some ladies who could not recognize the dead, fitting severed limbs back onto torsos one by one, only to find after the matching that they had mistaken the body, and wept the harder.
 
-The turn in A Hundred Sons is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+Wind blew in from the far end of the plain and lifted her veil. She stood among the heaps of the dead, one hand pressing the band across her eyes, her knuckles against the cloth. The cries of mourning on the field, the cries of vultures, the sound of broken standards mixed together. She did not tear the veil away.
 
-## VI
-
-She curses Krishna, saying his family will die out within thirty-six years. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell A Hundred Sons are rarely the people who lived it. They shape it into an epic and choose details according to their own time; a sung episode at a temple fair keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Reread A Hundred Sons, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Memory here is not looking back but labor: the living must finish the sentence the dead could not. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read A Hundred Sons today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would A Hundred Sons be different? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps A Hundred Sons alive.
-
-## XI
-
-A Hundred Sons leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Memory here is not looking back but labor: the living must finish the sentence the dead could not. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, A Hundred Sons is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The epic records afterward that Gandhari, in her indignation, laid a curse upon Krishna. After the war she left Hastinapura with Dhritarashtra and entered the forest to live out her years. Over the long years that land of Kurukshetra grew back over with grass; the marks of the old battlefield layered beneath the soil.

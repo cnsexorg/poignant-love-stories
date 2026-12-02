@@ -22,41 +22,32 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "元稹《遣悲怀三首》",
-      "url": "https://openlibrary.org/search?q=%E5%85%83%E7%A8%B9%E3%80%8A%E9%81%A3%E6%82%B2%E6%80%80%E4%B8%89%E9%A6%96%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "元稹《遣悲怀三首》，汉典诗词录文及注释（出《全唐诗》卷四百四）",
+      "url": "https://sc.zdic.net/tang/0605/26/b799988dceed98231ae93445fa093474.html",
+      "note": "悼亡组诗全文与题注：韦丛为韦夏卿幼女，二十岁嫁元稹，元和四年（809）七月卒，年二十七；诗中搜箧拔钗、野蔬落叶、衣裳针线、未展眉等细节依此。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Grief",
-      "url": "https://www.britannica.com/search?query=Grief",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Ink Flowers, Cleveland Museum of Art (143462)",
+      "url": "https://www.clevelandart.org/art/143462",
+      "note": "中国水墨花卉，作为悼亡诗清简笔法的同文化圈视觉参照；藏品本身不属元稹时代。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: wife",
-      "url": "https://www.metmuseum.org/art/collection/search?q=wife",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Garden Seat, Cleveland Museum of Art (122431)",
+      "url": "https://www.clevelandart.org/art/122431",
+      "note": "中国园坐器物，作为旧宅闲坐一段的视觉参照。"
     }
   ],
   "image_ids": [
     "cma-143462-yuan-zhen-qianbei",
-    "cma-122431-yuan-zhen-qianbei",
-    "met-51081-plowing-weaving"
+    "cma-122431-yuan-zhen-qianbei"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Ink Flowers",
-    "Cleveland Museum of Art, CC0: Garden Seat",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Garden Seat"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《遣悲怀》发生在约 809 年的中国·长安，失去亲友是情节的底色；正文只作概述，不描写具体死亡。",

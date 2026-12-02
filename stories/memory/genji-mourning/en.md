@@ -1,47 +1,21 @@
 # The Relics of Utsusemi
 
-## I
+Years later, sorting through his old things, Genji lifted a thin robe from the very bottom of his clothing chest. The damask pattern had darkened, the cuffs worn into a fine nap, and the incense that had once scented it had faded to a trace you could barely catch. He laid it across his knees; the fold marks were pressed deep into the cloth, one crease after another. Outside lay the garden of Nijō-in, the autumn sun slanting across it, insects calling in waves. He sat a long while, his hand drawing slowly along the hem.
 
-The Relics of Utsusemi is a chapter of a novel, set in East Asia beyond China around the 11th century. It begins with an ordinary moment: In Kyoto, Genji hears of Utsusemi’s death; she has been a nun for years. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+He had been young that year, calling at the Iyo Deputy's house under the name of a visit. The master of the house was away at his post, and only the womenfolk were left in the residence, so the inner gates were less closely watched. The boy who led the way was Kogimi, the lady's half-brother, in Genji's service, running back and forth with messages. The rains had just passed the plum season; for days the water ran from the eaves in a continuous line, striking the stone slabs below the steps and scattering fine spray. The irises in the garden were pressed down by the rain, beads of water gathering at their tips.
 
-## II
+Behind the bamboo blind two women were playing a board game. The one with narrow shoulders and a slender frame, in a deep purple silk robe, was Utsusemi; the other, fair-skinned and rounder in build, was Kokiden. The pieces fell on the board, tap, tap, with uneven intervals, and the paper lamp pressed the blind shadow into yellow. Genji watched from the dark for a long while, first noting the woman's back, then the way she always turned her body sideways when she answered, never facing the blind openly.
 
-To understand The Relics of Utsusemi, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+Through Kogimi he sent a letter saying the rain made it inconvenient to return that night, that he would rest in the guest chamber, the words carrying his admiration. Utsusemi read it and did not answer at once. She only ordered the guest room made ready, keeping rank and decorum clear in her words: she was a married woman, her husband away at his post, and the inner rooms could not receive a young nobleman; if word got about, both families would be compromised. Kogimi ran back and forth twice, and the replies he brought were always courteous, hedged with politeness that could not be refused.
 
-## III
+Late at night the rain thinned and one lantern went out in the corridor. Genji felt his way along the narrow gallery, his soles on the wooden floor, and found Utsusemi's chamber. A small lamp burned inside, the curtain half hung back, the bedding folded neat. When he stepped in, the person who had been asleep woke with a start, the cloth rustling. In the dark his hand met a sleeve first; the person had already slipped away from his side, pulled on a silk underrobe, and tiptoed out the back door, her soft steps fading into the rain in the garden. When he struck a light, only Kokiden remained in the room, roused upright, her hair loose, bewildered and unaware of what had happened.
 
-He finds the thin robe she left him and lays it on his knees; the old scent is still there. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Relics of Utsusemi, that is where the ordinary and the irreversible meet.
+Utsusemi had left in such haste that the thin underrobe stayed by her pillow, the folds still holding warmth. Genji picked it up; the cloth carried her scent, kept very faint, as if incense had been worn away in layers. Back in the guest chamber, by the small lamp, he wrote a poem on folded paper and sent it through Kogimi: a cicada shell remains on the branch, but the person has slipped away; what is there left by which to know her?
 
-## IV
+Utsusemi read the poem where no one could see. She first scolded Kogimi for acting as go-between and dragging the family name through the mud; then, unable to tear the young nobleman's letter up at once, she set it by her pillow and thought a while, her finger pressing the paper edge. The next day she sent her brother back with a reply poem, its wording proper: a cicada shell is a thing shed from the body; if a gentleman sets his heart on a robe, it borders on frivolity. The letter held no word of a second meeting, and the sprig of dried flower he had sent a few days before came back with it.
 
-If one object is to be found in The Relics of Utsusemi, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+After this Genji still remembered her. From time to time he sent a poem through Kogimi, sometimes a seasonal flower or a box of newly arrived incense. Utsusemi never failed to return a proper gift, sending back garments and answering verses in order, but the lines grew more distant one by one. She told her brother that if such dealings reached the Iyo Deputy, both households would be embarrassed; she would not be drawn back into the gossip of the noble houses. Kogimi carried the word back and dared not urge her again. Genji met soft refusals several times; what he sent came back as it went, and he never entered that inner gate again.
 
-## V
+The thin robe stayed in Genji's clothing chest. When he later sorted his old things and came upon the garment, the damask was darkened, the cuffs worn, the incense gone. He folded it again and laid it at the bottom of the chest, like a cicada shell shed on a summer tree. Other letters and incense boxes in the chest remembered other people; this robe no one mentioned again, and it was never returned to its owner.
 
-Nothing breaks all at once. In The Relics of Utsusemi, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-He writes a letter with no address and burns it. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Relics of Utsusemi are rarely the people who lived it. They shape it into a chapter of a novel and choose details according to their own time; an entry in a temple death register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Relics of Utsusemi to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Memory here is not looking back but labor: the living must finish the sentence the dead could not. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-To read The Relics of Utsusemi today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Relics of Utsusemi have gone elsewhere? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Relics of Utsusemi alive.
-
-## XI
-
-The Relics of Utsusemi leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Memory here is not looking back but labor: the living must finish the sentence the dead could not. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Relics of Utsusemi is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
-
-Utsusemi’s thin robe was put away in an unpainted wooden box, with last autumn’s paper spread beneath it. Genji did not open the box. He only leaned close to the seam and breathed in for a long time. The incense was gone, but the cloth still held a little of the coolness from her sleeve.
+The insects in the garden fell quiet for a while, then rose again. Genji put the thin robe back at the bottom of the chest and closed the lid. The chest stood beside the dressing box, stored with the other old things in the storehouse, and was not opened again.

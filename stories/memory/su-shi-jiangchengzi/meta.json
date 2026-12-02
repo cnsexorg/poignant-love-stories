@@ -22,46 +22,44 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "苏轼《江城子·乙卯正月二十日夜记梦》",
-      "url": "https://openlibrary.org/search?q=%E8%8B%8F%E8%BD%BC%E3%80%8A%E6%B1%9F%E5%9F%8E%E5%AD%90%C2%B7%E4%B9%99%E5%8D%AF%E6%AD%A3%E6%9C%88%E4%BA%8C%E5%8D%81%E6%97%A5%E5%A4%9C%E8%AE%B0%E6%A2%A6%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "苏轼《江城子·乙卯正月二十日夜记梦》，汉典诗词录文及注释",
+      "url": "https://sc.zdic.net/song/0809/14/1768af21751049722ff4bdd98fc66012.html",
+      "note": "悼亡词全文与题注：苏轼十九岁娶王弗，十年后王弗亡故归葬眉山；1075 年在密州梦见王弗而作；词中窗下梳妆、相顾无言、明月短松冈等场景依此。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Ten Years, Life and Death",
-      "url": "https://www.britannica.com/search?query=Ten%20Years%2C%20Life%20and%20Death",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"Su Shi\"",
+      "url": "https://www.britannica.com/biography/Su-Shi",
+      "note": "核对苏轼生平、仕宦南北奔走与密州任上的背景；不据后世改编补写情节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: dream",
-      "url": "https://www.metmuseum.org/art/collection/search?q=dream",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Mirror with Auspicious Animals Surrounded by Rings of Squares and Semicircles, Cleveland Museum of Art (159133)",
+      "url": "https://www.clevelandart.org/art/159133",
+      "note": "中国古代铜镜，作为词中妆台铜镜的同文化圈器物参照；藏品本身不属苏轼时代。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Dream Journey to Mt. Tiantai, Cleveland Museum of Art (148362)",
+      "url": "https://www.clevelandart.org/art/148362",
+      "note": "东亚梦游题材绘画，作为词中幽梦还乡一段的视觉参照。"
     }
   ],
   "image_ids": [
     "cma-159133-su-shi-jiangchengzi",
-    "cma-148362-su-shi-jiangchengzi",
-    "met-51081-plowing-weaving"
+    "cma-148362-su-shi-jiangchengzi"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Mirror with Auspicious Animals Surrounded by Rings of Squares and Semicircles",
-    "Cleveland Museum of Art, CC0: Dream Journey to Mt. Tiantai",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Dream Journey to Mt. Tiantai"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《十年生死》写的是中国·密州的一段关系，丧亲与哀悼在其中若隐若现；叙述只保留情感轮廓，不描写死亡细节。",
   "content_note_en": "In \"Ten Years, Life and Death\", farewell and mourning shape the story. Passages involving death are summarized rather than depicted.",
   "status": "published",
-  "score": 90,
+  "score": 91,
   "published_at": "2026-12-02"
 }

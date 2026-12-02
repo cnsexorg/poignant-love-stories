@@ -13,32 +13,32 @@
   "form": "novel",
   "motifs": [
     "robe",
-    "death",
     "memory",
-    "letter"
+    "letter",
+    "cicada shell"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "《源氏物语》空蝉卷",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AF%AD%E3%80%8B%E7%A9%BA%E8%9D%89%E5%8D%B7",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Murasaki Shikibu, Genji Monogatari, Chapter 3 \"Utsusemi\" (Teika-bon transcription, University of Virginia Japanese Text Initiative)",
+      "url": "https://jti.lib.virginia.edu/japanese/genji/original.html",
+      "note": "《源氏物语》空蝉卷原文：雨夜造访、留衣脱身、蝉壳答歌与日后衣物退回等情节依此；人物关系不按后世改编。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica, \"The Tale of Genji\"",
+      "url": "https://www.britannica.com/topic/The-Tale-of-Genji",
+      "note": "核对物语成书年代、作者与宫廷女性读者背景；不把后世能剧、浮世绘改编当作原情节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Relics of Utsusemi",
-      "url": "https://www.britannica.com/search?query=The%20Relics%20of%20Utsusemi",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Scene from the Tale of the Wisteria Robe, Cleveland Museum of Art (152250)",
+      "url": "https://www.clevelandart.org/art/152250",
+      "note": "日本物语题材绘卷，作为衣袍与内院场景的同文化圈视觉参照。"
     }
   ],
   "image_ids": [

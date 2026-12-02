@@ -14,7 +14,7 @@
   "motifs": [
     "wife",
     "dream",
-    "wine",
+    "wine cup",
     "short life"
   ],
   "source_type": "literature",
@@ -22,41 +22,39 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "纳兰性德《饮水词》",
-      "url": "https://openlibrary.org/search?q=%E7%BA%B3%E5%85%B0%E6%80%A7%E5%BE%B7%E3%80%8A%E9%A5%AE%E6%B0%B4%E8%AF%8D%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "纳兰性德《浣溪沙·谁念西风独自凉》，汉典诗词录文及注释",
+      "url": "https://sc.zdic.net/qing/0610/09/a750b75e60a89dc97c52d47f3022e18e.html",
+      "note": "悼亡词全文与注释：西风黄叶、疏窗残阳、赌书泼茶等意象依此；“谁”注为亡妻。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Drinking Water",
-      "url": "https://www.britannica.com/search?query=Drinking%20Water",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Chinese Text Project, 纳兰性德 Nalan Xingde 人物条目（生平与家庭）",
+      "url": "https://ctext.org/datawiki.pl?if=en&res=868619",
+      "note": "核对纳兰性德生卒、娶卢氏与卢氏产后去世、续娶官氏等生平事实；不据后世演绎补写。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: wife",
-      "url": "https://www.metmuseum.org/art/collection/search?q=wife",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Wine Cup, Cleveland Museum of Art (135021)",
+      "url": "https://www.clevelandart.org/art/135021",
+      "note": "中国古代酒器，作为词中茶酒小杯的同文化圈器物参照；藏品本身不属纳兰时代。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Drinking in the Moonlight, Cleveland Museum of Art (160128)",
+      "url": "https://www.clevelandart.org/art/160128",
+      "note": "东亚月下饮酒题材绘画，作为秋日残阳独坐一段的视觉参照。"
     }
   ],
   "image_ids": [
     "cma-160128-nalan-xingde",
-    "cma-135021-nalan-xingde",
-    "met-51081-plowing-weaving"
+    "cma-135021-nalan-xingde"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Drinking in the Moonlight",
-    "Cleveland Museum of Art, CC0: Wine Cup",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Wine Cup"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《饮水词》以中国·北京为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",

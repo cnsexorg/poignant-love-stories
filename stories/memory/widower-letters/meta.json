@@ -6,39 +6,39 @@
   "collection": "mourning",
   "collection_order": 10,
   "culture": "americas",
-  "place": "美国·新英格兰",
+  "place": "美国·罗得岛（新英格兰）",
   "era": "modern",
-  "year_label": "1862 年",
+  "year_label": "1861 年（遗骸 1862 年归葬）",
   "bond": "romantic",
   "form": "letter",
   "motifs": [
     "war",
-    "letters",
+    "letter",
     "death",
-    "farm"
+    "family"
   ],
   "source_type": "memoir",
   "sources": [
     {
       "type": "memoir",
       "primary": true,
-      "citation": "American Civil War-era letters; family archives",
-      "url": "https://openlibrary.org/search?q=American%20Civil%20War-era%20letters%3B%20family%20archives",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Major Sullivan Ballou, last letter to Sarah Ballou, Headquarters, Camp Clark, Washington, D.C., July 14, 1861, Manassas National Battlefield Park, NPS",
+      "url": "https://home.nps.gov/articles/-my-very-dear-wife-the-last-letter-of-major-sullivan-ballou.htm",
+      "note": "家书全文与人物生平：巴卢 32 岁、普罗维登斯律师、前州众议院议长、第二步兵团少校；两子威利与埃德加；七月二十一日马修斯高地阵亡；1862 年三月遗骸凭军服徽章辨认，归葬天鹅角公墓。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Letters to Her",
-      "url": "https://www.britannica.com/search?query=Letters%20to%20Her",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"American Civil War\"",
+      "url": "https://www.britannica.com/event/American-Civil-War",
+      "note": "核对 1861 年萨姆特堡之后联邦征召、第一次马纳萨斯战役的时代背景；不把战场细节展开为暴力场面。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Military Bridge, Across the Chickahominy, Virginia, Cleveland Museum of Art (156000)",
+      "url": "https://www.clevelandart.org/art/156000",
+      "note": "内战时期弗吉尼亚战地绘画，作为行军与营地一段的同文化圈视觉参照。"
     }
   ],
   "image_ids": [

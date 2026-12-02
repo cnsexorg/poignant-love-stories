@@ -1,44 +1,44 @@
 {
   "id": "memory-mourning-widow-song",
   "title_zh": "寡妇的歌",
-  "title_en": "The Widow’s Song",
+  "title_en": "The Widow's Song",
   "door": "memory",
   "collection": "mourning",
   "collection_order": 9,
   "culture": "africa",
-  "place": "非洲·村庄",
-  "era": "ancient",
-  "year_label": "口传时代",
+  "place": "刚果（布）·穆苏戈村",
+  "era": "modern",
+  "year_label": "2015 年记录（口传传统）",
   "bond": "family",
   "form": "folktale",
   "motifs": [
-    "funeral",
-    "song",
-    "village",
-    "memory"
+    "fire",
+    "lament",
+    "widow",
+    "village"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "African oral tradition, widow’s lament",
-      "url": "https://archive.org/search?query=African%20oral%20tradition%2C%20widow%E2%80%99s%20lament",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Carine Planeke, \"Pain, Rhythm, and Relation: Funerary Lament Among the Punu of Congo-Brazzaville\", Yearbook for Traditional Music 47 (2015): 97–115, Cambridge Core",
+      "url": "https://www.cambridge.org/core/journals/yearbook-for-traditional-music/article/abs/pain-rhythm-and-relation-funerary-lament-among-the-punu-of-congobrazzaville/72D2512604104C35745A3C057075BCB0",
+      "note": "克里斯汀·马桑加（Christine Matsanga）哀歌的田野记录：丈夫在利伯维尔住处火灾中去世、回程前夕、丧期吟唱与女伴应和；唱词译介见 pp.102–107。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "ICTM, Yearbook for Traditional Music Vol. 47 (2015), supplementary audio and analysis note",
+      "url": "https://www.ictmusic.org/yearbook/yearbook-traditional-music-vol-47-2015",
+      "note": "确认马桑加哀歌录音随刊附出，分析与唱词转写、翻译见 pp.102–107；作为录音出处记录。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Widow’s Song",
-      "url": "https://www.britannica.com/search?query=The%20Widow%E2%80%99s%20Song",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Commemorative figure (lefem), Cleveland Museum of Art (153765)",
+      "url": "https://www.clevelandart.org/art/153765",
+      "note": "中非纪念雕像，作为丧仪与家屋记忆的同文化圈器物参照；不对应马桑加本人。"
     }
   ],
   "image_ids": [
@@ -53,7 +53,7 @@
   ],
   "sensitivity": "mention",
   "content_note_zh": "《寡妇的歌》把非洲·村庄的丧亲之痛放在故事背后，相关段落以克制笔触带过，不展开死亡场景。",
-  "content_note_en": "\"The Widow’s Song\" treats the loss of family and friends as background; the narrative stays restrained and does not describe death in detail.",
+  "content_note_en": "\"The Widow's Song\" treats the loss of family and friends as background; the narrative stays restrained and does not describe death in detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

@@ -1,53 +1,23 @@
 # Before the Turning
 
-## I
+On the climb upward, Orpheus walked ahead, the lyre tucked under his left arm, his ear turned back the whole way. The path out of the underworld had no light. Water seeped from the rock walls and dropped, one note at a time, into the dark below. Behind him he caught the rustle of a dress brushing stone, the softening of a breath. By the order the gods had just given, he must not look back before they stepped out of the cave. The wood of the lyre was warm from his body; the strings still carried the last vibration of the song he had sung on the way down.
 
-The wedding of Orpheus and Eurydice began without a good omen.
+He was a singer from Thrace, his father the river-god Oeagrus, his mother the Muse Calliope. Other men spoke with their throats; he spoke with strings. When his music began, beasts in the woods laid their ears flat, stones along the river moved to follow, and even the wind slowed. In that spring he married Eurydice. Pipes played at the wedding, and the guests drifted off into the dusk. The bridesmaids walked behind the bride across the meadow by the river. A serpent lay coiled in the long grass; her heel came down on it, and its fangs drove into her calf.
 
-Ovid says that Hymen, the god of marriage, came with a torch that only smoked. The flame hissed in the smoke and would not catch, like a warning no one could read. The wedding went on. The songs went on. Eurydice, in her bridal clothes, walked in the meadow with her companions.
+The poison moved faster than any cry. She sank into her bridesmaid's arms, her skirt sweeping the dew-wet leaves, the color draining from her face. The villagers laid her in a thin wooden coffin and piled river pebbles over the grave. Orpheus did not stay to keep watch at the mound. He took his lyre and went down through a cleft no human foot used, playing as he went, deeper and deeper into the dark. The ferryman at the river held his oar still. Cerberus dropped his three ears and drew his paws under his belly. The Furies, who knew only punishment, let tears run down their faces for the first time.
 
-Then a snake bit her.
+Before the throne of Hades and Persephone, he tightened a string and sang his plea. The song did not tell the lineage of gods or the deeds of heroes. It spoke of one woman only: she had just left the meadow, the dew on the grass not yet dry; he wanted to bring her back to the living so she could walk on real sunlight again. He kept the strings low, line by line, and the shadows in the hall did not move.
 
-It was hidden in the grass and struck her ankle. She fell. By the time Orpheus reached her, she was not breathing. The underworld took her, the way it takes everyone who has no time to say goodbye.
+Hades and Persephone exchanged a look and gave their leave. She could follow him upward, on one condition: on the road he must not turn to make sure she was behind him. If he looked back before they left the underworld, she would stay where she was and would not come out again. He heard the rustle of her rising behind him, then the footsteps following, one after another.
 
-Orpheus refused. He took his lyre and went to the headland of Taenarum, where a cave leads down into the earth. He walked into the land of the dead while still alive.
+The two of them climbed the road they had come down. They passed the long stair without a gate, the dripping rock gallery, the open ground where Cerberus lay crouched. He shifted the lyre to his right hand and reached back with his empty left; his fingertips met her offered fingers, then let go. He counted the steps, listened to her breathing, a tight pressure in his chest. The higher they went, the thinner the black overhead became. A pale gray line of light leaked through the cave mouth, and wind poured down that line, carrying the smell of living grass and leaves.
 
-## II
+Only a few steps remained. He could not see her, and his heart began to race. Was her step slower? Had she fallen a stretch behind? He repeated the god's rule to himself, but his feet had already passed the boundary of the opening. Wind struck his face, and he could not hold back any longer. He turned to find her.
 
-The gods below stopped for his music.
+The instant he turned, her hand slipped out of his. He saw her standing in the dark, her skirt still there, her face already fading. Through what sounded like a layer of water, he heard her say goodbye, her voice as light as a leaf brushing grass. She was pulled back, retreating into the black of the rock gallery, dead in the underworld a second time. He reached to seize her and caught only a thread of cold air.
 
-Charon set down his oar. Cerberus lay on the ground. The Furies wept for the first time. Orpheus stood before Hades and Persephone and sang not of heroic deeds but of a husband’s request: my wife was too young, she died too soon; I love her, and that is why I dared to come. If you will not give her back, I will stay here and not return.
+He would not leave. He kept watch at the mouth until the sky turned white, then took the lyre down again to ask the river for passage a second time. This time the ferryman pushed the boat to the far bank and would not turn around. The gates of the underworld were shut; no song would open them again. He stood between the two banks for a long while, and the wind drew one dull note from the strings.
 
-Hades agreed. There was one condition: Orpheus must not look back until he had left the underworld and reached the sunlight. Eurydice would follow behind him. He could not confirm that she was there. They went up the long dark road, one behind the other.
+For three years after, he walked alone through the forests and riverbanks of Thrace, his music offered only to trees, stones, and running water, never to a woman at his side. On the night of the Dionysian rites, the Maenads circled the hills, their drums drowning every other sound. They found him and tore him apart. His head and his lyre were carried down the Hebrus River until they washed ashore on the island of Lesbos.
 
-Ovid does not make Orpheus a fool who breaks a rule. He writes that near the surface, afraid she might fall behind, desperate to see her, Orpheus turned. Eurydice was pulled back at once. She reached out to catch him and caught only air. “What madness,” she said, “has taken me from you again?” Then she died a second time.
-
-Virgil’s version is colder. He says Orpheus suddenly went mad at the mouth of the cave and forgot the condition. Eurydice did not blame him. She said: you are mad; but this time, I do not hate you.
-
-## III
-
-The turn has often been told as a lesson: do not doubt, do not look back, do not break the god’s condition.
-
-But if the story is only a rule, it becomes thin. Orpheus turns not because he wants to test a god, but because he cannot bear not knowing that his wife is still there. He walks ahead. He cannot see her or hear her steps, only his own breath and the fading strings. To love someone is to want to see her face. That is exactly what the underworld forbids. The underworld demands absolute trust; love demands evidence. The collision between them is where the story hurts.
-
-Eurydice is not a rescued princess. When she dies the second time, she already knows her husband will turn. She cannot stop him and cannot stay. All she can do is speak before she disappears: you are mad; but I do not hate you. Her forgiveness is heavier than punishment, because it leaves Orpheus with the knowledge that she could have blamed him.
-
-## IV
-
-Orpheus came back to the surface and refused to love another woman.
-
-He sang in the forests of Thrace—of trees, stones, rivers, and the dead Eurydice. Ovid says his song quieted wild beasts and made oaks bend. Eventually the Maenads of Dionysus tore him apart and threw his head and lyre into the river Hebrus. His head still sang, and the lyre still sounded, all the way to the sea.
-
-There is no “happily ever after.” Orpheus did not bring Eurydice back, and he was not reunited with her in death. He left a song and a road that cannot be walked backward. We remember him not because he succeeded, but because he went down, and because at the last moment he turned.
-
-## V
-
-It is easy to turn Orpheus into a moral about “never look back.” But the story may be saying something else: some losses cannot be confirmed by turning around.
-
-A lover is not luggage that can be carried out of the underworld. Memory is not either. Orpheus turns because he treats Eurydice as a person who must be seen and confirmed; the underworld forbids that, because death has already turned her into the past. He cannot accept the rule, so he turns. He loses her, and from then on his song becomes something else: not recovery, but the act of continuing after loss.
-
-Eurydice’s last sentence is the lightest and heaviest thing in the story. She does not say “I forgive you.” She says “I do not hate you.” Those are not the same. Forgiveness needs power; not hating needs only love. She has no power left, but she still has love. Orpheus carries that love back to the surface and sings for the rest of his life.
-
-## A Note on Sources
-
-This retelling follows Ovid’s Metamorphoses, Book Ten, with reference to Virgil’s Georgics, Book Four, and Britannica’s entry on Orpheus. Ovid and Virgil give different motives for the turn: Ovid emphasizes fear and the wish to see Eurydice, Virgil emphasizes a sudden madness. The essay keeps that difference rather than treating one version as fact. Orpheus is a figure of myth, not a historical person.
+The islanders buried his head beneath the city wall. The lyre was taken into the temple of Apollo and hung on the inner wall; no hand plucked its strings again. Whenever the sea wind passed through the hall, the strings stirred of their own accord, softly. A shepherd going past would stop his feet, stand outside the doorway until he had heard the passage through, then lead his sheep on.

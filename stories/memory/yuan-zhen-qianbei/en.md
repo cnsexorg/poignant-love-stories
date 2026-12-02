@@ -1,45 +1,21 @@
 # Grief
 
-## I
+On a winter night in their Chang'an house, Yuan Zhen smoothed the old clothes folded at the edge of the couch. Most were plain-colored, the cloth washed soft, the collars worn thin at the edge. A needlework chest stood on the desk, its dark wooden lacquer dulled, the brass clasp half open; half a scrap of cloth and several bundles of faded thread showed inside. The wick had formed a flower of char, and the room smelled of damp old wood and a trace of lamp smoke. He sat down by the couch, lifted a garment, set it down again, and drew his fingertip slowly over the cloth.
 
-Grief is a poem, set in China in 809. It begins with an ordinary moment: In an old Chang’an house, Yuan Zhen opens Wei Cong’s box; inside are clothes she mended. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+Wei Cong was the youngest daughter of Wei Xiaqing, the crown prince's junior guardian, cherished in her parents' house. In the eighteenth year of Zhenyuan she married Yuan Zhen. She was twenty; he was twenty-five, his rank still low, his pay thin, their house an ordinary courtyard. The Wei family stood high, and relatives murmured behind their hands that the youngest daughter had been matched beneath her. She did not hear it; had she heard, she would have set no store by it. After the wedding she put away her fine dress and learned to run the household, rising each morning to see to the porridge and rice in the kitchen first.
 
-## II
+He remembered every detail of those poor years. Seeing him without a change of coat, she searched through the woven bamboo wardrobe for something still wearable; when he pestered her for wine, she quietly pulled the gold hairpin from her hair and let the messenger pawn it. Vegetables came from the wild, bean leaves boiled soft; she ate them without complaint. When firewood ran out, she tilted her head to catch the dry branches that fell from the old scholar tree at the courtyard wall and stacked them one by one along the root. There was little meat in the house; they shared the porridge and rice, and she pushed the thicker part into his bowl and drank the thin herself.
 
-The world inside Grief has rules, but they are the rules of a a poem, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+For years after the wedding Yuan Zhen still waited for an official appointment, with no fixed property of his own. Wei Cong kept the old house with him; when the weather turned cool in late spring, she took apart one of her dowry's lined robes and remade it for him. At night he read while she sewed by the lamp. He teased her that her stitches were less even than last time, and she answered that thread had to be saved when money was tight. When the vegetable seller passed the lane gate, she exchanged a few coins for greens and boiled a thin porridge in the kitchen.
 
-## III
+When he went out for examinations and waited for posts, he often came home late. She kept a lamp lit and a meal warming by the stove. If he told her about the people and talk at the banquet, she listened and now and then warned him which words hid a bias. She was considerate even to the servants in the house; when someone among them had hardship, she gave cloth from her own allowance to help through. In winter his hands were cold, and she tucked them into her sleeve to warm them, never teasing him for reading late.
 
-He writes how she pulled a gold hairpin to buy wine and fed him wild greens; he writes that poor couples grieve in everything. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Grief, that is where the ordinary and the irreversible meet.
+In the seventh month of the fourth year of Yuanhe, Wei Cong died, at twenty-seven. After the coffin was laid to rest, Yuan Zhen kept the empty house alone. The old scholar tree stood in the courtyard as before, leaves covering the steps season after season. The kitchen stove had gone cold; no one lifted the lid to see whether the porridge was done. He went out to his post, then was recalled to duty at the eastern terrace, his stipend growing year by year, enough to furnish a proper household.
 
-## IV
+He later took another wife and rose in office, moving to a larger house. The clothes she left behind he gave away one after another, one garment to one household, until little was left. The old maids in the household were replaced over time; newcomers heard only a rough outline of how Lady Wei had run the house. That needlework chest he kept on the desk; he could not bear to open it. Inside lay the work she had not finished in life, the stitches stopped halfway, the cloth scraps folded neat. Some nights he woke and lay staring at the roof, thinking of the jokes they had exchanged in old days about what came after a person died; now one thing after another had arrived before his eyes. Everyone knows this grief, but a couple who endured poverty side by side feel it all the more when such memories come back.
 
-Tellers of Grief often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+He thought of how her brows had rarely been relaxed. Married into his hardship, she ran the house, cared for the servants, and never spoke a complaint even through her illness. Later his pay exceeded ten thousand coins, enough to offer offerings and alms for the dead, yet he could not bring her back. Many nights he could not sleep, his eyes open until the sky whitened, thinking to repay the brows she had never let loosen with this wakefulness through the long night.
 
-## V
+The three mourning poems were written across those years. Their words are all household things: searching the wardrobe for a coat, pulling the hairpin to pawn for wine, wild greens and fallen leaves, the needlework kept in the chest, the unrelaxed brow. No heavy strokes are used; each item is set down as it was.
 
-The turn in Grief is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-He later becomes a high official with a great salary, and she is gone. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell Grief are rarely the people who lived it. They shape it into a poem and choose details according to their own time; a line in a local gazetteer keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read Grief to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Memory here is not looking back but labor: the living must finish the sentence the dead could not. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-Grief survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Grief be different? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Grief alive.
-
-## XI
-
-So what Grief leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Grief is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The needlework chest was later stored at the bottom of a trunk, the brass clasp locked, and never opened again. The faded thread, the cloth scraps, the half-finished work stayed where they were, sealed away with the old clothes. Years afterward, when the old house was searched and the lid lifted, the scent of thread and old paper came out first.

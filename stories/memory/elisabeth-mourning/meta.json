@@ -14,7 +14,7 @@
   "motifs": [
     "son",
     "suicide",
-    "black",
+    "black dress",
     "travel"
   ],
   "source_type": "history",
@@ -22,41 +22,34 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "Biographies of Empress Elisabeth of Austria; court records",
-      "url": "https://openlibrary.org/search?q=Biographies%20of%20Empress%20Elisabeth%20of%20Austria%3B%20court%20records",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Encyclopaedia Britannica, \"Elisabeth, empress of Austria\"",
+      "url": "https://www.britannica.com/biography/Elisabeth-empress-of-Austria",
+      "note": "承载生平的传记记录：婚姻、子女、1889 年梅耶林事件后着黑衣、退居宫廷之外常年旅行，以及 1898 年日内瓦遇刺。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Black Dress",
-      "url": "https://www.britannica.com/search?query=The%20Black%20Dress",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Empress Elisabeth of Austria, digitized biography, Library of Congress (gdcmassbookdig, elizabethempress00kc)",
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/elizabethempress00kc/elizabethempress00kc.text.txt",
+      "note": "digitized 传记全文交叉核对：鲁道夫死后黑衣、极少露面、常年旅行；国宴上一身黑衣照常含笑等细节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: son",
-      "url": "https://www.metmuseum.org/art/collection/search?q=son",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Hermine Gallia, Gustav Klimt, Cleveland Museum of Art (146909)",
+      "url": "https://www.clevelandart.org/art/146909",
+      "note": "十九世纪末欧洲贵妇正式肖像，作为黑衣皇后形象的同文化圈视觉参照；画中人并非伊丽莎白。"
     }
   ],
   "image_ids": [
     "cma-146909-elisabeth-mourning",
-    "cma-140346-elisabeth-mourning",
-    "met-435713-medea-disillusioned"
+    "cma-122344-victoria-mourning-jewelry",
+    "cma-125951-eleanor-louis"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Hermine Gallia",
-    "Cleveland Museum of Art, CC0: Abundance",
-    "The Metropolitan Museum of Art, CC0: The Disillusioned Medea"
+    "Cleveland Museum of Art, CC0: Portrait of Mary Anne Jolliffe",
+    "Cleveland Museum of Art, CC0: Portrait of a Woman"
   ],
   "sensitivity": "content_note",
   "content_note_zh": "故事涉及自杀或自尽情节，以概述处理，不描写具体方法。",

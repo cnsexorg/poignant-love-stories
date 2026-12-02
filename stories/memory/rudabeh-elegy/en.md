@@ -1,45 +1,23 @@
-# Zal’s Elegy
+# Zal's Elegy
 
-## I
+The courier rode across the plain of Sistan, hoofbeats striking all the way to the palace gates. Zal stood holding the hall rail, his white hair blown across his shoulders. When the man had finished speaking, his hand slid off the rail and his body tipped sideways; attendants caught him. Rudabeh came out from the inner hall, her steps unsteady, and steadied herself against a column, her chest rising hard, unable to form a word for a long while. The instruments still lay out in the hall; no one touched them.
 
-Zal’s Elegy is an epic, set in the Middle East and Persia around the 10th century. It begins with an ordinary moment: In Sistan, Zal sits before Rudabeh’s bier; her hair has turned white too. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+Zal had carried his white hair from the cradle. At birth his skin was pale and his hair entirely white; his father, taking this for an ill omen, had him abandoned on the slopes of Mount Alborz. The simurgh snatched him up and raised him in its nest on the high mountain, teaching him to read the speech of beasts and the turn of the wind. Later he was ordered down and returned to the royal house. When he came of age he married Rudabeh, daughter of the king of Kabul. Rudabeh's hair was black and her temper fierce; hearing that he had grown up on the mountain, she exchanged letters with him across the city tower. The two of them had one son, named Rostam.
 
-## II
+When Rostam grew to manhood he was the strongest champion in Iran. He stood tall, his arms broad; his horse was the black steed Rakush, whose hoofbeat threw the enemy ranks into confusion before the charge. In epic tradition he trained under Zal from boyhood, first taking the field at seventeen, and spent the years after holding the frontier, putting down one rebellion after another for the royal house. Zal and Rudabeh lived in the Sistan palace, used to the trumpets of their son's homecoming, used also to his riding off and being gone for months at a stretch.
 
-To understand Zal’s Elegy, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+In his old age Zal's hair was entirely white, but he still went to the drill ground each day to watch his son train. He watched from afar as Rostam sprang from his horse and drew his bow. Rudabeh sent word from the tower gate to have water and bread sent to their son. The old couple had raised this one son and given him every honor they could.
 
-## III
+This time Rostam was called out to hunt and reached a plane-tree grove on the border. His half-brother Shaghad had long since plotted with the king of Kabul: in the grove's open ground they dug a deep pit, its walls lined with spears and arrows, the mouth covered with earth and branches. As Rostam drove forward, Rakush's forelegs went down empty, and horse and rider fell into the pit. The spears and arrows pierced the horse's body and wounded the champion himself. At the pit bottom he saw his enemy standing at the edge; with difficulty he drew his bow and let fly one arrow, pinning Shaghad to the plane-tree beside the pit. Having shot that one arrow, he collapsed at the bottom.
 
-He remembers the rope she let down from the tower to pull him up; now he cannot hold her hand. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Zal’s Elegy is not whether they dared, but whether there was anywhere left to stand after daring. For Zal’s Elegy, that is where the ordinary and the irreversible meet.
+The news crossed the plain with the courier and reached the royal city. At the sound of Rostam's name, grief crushed Zal; his white hair hung over his chest, and he could not speak whole sentences for days. Rudabeh listened to the messenger finish the death news, her strength gone as if drawn out through her limbs; she leaned against the wall and wept. The halls of the royal city were filled with wailing for months, servants supporting one another, laughter rarely seen in the streets.
 
-## IV
+The musicians of the royal city stopped playing banquet music, and half the stalls in the market stayed shut. Zal kept his doors closed, his white hair over his chest, and attendants dared not speak Rostam's name before him. Rudabeh prayed in her room each day; the meals carried in were barely touched.
 
-If one object is to be found in Zal’s Elegy, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+Rudabeh took one treasure after another from her dowry boxes and distributed them to the poor of the city. Gold, strings of pearls, brocade, given away until the boxes stood nearly empty. Each day she knelt facing the proper direction and prayed to Ormuzd, asking the Lord to watch over Rostam's soul and keep him from hardship in the place beyond. She spoke the prayers under her breath, then pressed her forehead to the carpet and did not rise for a long time.
 
-## V
+Zal, weak with illness, directed the building of a tall tomb. Stone came from distant hills, and workmen raised a high terrace on the plain. He gave orders that Rostam be buried in the tomb, and that the body of his war horse Rakush be brought over and laid beside its master. On the burial day the people of the royal city followed the bier to the graveyard; the wind moved through the long grass, and the funeral torches sent up smoke.
 
-Nothing breaks all at once. In Zal’s Elegy, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+Rostam never came back to Sistan. Zal and Rudabeh lived on in the royal city for many years, an old white-haired couple keeping the rooms their son had left empty. The bow, the quiver, and the old armor he had used were stored away and never brought out again.
 
-## VI
-
-He has her jewelry melted down and given to the poor. The story does not follow everyone afterward; it leaves the camera in that place. What a line of poetry preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Zal’s Elegy was later told as an epic, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line of poetry preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read Zal’s Elegy again, and the ending matters less than the reason they found around the 10th century, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-Zal’s Elegy survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Zal’s Elegy have gone elsewhere? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Zal’s Elegy alive.
-
-## XI
-
-What stays from Zal’s Elegy is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Zal’s Elegy is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The tomb stood on the Zaboulistan plain. Over the years the wind passed through the graveyard grass, high then low, like a white-haired old man sitting by the mound, repeating his son's name again and again.

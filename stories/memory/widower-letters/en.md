@@ -1,45 +1,23 @@
 # Letters to Her
 
-## I
+On the night of July 14, 1861, the lamps went out one by one in the Washington camp. Two thousand soldiers slept around the tents, their breathing mixed with the sound of insects. Sullivan Ballou sat at the headquarters table in Camp Clark, writing to his wife Sarah by a small lamp. The letter paper lay flat, the ink bottle at his elbow; outside the tent a sentry paced his rounds. He wrote slowly, stopped halfway to listen to the sounds outside, then went on with the pen.
 
-The story of Letters to Her starts in the Americas in 1862. Nothing announces it: On a New England farm, a man keeps writing to his wife after her death; he puts the letters in her dressing-table drawer. Reeds bend by the river; smoke rises from a wooden house. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+Ballou was thirty-two, an attorney in Providence, Rhode Island, and a former Speaker of the state House of Representatives. After the fighting at Fort Sumter, when the Union called for volunteers, he enlisted in the 2nd Rhode Island Infantry and was elected major. At home he left his wife Sarah and their two sons: little Willie still carried on a knee, and the blue-eyed Edgar, a little older. Before enlisting he had practiced law in Providence, writing petitions and settling disputes for his neighbors, and had served a term as Speaker of the state House. Sarah kept the household; both boys were small, Willie just walking, Edgar with bright blue eyes. When the recruiting order came, he arranged the family affairs with Sarah, pinned on his officer's insignia, and left Rhode Island.
 
-## II
+The camp lay near the capital; the unit could move into Virginia at any time. He had written home before, but this letter was written in the last quiet night before the march.
 
-The world around Letters to Her was not neutral. Indigenous kin networks collide with colonial law, while steamship tickets and customs forms decide who may stay. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Letters to Her begins there, not in feeling but in permission.
+The letter began with the signs of movement: within a few days, perhaps tomorrow, the regiment would set out. Lest he be unable to write again, he set down a few lines for her to read when he was no longer there. The campaign might last only a few days and go pleasantly, he wrote, or it might be a hard battle that left him on the field; if he fell for the country, he was ready. He admitted that what he laid down was not only his own joys in this life but nearly all of hers as well. He had eaten the bitter fruit of orphanhood for many years himself, and now he must offer it as the only sustenance to his young children.
 
-## III
+By the lamp he wrote out the struggle in his heart: the boundless love for wife and children pulling against the duty to his country, the two forces contending inside him. He remembered the settled days he had spent with Sarah, one memory after another crowding to the pen; he thought of the years ahead in which they ought to have watched their sons grow into honorable men, hopes that now looked ready to burn to ashes. He said he did not lack courage for the campaign; it was the few people at home he could not bear to leave.
 
-He writes about weather, cows, and the child learning to walk; he never writes “you are dead.” After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Letters to Her, that is where the ordinary and the irreversible meet.
+About the boys, he trusted Sarah with their upbringing. Willie was too young to remember him for long; Edgar would keep his games with his father among the dimmest memories of childhood. He asked her to forgive his faults and the worries he had caused; if tears could do it, he would wash away every spot of trouble from her happiness. Near the end he wrote that his love for her was deathless, and that if he did not return she must not forget that love, and that when his last breath left him on the battlefield, her name would be on it.
 
-## IV
+The other tents in the camp were already dark; the orderly had finished packing the dispatch case, and the sentry had changed rounds. As he wrote of the hopes in the letter, his pen paused once at the sound of wind over the flagpole outside. The table was spread with dispatches, maps, and notes to several people; this letter lay on top.
 
-Tellers of Letters to Her often add one small object: a patched cloth bag. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+He signed the letter Sullivan, folded it, and sealed it in an envelope. A week later the federal army moved out onto the plains of Manassas, and the war's first major battle opened. The Rhode Islanders advanced from Matthews Hill; Ballou was struck and killed in that advance, on the battlefield of July 21.
 
-## V
+In the months after the battle, the Confederate forces occupying the field dug up the graves of the fallen Federals, carrying out vengeful damage against the 2nd Regiment. In March 1862, a Rhode Island delegation led by Governor William Sprague returned to the Bull Run battlefield to disinter the dead and carry their remains home to the native soil. Among the bodies that had been defiled, they identified Ballou by a tattered remnant of uniform insignia. His remains were brought back to Rhode Island and laid to rest in Swan Point Cemetery, Providence.
 
-The turn in Letters to Her is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+The letter stayed with Sarah. She raised the two sons and kept it in the house, not burned with the mourning rites. The corners of the paper had grown soft, the fold marks fuzzy at the edges, the lines of writing still there. Later it entered the archives of the battlefield park, one of the family letters left on the eve of that great battle.
 
-## VI
-
-After his death his daughter opens the drawer and finds more than a hundred letters. The place around Letters to Her does not pause: Someone lights a candle in a church; someone writes a name into an immigration register. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Letters to Her, the street keeps its name but not its meaning.
-
-## VII
-
-Later tellers turn Letters to Her into a letter. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in an immigration register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read Letters to Her to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Memory here is not looking back but labor: the living must finish the sentence the dead could not. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-Letters to Her survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would Letters to Her end another way? if the ticket had been bought a day earlier, if the border had not moved, if the fever had not come. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps Letters to Her alive.
-
-## XI
-
-So what Letters to Her leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Letters to Her is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+On July nights, when this letter is opened in the archive, the words by lamp still read as if written in that camp night: two thousand men asleep, a major at the lamp writing to his wife far away, thinking of his sons growing up, thinking that he might not come back.

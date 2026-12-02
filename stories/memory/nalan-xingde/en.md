@@ -1,45 +1,17 @@
 # Drinking Water
 
-## I
+The autumn wind tightened gust by gust. Yellow leaves from the courtyard tree came down in a rustle over the steps. Nalan Xingde raised his hand and shut the carved lattice window, standing alone in the late sun. The paper kept the wind out, but the light still lay slanting across the desk. A porcelain wine cup stood beside the inkstone, a little tea stain at its bottom. The room was so still that leaves brushing the tile eaves could be heard. He stood a long while, his hem stirring in the evening air. Half a scroll lay open on the table; the ink in the slab had dried and formed a thin skin over it.
 
-In China in 1677, Drinking Water begins to be told. It does not pretend to be a document: In a Beijing courtyard, Nalan Xingde writes by lamplight; his wife Lu has just died. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+He was the eldest son of Grand Secretary Mingju, a Manchu of the Plain Yellow Banner. At twenty he married Lady Lu, daughter of Lu Xingzu, viceroy of Liangguang. She came to the household at eighteen, proper in bearing and gentle in manner. They lived in a Beijing courtyard, paying morning greetings together and reading by the same lamp at night. He was not a warm, demonstrative man, and he spoke little even at home. She never held his reserve against him; she saw to the household and his clothes without being asked. When the season turned she laid out his lined coats in the sun first; if he read late into the night, she set a bowl of warm soup by his hand and went away again, not disturbing his train of thought.
 
-## II
+Those ordinary days came back one by one after she was gone. When the weather turned deep and cold, she always remembered to urge him to put on another coat. If he fell into an afternoon wine sleep, she stepped softly past so as not to wake him. After dinner they played at the book-riddle game of that earlier Song couple: pointing to the histories on the shelf, they bet on which chapter, which page, which line a saying came from, and the one who guessed first drank the tea. He won a few rounds; when she lost she lifted her cup and laughed, tea flecking her robe, then turned to tease his pleased face. Sometimes they walked in the courtyard, she half a step behind listening to him talk, her heels on the gray bricks, one step following the next. At the time such days looked as if they would go on and on.
 
-To understand Drinking Water, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+In the last month of the fourth lunar month of the sixteenth year of Kangxi, Lady Lu bore a son, given the childhood name Hailiang. The delivery was difficult and wore her out, but mother and child came through. During the month of recovery a wind illness set in after the birth. Prescriptions were changed one after another, yet she did not improve, her face growing paler day by day. On the thirtieth day of the fifth month she died, at twenty-one. At the end she opened her eyes to look at him, unable to speak. Her finger pointed toward the child held by the nurse, then she forced a small smile at him, and her hand dropped to the pillow.
 
-## III
+Her coffin was not buried at once. It lay at Shuanglin Temple outside the city for more than a year and two months. Whenever he had a free day he rode out and sat in the temple until dark. Pines and cypresses outside the hall shed their leaves over the stone steps, layer upon layer. Back home at night she often came to him in dreams, still in her old dress, sitting at the window at work, turning her head when she heard him come in. Waking, there was only the water clock in the room; the pillow was empty, his hand reaching out to find no one there. Wind leaked through the window crack, and the lamp wick strung a row of dead flowers.
 
-He writes of her figure in the corridor, of “then I thought it ordinary”; he drinks, writes, and sickens. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Drinking Water, that is where the ordinary and the irreversible meet.
+He wrote what was in his heart into ci verses. He wrote who would now notice that the wind left him cold, the closed window under yellow leaves, the man standing in the setting sun; he wrote those afternoons of book riddles and spilt tea. One line stood out: at the time, it all counted as nothing out of the ordinary. The plain word, once written, showed him clearly that the meals they had shared, the words they had exchanged, looked ordinary then, and would never come round again. He gathered the mourning drafts together; the paper edges had curled, worn soft where his knuckles had passed over them.
 
-## IV
+After Lady Lu's death he took Lady Guan as his second wife. He rode out with the emperor on border inspections and journeys to the south, one mission following another. Snow on the frontier buried the horses' knees; the night lamp in the post station shook in the wind, and in his lodging he spread paper and thought still of the woman combing her hair in the courtyard. His collected verses were later given the title Drinking Water, after the saying that a fish knows whether the water is warm or cold, but cannot tell it to anyone else. The mourning poems made up most of the collection, and the person in them was still Lady Lu. On the thirtieth day of the fifth month in the twenty-fourth year of Kangxi, he died of illness, at thirty.
 
-Tellers of Drinking Water often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
-
-## V
-
-In Drinking Water, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-He dies at thirty-one; the poems remain, known as Drinking Water. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn Drinking Water into a poem. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread Drinking Water, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Memory here is not looking back but labor: the living must finish the sentence the dead could not. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-Drinking Water survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Drinking Water be different? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Drinking Water alive.
-
-## XI
-
-Drinking Water leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Memory here is not looking back but labor: the living must finish the sentence the dead could not. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Drinking Water is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+After he was gone, the books in the courtyard were put away by the household, and the porcelain cup was washed and shelved. Every autumn thereafter, when the wind rose, the old tree shed its leaves in spirals over the steps. The household shut the lattice window as before, wiped the desk clean; the old tea stain at the bottom of the cup had long since dried. No one any longer gathered to point at a book and bet over a cup of tea, or laughed until tears came over it. No one set a bowl of warm soup softly by his side when he read late into the night.
