@@ -36,20 +36,14 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: robe",
-      "url": "https://www.metmuseum.org/art/collection/search?q=robe",
+      "citation": "The Metropolitan Museum of Art, Open Access",
+      "url": "https://www.metmuseum.org/",
       "note": "图片与物质文化参考；具体藏品信息见图片记录。"
     }
   ],
-  "image_ids": [
-    "met-51081-plowing-weaving",
-    "met-51392-moonlit-terrace",
-    "met-51038-porcelain-lantern"
-  ],
+  "image_ids": [],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "image pending"
   ],
   "sensitivity": "mention",
   "content_note_zh": "故事涉及死亡、暴力或战争。",

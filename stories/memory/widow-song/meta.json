@@ -36,20 +36,14 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: funeral",
-      "url": "https://www.metmuseum.org/art/collection/search?q=funeral",
+      "citation": "The Metropolitan Museum of Art, Open Access",
+      "url": "https://www.metmuseum.org/",
       "note": "图片与物质文化参考；具体藏品信息见图片记录。"
     }
   ],
-  "image_ids": [
-    "met-338013-dido-departure",
-    "met-335932-dido-farewell",
-    "met-460190-dido-welcome"
-  ],
+  "image_ids": [],
   "image_plan": [
-    "main",
-    "secondary",
-    "detail"
+    "image pending"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
