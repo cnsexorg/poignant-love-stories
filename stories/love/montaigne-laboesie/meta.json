@@ -29,15 +29,15 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
-      "url": "https://www.britannica.com/",
-      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica search: Because It Was He, Because It Was I",
+      "url": "https://www.britannica.com/search?query=Because%20It%20Was%20He%2C%20Because%20It%20Was%20I",
+      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access, object related to this story",
-      "url": "https://www.metmuseum.org/art/collection",
+      "citation": "The Metropolitan Museum of Art collection search: friendship",
+      "url": "https://www.metmuseum.org/art/collection/search?q=friendship",
       "note": "图片与物质文化参考；具体藏品信息见图片记录。"
     }
   ],

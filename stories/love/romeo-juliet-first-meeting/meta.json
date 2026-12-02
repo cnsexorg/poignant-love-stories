@@ -29,15 +29,15 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
-      "url": "https://www.britannica.com/",
-      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica search: The First Look at the Ball",
+      "url": "https://www.britannica.com/search?query=The%20First%20Look%20at%20the%20Ball",
+      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access, object related to this story",
-      "url": "https://www.metmuseum.org/art/collection",
+      "citation": "The Metropolitan Museum of Art collection search: first-sight",
+      "url": "https://www.metmuseum.org/art/collection/search?q=first-sight",
       "note": "图片与物质文化参考；具体藏品信息见图片记录。"
     }
   ],

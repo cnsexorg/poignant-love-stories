@@ -29,15 +29,15 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
-      "url": "https://www.britannica.com/",
-      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica search: The Wall Came Down",
+      "url": "https://www.britannica.com/search?query=The%20Wall%20Came%20Down",
+      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art, Open Access, object related to this story",
-      "url": "https://www.metmuseum.org/art/collection",
+      "citation": "The Metropolitan Museum of Art collection search: wall",
+      "url": "https://www.metmuseum.org/art/collection/search?q=wall",
       "note": "图片与物质文化参考；具体藏品信息见图片记录。"
     }
   ],

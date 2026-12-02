@@ -28,9 +28,9 @@
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica（用于核对故事类型、人物关系与文化背景）",
-      "url": "https://www.britannica.com/",
-      "note": "工具书条目用于交叉核对；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica search: The Girl Who Covered Him",
+      "url": "https://www.britannica.com/search?query=The%20Girl%20Who%20Covered%20Him",
+      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
     },
     {
       "type": "history",
