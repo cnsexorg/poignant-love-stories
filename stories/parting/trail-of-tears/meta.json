@@ -1,44 +1,51 @@
 {
   "id": "parting-separation-trail-of-tears",
-  "title_zh": "眼泪之路",
-  "title_en": "The Trail of Tears",
+  "title_zh": "维多利亚号上的冬天",
+  "title_en": "Winter on the Victoria",
   "door": "parting",
   "collection": "separation",
   "collection_order": 7,
   "culture": "americas",
-  "place": "北美·乔治亚",
+  "place": "北美·阿肯色河（小岩城）",
   "era": "modern",
-  "year_label": "1838 年",
+  "year_label": "1838–1839 年",
   "bond": "homeland",
   "form": "history",
   "motifs": [
     "removal",
     "winter",
-    "march",
-    "homeland"
+    "steamboat",
+    "grave"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "National Archives, Records Pertaining to Cherokee Removal, 1836–1839",
-      "url": "https://www.archives.gov/research/native-americans/cherokee-removal",
-      "note": "新埃可塔条约、1838 年斯科特将军强制迁移、营地与队伍编组等档案记录；本文时间、路线与死亡人数以此类官方记录为准。"
+      "citation": "The Gazette (Little Rock), February 6, 1839, reproduced in NPS “They Passed This Way” exhibit audio description, North Shore Riverwalk Park, Trail of Tears National Historic Trail",
+      "url": "https://home.nps.gov/articles/000/north-shore-riverwalk-park-exhibit-audio-description.htm",
+      "note": "1839 年 2 月 6 日当地报纸记载 Victoria 号上载有 John Ross 一家，其妻抵 Little Rock 前病逝、葬于城中公墓；同页收 Ross 本人引语“My children became motherless and the remains of Mrs. Ross were left in a strange land.”，以及最后一批约二百人水路队九人病故的记录。"
+    },
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "John G. Burnett, “The Cherokee Removal Through the Eyes of a Private Soldier,” letter of December 11, 1890, full text at ResearchOnLine",
+      "url": "https://researchonline.net/removal/firsthand1.htm",
+      "note": "当年护送士兵五十二年之后写下的回忆；其中“11 月 17 日风雪中让出唯一毯子给病孩、头枕马鞍毯、路旁浅葬”的细节，与报纸及 NPS 记载的 2 月 1 日卒于 Victoria 号、葬入城中公墓相抵牾，正文仅作为后世流传的记忆处理，不当作当时史实。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "National Park Service, “The Trail of Tears and the Forced Relocation of the Cherokee Nation” (Teaching with Historic Places)",
-      "url": "https://home.nps.gov/articles/the-trail-of-tears-and-the-forced-relocation-of-the-cherokee-nation-teaching-with-historic-places.htm",
-      "note": "核对水路与陆路队伍、约翰·罗兹组织 detachments、八百英里行程与沿途疫病等背景；引述 Ehle 等研究处不当作原始档案。"
+      "citation": "Encyclopedia of Arkansas, “Quatie Ross (1791–1839)”",
+      "url": "https://encyclopediaofarkansas.net/entries/quatie-ross-12527/",
+      "note": "核对本名 Elizabeth Brown、父母、与 John Ross 1813 年成婚、子女五人、1838 年 12 月 5 日由侄子 John Drew 率四艘平底船离 Cherokee Agency、Tuscumbia 购 Victoria、1839 年 2 月 1 日肺炎卒于船上、1843 年迁葬 Mount Holly；并辨析让毯传说的出处与年代矛盾。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "American Farm Scenes, Winter, 1853, Cleveland Museum of Art",
-      "url": "https://clevelandart.org/art/141994",
-      "note": "十九世纪北美冬季乡景石版画；用于寒冬行军的环境氛围，不充当切罗基人物写真。"
+      "citation": "Southern Spaces, “All Roads Led from Rome: Facing the History of Cherokee Expulsion” (2017)",
+      "url": "https://southernspaces.org/2017/all-roads-led-rome-facing-history-cherokee-expulsion/",
+      "note": "核对罗马镇 Ross 宅被佐治亚人接收时 Quatie 起初拒交、衣柜被扔出户外、她签署十日腾屋承诺后携子女赴田纳西的场景（据罗马地区历史博物馆所藏证人回忆转写）。"
     }
   ],
   "image_ids": [
@@ -52,8 +59,8 @@
     "Cleveland Museum of Art, CC0: View of Schroon Mountain, Essex County, New York, After a Storm"
   ],
   "sensitivity": "content_note",
-  "content_note_zh": "故事涉及强制迁移、殖民扩张与族群苦难，以概述处理，不描写暴力细节。",
-  "content_note_en": "The story involves forced removal, colonial expansion, and communal suffering, summarized without graphic detail.",
+  "content_note_zh": "涉及强制迁移、疫病与死亡，以档案记载处理，不描写暴力细节；让毯一节为后世回忆，正文已标明与档案记载的出入。",
+  "content_note_en": "The account involves forced removal, illness, and death, handled through archival record without graphic detail; the blanket episode is a later recollection, and its discrepancies with the archival record are noted in the text.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

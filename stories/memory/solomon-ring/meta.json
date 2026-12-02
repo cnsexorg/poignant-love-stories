@@ -9,7 +9,7 @@
   "place": "黎凡特·耶路撒冷",
   "era": "ancient",
   "year_label": "传说层",
-  "bond": "political",
+  "bond": "romantic",
   "form": "myth",
   "motifs": [
     "seal",
@@ -58,7 +58,7 @@
     "Cleveland Museum of Art, CC0: Nome Gods Bearing Offerings to Their King",
     "Cleveland Museum of Art, CC0: Ornamental Square from a Tunic"
   ],
-  "sensitivity": "safe",
+  "sensitivity": "none",
   "content_note_zh": "《所罗门的戒指》为古代传说题材，不涉及现世身份、宗教冒犯或真实人物伤害；精灵与封镇情节按神话母题处理。",
   "content_note_en": "\"Solomon's Ring\" draws on ancient legend; demons and sealing are treated as mythic motifs, not current religious identification.",
   "status": "published",

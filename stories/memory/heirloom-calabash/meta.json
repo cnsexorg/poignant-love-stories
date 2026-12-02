@@ -7,10 +7,10 @@
   "collection_order": 7,
   "culture": "africa",
   "place": "南部非洲·村落",
-  "era": "oral",
+  "era": "ancient",
   "year_label": "口传层",
-  "bond": "familial",
-  "form": "oral tale",
+  "bond": "family",
+  "form": "folktale",
   "motifs": [
     "calabash",
     "milk",
@@ -58,7 +58,7 @@
     "Cleveland Museum of Art, CC0: Kora of gourd, wood, leather and string",
     "Cleveland Museum of Art, CC0: Male Figure of a Pair"
   ],
-  "sensitivity": "safe",
+  "sensitivity": "none",
   "content_note_zh": "《传家的葫芦》为口传母题的标地单例；人名、村落与传家细节按记录故事与家庭日用重构，不对应可考历史人物。",
   "content_note_en": "\"The Heirloom Calabash\" is a labeled single instance of an oral motif; names, village, and inheritance details are reconstructed from a recorded tale and household practice, not a verifiable historical person.",
   "status": "published",
