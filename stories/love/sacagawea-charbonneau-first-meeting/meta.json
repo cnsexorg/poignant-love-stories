@@ -7,7 +7,7 @@
   "collection_order": 10,
   "culture": "americas",
   "place": "北美·密苏里河",
-  "era": "early-modern",
+  "era": "colonial",
   "year_label": "1804 年",
   "bond": "romantic",
   "form": "history",
@@ -22,34 +22,34 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "Meriwether Lewis and William Clark, Journals",
-      "url": "https://openlibrary.org/search?q=Meriwether%20Lewis%20and%20William%20Clark%2C%20Journals",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Journals of the Lewis and Clark Expedition, Appendix: A Note on Sacagawea, University of Nebraska Lincoln Digital Archive",
+      "url": "https://lewisandclarkjournals.unl.edu/item/lc.sup.ronda.01.appendix",
+      "note": "被俘经过、被沙博诺购为妻子、一八〇四年十一月受雇于探险队、随队翻译与辨识根茎河湾各节依行纪附录核对；两人初次会面的细节记载阙如，正文不作补写。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Guide at the Missouri",
-      "url": "https://www.britannica.com/search?query=The%20Guide%20at%20the%20Missouri",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"Sacagawea\"",
+      "url": "https://www.britannica.com/biography/Sacagawea",
+      "note": "人物生平、探险队路线与北美西部部落背景的工具书条目，用于核对殖民接触语境。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Jar-shaped Basket, c. 1900–10, willow, bulrush, and yucca root, Cleveland Museum of Art (97857)",
+      "url": "https://www.clevelandart.org/art/97857",
+      "note": "北美原住民编织器物，作为草原与河谷社群日用器物与材质的视觉参照；画面并非曼丹堡会面现场。"
     }
   ],
   "image_ids": [
     "cma-97857-sacagawea-charbonneau-first-meeting",
-    "cma-143140-sacagawea-charbonneau-first-meeting",
-    "cma-162973-sacagawea-charbonneau-first-meeting"
+    "cma-139815-hiawatha-deganawida",
+    "cma-117338-pink-dolphin"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Jar-shaped Basket",
-    "Cleveland Museum of Art, CC0: Study, North Conway, New Hampshire",
-    "Cleveland Museum of Art, CC0: Gamin"
+    "Cleveland Museum of Art, CC0: View of a Lake, c. 1830s",
+    "Cleveland Museum of Art, CC0: Water Jar (Olla) with Rainbird, 1850–60"
   ],
   "sensitivity": "mention",
   "content_note_zh": "故事涉及囚禁、奴役或人口贩卖的历史，以概述处理。",

@@ -22,34 +22,34 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "《源氏物语》桐壶、薄云卷",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AF%AD%E3%80%8B%E6%A1%90%E5%A3%B6%E3%80%81%E8%96%84%E4%BA%91%E5%8D%B7",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Murasaki Shikibu, Genji Monogatari, chapters Kiritsubo, Momiji no Ga; Japanese Text Initiative, University of Virginia",
+      "url": "https://jti.lib.virginia.edu/japanese/genji/original.html",
+      "note": "《源氏物语》日文原典章节目录；源氏幼年丧母、藤壶入宫、私通怀孕、冷泉出生、母子入宫等情节与人物关系，依小说原卷核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Curtain of Fujitsubo",
-      "url": "https://www.britannica.com/search?query=The%20Curtain%20of%20Fujitsubo",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "LitCharts, The Tale of Genji by Shikibu Murasaki, Plot Summary",
+      "url": "https://www.litcharts.com/lit/the-tale-of-genji/summary",
+      "note": "小说情节综述：藤壶病归娘家期间源氏造访、三月内证实怀孕、冷泉出生后貌同源氏、藤壶晋中宫后的恐惧；用于核对事件次序与心理线索。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Section of an Illustrated Tale of Genji Poetry Contest, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/154405",
+      "note": "《源氏物语》绘卷残段，绘与歌对置；作为平安朝宫廷读歌、绘卷传统的视觉参照，不被当作情节现场。"
     }
   ],
   "image_ids": [
     "cma-154405-genji-fujitsubo",
-    "cma-152505-genji-fujitsubo",
-    "cma-143650-genji-fujitsubo"
+    "cma-114211-genji-utsusemi",
+    "cma-152505-genji-fujitsubo"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Section of an Illustrated Tale of Genji Poetry Contest",
-    "Cleveland Museum of Art, CC0: Poem by Emperor Sanjo, from the series One Hundred Poems by One Hundred Poets Explained by an Old Nurse",
-    "Cleveland Museum of Art, CC0: Emperor Yao Visiting Yu Chonghua"
+    "Cleveland Museum of Art, CC0: Portion of Text from the \"Wisps of Cloud\" Chapter of The Tale of Genji",
+    "Cleveland Museum of Art, CC0: Poem by Emperor Sanjo, from One Hundred Poems by One Hundred Poets Explained by an Old Nurse"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《藤壶的帘子》以日本·京都为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",

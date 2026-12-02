@@ -14,7 +14,7 @@
   "motifs": [
     "first-sight",
     "resemblance",
-    "abduction",
+    "mountain retreat",
     "girl"
   ],
   "source_type": "literature",
@@ -22,39 +22,39 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "《源氏物语》若紫卷",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AF%AD%E3%80%8B%E8%8B%A5%E7%B4%AB%E5%8D%B7",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Murasaki Shikibu, The Tale of Genji, chapter \"Wakamurasaki\" (若紫), Japanese Text Initiative, University of Virginia",
+      "url": "https://jti.lib.virginia.edu/japanese/genji/original.html",
+      "note": "北山访僧、帘后初见女童、奶娘与尼君婉拒、尼君亡故后源氏将女孩接至二条院各节依此卷核对；人物关系与年龄处境按原作处理。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Purple Herb at the Mountain Temple",
-      "url": "https://www.britannica.com/search?query=The%20Purple%20Herb%20at%20the%20Mountain%20Temple",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"The Tale of Genji\"",
+      "url": "https://www.britannica.com/topic/The-Tale-of-Genji",
+      "note": "成书年代、紫式部生平与平安时代宫廷社会背景的工具书条目，用于核对文化语境。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Album of Illustrations for the Tale of Genji, 1600s, Cleveland Museum of Art (136664)",
+      "url": "https://www.clevelandart.org/art/136664",
+      "note": "《源氏物语》绘卷题材画册，作为日本中古物语绘画与服饰氛围的视觉参照；画面并非北山会面现场。"
     }
   ],
   "image_ids": [
     "cma-136664-genji-murasaki-first-meeting",
-    "cma-79588-genji-murasaki-first-meeting",
-    "cma-111645-genji-murasaki-first-meeting"
+    "cma-154405-genji-fujitsubo",
+    "cma-683744-genji-yugao"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Album of Illustrations for the Tale of Genji",
-    "Cleveland Museum of Art, CC0: Chinese Literatus Traveling to a Mountain Temple",
-    "Cleveland Museum of Art, CC0: Mountain and River on the Kiso Road"
+    "Cleveland Museum of Art, CC0: Section of an Illustrated Tale of Genji Poetry Contest",
+    "Cleveland Museum of Art, CC0: Scenes from the Tale of Genji, six-panel folding screen"
   ],
   "sensitivity": "content_note",
   "content_note_zh": "故事涉及绑架、强迫婚姻或成年人与未成年人的不对等关系，以历史语境概述，不作浪漫化描写。",
-  "content_note_en": "The story involves abduction, forced marriage, or a power imbalance between an adult and a minor; it is summarized in historical context and not romanticized.",
+  "content_note_en": "The story involves abduction, coerced marriage, and an unequal relationship between an adult and a minor; it is outlined in its historical context and not romanticized.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

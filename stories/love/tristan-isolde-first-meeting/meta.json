@@ -22,41 +22,34 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "Gottfried von Strassburg, Tristan",
-      "url": "https://archive.org/search?query=Gottfried%20von%20Strassburg%2C%20Tristan",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "The Tristram Legend and Its Treatment by Three Victorian Poets, University of British Columbia Open Collections (survey of the Celtic oral folk-tale stratum and early written versions)",
+      "url": "https://open.library.ubc.ca/media/download/pdf/831/1.0106058/1",
+      "note": "该文梳理传说最早的凯尔特口头故事层、十二世纪口传到文人 romance 的传播脉络；本文标明出自传说，口头唱词无存，现存情节以中世纪写本传统为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Golden Hair from Ireland",
-      "url": "https://www.britannica.com/search?query=The%20Golden%20Hair%20from%20Ireland",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"Tristan\"",
+      "url": "https://www.britannica.com/topic/Tristan-legend",
+      "note": "传说人物源流、康沃尔—爱尔兰—布列塔尼地理背景与中世纪骑士文学传统的工具书条目，用于核对文化语境。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: first-sight",
-      "url": "https://www.metmuseum.org/art/collection/search?q=first-sight",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "The Farewell of Aeneas Announced to Dido, c. 1635–40, drawing, The Metropolitan Museum of Art (335932)",
+      "url": "https://www.metmuseum.org/art/collection/search/335932",
+      "note": "十七世纪欧洲港口与船景素描，作为海上航行与码头人群氛围的视觉参照；画面并非特里斯坦与伊索尔德会面现场。"
     }
   ],
   "image_ids": [
-    "cma-667888-tristan-isolde-first-meeting",
-    "cma-145941-tristan-isolde-first-meeting",
-    "met-338013-dido-departure"
+    "met-335932-dido-farewell",
+    "cma-136898-european-emigrant",
+    "cma-152710-swan-maiden"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The Bridge of Boats and Fort from Khairabad",
-    "Cleveland Museum of Art, CC0: Malagan Memorial Festival Pole",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "The Metropolitan Museum of Art, CC0: The Farewell of Aeneas Announced to Dido",
+    "Cleveland Museum of Art, CC0: Navicella; Two Drawings of Ships, c. 1410s",
+    "Cleveland Museum of Art, CC0: Wolf-Head Barge Fixture, bronze, 1st–100 CE"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

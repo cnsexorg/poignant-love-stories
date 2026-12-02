@@ -1,45 +1,17 @@
 # The White Dress in Florence
 
-## I
+Dante was walking through the lanes by the Arno beside his father, still turning over a poem he had read at home that morning. It was a spring feast at the house of Folco Portinari, and guests were arriving one after another; the children were led aside to play among the adults' knees. He had just passed his ninth year when he saw a girl a year younger than himself, in a deep red gown, standing among the womenfolk. He was two chairs away from her, and could not make out what she said to those beside her; he remembered only that her face was pale, her brows fine, her eyes lowered to the tips of her own shoes. She walked past him later, her skirt brushing the ground and stirring a little dust. He stood where he was, his throat tight, unable to tell whether it was fear or something else. The adults laughed and clinked cups overhead, and he did not take in a single word of it.
 
-The White Dress in Florence is a poem, set in Europe in 1274. It begins with an ordinary moment: At nine, Dante sees Beatrice in the streets of Florence, dressed in crimson. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+For many years after that he did not look at her up close. On feast days, in the market crowds, at church doors, he walked through the throng now and again, knowing she was somewhere across it, hidden behind veils, the edge of an umbrella, passing horses and carts. Her name he spoke only to himself, never to another person. Sometimes at a friend's gathering he heard someone mention the Portinari girl; he kept his head down and turned the wine in his cup, only raising his eyes when the subject had moved on.
 
-## II
+Nine years passed, and spring came round again. Dante stepped out of a narrow lane heading for the bridge, and ahead the street was packed: cart drivers, porters, women returning home from prayers, all jostling together. Baskets of vegetables and fish crates stood against the walls, cart tracks crossing the mud, the air holding dampness off the river and the burnt smell of roasted chestnuts. He stepped aside to let a wagon pass, waited while the wheels rolled over the flagstones, and looked up to see three women coming through the crowd. The one in the middle wore white, a pale sash at her waist, a small delicate ornament in her hair; on either side walked an older gentlewoman. At first he thought he had mistaken her. He stopped where he was and waited for the party to draw near before he recognized Beatrice Portinari.
 
-The White Dress in Florence is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+The street was narrow. Vegetable baskets stood against the walls on both sides, and sunlight slanted down between the rooftops onto the shoulder of the white dress. He stood on this side of the road while they walked on the far side, between them the foot traffic and a patch of wet mud that had not dried. She turned her head, and her eyes fell straight on his face. She half stopped, lifted her hand in the smallest salute, and spoke a low word of greeting, wishing him peace.
 
-## III
+Dante could not answer at once. By the time he recovered himself, the party had passed on; the white dress flashed once at the mouth of the lane and was cut off by the corner wall. He held to the wall for a while, wheels and cries of vendors and church bells ringing somewhere ahead all sounding around him, his heart beating hard, as if something were striking against his ribs. He remembered the look in her eyes when she spoke, remembered the tassel hanging from her cuff, yet he had not caught the second half of what she said — the market noise had drowned it exactly. Wind came down the lane, his face hot, his palms cold.
 
-Nine years later he sees her again in white; she greets him, and he goes home to write his first poem for her. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The White Dress in Florence, that is where the ordinary and the irreversible meet.
+He walked home in that state, pushed open the door of his room, and did not light a lamp. The windowlight lay across the table. He sat down, took up his pen, and wrote the moment into a short poem: the white dress crossing the street, eyes meeting, a greeting, and the person already gone. He wrote slowly, changing word after word, as if afraid to startle the shadow on the paper. At the line about her hand lifted in salute he stopped, listened for a moment to the movement outside, then went on writing.
 
-## IV
+That poem later went into a little book he compiled himself: a prose account at the front, then one short poem after another, all written about the same person. The book kept the red dress from that first feast, the white dress in the street, the sentence he wrote at home after her greeting. He wrote nothing of any private talk between them — and there was no such passage in the book. Poems and prose were woven together, and which lines held the feeling of the moment and which were written down later remained in the creases of the text.
 
-If one object is to be found in The White Dress in Florence, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
-
-## V
-
-In The White Dress in Florence, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-She marries another man and dies at twenty-four; Dante makes her his guide in the Divine Comedy. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The White Dress in Florence into a poem. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The White Dress in Florence to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The White Dress in Florence survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The White Dress in Florence have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The White Dress in Florence alive.
-
-## XI
-
-What stays from The White Dress in Florence is not whether the ending was sad or happy, but how they lived their way to that step. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The White Dress in Florence is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Many years afterward, copies of the little book passed among the book collectors of Florence, the pages softened by handling, the words left in the creases of the lines. In spring, when someone walks that narrow lane again, wagons still roll over the flagstones, baskets still stand against the walls, and a woman in white flashes past the lane mouth, though no one knows who she is. The short poem remains, keeping for him the light of that day when he looked up.

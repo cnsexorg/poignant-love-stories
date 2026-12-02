@@ -22,41 +22,41 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "《梁山伯与祝英台》民间传说",
-      "url": "https://archive.org/search?query=%E3%80%8A%E6%A2%81%E5%B1%B1%E4%BC%AF%E4%B8%8E%E7%A5%9D%E8%8B%B1%E5%8F%B0%E3%80%8B%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "China Culture, \"Shaoxing Opera: Butterfly Lovers\", State Council Information Office cultural portal",
+      "url": "http://en.chinaculture.org/library/2008-01/24/content_59846_3.htm",
+      "note": "越剧改编本的完整情节记述：结拜、三年同窗、十八里相送、许婚马家、梁山伯病死、祝英台祭坟入墓、化蝶；人物关系与结局依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Eighteen-Mile Farewell",
-      "url": "https://www.britannica.com/search?query=The%20Eighteen-Mile%20Farewell",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Shanghai Daily, \"The Butterfly Lovers live on\", Shine.cn archive",
+      "url": "https://archive.shine.cn/sunday/now-and-then/The-Butterfly-Lovers-live-on/shdaily.shtml",
+      "note": "地方报刊对传说背景的记述：东晋背景、上虞出身、女扮男装赴杭州求学、路上结识梁山伯；用于核对地点与出身。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "梁祝传说（Ⅰ-7，2006 第一批国家级非物质文化遗产），中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
+      "url": "https://www.ihchina.cn/project_details/12187/",
+      "note": "官方非遗条目：梁祝传说自晋代形成，流传于宁波、上虞、杭州、宜兴、济宁、汝南等地；化蝶、祭坟入墓等为口传与后世艺术层积；本文按口传传统处理，不把后世细节写成东晋事实。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: disguise",
-      "url": "https://www.metmuseum.org/art/collection/search?q=disguise",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Saying Farewell at Xunyang (Song of the Pipa), 1500s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/132014",
+      "note": "明代送别夜泊手卷，作为中国送别题材绘画的视觉参照；画作本身绘白居易《琵琶行》，不被当作梁祝情节现场。"
     }
   ],
   "image_ids": [
     "cma-132014-liangzhu",
-    "cma-151403-liangzhu",
-    "met-51081-plowing-weaving"
+    "cma-145907-liangzhu-butterfly",
+    "cma-151403-liangzhu"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Saying Farewell at Xunyang (Song of the Pipa)",
-    "Cleveland Museum of Art, CC0: Court Lady with Tall Headdress:  Tomb Figurine",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Lily and Butterflies",
+    "Cleveland Museum of Art, CC0: Court Lady with Tall Headdress: Tomb Figurine"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《十八相送》发生在约 4 世纪的中国·上虞，失去亲友是情节的底色；正文只作概述，不描写具体死亡。",

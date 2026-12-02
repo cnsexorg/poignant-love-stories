@@ -13,8 +13,8 @@
   "form": "poetry",
   "motifs": [
     "first-sight",
-    "number-nine",
     "white",
+    "number-nine",
     "memory"
   ],
   "source_type": "literature",
@@ -22,39 +22,39 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Dante Alighieri, La Vita Nuova",
-      "url": "https://openlibrary.org/search?q=Dante%20Alighieri%2C%20La%20Vita%20Nuova",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Dante Alighieri, La Vita Nuova (The New Life), tr. Dante Gabriel Rossetti, Project Gutenberg EBook #41085",
+      "url": "https://www.gutenberg.org/ebooks/41085",
+      "note": "第二次会面依此核对：贝娅特丽齐白衣经过街头、向但丁致意、但丁归家写下短诗；两人初次相见时年纪与红衣细节亦出自本书第二、三章。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The White Dress in Florence",
-      "url": "https://www.britannica.com/search?query=The%20White%20Dress%20in%20Florence",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"Vita nuova\"",
+      "url": "https://www.britannica.com/topic/Vita-nuova",
+      "note": "作品成书年代、自传性写法与但丁早期生平的工具书条目，用于核对十三世纪佛罗伦萨的文化语境。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Panel from a Cassone: The Race of the Palio in the Streets of Florence, 1418, Cleveland Museum of Art (97165)",
+      "url": "https://www.clevelandart.org/art/97165",
+      "note": "十五世纪佛罗伦萨街景 tempera 与金木板画，作为城中街道、人群与服饰氛围的视觉参照；画面并非但丁会面现场。"
     }
   ],
   "image_ids": [
     "cma-97165-dante-beatrice-first-sight",
     "cma-112320-dante-beatrice-first-sight",
-    "cma-707479-dante-beatrice-first-sight"
+    "cma-132038-abelard-heloise"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Panel from a Cassone: The Race of the Palio in the Streets of Florence",
-    "Cleveland Museum of Art, CC0: Belt for a Lady's Dress",
-    "Cleveland Museum of Art, CC0: Saint Jerome and Saint Catherine of Alexandria Standing in a Landscape"
+    "Cleveland Museum of Art, CC0: Belt for a Lady's Dress, c. 1375–1400",
+    "Cleveland Museum of Art, CC0: Single Leaf from a Decretum by Gratian, c. 1160–65"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

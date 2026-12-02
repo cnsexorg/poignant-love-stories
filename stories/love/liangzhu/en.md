@@ -1,45 +1,21 @@
 # The Eighteen-Mile Farewell
 
-## I
+At the ferry crossing, Zhu Yingtai looked back while the book bundle in her bamboo basket was still half tied. She wore men's clothing, her headscarf pulled low, and her maid walked behind her dressed as a boy servant. When the boat pushed off and the water closed between her and the people on the bank, she drew her hand out of her sleeve and laid it on her knee. The river wind lifted the hem of her robe. She held the cloth down and watched the trees on the far bank grow smaller.
 
-In China around the 4th century, The Eighteen-Mile Farewell begins to be told. It does not pretend to be a document: Zhu Yingtai dresses as a boy to study in Hangzhou and meets Liang Shanbo on the road. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+She was the ninth child of the Zhu household in Shangyu, and the only daughter. In those years girls were not sent out to study. She pressed her father for a long time, saying she would go to Hangzhou to read the classics, with her maid passing as a page. At first he refused, saying a young lady of the inner quarters ought not to show her face in public. She refused food for three days and recited one classic after another to him, until he gave way. At a rest pavilion on the grass bridge she met Liang Shanbo, a scholar from Kuaiji who was also bound for the same school in Hangzhou. They took to each other at once, took soil for incense, swore brotherhood beneath the pavilion roof, and promised to study together for three years, in and out together.
 
-## II
+For three years at school they shared a room and a bed with two quilts. Liang was her equal in his lessons and a straightforward man; it never crossed his mind that his roommate was a woman. Zhu's own feelings changed slowly, and he did not know it. He still ground her ink for her, pressed down her crooked sheets of paper, and tucked the quilt back around her when it slipped in the night. On hot days they played chess beneath the window. She took her time over a move, and he waited without asking what had made her drift off.
 
-To understand The Eighteen-Mile Farewell, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+While the master lectured, they copied side by side at one desk. Her brush strokes were finer than the boys', and he scraped out a wrong character for her and wrote it again. At night, with their classmates snoring next door, she lay listening to the watches of the drum. From the other side he asked whether she missed home. She said no, her voice so faint it could hardly be heard.
 
-## III
+The day she was called home, Liang walked part of the way with her. They went eighteen li together, past one long pavilion and another. Zhu tried him again and again, pointing at their two shadows in a well and speaking of mandarin ducks, pointing at the geese in the pond and speaking of male and female, and saying that if she had a sister she would see her well married. Liang heard her and took it for brotherly banter, catching no other meaning. At the long pavilion, as dusk gathered, she mentioned a younger sister at home, said the sister might be promised to him, and asked him to come and ask for the match soon. Liang agreed. They parted at the pavilion mouth. She walked a few steps and looked back once more.
 
-They study together for three years; she hints, he does not understand; when he visits her home, he learns she is a woman. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Eighteen-Mile Farewell, that is where the ordinary and the irreversible meet.
+A year passed before Liang reached the Zhu house. Only when he entered did he learn that his roommate of three years was a woman, and that she carried the same feeling for him. They met in the upper chamber. Their happiness lasted only a few days. The Zhu family had already promised her to Ma Wencai, a young master of the Ma house, a match with a more respectable standing. The matchmakers had called, betrothal gifts had been carried through the hall, and the Zhu family had accepted the Ma household's wedding payment, with no way to break it off.
 
-## IV
+Liang went back to Hangzhou and to his post, and fell into a long illness. Delirious, he kept returning to the day of the brotherhood oath at the grass bridge. Doctors were called, medicine poured down bowl after bowl, yet he thinned day by day. He grew pale, coughed until he could not straighten, and the official papers piled up dusty on his desk. He died while serving as a county magistrate and was buried on a slope beside the road, the grave facing toward Shangyu.
 
-What keeps The Eighteen-Mile Farewell alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+On the day Zhu Yingtai was married, the bridal sedan passed Liang Shanbo's grave. The wind rose and the procession could not move forward; the sedan curtain billowed inward. She left the chair, walked to the grave, and mourned before the stele, weeping against the stone until her crying drowned the wind. Thunder rolled through her crying, and the mound split open along a seam, earth trickling down. She did not hesitate. She straightened her sleeves and leaped in.
 
-## V
+The lid closed. The earth came together again. Travelers said a pair of butterflies rose from the grave, wings touching as they circled the flowers, never to part again. They settled on the well rim, beside the geese by the pond, followed the wedding procession for a stretch of road, then turned back toward the slope.
 
-In The Eighteen-Mile Farewell, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-Her family betroths her to Ma Wencai; Shanbo dies, and she throws herself into his grave, from which two butterflies rise. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Eighteen-Mile Farewell are rarely the people who lived it. They shape it into a folktale and choose details according to their own time; a line in a local gazetteer keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Eighteen-Mile Farewell again, and the ending matters less than the reason they found around the 4th century, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The Eighteen-Mile Farewell survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Eighteen-Mile Farewell be different? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Eighteen-Mile Farewell alive.
-
-## XI
-
-What stays from The Eighteen-Mile Farewell is not whether the ending was sad or happy, but how they lived their way to that step. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Eighteen-Mile Farewell is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+In the city of Hangzhou, people watching the dragon boats at Duanwu or going out on Qingming always pause at Broken Bridge. An old man tells the children why the bridge is called Broken, why the geese go in pairs by the pond, why the shadows in the well lie one on the other. When the telling ends, he points toward the grave on the far slope. That grave receives fresh earth every Qingming, and the grass grows deeper year by year. The stone rail of the long pavilion is polished bright, and the academy's old window still stands; when the wind passes, a page turns over by itself.

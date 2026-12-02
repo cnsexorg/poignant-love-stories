@@ -7,53 +7,54 @@
   "collection_order": 7,
   "culture": "americas",
   "place": "北美·詹姆斯敦",
-  "era": "early-modern",
-  "year_label": "1607 年",
+  "era": "colonial",
+  "year_label": "1607 年 12 月",
   "bond": "romantic",
   "form": "history",
   "motifs": [
     "first-sight",
-    "rescue",
-    "captivity"
+    "captivity",
+    "council",
+    "rescue"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "John Smith, The General Historie of Virginia",
-      "url": "https://openlibrary.org/search?q=John%20Smith%2C%20The%20General%20Historie%20of%20Virginia",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "John Smith, Chapter 2, Book 3 of The Generall Historie of Virginia, New-England, and the Summer Isles (1624), Encyclopedia Virginia transcription",
+      "url": "https://encyclopediavirginia.org/entries/smith-chapter-2-book-3-of-the-generall-historie-of-virginia-new-england-and-the-summer-isles-by-john-1624/",
+      "note": "被俘经过、两块石头、棍棒临头、姑娘以手臂护住史密斯头部、波瓦坦饶命并要求打制器物各节依史密斯 1624 年《通史》记载核对；本文标注为当事人自述，不与后世考证混同。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Girl Who Covered Him",
-      "url": "https://www.britannica.com/search?query=The%20Girl%20Who%20Covered%20Him",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "National Park Service, \"Pocahontas: Her Life and Legend,\" Historic Jamestowne",
+      "url": "https://home.nps.gov/jame/learn/historyculture/pocahontas-her-life-and-legend.htm",
+      "note": "该页记录学界对营救场面仪式性质的另一种解读，用于核对殖民接触语境；原文仪式说与史密斯自述并列呈现。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Basket with Stamped Decoration, early 1800s, ash splints with pigment, Cleveland Museum of Art (149427)",
+      "url": "https://www.clevelandart.org/art/149427",
+      "note": "北美东部林地原住民编织器物，作为滨水社群日用器物与材质的视觉参照；画面并非威罗沃科莫科会面现场。"
     }
   ],
   "image_ids": [
+    "cma-149427-hiawatha-deganawida",
     "cma-151785-pocahontas-john-smith-first-meeting",
-    "cma-103997-pocahontas-john-smith-first-meeting",
-    "cma-97480-pocahontas-john-smith-first-meeting"
+    "cma-151017-pocahontas-rolfe"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Bowl",
-    "Cleveland Museum of Art, CC0: The Venetian Girl",
-    "Cleveland Museum of Art, CC0: Pippa Passes"
+    "Cleveland Museum of Art, CC0: Basket with Stamped Decoration",
+    "Cleveland Museum of Art, CC0: Bowl, early 1800s wood",
+    "Cleveland Museum of Art, CC0: Bandolier Bag, beadwork and cloth"
   ],
-  "sensitivity": "mention",
-  "content_note_zh": "故事涉及囚禁、奴役或人口贩卖的历史，以概述处理。",
-  "content_note_en": "The story involves captivity, slavery, or trafficking, handled in summary.",
+  "sensitivity": "content_note",
+  "content_note_zh": "故事涉及殖民接触、被俘与权力不对等关系；按当事人记载与学界解读并述，不作浪漫化处理。",
+  "content_note_en": "The story involves colonial contact, captivity, and an unequal power relationship; Smith's own account and scholarly readings are presented together without romanticization.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

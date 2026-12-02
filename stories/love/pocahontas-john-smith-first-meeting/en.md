@@ -1,45 +1,23 @@
 # The Girl Who Covered Him
 
-## I
+By the Chickahominy River in December, the trees had lost their leaves and the frozen mud held hard underfoot, waterbirds stirring in the reed beds. Smith was exploring upstream with his men when they strayed into a hunting party; his companions were killed, and he himself was bound with ropes and led from village to village toward Werowocomoco. By the account he wrote down himself later, the march took many days; people gathered to watch along the way, and food was handed to him, though he had no idea who he was being brought to. At night he was kept by a house on the edge of the camp, and he heard a child's voice laughing outside for a while before it went quiet again.
 
-The story of The Girl Who Covered Him starts in the Americas in 1607. Nothing announces it: Outside Jamestown, Pocahontas sees the captive John Smith held down, his head on a stone. Reeds bend by the river; smoke rises from a wooden house. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The party that took him was led by Opechancanough. Along the way they passed village after village; at each the chief received him, warriors sitting in a circle around him. The soles had worn through his boots, wind pouring up his trouser legs, his legs numb with cold. At the residence of the chief Powhatan, campfires were lit in front of the thatched houses, warriors drawn up in two lines, their faces and shoulders painted red, bird feathers standing in their headgear, sharpened clubs at their waists.
 
-## II
+Smith was brought before the leader; first someone washed his hands with water, another brought a bunch of feathers in place of a towel, and after this hospitality the council gathered and debated for a long time. Pine branches snapped in the fire, the smell of smoke mixing with the cold wet earth. Kneeling on the ground, Smith's view was blocked by the warriors in front of him, and he could not make out what the chief looked like. The camp smoke blew straight into his face; he blinked and saw only a row of painted arms opposite him, hands gripping clubs.
 
-The world around The Girl Who Covered Him was not neutral. Indigenous kin networks collide with colonial law, while steamship tickets and customs forms decide who may stay. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Girl Who Covered Him begins there, not in feeling but in permission.
+Across that whole line of men he heard first a rush of small quick feet, pushing in along the edge of the crowd. At first he took the person for one of the women; when she came close, he made out a girl still very young, white shell beads strung in her hair, a deerskin short jacket. She stopped beside the chief and stood there, her eyes turning toward the man kneeling on the ground.
 
-## III
+The account says two large stones were brought forward. The warriors dragged him to them, forced his head down, and raised their clubs, ready to strike. The firelight jumped on the stones, and he could make out the animal fur on the toes of the nearest moccasin. It was then that the girl lunged in, took his head in her arms, and laid her own head over his to take the coming blow. The fire snapped, and every voice around the circle went quiet at once.
 
-She throws herself over him and lays her own head on his; the warriors stop, and Smith is spared. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Girl Who Covered Him, that is where the ordinary and the irreversible meet.
+The cold of the stone came up through his knees; he could hear the breathing of the warriors around him. Someone rapped a club twice against his palm, a dry hard sound. A pine branch snapped in the fire, a spark catching on his sleeve, and he did not dare lift a hand to brush it away. He could not tell what this circle of men was debating, only that he had been set in the middle of them, unable to say a word.
 
-## IV
+Seeing this, Powhatan changed his mind. By the account, he spared Smith's life: the man was to make hatchets for the tribe, and send bells, beads, and copper to the girl. Smith was later taken back to Jamestown and stayed inside the English fort there. Afterward people from the tribe brought messages to the fort now and again, and the girl came with them several times, bringing food and news. The soldiers at the fort knew her and called out when she arrived; she did not stay long, but left with the others once the gifts were set down.
 
-What keeps The Girl Who Covered Him alive is often not the grand scene but a small thing later tellers add: a patched cloth bag. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+That winter food ran short inside the fort; soldiers stood sentry in rotation, woodland lying beyond the palisade. Every so often people from the tribe came to trade iron tools and beads for venison and corn. Each time the girl came, she followed the grown-ups, her eyes sweeping the fort first; when she saw Smith she gave a small nod and said little.
 
-## V
+In his account Smith wrote only what she did. He wrote nothing of why she did it, and nothing of what she said at the time. She was the chief's dearest daughter, still a child; before making that movement she had plainly seen that the man kneeling on the ground was a living person. What she thought in her own heart was left in no line of the record.
 
-In The Girl Who Covered Him, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+In later years some scholars read the episode as a ceremony in which the tribe adopted an outside leader: the two stones, the raised clubs, may never have been meant to take a life. Both readings stand. What Smith left behind was only his own position on the ground that day, and one small figure pushing through the crowd.
 
-## VI
-
-The story was rewritten countless times, each version more like a love story than the last. The place around The Girl Who Covered Him does not pause: Someone lights a candle in a church; someone writes a name into an immigration register. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Girl Who Covered Him, the street keeps its name but not its meaning.
-
-## VII
-
-The Girl Who Covered Him was later told as a historical account, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in an immigration register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Girl Who Covered Him to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Girl Who Covered Him today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Girl Who Covered Him have gone elsewhere? if the ticket had been bought a day earlier, if the border had not moved, if the fever had not come. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Girl Who Covered Him alive.
-
-## XI
-
-The Girl Who Covered Him leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Girl Who Covered Him is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The thatched houses at Werowocomoco no longer stand where they were; the trees by the river put out new branches year after year. The fort at Jamestown later collapsed into earthen walls, leaving only post holes. As for why the girl ran out at that moment, no one has ever answered for her.

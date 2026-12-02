@@ -1,45 +1,25 @@
 # The Golden Hair from Ireland
 
-## I
+In the tradition, Tristan came from Cornwall and grew up at the court of his uncle, King Mark. His parents had died young, and the knights at the court taught him to ride and wield a sword, along with the harp and falconry. As a youth he stood out in arms, at home on horseback and with the bow; people at court said the boy would make a fine knight. The king treated him like a son, taking him along on campaigns and feasts.
 
-In Europe, around the 12th century—this is the setting of The Golden Hair from Ireland, not a date in an archive. The narrative begins with a small moment: Tristan comes to Ireland to fetch Isolde for the King of Cornwall; a swallow has carried a strand of her golden hair. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+An old feud had to be settled first. Morholt of Ireland, Isolde's uncle, was a man of great strength who had crossed the sea to Cornwall to exact tribute. Tristan met him in single combat on the water and drove his sword through Morholt's helmet, though he himself was wounded by the poisoned spear and nearly died. Morholt died on the voyage back; the broken blade was kept as a relic. Tristan, gravely hurt, sailed to Ireland under an assumed name to seek healing and stayed at the royal court to recover.
 
-## II
+The Irish royal hall stood by the coast, its pillars of rough-hewn wood, sea wind pushing through the window cracks and carrying a salt tang. Maids, attendants, and musicians sat in a ring, and when the stranger entered every head turned toward him. Tristan gave his name, presented his gifts, and took his seat among the guests. Isolde sat beside her mother and looked across half the hall at him.
 
-The Golden Hair from Ireland is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+At first she could not tell whether he was a musician or a knight. He sat at the edge of the guests' bench, his back straight, one hand on his knee, the other resting against his harp. The hall sat in half-dark; torchlight fell on one side of his face. She sat too far off to read his expression, only sensing that he was unlike the men at court who knew nothing but small talk. The musicians struck up a tune; she bent to play with the tassel on her sleeve, but her ears stayed with the guest's seat.
 
-## III
+During the days of his recovery, Isolde and her mother came often to see him, changing his dressings and brewing soup. She sewed a torn sleeve for him and saw the sword at his waist. Later she recognized that this stranger was the man who had killed her uncle: the notch in his sword matched the broken blade she had kept. She held this to herself and did not say it out loud in front of the court, keeping her suspicion to herself alone.
 
-He sees her on the shore and she heals his wound; he teaches her the harp, not telling her why he came. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Golden Hair from Ireland is not whether they dared, but whether there was anywhere left to stand after daring. For The Golden Hair from Ireland, that is where the ordinary and the irreversible meet.
+During those days of recovery in Ireland, the whole court took him for a visitor from a distant land. He could tell tales of the sea and play a harp tune when asked, and the young maids of the household liked to gather around to listen. Isolde often sat beside her mother, needlework in hand, glancing up at him now and then before taking her eyes away again. She already knew who he was, yet could not tell what lay in his own heart.
 
-## IV
+When his wound healed, Tristan returned to Cornwall. The question of King Mark's marriage was raised, and he was sent back across the sea to ask for the princess Isolde's hand. At the Irish court the second time, she already knew him; two layers of standing lay between them: envoy and princess, and acquaintances after an old blood feud.
 
-What keeps The Golden Hair from Ireland alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The voyage home took many days on the open sea. Fog lay over the water, the sail caught little wind, and the ship moved slowly. A bottle of wine had been stowed in the cabin, blended for the long crossing, its stopper pressed tight. At evening the two of them sat on deck; an attendant handed around cups, and by mistake they drank this bottle as if it were ordinary wine, each taking a cup.
 
-## V
+The tradition says the wine was a prepared love potion. Once the two cups were down, the formality that had stood between them gave way at once. Dusk pressed down on the water; he reached for the same cup, and she took the hand for an attendant's before looking up and seeing it was his. The deck swayed gently with the swells, and neither stepped back first.
 
-Nothing breaks all at once. In The Golden Hair from Ireland, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+When the ship made land, word reached King Mark first. People at court gradually saw that something was wrong; their dealings had been hidden from the rest, and once exposed it became the ugliest affair in the kingdom. The latter part of the tradition has one of them driven out of doors, the other dying far from home; two graves later stood on either side of a boundary, and the vines growing from each twined together over the line.
 
-## VI
+The story first circulated in oral lays around Brittany and Ireland, and no line of that early singing survives. What can be read today are the romances written down by men of letters after the twelfth century: Béroul, Thomas, and Gottfried each left his own telling, while the earlier oral forms have been lost, leaving only shadows between the lines of these poems.
 
-On the ship home, a love potion binds them to each other for life. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Golden Hair from Ireland was later told as a folktale, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a parish register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread The Golden Hair from Ireland, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The Golden Hair from Ireland survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Golden Hair from Ireland be different? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Golden Hair from Ireland alive.
-
-## XI
-
-The Golden Hair from Ireland leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Golden Hair from Ireland is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The coast remains, and the tide still beats against the reefs. The wine bottle from that long-ago ship has long since gone; the sea wind crosses the deck, aging only the inked words of later copies, until they are worn pale and faint.

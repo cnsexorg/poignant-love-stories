@@ -20,43 +20,43 @@
   "source_type": "history",
   "sources": [
     {
-      "type": "history",
+      "type": "literature",
       "primary": true,
-      "citation": "Dante, Inferno, Canto V",
-      "url": "https://openlibrary.org/search?q=Dante%2C%20Inferno%2C%20Canto%20V",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Dante Alighieri, The Divine Comedy, Inferno Canto V, Project Gutenberg Etext #1004",
+      "url": "https://www.gutenberg.org/files/1004/1004-h/1004-h.htm",
+      "note": "《地狱》第五卷原诗：两人共读兰斯洛特传奇、书页一吻、“那卷书与写书人是牵线者”、当日不再读下去；本文读书一场与诗句引用依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Night They Read",
-      "url": "https://www.britannica.com/search?query=The%20Night%20They%20Read",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Danteworlds, University of Texas at Austin, Francesca: Circle 2, Inferno 5",
+      "url": "http://danteworlds.laits.utexas.edu/textpopup/inf0501.html",
+      "note": "大学教学资料库核对：弗朗切斯卡约 1275 年出于政治联姻嫁与吉安乔托·马拉泰斯塔，保罗为其小叔子；但丁之前无早于《神曲》的记载，薄伽丘以后的细节属后世补充。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: book",
-      "url": "https://www.metmuseum.org/art/collection/search?q=book",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Dante's Divine Comedy, Inferno Canto 5 commentary",
+      "url": "https://dantecomedy.com/welcome/inferno/inferno-canto-5/",
+      "note": "诗篇注疏本记述发现与遇害的经过：乔万尼闯入居室、两人被杀于房中；用于核对事件结局与当事人身份关系。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Francesco Allegrini, The Departure of Aeneas Announced to Dido?, 1624–63, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/338013",
+      "note": "十七世纪意大利古典题材素描，绘传说中的爱人诀别；作为意大利中古题材绘画的视觉参照，画作本身取自维吉尔《埃涅阿斯纪》，不被当作保罗与弗朗切斯卡现场。"
     }
   ],
   "image_ids": [
-    "cma-118253-paolo-francesca",
+    "met-338013-dido-departure",
     "cma-143665-paolo-francesca",
-    "met-338013-dido-departure"
+    "met-360210-pyramus-thisbe"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Embroidered Border: The Making of Unleavened Bread and the Israelites Sent Away",
-    "Cleveland Museum of Art, CC0: The Fountains of Rome (Le fontane di Roma), Book IV, plate 21: View of the Cascade below the Organ from the Garden (Veduta della Cascata Sotto L'Organo nel Piano del Giardino)",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?",
+    "Cleveland Museum of Art, CC0: The Fountains of Rome, Book IV, plate 21",
+    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe"
   ],
   "sensitivity": "mention",
   "content_note_zh": "故事涉及暴力与死亡，相关情节以概述处理，不描写血腥细节。",

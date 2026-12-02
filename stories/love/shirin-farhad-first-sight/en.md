@@ -1,45 +1,23 @@
 # The Portrait on the Rock
 
-## I
+Farhad was a stonemason in Khusrau's court, cutting stone, carving figures, building steps; his craft ranked among the best in the city. He spent his days hammering and chiseling in the workshop, stone dust settling on his sleeves, a hard callus working up across his palms. A new painting was hung in the palace that day, and he went over to look. The frame was small; light came in through a side window and fell first on the painted eyes. At first he could make out only a pair of eyes, the lashes drawn fine and long, the rest of the face hidden in shadow; when he stepped half a pace closer, he saw it was a woman named Shirin.
 
-The Portrait on the Rock is a poem, set in the Middle East and Persia around the 12th century. It begins with an ordinary moment: Farhad is cutting stone at Mount Bisutun when he sees a portrait of Shirin on the rock. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+He stood before the painting a long while. People in the workshop called him to carry stone, and he answered, but his feet did not move. The person in the painting said nothing, yet something rose in him that he could not push back. Later he heard that this Shirin was someone the king himself kept in his heart; a stonemason like him was separated from her by more than rank.
 
-## II
+People at court laughed to see him carried away by a painted panel, saying a craftsman had grown foolish. Farhad did not listen; back in his workshop after the day's work, those fine brows stayed in his head. He had cut stone half his life, carved the king's horses and the blazons of courtiers, and no commission had ever sat in him like this one, keeping him from settling.
 
-The Portrait on the Rock is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+Khusrau learned of Farhad's feeling and did not flare up on the spot. He remembered that Shirin had once spoken of wanting a river of milk. He called Farhad before him and said: if you can hew a passage through Mount Bisitun, joining the water on both sides of the mountain, when the work is finished Shirin will be yours. The king was certain this labor was beyond human strength; Farhad's acceptance would amount to keeping himself on the mountain for life.
 
-## III
+Farhad packed his chisels and hammer and went up Mount Bisitun. The slope was steep, the rock face pale gray, wind coming up the valley with a rattle of loose stone. He found a ledge halfway up the mountain to rest on, chiseling by day and sleeping against the rock by night. The chisel bit into the stone cracks, sparks and dust spattering together, flakes peeling off layer after layer. The days passed, and a shallow channel showed on the rock, following the slope down toward the foot of the mountain.
 
-He falls in love with the painted face and goes to ask for her hand; Khusrow tells him to cut a channel through the mountain first. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Portrait on the Rock, that is where the ordinary and the irreversible meet.
+The days of hewing were monotonous. He rose before dawn, studied the slope once, then swung the hammer and set the chisel. Broken stone piled on the ledge; he carried it down the slope basket by basket and tipped it away. His fingers wore through; he wrapped cloth around them, his palms going numb with the shock, and still he would not stop. The wind rose at evening; he leaned against the rock and chewed a mouthful of dry bread, listening to mountain eagles circle overhead. Thinking of what came after the work was done, his strength came back to his arms.
 
-## IV
+Shirin rode out to see him. The mountain path was narrow, the horse moving slowly, attendants behind her. Farhad was swinging his hammer on the cliff when he heard hooves; he straightened up and looked down. Mist had risen in the valley, and across the mist and half the slope he saw first a rider's shadow, unable to tell who it was; only when the shadow drew near did he recognize Shirin. She reined in below the slope and looked up to ask what he was carving. He leaned his hammer against the rock and answered: a channel, to bring your river of milk over to this side of the mountain.
 
-Tellers of The Portrait on the Rock often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Shirin stayed on the slope for a while, watching him cut stone and move the broken rock away. Goats grazed in the high rock crevices, their bells carrying on and off through the air. The food she brought was set on a flat stone; he ate a mouthful when he rested, then swung the hammer again. They spoke little; the mountain wind scattered their words, audible only to those nearby.
 
-## V
+When the channel was nearly cut through, Khusrau sent a man up the mountain. The messenger found Farhad on the ledge and brought word that Shirin was dead. Farhad stood there holding his chisel and did not move for a long while. After the messenger went down, he stayed alone at the cliff edge, looking at the mountain road by which she had come.
 
-Nothing breaks all at once. In The Portrait on the Rock, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+The account says he cast himself from the mountaintop. The narration stops there; the fall itself is not described.
 
-## VI
-
-He cuts for years, and dies at last because of a false letter. Then the narrative closes the door quietly: a line of poetry keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Portrait on the Rock into a poem. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line of poetry is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread The Portrait on the Rock, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read The Portrait on the Rock today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Portrait on the Rock be different? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Portrait on the Rock alive.
-
-## XI
-
-So what The Portrait on the Rock leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Portrait on the Rock is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Years later the rock face of Mount Bisitun still stands. The channel he carved remains in the stone, rainwater running along its marks, thin grass growing out of the crevices. Passersby point it out to those who come later: this is the mountain a mason cut out chisel by chisel. As for those eyes in the painted frame, and that short meeting on the slope, they remain in the creases of a long narrative poem.

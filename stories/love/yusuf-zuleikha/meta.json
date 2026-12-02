@@ -22,34 +22,41 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Jami, Yusuf and Zuleikha; Qur’an 12",
-      "url": "https://openlibrary.org/search?q=Jami%2C%20Yusuf%20and%20Zuleikha%3B%20Qur%E2%80%99an%2012",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Qur'an 12, Surah Yusuf, verses 21–35, 50–57, quran.com",
+      "url": "https://www.quran.com/12",
+      "note": "经典第十二章：优素福被卖入阿齐兹家、祖莱克拉扯衣襟、妇人切水果割伤手、入狱解梦、执掌仓储、家人团聚；本文埃及一段情节依此章核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Seven Rooms in Egypt",
-      "url": "https://www.britannica.com/search?query=The%20Seven%20Rooms%20in%20Egypt",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "The Telos, \"Yusuf u Zulaykha (یوسف و زلیخا) – Jami\"",
+      "url": "https://thetelos.org/yusuf-u-zulaykha-%D9%8A%D9%88%D8%B3%D9%81-%D9%88-%D8%B2%D9%84%D9%8A%D8%AE%D8%A7-jami/",
+      "note": "贾米《优素福与祖莱卡》长诗介绍：成诗于 1483 年，祖莱卡寡居憔悴、晚年重逢优素福并终成眷属；结尾一段依此长诗传统处理，与《古兰经》章文区分。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Religions (MDPI), \"The Themes of Love and Beauty in the Sūrat Yūsuf and the Jāmī’s Leylā o Majnūn\"",
+      "url": "https://mdpi-res.com/d_attachment/religions/religions-17-00226/article_deploy/religions-17-00226.pdf?version=1770889183",
+      "note": "学术论文梳理《优素福》章与波斯爱情叙事诗中爱情、美貌、考验母题；用于核对妇人割手、美色考验等情节在两类文本中的位置。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Folio: Khamsa of Nizami (verso) and Haft Awrang of Jami (recto), 1540–70, Shiraz, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/125573",
+      "note": "十六世纪波斯双页抄本，背面绘胡斯陆与席琳一段，正面为贾米《七宝座》波斯诗行；作为波斯爱情诗抄本与细密画传统的器物参照。"
     }
   ],
   "image_ids": [
+    "cma-125573-yusuf-zuleikha",
     "cma-135579-yusuf-zuleikha",
-    "cma-124071-yusuf-zuleikha",
-    "cma-125573-yusuf-zuleikha"
+    "cma-124071-yusuf-zuleikha"
   ],
   "image_plan": [
+    "Cleveland Museum of Art, CC0: Khamsa of Nizami / Haft Awrang of Jami folio",
     "Cleveland Museum of Art, CC0: Roundels with Hunters",
-    "Cleveland Museum of Art, CC0: Luster Dish with Polo Player",
-    "Cleveland Museum of Art, CC0: An Episode from the Story of the Sasanian King Khusrau and His Beloved Shirin, from a Khamsa (Quintet) of Nizami (1141–1209) (verso); Persian verses from a Haft Awrang (Seven Thrones) of Jami (d. 1492) (recto)"
+    "Cleveland Museum of Art, CC0: Luster Dish with Polo Player"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

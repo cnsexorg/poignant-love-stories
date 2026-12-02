@@ -1,45 +1,27 @@
 # The Night They Read
 
-## I
+Evening light came through the crack of the window, and a romance of Lancelot lay open between them. Francesca sat at the desk, Paolo beside her, their heads together over the same page. No one else was in the room. A page turned, and the edge of the paper rustled. The lamp on the desk had not been lit yet, and the dusk folded their two shadows onto the wall.
 
-The story of The Night They Read starts in Europe in 1285. Nothing announces it: In Ravenna, Paolo stands in for his brother at the wedding to Francesca. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+Francesca was the daughter of Guido da Polenta, lord of Ravenna. In thirteenth-century Italy, city-states made war and peace by turns, and the marriages of noble daughters were mostly arranged by the family, to bind two houses together. She had been raised for just such a life: reading, writing, receiving guests, and knowing what it meant to be given away in marriage.
 
-## II
+In the 1270s her father married her to Giovanni, eldest son of the Malatesta house of Rimini, called Gianciotto, the Cripple. The match sealed a peace between the two cities. Giovanni was plain-featured, lame, and stern by temper, spent much of his time governing outside the household, and left most domestic affairs to his servants. The wedding was celebrated between the two cities, and Francesca entered the Malatesta house as its new wife.
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which The Night They Read must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+Once in the house, Francesca rose as a new wife should, dressing in the morning, calling on the elders, and managing the needlework and accounts of the inner quarters. Giovanni handled affairs outside and often brought papers home; the two ate at the same table, speaking little, courtesy keeping a layer between them. She would stand on the veranda looking at the pomegranate tree in the courtyard, thinking of her sisters back in Ravenna, the days passing neither bitter nor bright.
 
-## III
+Paolo was Giovanni's younger brother, the third son, handsome enough that the household called him the Beautiful One. He already had a wife and two children of his own. He visited his brother's house often, talking with Francesca, playing chess, and trading news from the court. The two spent long hours together and spoke more than ordinary relatives did, their glances closer than ordinary relatives' would be. Servants took it for a brother-in-law keeping the new wife company, and thought nothing else of it.
 
-They read the book of Lancelot together; at the page where the lovers kiss, they kiss; the brother returns and kills them both. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Night They Read is not whether they dared, but whether there was anywhere left to stand after daring. For The Night They Read, that is where the ordinary and the irreversible meet.
+At a household banquet they sat across the long table from each other. He wiped the spilled wine away for her, and she thanked him with her head down. After the feast he lingered in the colonnade, waiting for her carriage to pass first. Back in her room she wrote a question on a slip of paper, folded it, and sent it to him the next day by a servant.
 
-## IV
+The book they read that day was the romance of Lancelot and Guinevere. It told how the knight gave his heart to the queen and did her service before everyone. At the passage where the noble knight kisses his beloved's smile, their eyes drew together over the page, and the color left their faces. Paolo turned the leaf and bent to kiss Francesca on the mouth. When that kiss fell, neither drew back again.
 
-Tellers of The Night They Read often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The book and the man who wrote it became the go-between who brought them together. Francesca says in the poem that that day they read no farther. The volume closed on the desk, the wick gathered a flower of charred thread, and the dark came down little by little outside the window.
 
-## V
+The affair lasted about ten years. The entertainments of the household and the dealings of the two houses went on as before. Francesca was Giovanni's wife, and Paolo her brother-in-law; they sat at the same table at festivals, and no one saw any flaw in them. Only the hours they spent alone grew longer, and what was said in one room was never spoken to a third person. At banquets in the city they nodded across the crowd, turned apart on the road home, and pretended not to have noticed each other.
 
-The turn in The Night They Read is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+In the end Giovanni surprised them. He burst into Francesca's chambers, and neither escaped the sword. They died in the room together. The event fell between 1283 and 1286; the exact year is not recorded with certainty. The two houses' standing and the marriage alliance could not save either of their lives.
 
-## VI
+When Dante wrote the Divine Comedy, he placed the pair in the second circle of hell. A wind sweeps two shades through the whirlwind like sails lifted on the sea. Francesca tells the poet of that book and that kiss, who spoke first in the daytime and who left first at night. Paolo weeps beside her the whole while, his lips scarcely moving.
 
-Dante places them in the second circle of Hell, forever blown together. Afterward, the world of The Night They Read goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Night They Read, the street keeps its name but not its meaning.
+Dante listens and swoons with pity, falling to the ground like a dead body, no longer able to hear the wind. In this pair of shades he sees the stretch where feeling overrode convention, and the step neither could take back.
 
-## VII
-
-The people who tell The Night They Read are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a line in a parish register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Night They Read to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Night They Read survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Night They Read be different? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Night They Read alive.
-
-## XI
-
-What stays from The Night They Read is not whether the ending was sad or happy, but how they lived their way to that step. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Night They Read is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+After their death, the people of Rimini and Ravenna went on living as before. Singers of lays in the market square set the old affair to verse and sang it to the children sitting around them. When the kiss came in the lay, the children bent to crack the walnuts in their hands, and no one spoke. The romance of Lancelot was left, in the end, on some bookshelf whose owner is unknown; its spine worn fuzzy, the opened page still resting where the knight smiled.

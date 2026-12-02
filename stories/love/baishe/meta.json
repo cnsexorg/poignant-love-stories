@@ -22,34 +22,41 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "《白蛇传》民间传说",
-      "url": "https://archive.org/search?query=%E3%80%8A%E7%99%BD%E8%9B%87%E4%BC%A0%E3%80%8B%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "杭州市文化广电旅游局, \"Legend of the White Snake\"",
+      "url": "https://wgly.hangzhou.gov.cn/art/2013/10/18/art_1229490780_58931800.html",
+      "note": "杭州地方主管部门对白蛇传的记述：断桥借伞定情、婚配行医、法海拆散、雷峰塔镇压；人物关系与主要情节依此核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Borrowed Umbrella",
-      "url": "https://www.britannica.com/search?query=The%20Borrowed%20Umbrella",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "CCTV News English, \"Legend of the White Snake, an embodiment of Hangzhou\"",
+      "url": "http://english.cctv.com/2016/09/04/VIDEAXWpgWERN8UtjPUykiet160904.shtml",
+      "note": "媒体综述：法海困许仙于金山寺、白娘子被镇雷峰塔、塔倒后一家团聚；用于核对结局与两地地点（断桥、金山寺、雷峰塔）。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "CTT (Macau Post Office), Legends and Myths IX – The Legend of the White Snake, issue information PDF",
+      "url": "https://www.ctt.gov.mo/oss/philately/stampimages/mac201105/issue-info.en.pdf",
+      "note": "邮政题材资料梳理白蛇传脉络：峨眉山千年白蛇、小青、西湖同船借伞、开药铺、金钵镇压；用于交叉核对人物出身与节令情节。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Island Pagoda, 1873, John Thomson, Qing China, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/711647",
+      "note": "晚清中国宝塔摄影，作为雷峰塔所在的江南塔影语境参照；照片本身摄于福州闽江，不被当作西湖实景。"
     }
   ],
   "image_ids": [
-    "cma-107418-baishe",
-    "cma-711647-baishe",
-    "cma-149606-baishe"
+    "cma-149415-yuerenge",
+    "cma-132929-west-lake-broken-bridge",
+    "cma-711647-baishe"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Panel from Model Cooking Stove:  Raven Flanked by Snake-Entwined Tortoises",
-    "Cleveland Museum of Art, CC0: The Island Pagoda",
-    "Cleveland Museum of Art, CC0: Paintings after Ancient Masters: Landscape in the Style of Ni Zan"
+    "Cleveland Museum of Art, CC0: Boats at Anchor on West Lake at the City Gate",
+    "Cleveland Museum of Art, CC0: Landscape Album in Various Styles: Landscape with Artist on a Bridge",
+    "Cleveland Museum of Art, CC0: The Island Pagoda"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

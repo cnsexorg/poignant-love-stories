@@ -1,45 +1,17 @@
 # Baoyu and Daiyu Meet
 
-## I
+Daiyu stepped through the side gate of the Rong mansion holding her nurse's wrist, and a parrot on the porch rail called out first. She had come north by boat from Yangzhou, her luggage tied into two chests, a small maid carrying the bundle behind her, the cuffs of her robe tucked tight. Flagstones ran between two covered corridors where mynahs and thrushes hung in cages; they stirred and fluttered their wings as she passed. She kept her eyes on the brick a step ahead of her shoes, holding to what her mother had said on her deathbed: in her grandmother's house she was not to take one extra step or speak one extra word. On the ride over she had repeated the order of greetings to herself a dozen times, yet once inside this large compound she still found the beams and pillars higher than she had pictured.
 
-Baoyu and Daiyu Meet is a chapter of a novel, set in China around the 18th century. It begins with an ordinary moment: In the flower hall of the Rong mansion, Baoyu lifts the curtain and sees a cousin he has never met. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+Grandmother Jia waited in the main hall. Daiyu lifted the curtain and every face in the room turned toward her. The old woman gathered her up, calling her the heart and liver of her old age, and they cried together; Daiyu's tears fell on the cuff of her grandmother's sleeve, satin that was smooth and would not hold the drops. The three young ladies of the house were presented in turn: Yingchun gentle, Tanchun sharp-eyed, Xichun still small, their hairpins differing while their gowns were all freshly laundered. Wang Xifeng, the brother-in-law's wife, wore a bright red satin jacket and rattled off questions about food and clothes and comfort, one sentence chasing the next, until the room rang with laughter. Daiyu answered each in turn, while her eyes moved quietly over the room: a Ru-ware vase on the side table, a glass lamp on the rack, tassels hanging from the curtain hooks, brass strips set between the flagstones, every piece finer than anything in the Lin house at Yangzhou.
 
-## II
+The talk was going on when a servant announced that Baoyu had come home. Daiyu rose and looked toward the door. Across the whole room of maids and cousins, what she made out first was a headband set with pearls and gems, then a pale face; the young man entered surrounded by his pages, a slate-blue riding jacket, a multicolored silk sash at his waist, walking quickly, pausing first to pay his respects to Grandmother Jia. Light slanted through the lattice windows onto half of his face. She stood too far off to read his expression, only sensing a certain disregard for what others thought, carried in his bearing. A stir went through her: how strange, as if she had seen this person somewhere before, how familiar it all felt.
 
-To understand Baoyu and Daiyu Meet, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+Baoyu sat down opposite her and studied her closely. Her brows were faintly furrowed, her eyes held a quiet sorrow, her frame slight, thinner than the others. He spoke, his voice clear: "I have met this cousin before." Grandmother Jia laughed and told him not to talk his nonsense again, and bade him go see Lady Wang. He stayed where he was and asked Daiyu what books she had read, what everyday things she had brought with her; she answered each. When the question turned to the jade, he paused and looked down at the Spirit Jade hanging on his chest, its red silk cord worn fuzzy at the edges.
 
-## III
+The room held its breath. Baoyu unclasped the jade, turned it over in his hand, and suddenly flung it to the floor. It struck the brick with a dull sound and rolled once. Servants and nurses lunged to pick it up; Grandmother Jia rose from her couch and reproved him sharply, saying he had only just returned and already he was upsetting the household. Daiyu stood aside, fingers twisted in her sleeve, her heart beating hard, as if something of her own had been shattered on the floor. He was eased back onto his seat, muttering that all the young ladies in the house had none, only him, what was the sense of it. The nurse wiped the jade clean and fastened it back around his neck; he turned his head away but let it be done.
 
-He says he has met her before, asks whether she has a jade, and when she says no, throws his own jade to the floor. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Baoyu and Daiyu Meet is not whether they dared, but whether there was anywhere left to stand after daring. For Baoyu and Daiyu Meet, that is where the ordinary and the irreversible meet.
+Later the young ladies took their leave one after another, and Wang Xifeng sent a dish of newly made cakes to Daiyu's room. The room quieted. Daiyu was given a side room outside the green gauze cabinet, the bed newly made, the canopy hung straight. She sat on the edge of the bed while outside the maids put things away, footsteps coming and going. Her nurse brought a cup of warm water; she held it but did not drink. The young man's face rose through the lamplight: the pearls on his headband, the way his chin lifted when he spoke, the silence before the jade was thrown. Her mother had never come to Jinling in her own lifetime, and Daiyu was entering this garden for the first time; how could any of it feel familiar.
 
-## IV
+There was a soft knock. A senior maid from Baoyu's room had been sent to ask whether the young lady needed a study lamp through the night, or any missing household item. Daiyu said no lamp was needed, and asked the maid to report back that the second young master should rest. The maid left, and the room went quiet again. She set the warm water on the small bedside table and blew out the candle. Bamboo shadows lay across the window paper; when the wind passed through them, they rustled.
 
-Tellers of Baoyu and Daiyu Meet often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
-
-## V
-
-In Baoyu and Daiyu Meet, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-That piece of jade becomes the beginning of a lifetime of quarrels, tests, and attachment. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn Baoyu and Daiyu Meet into a chapter of a novel. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read Baoyu and Daiyu Meet again, and the ending matters less than the reason they found around the 18th century, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read Baoyu and Daiyu Meet today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Baoyu and Daiyu Meet have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Baoyu and Daiyu Meet alive.
-
-## XI
-
-Baoyu and Daiyu Meet leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Baoyu and Daiyu Meet is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Daiyu slept lightly that night. She woke once in the dark and heard a nurse talking low next door: the second young master had asked twice more whether the new cousin lacked any bedding. She turned over and drew the quilt to her chin. Outside the window the moon had gone pale; the bamboo shadows had shifted an inch. She did not fall asleep again.

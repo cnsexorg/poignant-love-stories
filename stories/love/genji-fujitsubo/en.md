@@ -1,45 +1,25 @@
 # The Curtain of Fujitsubo
 
-## I
+Genji sat on the veranda, watching the Lady Fujitsubo pass behind the curtain. Her hem swept the wooden floor, her sleeve hanging loose, a weary look left by her illness on her face. Genji held his fan by the handle and did not rise, until the curtain fell and closed the figure off on the other side. Cherry petals lay scattered across the veranda outside, and the attendants crossed over them without a sound.
 
-In East Asia beyond China, around the 11th century—this is the setting of The Curtain of Fujitsubo, not a date in an archive. The narrative begins with a small moment: In the palace at Kyoto, Genji sees his father’s consort Fujitsubo; she resembles his dead mother. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Genji was a son of the Emperor Kiritsubo. His mother, the Kiritsubo Consort, had died young, while he was still a child. He remembered her propped against her pillow in her last illness, and how her chambers kept their shutters closed year-round. No one at court cared for him as she had, and the emperor kept grieving for his late wife, looking twice at any face that resembled hers.
 
-## II
+Fujitsubo was a daughter of a former emperor who entered the palace at sixteen. Because she so closely resembled the dead Kiritsubo Consort, she won the Kiritsubo Emperor's favor. Her dowry and her attendant ladies settled into the side chambers, and bolts of cloth prepared for her were carried one by one into her rooms. The year she came to court, Genji was still a boy. Watching her across a crowd, he thought he saw something of his mother in her.
 
-The world inside The Curtain of Fujitsubo has rules, but they are the rules of a a chapter of a novel, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+The years passed. Genji grew into the most conspicuous young man at court, handsome and accomplished in archery, riding, and verse. Fujitsubo became the favored consort beside the emperor, and favor after favor was carried to her quarters. They met at festivals and ceremonies, speaking through curtains and between attendants, their replies proper beyond reproach.
 
-## III
+The attachment that had begun in his boyhood could not be held down, yet it could never be spoken. He lingered once or twice outside her quarters, heard the strings being plucked inside, and turned away again. When her carriage passed on the road, he stood aside and bowed his head, lifting his eyes only after the curtain had gone by. A few waka were written, revised, and written again, but never sent.
 
-They speak through a curtain, then become lovers; she bears the future Emperor Reizei, and no one knows the father. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Curtain of Fujitsubo is not whether they dared, but whether there was anywhere left to stand after daring. For The Curtain of Fujitsubo, that is where the ordinary and the irreversible meet.
+At the spring grand festival he followed the procession across the colonnade, the scent of robes brushing her sleeve. Neither turned their head, yet both slowed half a step. Back in his rooms he copied the day's waka into a book, pressed it under his pillow while the ink was still wet, took it out once at night to read, and pressed it back again. Winter robes and cloth were carried into the quarters of each court lady. He sent a basket of fresh oranges to her rooms, a short verse note pressed under the fruit; the lady took it in, and no answer came back.
 
-## IV
+Fujitsubo fell ill and left the palace to rest at her family's house. Genji took the chance to call on her. Incense burned in the room, and the ladies withdrew to the veranda. The two were alone in her rooms, and the feeling held back for so many years settled between them that night. Neither drew back again.
 
-If one object is to be found in The Curtain of Fujitsubo, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+When Fujitsubo knew she was carrying a child, she was afraid the emperor would learn who the father was. She kept the matter closely hidden, kept attending greetings and banquets as before, though her face paled day by day and she woke often in the night. The child was born and named Reizei, raised as the Kiritsubo Emperor's own son. The ceremonies of the first month and the first seasonal festival were carried through as usual. The court, looking at the boy's features, saw only what the imperial line was said to look like.
 
-## V
+Later, when the boy was moved to a palace chamber, Genji went to see him. Those eyes, that bridge of the nose, were his own, and he drew back in silence, standing a long while on the veranda. Fujitsubo stood beside the child, her sleeve pressed to her lips. Neither dared speak first.
 
-In The Curtain of Fujitsubo, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+Fujitsubo was raised to the rank of empress. The higher her standing rose, the heavier her unease. She feared the old affair coming to light, feared her child's birth being traced back to its source, and lay awake at night. The silk robes and standing mirrors her attendants brought in, she scarcely looked at, only ordering them put away as usual. She made a vow before the Buddha, then cut her hair and took the nun's habit, hoping the garments would put a veil over what had happened before, and shield her child from the wind that might one day rise.
 
-## VI
+Genji kept his own feelings folded away and moved through the court as before. Later he took the young Murasaki into his house to raise. The girl's features carried some resemblance to Fujitsubo, and looking at her, he thought of that weary figure behind the curtain.
 
-She takes vows, and he carries the secret all his life. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Curtain of Fujitsubo was later told as a chapter of a novel, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What an entry in a temple death register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Curtain of Fujitsubo to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Curtain of Fujitsubo survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Curtain of Fujitsubo be different? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Curtain of Fujitsubo alive.
-
-## XI
-
-So what The Curtain of Fujitsubo leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Curtain of Fujitsubo is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Reizei came of age and took the throne. He never knew who his true father was, and the court believed him the Kiritsubo Emperor's son. After Fujitsubo died, Genji stood several times on the veranda of her old quarters. The curtain still hung where it had hung; the person behind it was gone. Murasaki grew old enough to grind ink for him, sitting at the desk copying a model, while Genji stood behind her watching the brush strokes. Outside, flowers bloomed and fell year after year, the attendants swept the leaves as usual, and the inkstone on the desk was dried and refilled with water.

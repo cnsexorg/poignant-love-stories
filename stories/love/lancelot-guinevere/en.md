@@ -1,45 +1,25 @@
 # The Knight of Camelot
 
-## I
+In the lists, Lancelot lowered his lance and charged across the barrier. The ladies in the grandstand rose to watch. Queen Guinevere sat beside King Arthur, her fan held halfway in the air. He knocked his opponent's shield aside, wheeled his horse back, and bowed first to the stand, his gaze resting a moment on the queen's seat. The applause rose from the crowd, and he held his hand to his breastplate, waiting until she turned away first.
 
-In Europe, around the 12th century—this is the setting of The Knight of Camelot, not a date in an archive. The narrative begins with a small moment: In Camelot, Lancelot becomes Queen Guinevere’s knight; he wins every tournament for her. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Lancelot was the son of King Ban of Benwick, orphaned in infancy and raised by the Lady of the Lake in her water realm. There he learned horsemanship, swordplay, and the manners of a court: he rode a steady horse, held a sure sword, and bowed with the proper bend at the waist. When he came of age he arrived at Arthur's court and became the most conspicuous of the Round Table knights, respected for his prowess and his courtesy. He carried away his share of tournament prizes and kept the seating order at banquets properly.
 
-## II
+Arthur had married Guinevere as his queen. Lancelot swore himself her knight: her orders he never refused, and when she was wronged he was the first to stand forward. Whatever she asked was done overnight, and at the contests she wished to see he fought with extra force. The court saw this and took it for loyalty to the queen, a courtesy a little beyond the ordinary.
 
-To understand The Knight of Camelot, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+At first their dealings stayed within courtesy: sharing a banquet, seeing her off on campaign, carrying the prizes won in the tournament to her seat, and receiving in return an embroidered handkerchief. As the months passed, Lancelot stood outside her window late into the night. She accepted the flowers he sent, and the two spoke through curtains and attendants, each sentence holding what was not said outright. When a servant crossed the veranda, they turned the talk to festivals and the hunt.
 
-## III
+He kept a brooch for her, one she had unpinned and handed to him at a banquet; he carried it in a leather pouch against his chest and took it on campaign. Now and then she sent a bunch of dried flowers, which he slipped into the poetry book he carried, the petals pressed flat.
 
-They love each other, and Arthur does not know; Mordred exposes them, and Lancelot rescues her from the fire. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Knight of Camelot, that is where the ordinary and the irreversible meet.
+Once the knight Meliagant abducted the queen and carried her back to his castle. Lancelot pursued him, riding in a cart to follow the trail, crossing a bridge made of a sword, and fighting his way to the castle gate. The guards at the wall could not stop him. He broke in and found the queen held in the depths of the keep.
 
-## IV
+After the rescue, he slipped into her chambers that night. Climbing through the window, his hands were cut on the iron bars, and blood stained the linen of the bed. They sat by the lamp, neither speaking of the day's events. Wind moved the paper outside the window, and he did not leave until the sky neared dawn.
 
-Tellers of The Knight of Camelot often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The next day Meliagant saw the blood marks on the bed and accused the queen of infidelity. Lancelot entered the lists and cleared her name by combat. Lance met lance, shield met shield, and he struck the accuser from his horse. Suspicion at court was laid down for a season, yet the affair between the two did not end; it only grew more careful than before.
 
-## V
+The liaison held in secret for many years. As long as it stayed hidden, the court held together. Their bearing at festivals gradually gave them away, and talk among the others grew louder, the knights dividing into sides to watch. Arthur was caught between his queen and his best knight, and by the code of honor he could not leave the matter unexamined, yet he would not be the first to speak.
 
-Nothing breaks all at once. In The Knight of Camelot, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+In the end Agravaine and Mordred set a trap. They waited outside the queen's chambers with twelve knights, and when Lancelot entered they rushed him together. Lancelot drew his sword and cut a way out. Agravaine and the twelve knights fell in the room, blood seeping into the cracks of the floor. The matter could no longer be hidden, and the palace guards changed through the night.
 
-## VI
+Guinevere was condemned to the stake. On the day of the execution, Lancelot and his men burst into the place of burning, carried the queen off, and hid her in his own lands. Arthur was forced to raise an army and pursue his former friend. He left his kingdom and his queen in Mordred's keeping, but Mordred seized power in his absence and tried to take Guinevere for himself.
 
-Arthur’s kingdom falls apart. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Knight of Camelot was later told as a folktale, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a parish register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread The Knight of Camelot, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Knight of Camelot today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Knight of Camelot be different? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Knight of Camelot alive.
-
-## XI
-
-The Knight of Camelot leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Knight of Camelot is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The order of the Round Table broke apart. Lancelot and Arthur fought each other, and the kingdom spent itself in the split, its border castles changing hands one by one. Guinevere entered the convent at Amesbury and ended her days in its grounds; the window where she prayed in her later years faced a vegetable garden, and the trees outside grew taller year by year. Lancelot laid aside his armor, became a hermit, and was buried on his own lands. His worn shield hung on the wall of the small chapel, its lacquer cracked, and no one came to take it down.

@@ -22,23 +22,30 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Fakhruddin As’ad Gurgani, Vis and Ramin",
-      "url": "https://openlibrary.org/search?q=Fakhruddin%20As%E2%80%99ad%20Gurgani%2C%20Vis%20and%20Ramin",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Fakhr al-Dīn Asʿad Gorgānī, Vīs o Rāmīn, Persian full text, Ganjur (ganjoor.net)",
+      "url": "https://ganjoor.net/asad/veysoramin/",
+      "note": "古尔加尼《维斯与拉明》波斯文长诗全文页，承载故事的原典文本；莫巴德占取维斯、乳母巫术、私情暴露、拉明另娶古尔、夺权即位等情节依长诗核对。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "J. T. P. de Bruijn, \"Vīs and Rāmīn: an anomaly among Iranian courtly romances\", Journal of the Royal Asiatic Society, Cambridge Core",
+      "url": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/vis-and-ramin-an-anomaly-among-iranian-courtly-romances/3771FED1DBC766AD4BBFEBD20308591B",
+      "note": "学术论文核对：古尔加尼长诗作于 1040–1054 年，依据散佚的巴列维语原本；莫巴德占取维斯、乳母巫术、私情暴露、拉明另娶古尔、夺权即位等情节次序以此文梳理。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Vis and Ramin",
-      "url": "https://www.britannica.com/search?query=Vis%20and%20Ramin",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Fragment of Silk Taffeta with \"Rose and Nightingale\" Motif, Safavid Iran, Cleveland Museum of Art (1943.91)",
+      "url": "https://www.clevelandart.org/art/123491",
+      "note": "波斯宫廷鸟纹丝织品实物，用于核对故事所处的波斯宫廷器物与装饰语境；器物不被当作维斯与拉明交往的现场。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Luster Dish with Seated Prince, 1170–1220, Kashan, Seljuq Iran, Cleveland Museum of Art (1951.289)",
+      "url": "https://www.clevelandart.org/art/128300",
+      "note": "十二至十三世纪波斯彩釉陶盘，盘心绘坐地王子；作为中世纪波斯宫廷生活的器物参照，与长诗中的王廷场景互参。"
     }
   ],
   "image_ids": [
@@ -47,7 +54,7 @@
     "cma-99211-vis-ramin"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Fragment of Silk Taffeta with “Rose and Nightingale” Motif",
+    "Cleveland Museum of Art, CC0: Fragment of Silk Taffeta with \"Rose and Nightingale\" Motif",
     "Cleveland Museum of Art, CC0: Luster Dish with Seated Prince",
     "Cleveland Museum of Art, CC0: Octagonal Mirror Case with Lid"
   ],

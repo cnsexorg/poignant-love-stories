@@ -7,61 +7,55 @@
   "collection_order": 5,
   "culture": "south-asia",
   "place": "印度·布林达森林",
-  "era": "ancient",
-  "year_label": "传说时代",
+  "era": "medieval",
+  "year_label": "约 12 世纪",
   "bond": "romantic",
-  "form": "myth",
+  "form": "poetry",
   "motifs": [
     "first-sight",
     "flute",
+    "forest",
     "dance",
-    "night"
+    "river"
   ],
   "source_type": "myth",
   "sources": [
     {
       "type": "myth",
       "primary": true,
-      "citation": "Jayadeva, Gita Govinda",
-      "url": "https://archive.org/search?query=Jayadeva%2C%20Gita%20Govinda",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Jayadeva, Gita Govinda (Rückert German translation, full-text PDF), Goethezeitportal",
+      "url": "http://www.goethezeitportal.de/fileadmin/PDF/db/werke/rueckert/rueckert_gitagovinda.pdf",
+      "note": "罗陀的相思与猜忌、女友往返传话、林中共会、雅穆纳河畔夜舞各节依《牧童歌》原诗结构核对；吠陀文学传统中的神人之恋按神话语境处理。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Flute in the Forest",
-      "url": "https://www.britannica.com/search?query=The%20Flute%20in%20the%20Forest",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"Gita Govinda\"",
+      "url": "https://www.britannica.com/topic/Gita-Govinda",
+      "note": "诗人生活年代、作品体裁与虔信派背景的工具书条目，用于核对印度中世纪宗教诗的文化语境。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: first-sight",
-      "url": "https://www.metmuseum.org/art/collection/search?q=first-sight",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Radha and Krishna Meet in the Forest During a Storm, c. 1770, gouache on paper, Cleveland Museum of Art (170893)",
+      "url": "https://www.clevelandart.org/art/170893",
+      "note": "印度细密画罗陀与克里希那林间相会题材，作为服饰、花木与人物姿态的视觉参照；画面并非某一具体诗节现场。"
     }
   ],
   "image_ids": [
-    "cma-137577-radha-krishna-first-dance",
-    "cma-144692-radha-krishna-first-dance",
-    "met-37955-rama-hermitage"
+    "cma-170893-shakuntala-recognition",
+    "cma-154754-mirabai-samadhi",
+    "cma-162469-village-by-river"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: A woman with two children, having abandoned her home, goes into the forest where she encounters a leopard, from a Tuti-nama (Tales of a Parrot): Thirtieth Night",
-    "Cleveland Museum of Art, CC0: Frieze with Dancer and Musicians",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Radha and Krishna Meet in the Forest During a Storm",
+    "Cleveland Museum of Art, CC0: A Sakhi Persuades Radha to Meet Krishna, from a Gita Govinda",
+    "Cleveland Museum of Art, CC0: Krishna Ferrying Radha Across the Yamuna River"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

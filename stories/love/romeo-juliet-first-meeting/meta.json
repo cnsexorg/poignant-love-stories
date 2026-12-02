@@ -22,46 +22,39 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "William Shakespeare, Romeo and Juliet, Act I",
-      "url": "https://openlibrary.org/search?q=William%20Shakespeare%2C%20Romeo%20and%20Juliet%2C%20Act%20I",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "William Shakespeare, The Tragedy of Romeo and Juliet, Act I Scene 5, Project Gutenberg EBook #1112",
+      "url": "https://www.gutenberg.org/ebooks/1112",
+      "note": "舞会一场依此核对：罗密欧蒙面入场、隔厅望见朱丽叶、提伯尔特被老凯普莱特拦住、二人握手互答十四行并亲吻、奶妈传话、事后互问家世各节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The First Look at the Ball",
-      "url": "https://www.britannica.com/search?query=The%20First%20Look%20at%20the%20Ball",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"Romeo and Juliet\"",
+      "url": "https://www.britannica.com/topic/Romeo-and-Juliet",
+      "note": "剧目成书年代、维罗纳家族世仇背景与舞台演出传统的工具书条目，用于核对文化语境。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: first-sight",
-      "url": "https://www.metmuseum.org/art/collection/search?q=first-sight",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cross Section of the Hôtel de Ville, 1739–40, ball decoration and illumination, Cleveland Museum of Art (166699)",
+      "url": "https://www.clevelandart.org/art/166699",
+      "note": "欧洲近代宫廷宴会厅堂剖面素描，作为舞会灯火、宾客与厅堂布置的视觉参照；画面并非维罗纳舞会现场。"
     }
   ],
   "image_ids": [
-    "cma-141724-romeo-juliet-first-meeting",
-    "cma-118255-romeo-juliet-first-meeting",
-    "met-340717-hector-farewell"
+    "cma-166699-eleanor-louis",
+    "cma-97155-nora-helmer",
+    "cma-123630-steadfast-tin-soldier"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The Six Saints",
-    "Cleveland Museum of Art, CC0: Embroidered Border: The Death of the First Born and the Israelites Sent Away",
-    "The Metropolitan Museum of Art, CC0: Hector taking leave of Andromache: the Fright of Astyanax"
+    "Cleveland Museum of Art, CC0: Cross Section of the Hôtel de Ville, Ball of August 30–31, 1739",
+    "Cleveland Museum of Art, CC0: Portrait of a Couple, c. 1580–88",
+    "Cleveland Museum of Art, CC0: Angelica and Medoro, c. 1570 engraving"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

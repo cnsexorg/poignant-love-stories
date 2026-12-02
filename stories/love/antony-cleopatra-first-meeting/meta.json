@@ -6,55 +6,55 @@
   "collection": "first-sight",
   "collection_order": 6,
   "culture": "africa",
-  "place": "埃及·塔尔苏斯",
-  "era": "ancient",
-  "year_label": "公元前 41 年",
+  "place": "小亚细亚·塔尔苏斯",
+  "era": "classical",
+  "year_label": "前 41 年",
   "bond": "romantic",
   "form": "history",
   "motifs": [
     "first-sight",
-    "ship",
-    "gold",
-    "queen"
+    "barge",
+    "river",
+    "perfume"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Plutarch, Life of Antony",
-      "url": "https://openlibrary.org/search?q=Plutarch%2C%20Life%20of%20Antony",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Plutarch, Life of Antony, ch. 25–27, Thayer translation, University of Chicago Penelope Web",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Antony*.html",
+      "note": "克利奥帕特拉沿基德纳斯河乘金尾紫帆大船抵达塔尔苏斯、银桨乐队、女神装束、安东尼上船会面各节依此传核对；会面时间地点与器物描述出自普鲁塔克记载。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Queen on the Golden Barge",
-      "url": "https://www.britannica.com/search?query=The%20Queen%20on%20the%20Golden%20Barge",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"Mark Antony\"",
+      "url": "https://www.britannica.com/topic/Mark-Antony-Roman-general",
+      "note": "后三头政治格局、安东尼与埃及结盟的历史背景条目，用于核对罗马行省与地中海政治语境。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleopatra, 1515–50, engraving, Cleveland Museum of Art (124945)",
+      "url": "https://www.clevelandart.org/art/124945",
+      "note": "早期版画中的克利奥帕特拉形象，作为埃及王室女性服饰与珠饰氛围的视觉参照；画面并非塔尔苏斯会面现场。"
     }
   ],
   "image_ids": [
+    "cma-124945-antony-cleopatra-first-meeting",
     "cma-98299-antony-cleopatra-first-meeting",
-    "cma-151044-antony-cleopatra-first-meeting",
-    "cma-124945-antony-cleopatra-first-meeting"
+    "cma-148794-antony-cleopatra-wedding"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Head of Queen Hatshepsut (?)",
-    "Cleveland Museum of Art, CC0: Hanging with Christian Images",
-    "Cleveland Museum of Art, CC0: Cleopatra"
+    "Cleveland Museum of Art, CC0: Cleopatra, 1515–50 engraving",
+    "Cleveland Museum of Art, CC0: Head of Queen Hatshepsut (?), graywacke",
+    "Cleveland Museum of Art, CC0: Talatat: Portrait of Nefertiti, painted sandstone"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

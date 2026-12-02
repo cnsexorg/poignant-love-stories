@@ -1,45 +1,25 @@
 # The Guide at the Missouri
 
-## I
+Sacagawea was a girl of the Shoshone band, her home where three rivers met in the western mountains. When she was twelve or thirteen, her people were camped by the river when a party of Hidatsa raiders struck. In the fighting several men and women were killed; the women and a few boys were carried off, and she was among them. Afterward she was brought to a Hidatsa village where the Knife River joined the Missouri, and she grew up there.
 
-The story of The Guide at the Missouri starts in the Americas in 1804. Nothing announces it: At the Missouri River, Sacagawea is brought before the French trader Charbonneau; she is a girl with a baby on her back. Reeds bend by the river; smoke rises from a wooden house. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The captive women were assigned to households in the village, tanning hides, twisting cords, and keeping house by day. In the village she learned the Hidatsa language and came to know the fur traders who traveled the river. Some came into the camp carrying packs on their backs; others stopped outside with horses loaded with iron tools, beads, and tobacco. She watched from among the women, memorizing the tone of their speech.
 
-## II
+By the appendix note compiled later from the expedition journals, sometime between 1800 and 1804 she and another Shoshone captive were purchased by a French-Canadian trader named Toussaint Charbonneau and became his wives. The record does not describe the moment the two first looked at one another: it only says he traded in the village, that people came and went, and no one could sort which thing sat by which fire or was tied to which horse.
 
-To understand The Guide at the Missouri, begin with the rules of the Americas: Indigenous kin networks collide with colonial law, while steamship tickets and customs forms decide who may stay. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The men of the village went hunting in winter; the women tanned hides, dressed leather, and wove mats, while children learned to shoot arrows by the palisade. Canoes and rafts carried furs downstream and came back with beads, iron pots, and tobacco. Outside traders rented houses in the village, exchanging skins from household to household, and sometimes choosing women among them. She grew old enough to work in this village, knowing each trader's face and the tone of their speech.
 
-## III
+The village stood in a river bend, a wooden palisade around a row of round earth lodges. Smoke from the fires rose through the roof openings; when the door curtain lifted, light and cold air poured in together. Across the smoke and the row of women who had been brought there, she first saw a man in a heavy wool coat, his hat brim pulled low, counting beads and a tobacco pouch at his belt. When the village people presented them, she stood at the end of the women's line and could not make out his face; she only heard him give his own name, his voice rough, carrying a foreign accent.
 
-She sees the stranger and the expedition behind him; she will lead them across the Rockies. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Guide at the Missouri is not whether they dared, but whether there was anywhere left to stand after daring. For The Guide at the Missouri, that is where the ordinary and the irreversible meet.
+The day she was taken away she had little luggage, only a tanned hide robe she kept with her. Outside the village the grassland opened wide; the wind came all the way off the river, and the grass rolled in one direction.
 
-## IV
+In November 1804, the Lewis and Clark expedition wintered at Fort Mandan and hired Charbonneau as an interpreter; Sacagawea went on with the party. She was already pregnant, and in February of the next year she gave birth to a son, Jean Baptiste. The journals record what she was good for: at the western river bends she pointed out the place where she had been captured; when they met Shoshone people she could speak to them in her own tongue; along the way she recognized edible roots and berries and showed the party where to gather them.
 
-If one object is to be found in The Guide at the Missouri, later tellers often add a patched cloth bag. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+The expedition had hired Charbonneau because he spoke several Indian languages and could carry messages between the party and the peoples along the route. Hands were short; through the winter at Fort Mandan they felled timber and raised the palisade, the women sewing leather coats and drying meat. Pregnant herself, she moved between the lodges and the cooking fires, listening as the men planned the route upriver for the spring.
 
-## V
+After the march set out, each morning when the camp broke she walked at the edge of the line, looking down at the grass. Which root could be eaten, which shrub bore fruit, which river bend ran shallow, she told the people beside her one thing after another. When a bird flushed from the grass she could name it too. Charbonneau worked the oar on the boat, speaking little; what passed between the two of them the journals did not write down.
 
-In The Guide at the Missouri, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+The party traveled west along the river, the water widening, woodland alternating along the banks. She knew which stretch held deer and which slope bore edible roots. At night in camp she sat by the fire with the baby, listening while the men planned the next day's route. Charbonneau glanced back at her now and then from the oars; she usually watched the water and did not answer him.
 
-## VI
+Later in the western mountains she met her brother Cameahwait, by then a chief of the Shoshone. The journals record the scene of their recognition; as for her first meeting with Charbonneau in the village, only the outline of being bought and taken away has remained.
 
-She later turns that journey into a line on the map of America. The place around The Guide at the Missouri does not pause: Someone lights a candle in a church; someone writes a name into an immigration register. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Guide at the Missouri, the street keeps its name but not its meaning.
-
-## VII
-
-Later tellers turn The Guide at the Missouri into a historical account. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in an immigration register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Guide at the Missouri again, and the ending matters less than the reason they found in 1804, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read The Guide at the Missouri today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Guide at the Missouri be different? if the ticket had been bought a day earlier, if the border had not moved, if the fever had not come. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Guide at the Missouri alive.
-
-## XI
-
-So what The Guide at the Missouri leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Guide at the Missouri is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Afterward the Missouri still ran along the edge of the grassland, and the villages at the Knife River mouth had long since become earthen mounds. Some of the mountain tracks the expedition followed were later made into roads; others kept only the prints of cattle. The roots and river bends she pointed out along the way left their names in the lines of the journals.

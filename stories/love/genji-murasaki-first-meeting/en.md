@@ -1,45 +1,17 @@
 # The Purple Herb at the Mountain Temple
 
-## I
+For days Genji had been laid low by a fever; charms recited and sutras chanted had done no good. Someone spoke of a holy man at a temple in the northern hills, who in the summer epidemic of the year before had cured the most people when every other prayer and rite had failed. The young man took four or five retainers and left the capital before dawn, riding north into the mountains. Spring cloud pressed low over the slopes, and the cherries were still in full bloom, unlike the faded blossoms back in the city. The air smelled of cedar and wet moss; the track wound upward, horses' hooves striking gravel, the sound following them all the way. Halfway up the slope the trees grew thicker, sunlight leaking through the canopy, a mountain stream running loud beside the track.
 
-In East Asia beyond China, around the 11th century—this is the setting of The Purple Herb at the Mountain Temple, not a date in an archive. The narrative begins with a small moment: Genji takes shelter at a mountain temple and sees a sickly little girl who resembles the woman he cannot love. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+The temple stood halfway up the mountain. The old monk could not walk out to greet him, so Genji rested in the guest quarters. Nearby lay a nun's dwelling, its fence neat, a few sparse bamboos planted in the yard. Looking through a plank window, he first saw several children chasing one another around the courtyard, their laughter clear and bright; among them was a girl in a pale small robe, her long hair down her back, crouching to turn over some stones, looking up now and then to say something earnest to her playmates.
 
-## II
+Genji left his retainers at the door and drew close to the blind at the veranda to study the child. She was still small, but her features were fine; as she bent her head to pick up a stone, her profile held a familiar look, like the Fujitsubo consort he had kept in his thoughts all this while. He stood in the shadow of the blind, half a courtyard away. The wind stirred the ends of her hair, and he could not make out her expression, only sensing that when the child fell quiet, her brows and eyes carried a composure not usual in someone her age. Prayer beads hanging on the veranda rattled softly in the wind, and he stood listening to that sound before moving.
 
-The world inside The Purple Herb at the Mountain Temple has rules, but they are the rules of a a chapter of a novel, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+He called the old nurse of the household over and asked in a low voice who she was. The nurse said the girl was the daughter of Prince Hyobu, her mother dead young, raised by her grandmother the nun, still a small child who spent her days reading sutras and practicing characters beside the nun. Genji asked whether she might be willing to go live in the capital. The nurse shook her head: if the gentleman meant well, he should wait four or five more years; at such an age she could not be moved. The nun, hearing from her room, sent out the same answer: what came later could be discussed later, but for now she could not consent. The words were courteous, yet the manners held a firm line.
 
-## III
+Genji pressed no further. He sat in the courtyard half the day, watching the children play, listening to her recite a nursery rhyme now and then, toss a stone into the bamboo thicket. Sunlight leaked through the bamboo leaves and scattered moving light across her small robe. A mountain sparrow landed on the fence, and she craned her neck watching it for a long time. Before leaving he looked once more through the blind: the girl was bending to tie her grass sandal, her neck slender. He thought of Fujitsubo, and the old weight in his heart settled deeper.
 
-He watches her through the paper door and asks her name; she answers “Murasaki.” He decides to take her back to the capital. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Purple Herb at the Mountain Temple, that is where the ordinary and the irreversible meet.
+After that he sent people often to the northern hills with gifts, asking after the nun and the girl: clothes, writing brushes and ink, fruit, without a month's break. In winter the nun fell ill and died not long after. When the news reached the capital, Genji reckoned the days: her father, Prince Hyobu, would sooner or later send to take her into his household. He did not wait for that day. He went himself with his men to the northern hills and brought the girl away to his Nijō mansion. The courtyard stood empty when they left; the bamboo was still there, a layer of pine needles had settled where the children had run, and a few stones she had played with remained by the threshold.
 
-## IV
+The girl was settled at Nijō under the care Genji arranged, learning reading, calligraphy, and the lute. She was small; at night she missed home and would sometimes weep facing a screen, while nurses and maids took turns comforting her. Genji treated her gently, taught her Chinese characters, told her about life in the capital, and never forced her to anything. Yet the standing between them had no name that could be spoken: a grown man taking a young girl into his own household, and those who saw it drew their own conclusions. She grew up in that mansion, learning company manners, dress, and the lute, with no maternal family of her own to speak for her.
 
-If one object is to be found in The Purple Herb at the Mountain Temple, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
-
-## V
-
-Nothing breaks all at once. In The Purple Herb at the Mountain Temple, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-Years later she becomes the most constant woman in his life, and the last one he loses. The story does not follow everyone afterward; it leaves the camera in that place. What an entry in a temple death register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Purple Herb at the Mountain Temple was later told as a chapter of a novel, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What an entry in a temple death register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread The Purple Herb at the Mountain Temple, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Purple Herb at the Mountain Temple today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Purple Herb at the Mountain Temple be different? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Purple Herb at the Mountain Temple alive.
-
-## XI
-
-The Purple Herb at the Mountain Temple leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Purple Herb at the Mountain Temple is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The dwelling in the northern hills passed to other occupants later; the bamboo was cut down and vegetables planted. A purple cord the child had dropped on the veranda was picked up by a maid clearing the place, carried to Nijō, and laid away in the lining of a cosmetics box. The color had faded almost entirely, but the knot was still tied the way it had been tied in the hills.

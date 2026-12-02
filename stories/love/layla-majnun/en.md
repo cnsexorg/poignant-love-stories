@@ -1,47 +1,23 @@
 # Layla and Majnun
 
-## I
+On the first day of school, Qays spread a parchment across his knees and heard the girl beside him recite a line of verse. He looked up. Layla's loose hair hung over the page, where the ink was still wet. The master called on him to continue the recitation. He opened his mouth, but kept his voice low, because she had turned her face toward his, a faint smile at the corner of her eye. The daylight lay on the book spine between them. The other children droned through their lessons, and he could hear only the sound of her turning a page.
 
-Nizami begins the story in a school.
+Qays was a studious young man from a tribe in Najd. Layla was the daughter of the tribe's leading sheikh. They learned their letters in the same room, matched couplets against each other, and copied down the master's sentences into their own notebooks. At recess, while the others wrestled and threw stones, the two of them still sat on the mat, arguing over the tone of a single character. As the months passed, Qays began to hide Layla's name at the end of every line he wrote. She never answered him in verse, yet she remembered every comparison he had ever made. On the way home he walked behind her, following the track her hem left in the dust, and stopped only when he reached the outer ropes of her family's tent, listening for the soft flick of the curtain after she went inside.
 
-Not in a tent, not at a well, but in a classroom in twelfth-century Ganja, where boys and girls sit under the same roof and read from the same books. Qays sees Layla for the first time between the covers of a page. The teacher asks him to recite, and he recites while looking at her over the top of the paper.
+Qays's father brought sheep and spices to the house and asked for the girl's hand on his son's behalf. The old man spoke courteously, saying that the two children had grown up together and that a match would serve both clans well. Layla's father refused. His objection was not poverty or birth. He said that Qays had laid his heart open in public, that a young man who spoke his lover's name before the whole camp could not be counted on, and that the tribe's reputation mattered more than a match. He walked the old man out to the tent ropes and kept the gifts in their wrapping, without leaving a single softened word.
 
-Nizami does not make love a thunderclap. He makes it slow: two children learning letters together, memorizing poems together, exchanging a glance that lingers a little too long before the bell. Qays begins to write. He hides Layla’s name at the end of every line. Layla does not write, but she remembers every comparison he has ever made. The school walls are thick and the windows small, and love grows in that narrow light.
+Qays did not go home. He paced outside the camp wall where Layla's family lived, recited poetry at night, and wept by a buckthorn tree by day, tearing slits in his own robe. He would not eat or drink, keeping watch over the few tents, and no one could persuade him away. Passers-by heard him repeat one woman's name again and again, and said the jinn had entered him, that he was mad. The name Majnun — the possessed one — spread until it covered his original name.
 
-## II
+Layla was kept inside the tent and allowed to go nowhere alone. Her father arranged another marriage, to a man of standing in the tribe. On the wedding day, while the drums crossed the camp, she sat on the felt carpet and dug her nails into her palm. She did not scream or run away. She only listened once more, in her mind, to the shaking in Qays's voice back in the schoolroom. One dowry chest after another was carried before her husband's tent. She sat inside and listened to the ropes strain in the wind, one sound pressing over the next.
 
-Qays’s father finds out. He goes to Layla’s family with gifts and a careful speech: my son loves your daughter; let them marry, and both houses will be at peace. Layla’s father refuses. The reason is not poverty or ugliness. It is that Qays has already shown everyone his heart. A boy who says his love aloud is no longer reliable in the eyes of the tribe; a boy who can go mad for a poem might go mad for another.
+Majnun went into the desert. He stopped returning to the camp, stopped wearing proper robes, and slept under the open sky with gazelles, wolves, and vultures. When the night turned cold, he huddled on the sheltered side of the animals; under the harsh noon sun, he stayed in the shade of a rock seam. He spoke to the animals in clear order: he told the gazelles the shape of Layla's eyes, and the wolves how her skirt brushed the sand when she walked. Caravans saw him from afar and said he had become part of the wilderness, no longer much like a man.
 
-Qays does not go home. He walks outside Layla’s tent, recites, weeps, tears his clothes. People begin to call him Majnun—possessed, mad. The name outlives the man. A person who loves too loudly, it seems, no longer deserves to be called by his own name.
+He scratched Layla's name onto a rock face, cutting it deep so that wind and sand still left the strokes behind. At night the animals gathered close, and he recited the lines he had made that day to them; wherever he stopped, the sentence settled with the dew on the ground. Caravan guides showed the new hands the rock seam where he had sat, saying he had stayed there from spring to winter until a crust of dust formed on his robe.
 
-Layla is kept indoors. She has no right to leave, and no right to say “I will.” Her father arranges a marriage with a respectable man. On the wedding day she sits in the tent and hears the drums outside. She remembers the slight tremor in Qays’s voice when he recited. She does not scream or run. She presses her nails into her palm and lets the pain mark the day.
+His father found him and brought him to Mecca. They circled the Kaaba together, praying that the boy's reason might be returned to him. Majnun knelt before the Black Stone, his forehead to the ground, and asked for something else: not to be healed, but to love more deeply still, so that in thinking of her he would never forget her. His father understood then that his son was not ill. His son had chosen a road the tribe could not hold.
 
-## III
+Layla grew quieter in her husband's house. She lay awake at night, listening to the wind work the tent ropes. When people urged her to settle, she agreed, yet her body thinned day by day. Once she fell ill, she spoke no more of the school, or of the man who said her name out in the desert. Her mother came to the tent and tucked the quilt around her. She lay with her eyes open to the tent roof, a copied scroll of verse beside her hand.
 
-Majnun goes into the wilderness.
+Majnun heard the news and walked out from the deep desert. He found Layla's grave, lay down beside it, pressed his face to the earth, and called her name over and over. The grave keeper told him to rise. He did not move. Water was offered; he would not drink. A few days later, people found him dead beside the mound, his hand still resting on the soil of the grave.
 
-He stops returning to the tribe, stops wearing proper clothes, lives with gazelles and wolves and vultures. People say he is mad, but he speaks to the animals clearly. He tells the gazelles what Layla’s eyes are like. He tells the wolves how her hem brushes the ground when she walks. He has moved love out of human society, into a place where there are no marriage contracts, no fathers, no reputation.
-
-His father takes him to Mecca and prays for a cure. Majnun prays for something else: not to be cured, but for his love to grow deeper. His father finally understands that his son is not ill. His son has chosen a way of living that the world cannot hold.
-
-Layla’s husband dies. She is a widow now, free to return to her family, free to marry again. Majnun comes out of the wilderness like a man returning from another world. They meet under a palm tree. Layla does not throw herself into his arms. She sits upright, keeps a distance, and says: we cannot go on like this. Not because I do not love you, but because this world has left no place for our love.
-
-Majnun does not argue. He looks at her the way one looks at a poem that is finished and refuses to end.
-
-## IV
-
-After Layla dies, Majnun comes to her grave. He does not wail. He lies down, presses his face to the earth, and calls her name. A few days later, people find him dead. One version says he is buried beside Layla. Another says a tree grows between the two graves.
-
-When Nizami wrote the poem in 1188, short Arabic songs about Qays and Layla had already circulated for centuries. In those songs Majnun was a poet stripped of reason by love. Nizami gave him a school, a city, a war, and a fuller tragedy. Persian, Turkish, and Indian poets rewrote the story after him, until Layla and Majnun became a pair of names shared across the Islamic world.
-
-What is truly unbearable is not that the lovers cannot marry. It is that Layla knows the rules from beginning to end. She knows her father will refuse. She knows the tribe will talk. She knows a girl’s reputation is worth more than her wish. She cannot overturn any of it. She can only use the narrow gap the rules allow, call Majnun to the palm tree one last time, and say what she means. Majnun’s madness explodes outward; Layla’s clarity is held inward. The two kinds of pain are not ranked. They are simply what their society permits them to show.
-
-We do not have to read Majnun as a medical case. He is a literary figure, the extreme shape of a love that will not obey. Nor is Layla a passive flower. Her restraint, her judgment, and that meeting under the palm tree are her actions. The story places the two of them on the same page and keeps an entire world between them.
-
-## V
-
-In a 1431 copy of the Khamsa, the painter puts Layla and Majnun in the same classroom. Blue tiles, a golden dome, books everywhere, children seated in a circle. Layla turns her head slightly. Majnun is looking at her. There is no tribe yet, no marriage contract, no wilderness, no grave. There are only two children reading, and one of them has already decided to write the other into his whole life.
-
-## A Note on Sources
-
-Nizami’s Layla and Majnun was completed around 1188 as the third poem of his Khamsa. This retelling follows Nizami’s version and uses scholarship on the 1431 manuscript and on the desert-and-madness motif. It does not treat later additions as contemporary fact. Whether Layla and Majnun were historical people remains unsettled; this essay treats them as literary tradition.
+The tribe buried him next to Layla. Between the two graves a tree later grew, its branches leaning together in the wind, its roots twisting under the soil. Bedouin riding by at night tied their camels beneath it to rest. When the wind crossed the branches, leaves brushed leaves like someone murmuring a name under his breath. Generations passed and the dunes shifted their ground, but this shade remained in its place.

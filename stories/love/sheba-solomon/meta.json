@@ -1,7 +1,7 @@
 {
   "id": "love-forbidden-sheba-solomon",
   "title_zh": "示巴女王的谜题",
-  "title_en": "The Queen’s Riddles",
+  "title_en": "The Queen's Riddles",
   "door": "love",
   "collection": "forbidden",
   "collection_order": 10,
@@ -22,34 +22,41 @@
     {
       "type": "myth",
       "primary": true,
-      "citation": "1 Kings 10; Kebra Nagast",
-      "url": "https://archive.org/search?query=1%20Kings%2010%3B%20Kebra%20Nagast",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "1 Kings 10:1–13, King James Version, BibleGateway",
+      "url": "https://www.biblegateway.com/passage/?search=1+Kings+10&version=KJV",
+      "note": "《列王纪》第十章原典：女王带香料、黄金、宝石赴耶路撒冷，以难解问题考验所罗门；王殿、席次、臣仆冠服与祭品；回赠一百二十他连得黄金；本文圣经一段依此章核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Queen’s Riddles",
-      "url": "https://www.britannica.com/search?query=The%20Queen%E2%80%99s%20Riddles",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, Queen of Sheba",
+      "url": "https://www.britannica.com/topic/queen-of-Sheba",
+      "note": "工具书条目：示巴王国位于阿拉伯半岛西南，商队载黄金珠宝香料赴以色列；伊斯兰传统称 Bilqis；埃塞俄比亚《众王荣耀》与所罗门王朝传说；用于核对后世传统与圣经记述的分界。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "BiblicalTraining Library, Queen of Sheba",
+      "url": "https://www.biblicaltraining.org/library/queen-of-sheba",
+      "note": "圣经资料综述：1 Kgs 10:1–13 与 2 Chr 9:1–12；难题考验、王庭盛况、赞美以色列之神、互赠礼物后归国；示巴通常考为今也门一带的萨巴人香料贸易王国。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Meeting of Solomon and Queen of Sheba, Italian drawing, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/167132",
+      "note": "欧洲绘画传统中的所罗门与示巴女王会面图；作为这场会面图像母题的参照，画作本身为后世演绎，不被当作公元前十世纪的现场记录。"
     }
   ],
   "image_ids": [
     "cma-167132-sheba-solomon",
     "cma-97196-sheba-solomon",
-    "cma-168728-sheba-solomon"
+    "cma-148798-solomon-ring"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Meeting of Solomon and Queen of Sheba",
-    "Cleveland Museum of Art, CC0: Mirror cover (tensifa)",
-    "Cleveland Museum of Art, CC0: Male Figure (Nkisi)"
+    "Cleveland Museum of Art, CC0: Mirror Cover (tensifa)",
+    "Cleveland Museum of Art, CC0: Nome Gods Bearing Offerings"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
