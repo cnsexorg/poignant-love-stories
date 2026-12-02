@@ -1,45 +1,21 @@
 # An Afternoon in Rome
 
-## I
+Afternoon light slanted across the courtyard of the Roman house and lay on the sitting-room tiles. Isabel sat in the chair by the window, a dark shawl over her knees; several letters were spread on the table, their sealing wax long cooled. A carriage passed below on the stone paving, the sound climbing the lane and then dispersing. At the far side of the courtyard a small fountain ran, its water thin and indistinct through the wall. The sofa by the wall was covered in brocade, its armrests worn to a faint shine.
 
-In Europe, in 1881—this is the setting of An Afternoon in Rome, not a date in an archive. The narrative begins with a small moment: On an afternoon in Rome, Isabel Archer sits in a garden; two men love her. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+She was a young woman who had come from America, raised in Albany, brought to England by her aunt and introduced to European relatives. At her uncle's country house she had known a stretch of easy life: riding out in the morning, reading on the terrace at evening, visitors coming and going, and she could choose whom she wished to see. At first everyone thought her broad-minded and resolute: she wanted to go everywhere and see every kind of person. What she wanted was to live as a free woman, choosing her life by her own judgment. What stood between her and that was a marriage she had said yes to herself.
 
-## II
+When her uncle died, he left her a sizable inheritance, sixty thousand pounds. With that money, suitors came forward in numbers. Lord Warburton, an English country gentleman, had asked for her hand, his name and estates plainly in view; Caspar Goodwood, who had come over from America, had waited all along, direct in manner and sparing with words. She declined both, feeling those roads could be seen to their end at a glance. Then she met Osmond, an American expatriate living in Florence, polished in speech, keeping old paintings and ornaments about him, able to talk for half an hour about the provenance of a single object. He did not talk much himself; he listened patiently while she spoke of her own plans. She married him, thinking such a life could hold her own range of interest.
 
-An Afternoon in Rome is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+After the marriage she found the house narrower than she had supposed. Her husband valued appearances and his collection; who called, where they traveled, what match was arranged for his daughter Pansy, all followed his will. The books she had meant to read, the places she had meant to go, one after another gave way to household duties and etiquette. Madame Merle was an old friend, their visits patching a surface of decency over the marriage. As time passed she saw that some things were not what they seemed, that arrangements kept from her had been settled before she entered the house.
 
-## III
+She had sat in this Roman room so often that she knew every object's place: the bronze clock on the mantel, the slender-necked vase by the window, the old letters kept in the drawer. She had looked at and chosen each of these things herself once, yet they stood in the room as if someone else had arranged them.
 
-She chooses Osmond because he is poor, tasteful, and needs her; after marriage she learns her mistake. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For An Afternoon in Rome, that is where the ordinary and the irreversible meet.
+Her cousin Ralph fell gravely ill in Florence, and she traveled there to see him for the last time. Ralph had watched her grow up; more than anyone, he had hoped she would live openly, see the world she wanted to see. He lay there, speaking with effort, and still asked what she meant to do afterward. She could not answer him. After his death, after the funeral was done, she returned to the Roman house and sat alone in this room, which still held the quiet of mourning.
 
-## IV
+One of the letters on the table was from Goodwood. He wrote that she could leave this place, go back to America, and that he would be waiting there. The phrasing was restrained, the meaning plain: the door was still open, and whether to go was hers. She held the letter without opening it a second time. Beside it lay a short note about Pansy's arrangements; her husband had already formed his plan, and only her agreement was waited for.
 
-What keeps An Afternoon in Rome alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+She remembered her first time in Europe, the carriage running along country roads while she lifted the curtain to watch the hedges and the distant castles. Then she had thought freedom meant choosing a road herself, with no one able to stop her; she had also thought she read people accurately. Now she sat in this room, able to reach the front door and walk down the Roman stone slope whenever she chose, yet without knowing where that road led. If she left, what would become of Pansy, what of the bond she had with Ralph's memory; if she stayed, this narrow room would draw her inward year after year.
 
-## V
+The afternoon light moved slowly, the bright patch on the tiles shrinking toward the corner. She rose and put the letters away in a drawer; the shawl slipped from her knees and she bent to pick it up. A sparrow settled outside in the courtyard, fluttered once, and flew off again. The fountain kept its thin line of sound.
 
-The turn in An Afternoon in Rome is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-She could leave but returns to him; she says she has promised. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn An Afternoon in Rome into a chapter of a novel. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread An Afternoon in Rome, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read An Afternoon in Rome today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would An Afternoon in Rome be different? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps An Afternoon in Rome alive.
-
-## XI
-
-What stays from An Afternoon in Rome is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, An Afternoon in Rome is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+She did not call for her baggage to be packed, and she wrote no answer to Goodwood. As dusk gathered, the servant came in to ask which room dinner should be served in, and she named the usual one. Over the stone slope outside, the twilight pressed down layer by layer, and the lamps in the lane came on one after another.

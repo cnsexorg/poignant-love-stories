@@ -12,56 +12,50 @@
   "bond": "self",
   "form": "drama",
   "motifs": [
-    "marriage",
-    "forgery",
     "door",
-    "independence"
+    "keys",
+    "coat",
+    "children",
+    "doll's house"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "Henrik Ibsen, A Doll’s House",
-      "url": "https://openlibrary.org/search?q=Henrik%20Ibsen%2C%20A%20Doll%E2%80%99s%20House",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Henrik Ibsen, A Doll's House, Project Gutenberg eBook #2542 (Martin Adamson & David Widger translation)",
+      "url": "https://www.gutenberg.org/ebooks/2542",
+      "note": "三幕剧全文：娜拉与海尔茂、三个孩子、奶妈、债主克洛克斯塔夫的关系，结尾交还钥匙、离家一场依此核对；人物姓名与家庭结构以该文本为准。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica, \"A Doll's House\"",
+      "url": "https://www.britannica.com/topic/A-Dolls-House",
+      "note": "核对 1879 年出版与首演、Torvald 的银行职员身份、娜拉伪造签名借款救夫等背景情节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Door Closing",
-      "url": "https://www.britannica.com/search?query=The%20Door%20Closing",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: marriage",
-      "url": "https://www.metmuseum.org/art/collection/search?q=marriage",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Encyclopaedia Britannica, \"Henrik Ibsen\"",
+      "url": "https://www.britannica.com/biography/Henrik-Ibsen",
+      "note": "作者生平与 19 世纪中叶挪威中产阶级现实主义戏剧背景；用于核对时代与地域氛围。"
     }
   ],
   "image_ids": [
     "cma-133336-nora-helmer",
     "cma-97155-nora-helmer",
-    "met-342621-orpheus-engraving"
+    "cma-123915-petrarch-laura"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Marriage Beaker",
-    "Cleveland Museum of Art, CC0: Portrait of a Couple",
-    "The Metropolitan Museum of Art, CC0: Orpheus and Eurydice"
+    "Cleveland Museum of Art, CC0: Marriage Beaker, 1400s 珐琅玻璃婚用杯器；非剧中场景，取欧洲婚姻器物语境。",
+    "Cleveland Museum of Art, CC0: Portrait of a Couple, c.1580–88 布面油画；欧洲夫妇肖像，非剧中人物。",
+    "Cleveland Museum of Art, CC0: Woman in a Striped Dress, c.1900 彩色石版画；同时代前后的女性形象参照。"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

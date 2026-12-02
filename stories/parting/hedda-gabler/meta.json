@@ -12,56 +12,50 @@
   "bond": "self",
   "form": "drama",
   "motifs": [
-    "marriage",
-    "boredom",
+    "pistol",
+    "drawer",
     "manuscript",
-    "suicide"
+    "fireplace",
+    "marriage"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "Henrik Ibsen, Hedda Gabler",
-      "url": "https://openlibrary.org/search?q=Henrik%20Ibsen%2C%20Hedda%20Gabler",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Henrik Ibsen, Hedda Gabler, Project Gutenberg eBook #4093 (Gosse & Archer translation)",
+      "url": "https://www.gutenberg.org/ebooks/4093",
+      "note": "四幕剧全文：赫达与泰斯曼、洛博格、埃尔维斯特太太、布莱法官的关系，手稿被焚、洛博格之死与结尾依此核对；人物姓名以该文本为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Pistol",
-      "url": "https://www.britannica.com/search?query=The%20Pistol",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, \"Henrik Ibsen\"",
+      "url": "https://www.britannica.com/biography/Henrik-Ibsen",
+      "note": "作者生平与 1890 年代挪威中产阶级戏剧背景；用于核对时代氛围。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: marriage",
-      "url": "https://www.metmuseum.org/art/collection/search?q=marriage",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleveland Museum of Art, Portrait of a Woman, c.1748",
+      "url": "https://www.clevelandart.org/art/125951",
+      "note": "配图来源与 CC0 授权；18 世纪欧洲女性肖像，非剧中人物，仅作同时代欧洲女性形象参照。"
     }
   ],
   "image_ids": [
-    "cma-370119-hedda-gabler",
-    "cma-147991-hedda-gabler",
-    "met-338013-dido-departure"
+    "cma-125951-eleanor-louis",
+    "cma-127090-anna-karenina",
+    "met-335932-dido-farewell"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Holy Family with the Mystic Marriage of Saint Catherine",
-    "Cleveland Museum of Art, CC0: Boncompagni-Ludovisi-Ottoboni Marriage Casket",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "Cleveland Museum of Art, CC0: Portrait of a Woman, c.1748 布面油画；欧洲女性肖像参照，非剧中人物。",
+    "Cleveland Museum of Art, CC0: Wedding Cup 漆器婚用杯；婚姻器物语境，非剧中场景。",
+    "The Metropolitan Museum of Art, CC0: Aeneas's Farewell to Dido 港口告别线描；欧洲离母题参照，非剧中现场。"
   ],
   "sensitivity": "content_note",
   "content_note_zh": "故事涉及自杀或自尽情节，以概述处理，不描写具体方法。",
   "content_note_en": "The story involves suicide or self-harm, summarized without describing methods.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

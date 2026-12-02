@@ -1,45 +1,25 @@
 # Old Friends by the Sea
 
-## I
+The lamp stood at the corner of the desk, its wick knotted into a flower. Lusha spread the letters that had come to her across the table, laid out in the order they had arrived, the envelope edges worn fuzzy. Outside was a Beijing autumn night; wind crossed the locust tree in the yard, leaves falling all over the ground. Her roommate had gone to sleep, breathing coming in and out from behind the bed curtain. She read the newly opened letter once more before pressing it back under the pile of paper.
 
-Old Friends by the Sea is a chapter of a novel, set in China in 1925. It begins with an ordinary moment: At a school in Beijing, Lu Yin and her friends sit by the sea; they say they will live together someday. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+They were five women who had grown up in the same dormitory: Lusha, Yunqing, Lingyu, Zongying, Lianchang. In school the five of them gathered together, talking over lessons, over the future, over how a woman might stand on her own in the world. The road from the classroom to the library they walked term after term; they competed for a canteen window and huddled on one bed at night to talk. What they wanted was to keep studying, to keep one another's company, to live by their own thoughts. What stood between them and that was the arrangements of their families: marriages to be decided by elders, whether to return home after graduation, whether to marry, none of it theirs to choose first.
 
-## II
+By day they attended classes; at night they read by lamp light. The lecturer spoke, and they sat in the front row taking notes; after class they walked side by side, sleeves brushing sleeves. On rest days they wandered the southern markets and watched sunset from the city wall. Speaking of their ambitions, one meant to teach, another to write, a third only to find a quiet place to finish her reading. The talk ran warm; the lamp shadow stacked their figures on the wall.
 
-To understand Old Friends by the Sea, do not ask which dynasty it belongs to. Ask how it arranges selfhood: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+They talked of where they would go afterward. Some said they would not return to their hometowns but find work outside; some said they would earn their own wage and ask nothing from home. Lusha listened and planned her own road. They agreed that however scattered among cities they became, the letters must not break; if they could gather for a few days at a holiday, they would find some place by the sea.
 
-## III
+Letters from home arrived every so often. Yunqing's father urged her back to the village, saying a grown daughter must have a household before long; Lingyu's mother had someone proposing a match, the man's means set down in detail; Zongying was in poor health, and her family only wanted her settled early, spared the travel of an outside life. Lusha put these letters away in her drawer one by one, without answering yes.
 
-After graduation some marry, some die; she writes their stories and her own. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Old Friends by the Sea, that is where the ordinary and the irreversible meet.
+In the final term before leaving school, another meaning crept into their talk. The books were still being read, but hearts had already scattered. At night, lying in bed, one spoke of how marriage was not one's own to decide; another said these years of study would be of no use back home. The room went quiet; the lamp wick popped, and no one took it up again.
 
-## IV
+On the day they left school, the five met at the station. The locomotive breathed white smoke; the platform was crowded, pole-bearers and those seeing off guests pressed together. They exchanged addresses, promising to write often, none of them to break off. When the train moved, Lusha waved through the glass until the platform dropped out of view and the track bent away.
 
-Tellers of Old Friends by the Sea often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The first year the letters came regularly. Each wrote of her own city: the weather, studies, new acquaintances; when hurt, she filled a whole page. The handwriting on the envelopes was neat stroke by stroke, and at the end there was always a question after the other's news. Lusha kept the letters by month in a paper box; opened letters were not thrown away, their edges smoothed and folded neat.
 
-## V
+Later the letters grew thinner one by one, the intervals between them longer. Yunqing went home, her match settled; in her letters she said she could not decide things for herself. Lingyu married and ran a household, with little leisure to take up the pen. Zongying fell ill several times, her letters shorter and shorter. Lusha had her own difficulties: her dealings with Ziqing had to be kept from the family, letters written and torn open, torn open and written again.
 
-In Old Friends by the Sea, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+After that, some moved house and the address was lost; some had children, and their letters held only household matters. The promises they had made under the lamp one after another came to nothing. People came and went in the streets, and no one could keep close to anyone else.
 
-## VI
+Lusha kept all these letters. She tied them into small bundles by year, laid at the bottom of the chest; the ink on the envelopes had faded, the paper edges brittle. Later the friends were scattered in every direction, and some were never met again. What remained were these sheets, one after another, recording the thoughts, the arguments, the promises of their early twenties.
 
-She dies in childbirth at thirty-four; The Old Friends by the Sea remains. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn Old Friends by the Sea into a chapter of a novel. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read Old Friends by the Sea to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-Old Friends by the Sea survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Old Friends by the Sea have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Old Friends by the Sea alive.
-
-## XI
-
-What stays from Old Friends by the Sea is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Old Friends by the Sea is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The sea wind blows year after year, and old friends are scattered everywhere. Opening those old letters, the lamp shadow in the dormitory, the white smoke on the platform, the sound of sleeves brushing as they walked all return to the page.

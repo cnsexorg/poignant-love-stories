@@ -1,45 +1,23 @@
 # The Station in the Snow
 
-## I
+The wooden floor of the station house was slick underfoot. Shimamura shifted his bag to his left hand and freed his right to take the slips of paper she drew from inside her kimono. Snow grains struck the tiled eave with a dry rustle; no one had swept the platform, and the snow was pressed into two cart tracks. There was still a quarter hour before the train. Wind came across the tracks and lifted the sleeve of her robe. When she handed over the slips, her fingertips were red with cold, and her knuckles held the thin calluses of shamisen practice.
 
-The Station in the Snow is a chapter of a novel, set in East Asia beyond China in 1935. It begins with an ordinary moment: At a Niigata station, Setsuko sees Shimamura off; snow falls on her hair. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+He was a visitor from Tokyo, returning several times to this spa town where the snow lay deep, staying at the same inn and calling for the same geisha. Komako was around nineteen. She had trained on the shamisen, could hold her liquor, and laughed with a bright sound. She remembered every casual remark he let fall, and at parting she wrote small notes on slips of paper and pressed them on him. What he wanted was a clean stretch of scenery on the road and a little feeling to talk about. What stood between them was that he had his own household in Tokyo, while she stayed in the town; neither life could be moved by either of them.
 
-## II
+The previous visit had been midwinter. At night the two of them had listened to snow on the window paper, and the lamp wick popped once. She stopped mid-tune on the shamisen and told him town affairs: the musician from the port, the younger women's assignments, whose bathhouse had its boards replaced. The charcoal fire burned low and bright by turns; she talked on, happy, and forgot to refill his tea. He mostly listened, answering now and then, his eye on the fingers that plucked the strings.
 
-The Station in the Snow is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+After he went back in the spring, her letters followed him to Tokyo. The paper was folded square, the handwriting neat, still about daily life: which snowfall had lasted three days, how the cherry blossoms came out late, which posts the younger women had been given. She never asked why he did not come, and never named a date for his return. At the end there was no tender phrase, only a thin sprig of plum drawn in the corner. He opened two of the letters; the rest lay piled in a corner of his desk, and a few were lost when his books were moved.
 
-## III
+This time he left before the agreed days were out. His bag was packed early, the ticket tucked into the inner pocket. In the morning he ate a bowl of hot porridge under the eave, with pickled radish beside it. The courtyard azaleas had dropped their petals over the ground; the woman who swept snow piled them against the wall. She came out of the room and straightened his coat collar, saying the wind was hard outside.
 
-They meet once a year; she has a husband and children, and will not go with him. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Station in the Snow, that is where the ordinary and the irreversible meet.
+She walked with him to the station, talking all the way about things at the inn: which older woman had a sore throat lately, where the new lacquerware had been set out, when the snow might stop. The crossing gate came down, and the two of them waited while a freight train passed car by car. Past the crossing she slowed, and asked whether he would come back next season. He did not answer at once, and she did not press him, looking down at the snow on her clog straps.
 
-## IV
+The platform clock struck the hour. He carried his bag up the steps and turned back at the carriage door. The snow was falling thickly. She stood at the edge of the platform, one corner of her scarf lifted by the wind; she raised her hand as if to give one last instruction, and ended only by tightening her collar. The carriage heating had not come on yet; the glass was cold, and through the mist he watched her figure, a little blurred. The other people seeing off guests drifted away one by one; she alone stayed where she was.
 
-What keeps The Station in the Snow alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The train moved slowly, edging out of the station section by section. She walked a few steps along the platform, the hem of her robe brushing the snow, and stopped beneath the station sign. He looked out from the window; she stood there all the while, hands at her sides, the corner of her scarf lifted and let fall by the wind. Only when the track bent around the mountain foot and the platform dropped out of the window did her figure break from view.
 
-## V
+He sat down in his seat and took the slips of paper from the inner pocket. They were folded neat, the edges warmed by her; on them were only small town matters, no word asking him to stay. In the side pocket of the bag were the rice cakes she had pressed on him the day before, now thoroughly cold and hard, rough against the fingers when he squeezed. He wrapped them back in the paper and laid them on his knees. Outside, the snowfields ran on and on, white without end. The carriage swayed once, and the slips rustled between his fingers.
 
-Nothing breaks all at once. In The Station in the Snow, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+After the people on the platform had dispersed, Komako stayed alone under the station eave. She brushed the snow from her shoulder; the powder fell inside her collar and she drew her neck in. The crossing gate lowered and rose again, and the sound of the train died away in the distance. She turned over the question he had not answered once more in her mind, and spoke it to no one. The snow thickened again, settling on her hair and shoulders, and she did not hurry to brush it off.
 
-## VI
-
-The train leaves, and she stands in the snow; he sees her face reflected in the window. The story does not explain everything. an entry in a temple death register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Station in the Snow are rarely the people who lived it. They shape it into a chapter of a novel and choose details according to their own time; an entry in a temple death register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Reread The Station in the Snow, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Station in the Snow today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Station in the Snow have gone elsewhere? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Station in the Snow alive.
-
-## XI
-
-So what The Station in the Snow leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Station in the Snow is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Snow gathered on the straps of her wooden clogs as she walked back toward town. At the inn door an older woman leaned out to ask why she had returned alone. She answered and let her steps carry her through the alley, each one crisp on the snow. The charcoal brazier was still warm inside; the shamisen leaned against the corner, a thin film of dust on its strings. She washed the empty cup he had left, set it upside down on the tray, and sat by the brazier, listening to the wind outside rise and fall.

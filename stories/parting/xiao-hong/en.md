@@ -1,45 +1,23 @@
 # Hulan River
 
-## I
+Before dawn, Zhang Naiying squatted on the threshold of the kitchen to tie her bundle. The indigo cloth wrapping was stiff with cold, its corners frayed to white fluff. She packed two padded old coats, a pair of cloth-soled shoes, and a notebook full of writing; the rope went twice around her palm and left red marks. Snow had fallen again after the yard was swept, and the chicken coop was still silent. The fire in the stove had gone out, and a thin film of frost lay along the rim of the iron pot.
 
-The story of Hulan River starts in China in 1934. Nothing announces it: In a Harbin inn, Xiao Hong owes rent; she writes to a newspaper, and Xiao Jun comes. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+She was the daughter of the Zhang family of Hulan Town, born into a household that owned land and property. Girls at home were taught to keep house and receive callers, and at the proper age the elders would settle a marriage for them. What she wanted was something else: to read, to write, to set down the people and things she saw, and later to choose her own road. The family would not hear of it. A matchmaker had already called, and the date was being pressed forward. She went through the account books in her room and finished every borrowed old book she could find, and she knew that if she waited much longer, the door would no longer open at her own hand.
 
-## II
+The night before, she packed by lamplight. Her mother's old quilt lay folded at the bottom of the wardrobe, and she left it; the silver hairpin on the wall she did not take down. What filled the most room in the bundle was the notebook, its pages curled at the edges, holding the neighbors in the courtyard, the mill hands, the weeds of the back garden. She wrapped it in two layers of oiled paper and slipped it between the padded coats. The kang cooled after midnight. She lay down in her clothes and listened to the wind cross the ridge tiles until the sky went gray.
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which Hulan River must pass. Selfhood was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+An elder of the house came to reason with her, saying in substance that a girl ought to stay steady and that marriage would bring an easy life. She sat on the edge of the kang and heard him out without arguing, then said she could not live that way. Her voice was quiet; the visitor took it for a fit of temper and left.
 
-## III
+She sat in the room a while longer. Gray light came through the paper window, showing the weave of the kang mat and the firewood stacked in the corner. She knew the crooked plum tree in the back garden: white blossoms in spring, petals scattered over the ground. The mill water had sounded over the courtyard wall for more than ten years. All of it was already in the notebook; when the person left, the words stayed.
 
-They live together, fight, and write; she writes about Hulan River, her grandfather, and the back garden. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Hulan River is not whether they dared, but whether there was anywhere left to stand after daring. For Hulan River, that is where the ordinary and the irreversible meet.
+When she opened the door, the iron latch struck the frame with a sound. She looked back once: the paper windows of the main house were still dark, no chimney smoked, and no one came after her. She shifted the bundle to her shoulder, walked out the gate, and followed the dirt road north along the river. The frozen earth was hard underfoot, crunching with each step; thick ice covered the water, and the willows on the bank were only black branches. Half a li on, she stopped to bite into the dry ration she had brought. The cake was through and through cold, crumbled when she chewed, and she swallowed it against the cold air in her bosom.
 
-## IV
+There was no one traveling with her. The villages she passed were still asleep; chimneys leaned one after another, white smoke spreading low over the ground. The bundle weighed on her shoulder. When she switched sides, she pressed her hand against the wrapping to make sure the notebook was still there. The wind came off the river and numbed her ears; she pulled her scarf higher and did not look back. The sun edged over the eastern treetops, its light thin, reflecting a harsh white off the snow. She narrowed her eyes and kept walking along the bend of the river.
 
-What keeps Hulan River alive is often not the grand scene but a small thing later tellers add: a locked wooden box. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+By midday the ration was only crumbs. She folded the paper back into the bundle, her throat dry, with no house on the road where she could ask for water. Snow had worked into her shoes, melting step by step until the soles were soaked through. Behind a windbreak of earth slope she stopped, shook the snow out, and retied her leg wrappings.
 
-## V
+After that she walked and wrote, one place after another. In a small inn in Harbin she held on through months of scarce food, sending manuscript out piece by piece. She went on to Shanghai, crossed the sea to Japan, moved inland as the war spread, and finally reached Hong Kong. In Hong Kong she fell seriously ill and was admitted to the Mary Hospital, with only a few friends watching over her. That notebook carried out of her childhood home grew into the book about Hulan River: the streets of the town, the leaking side rooms, the insects in the back garden, one scene after another set down inside it. The book was printed after her death; she never saw it in its bound form.
 
-The turn in Hulan River is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+She died in the hospital that winter, at thirty-one. One saying of hers was recorded: that the greatest pain and misfortune of her life was to have been born a woman. Her remains were later moved to a grave in Guangzhou.
 
-## VI
-
-She later goes to Hong Kong alone and dies there, saying she wants to go home. Afterward, the world of Hulan River goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Hulan River, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell Hulan River are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a line in a local gazetteer keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read Hulan River to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Hulan River today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Hulan River have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Hulan River alive.
-
-## XI
-
-What stays from Hulan River is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Hulan River is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The river beside Hulan Town still runs. It rises in summer and freezes over in winter, and people on the bank still wash clothes and draw water there. The old houses have been taken down and rebuilt several times, but the lines of the alleys have not changed. Most of the names she wrote down are remembered by no one now. Yet whenever the book is opened again, the smell of kitchen smoke, the footprints in the snow, the grass stirred by the wind in the back garden all return to the page.

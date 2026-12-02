@@ -12,56 +12,50 @@
   "bond": "self",
   "form": "history",
   "motifs": [
-    "writer",
-    "poverty",
-    "illness",
-    "leaving"
+    "bundle",
+    "notebook",
+    "river",
+    "snow",
+    "departure"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "萧红《呼兰河传》；萧军回忆录",
-      "url": "https://openlibrary.org/search?q=%E8%90%A7%E7%BA%A2%E3%80%8A%E5%91%BC%E5%85%B0%E6%B2%B3%E4%BC%A0%E3%80%8B%EF%BC%9B%E8%90%A7%E5%86%9B%E5%9B%9E%E5%BF%86%E5%BD%95",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "中国现代文学馆，《叛逆者的不归之路——萧红》作者生平记述",
+      "url": "http://www.wxg.org.cn/jzzx/1511.jhtml",
+      "note": "生平年节：由东北辗转至上海、日本、内地，1940 年代初抵香港，在港创作《呼兰河传》，后入玛丽医院病逝；临终一句原话引自该页记述。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Hulan River",
-      "url": "https://www.britannica.com/search?query=Hulan%20River",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "黑龙江省社会科学院，萧红生平年表",
+      "url": "http://www.hlass.org.cn/xh/spjj/xhnp/2011/05/3002.htm",
+      "note": "核对 1911 年生于呼兰县地主家庭、《呼兰河传》在桂林出版、作者生前未及见书，以及 1957 年遗骨迁葬广州等记录。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: writer",
-      "url": "https://www.metmuseum.org/art/collection/search?q=writer",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "中国作家网，《萧红和她的时代》",
+      "url": "http://www.chinawriter.com.cn/n1/2026/0625/c404064-40747461.html",
+      "note": "核对本名张迺莹、乡绅家庭出身与早年婚约背景；用于交代离家前的家庭处境。"
     }
   ],
   "image_ids": [
     "cma-135964-xiao-hong",
-    "cma-163505-xiao-hong",
+    "cma-139830-du-fu-caotang",
     "met-51081-plowing-weaving"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: River and Mountains on a Clear Autumn Day",
-    "Cleveland Museum of Art, CC0: Jar with Spiral Designs",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: River and Mountains on a Clear Autumn Day, 1624–27 山水手卷；取北方河山语境，非书中场景。",
+    "Cleveland Museum of Art, CC0: Cottages in a Misty Grove in Autumn, 1117 册页；乡居林雾参照，非书中人物。",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving 耕织图版画；东北乡野劳作语境，非叙事现场。"
   ],
   "sensitivity": "mention",
   "content_note_zh": "故事涉及疾病、贫困与死亡，以克制笔触处理。",
   "content_note_en": "The story involves illness, poverty, and death, handled with restraint.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

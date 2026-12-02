@@ -1,45 +1,21 @@
 # Leaving the Palace
 
-## I
+At the edge of the forest the princess leaned on her bow and watched the stranger come along the stream bed. She wore a man's tunic, her hair tied back, a quiver at her belt; her deerskin boots were daubed with resin and dewy grass. The wind lifted off the river and stirred the loose hair at her forehead. She held it down with her hand and said nothing.
 
-In South Asia, in 1913—this is the setting of Leaving the Palace, not a date in an archive. The narrative begins with a small moment: In Manipur, Princess Chitra takes off her women’s clothes and puts on armor; she is going to war. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+She was the only child of the king of Manipur. There was no son, so from childhood she had been raised as a prince: riding, archery, ordering an armed party, every skill learned from the warriors. Before dawn the drill master waited for her in the yard; two pairs of saddle leather wore through, and the arrows in her quiver were emptied again and again. Her hands were strong enough to draw the full bowstring, and at a hundred paces she could strike the mark. The company manners of the women's quarters, the play of eyes and smiles, she had never learned. Others assumed she would one day settle a marriage and leave to manage another household. What she imagined for herself was different: one day on a field of arms to measure herself against a true warrior.
 
-## II
+The stranger stopped at the stream and bent to scoop water. She saw the wanderer's plain cloth over his shoulders, his boots worn thin, his bundle a single roll. He looked up once while drinking, his gaze passing over the treetop where she hid, without stopping. She heard him give his name: Arjuna of the Kuru clan. Her grip on the bow tightened. She had heard the name before: a man said to have taken a twelve-year vow of celibacy, wandering in the life of a student. Once her pride had wanted to meet him in disguise and challenge him to single combat, and win. Now that he stood before her, no challenge would leave her mouth. She stayed behind the tree and watched him walk off through the trees.
 
-To understand Leaving the Palace, do not ask which dynasty it belongs to. Ask how it arranges selfhood: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+That night she did not sleep well. Before dawn she took off the man's tunic and folded it on the stone platform. Bracelets, anklets, a waist-chain, one after another, went on; a purple-red silk gown wrapped her shoulders. The cloth did not sit naturally; it cramped her, but she walked out quickly and found him at the forest temple of Shiva. She looked at her own hands, knuckles broad, calluses on the palms, nothing like the hands of the ladies at court. In her heart she begged the love god: lend her another's face for one season, so that the man who had come for her might stay beside her first.
 
-## III
+The time in the forest was short. Morning mist dispersed over the grass, petals covering the stone path. He praised her dark eyes, praised the whiteness of her skin, and she listened with her head down, swallowing each drop of that praise. He told her of towns and mountain passes he had seen on the road; she sat beside him fletching arrows and answered when she could. At night she lay on the flower bed and heard the stream pass over its stones, and remembered the girl who had once drawn a bow; it felt like a life before this one. She had her unease too: what he praised was this face, not the person beneath it; when the beauty faded, would he know her again?
 
-She meets Arjuna and loves him; she asks the gods for a year of beauty, and he does not love her strength. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Leaving the Palace is not whether they dared, but whether there was anywhere left to stand after daring. For Leaving the Palace, that is where the ordinary and the irreversible meet.
+The beauty the love god gave was borrowed. The spring spirit let it be known: such loveliness would last only until tonight. At dawn the red of her lips, the glow of her skin, would be drawn back into the spring's stores, to bloom again in jasmine and ashoka leaves. In that last night she prayed only that this brief beauty might burn its brightest, like the final leap of a flame going out.
 
-## IV
+When the fire sank low, she slipped the bracelets off one by one, laid the anklets on the leaves, and let the silk gown slide from her shoulders. She loosed her hair and bound it back in a warrior's fashion, slung the quiver over her shoulder again. The stream was the same stream, the pine wood the same wood, yet she had stripped off the borrowed skin and stood in what she had always been: a princess who could ride and draw a bow, whose hands had calluses.
 
-What keeps Leaving the Palace alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Arjuna was awake and watched her finish all of it. She stood before him, not hiding her hands, not hiding the light lines the sun had drawn across her forehead. She said, in substance: the face you loved is not mine, and it could not be kept after tonight. The person standing before you now is myself.
 
-## V
+He did not step back. He looked at the hands that had drawn the bow, then at the quiver at her waist, and asked which horse she rode in peacetime, which mountain paths she knew. She answered one by one, her voice steadier than it had been by the stream that first morning. He asked after the bow itself, the feathers on her arrows; she slipped it from her back and handed it to him to weigh.
 
-Nothing breaks all at once. In Leaving the Palace, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-After the year she returns to her true form and asks: which one did you want? The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell Leaving the Palace are rarely the people who lived it. They shape it into a play and choose details according to their own time; a sung episode at a temple fair keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Reread Leaving the Palace, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-Leaving the Palace survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Leaving the Palace be different? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Leaving the Palace alive.
-
-## XI
-
-So what Leaving the Palace leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Leaving the Palace is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Early the next day she left the palace gate with her bow and walked toward the slopes and the forest. The purple-red silk gown lay folded in a palace chest; bracelets and anklets were stored together, a thin film of dust settling over them. Her deerskin boots crossed the dew, and the bowstring gave a faint tremor in the wind. This time she walked the road she had chosen herself.

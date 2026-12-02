@@ -12,49 +12,50 @@
   "bond": "self",
   "form": "history",
   "motifs": [
-    "apartheid",
-    "exile",
-    "writer",
-    "passport"
+    "suitcase",
+    "permit",
+    "letters",
+    "refugee camp",
+    "red dust"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Bessie Head, A Woman Alone; biographies",
-      "url": "https://openlibrary.org/search?q=Bessie%20Head%2C%20A%20Woman%20Alone%3B%20biographies",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Botswana Writers' Association, \"Bessie Amelia Emery Head\" author bio",
+      "url": "https://botswanawriters.org/writers/head.php",
+      "note": "核对 1937 年生于彼得马里茨堡、德班教师训练、开普敦记者生涯、1964 年迁居博茨瓦纳、1986 年卒于塞罗韦；书信档案藏于塞罗韦卡马三世纪念博物馆（Bessie Head Papers）。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Leaving South Africa",
-      "url": "https://www.britannica.com/search?query=Leaving%20South%20Africa",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Cleveland Museum of Art, Pot, 1900s",
+      "url": "https://www.clevelandart.org/art/160912",
+      "note": "配图来源与 CC0 授权；南部非洲陶容器器物参照，非传主遗物。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleveland Museum of Art, Blanket or Cover (Kaasa), c.1930s or earlier",
+      "url": "https://www.clevelandart.org/art/674612",
+      "note": "配图来源与 CC0 授权；非洲羊毛染织物参照，非传主遗物。"
     }
   ],
   "image_ids": [
     "cma-160912-bessie-head-leaving",
     "cma-674612-bessie-head-leaving",
-    "cma-157338-bessie-head-leaving"
+    "cma-163075-yennenga-riale"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Pot",
-    "Cleveland Museum of Art, CC0: Blanket or Cover (Kaasa)",
-    "Cleveland Museum of Art, CC0: Ifá divination vessel (àgéré Ifá)"
+    "Cleveland Museum of Art, CC0: Pot, 1900s 红陶容器；非洲日常生活器物参照。",
+    "Cleveland Museum of Art, CC0: Blanket or Cover (Kaasa), c.1930s 羊毛染织盖毯；织物语境参照。",
+    "Cleveland Museum of Art, CC0: Wall Hanging (msimsim), 1800s 丝织壁挂；非洲纺织工艺参照。"
   ],
   "sensitivity": "content_note",
   "content_note_zh": "故事涉及种族主义与殖民暴力，以概述处理。",
   "content_note_en": "The story involves racism and colonial violence, handled in summary.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

@@ -1,45 +1,23 @@
 # Leaving South Africa
 
-## I
+The suitcase stood at her feet, its clasp not quite shut. Bessie sat on the edge of the bed waiting for dawn. The lamp was out; yellow light from the streetlamp slipped through the window crack. The street below was quiet at night, a car passing now and then with a sound like running water. She took the travel permit from inside her coat and read it once more, the paper edge softened by her thumb. An old coat she would not take hung on the wall, its hooking shadow crooked in the corner.
 
-In Africa, in 1964, the story of Leaving South Africa begins with a small, ordinary moment. At Cape Town airport, Bessie Head holds a suitcase; her passport has been revoked. Dust rises from the red-earth road; the shadow of a baobab stretches long. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+She was born in Pietermaritzburg, and as a child she moved between foster homes, knowing what it was to depend on other people's households. At school she was quieter than the other children, did her lessons carefully, and often stayed alone in her room reading after class. When she grew up she trained as a teacher in Durban, then went to Cape Town to write for newspapers. As an adult she had wanted to stay and write the South Africa she saw. What stood in the way was the whole system that divided people by color: where one might live, what work one might do, whom one might keep company with, all set down in rules that left no room for a person to choose.
 
-## II
+At the newspaper office she covered neighborhoods and wrote profiles, her pieces going out one after another. She had tried to live inside those rules, had tried to speak through her writing, and the walls around her had not relaxed. Some things she could not write down; what she wrote could not be printed. Back in her rented room at night, manuscript spread under the desk lamp, she knew that if she stayed much longer, her pen would be the first thing to go blunt.
 
-The world around Leaving South Africa was not neutral. Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. In such a world, selfhood was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Leaving South Africa begins there, not in feeling but in permission.
+In 1964 she decided to go. She packed through the night: a change of clothes, a notebook, a stack of unsent manuscript. The suitcase was old, its handle wound with rope, the corners frayed. She pressed the address book to the bottom and kept passport and permit against her body. Before leaving, she straightened the tables and chairs in the rented room and left no note; the iron pot on the stove was scrubbed clean and set upside down on the board.
 
-## III
+In the days before she went, she met only a few friends. The talk was short, with no long farewells. One person urged her to wait, saying there might be no place for her outside; she heard him out and said only that she could no longer stay where she was. Back in her room at night, she sorted her manuscript in order and tied it into two bundles with thin string, the knot left loose so she could open it on the road.
 
-She writes about South Africa, about a woman crossing a border with a child; the government says her books are dangerous. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Leaving South Africa is not whether they dared, but whether there was anywhere left to stand after daring. For Leaving South Africa, that is where the ordinary and the irreversible meet.
+The road across the border was long. The bus followed the coast north, then turned inland; scrub and red earth passed the window, heat shimmering along the ground. The rations she had brought went hard after two days, and she washed them down with cold water. The other passengers sat apart, asking no one where they came from. She leaned against the window and watched the sun cross the windshield, saying little the whole way. At the checkpoints officials looked through the papers; she sat and waited, her palms damp, her face giving nothing away. Outside the window stood stretches of tin-roofed houses, chimneys leaning one after another.
 
-## IV
+She first reached the refugee camp at Francistown, where tents stood in rows, water was drawn in line, and at night the wind passed through the canvas seams in a long sound. The people in the camp had come from every direction, each with a history that was hard to tell; by day some mended roofs, others collected the rationed grain. After some time she moved further inland and settled in Serowe. The region was then still the Bechuanaland Protectorate. She was a refugee who had gone into exile, her status unresolved for many years, and she only took local citizenship in 1979.
 
-If one object is to be found in Leaving South Africa, later tellers often add a calabash. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+In Serowe she began to write again. Outside the hut lay the red dirt road, and the wind lifted fine dust whenever it passed. She wrote of villages in the dry season, of exiled people building a life in a new place. Her later books were all set on that plateau: the clouds that gathered in the rains, the quarrels and reconciliations of a village, how a stranger slowly came to be known by her neighbors.
 
-## V
+By day she worked the ground around the house; in the evening she wrote by lamp light. A neighbor would stop to ask after her, and children ran past the doorway raising a plume of red dust. She wrote slowly, revising again and again, the manuscript stacking in small piles on the table. The insects droned through the night; when the lamp wick popped, she trimmed it and went on writing.
 
-The turn in Leaving South Africa is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+She lived in Serowe until her death in 1986, at forty-nine. Among the things she left behind was a large body of letters, written over the years to friends, editors, and acquaintances. They were later placed in the Khama III Memorial Museum in Serowe, bundled and numbered one after another.
 
-## VI
-
-She goes to Botswana, then London, and never returns. The place around Leaving South Africa does not pause: Someone sings his name at the funeral; someone works the story into a drum pattern. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Leaving South Africa, the street keeps its name but not its meaning.
-
-## VII
-
-Later tellers turn Leaving South Africa into a historical account. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a name inside a drum pattern is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread Leaving South Africa, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-Leaving South Africa survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would Leaving South Africa end another way? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps Leaving South Africa alive.
-
-## XI
-
-What stays from Leaving South Africa is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Leaving South Africa is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Going to Serowe today, the red dirt road is still there, and the wind still lifts the fine dust. In the museum cabinets the letters are spread open, and between the lines they trace the road she walked: the newspaper offices of Cape Town, the tents of the refugee camp, the hut on the plateau. The suitcase has long since gone somewhere unknown, and the permit with it. What remains are these letters, one after another, finishing the account of the life she lived after she left.

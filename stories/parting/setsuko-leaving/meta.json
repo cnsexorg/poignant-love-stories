@@ -12,49 +12,50 @@
   "bond": "self",
   "form": "novel",
   "motifs": [
-    "snow",
+    "station",
     "train",
-    "affair",
-    "independence"
+    "snow",
+    "letters",
+    "geisha"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "川端康成《雪国》",
-      "url": "https://openlibrary.org/search?q=%E5%B7%9D%E7%AB%AF%E5%BA%B7%E6%88%90%E3%80%8A%E9%9B%AA%E5%9B%BD%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "NobelPrize.org, Yasunari Kawabata Biographical (literary record of Snow Country, 1937)",
+      "url": "https://www.nobelprize.org/prizes/literature/1968/kawabata/biographical/",
+      "note": "官方传记条目核对《雪国》1937 年确立川端文学地位；岛村、驹子等人物关系与雪国温泉镇背景以此为据。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Washburn University, \"Kawabata Yasunari\" (Bridge literature reference)",
+      "url": "https://www.washburn.edu/reference/bridge24/Kawabata.html",
+      "note": "大学课程参考页：分析岛村作为旁观者与驹子、叶子两位女性的对照关系；用于核对人物在小说中的位置。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Station in the Snow",
-      "url": "https://www.britannica.com/search?query=The%20Station%20in%20the%20Snow",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleveland Museum of Art, Evening Snow at Kambara, 1833",
+      "url": "https://www.clevelandart.org/art/152495",
+      "note": "配图来源与 CC0 授权；东海道雪景版画，日本雪国地貌参照，非小说现场。"
     }
   ],
   "image_ids": [
-    "cma-159739-setsuko-leaving",
     "cma-152495-setsuko-leaving",
+    "cma-159739-setsuko-leaving",
     "cma-447812-setsuko-leaving"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Snow Landscape",
-    "Cleveland Museum of Art, CC0: Evening Snow at Kambara (number sixteen of the series Fifty-three Stations of the Tokaido)",
-    "Cleveland Museum of Art, CC0: Sweets Bowl with Egrets and Willow in Snow"
+    "Cleveland Museum of Art, CC0: Evening Snow at Kambara, 1833 彩色木版画；日本雪道车站地貌参照。",
+    "Cleveland Museum of Art, CC0: Snow Landscape, mid-1770s 挂轴；雪景氛围参照，非小说人物。",
+    "Cleveland Museum of Art, CC0: Sweets Bowl with Egrets and Willow in Snow, 1912–14 青花瓷器；雪意象器物参照。"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

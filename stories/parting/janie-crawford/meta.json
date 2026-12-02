@@ -12,49 +12,50 @@
   "bond": "self",
   "form": "novel",
   "motifs": [
-    "horizon",
-    "marriage",
-    "independence",
-    "storm"
+    "road",
+    "overalls",
+    "pear tree",
+    "hair",
+    "hurricane"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "Zora Neale Hurston, Their Eyes Were Watching God",
-      "url": "https://openlibrary.org/search?q=Zora%20Neale%20Hurston%2C%20Their%20Eyes%20Were%20Watching%20God",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Library of America, Zora Neale Hurston writer page",
+      "url": "https://www.loa.org/writers/308-zora-neale-hurston/",
+      "note": "作家著作年表：核对《他们眼望上苍》（Their Eyes Were Watching God, 1937）及珍妮三段婚姻、伊顿维尔与沼泽地背景。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Literary Encyclopedia, Their Eyes Were Watching God (work record)",
+      "url": "https://www.litencyc.com/php/sworks.php?rec=true&UID=8257",
+      "note": "作品记录：核对小说写作与出版背景、伊顿维尔原型社区及珍妮人物弧线。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Big Road",
-      "url": "https://www.britannica.com/search?query=The%20Big%20Road",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Encyclopaedia Britannica, \"Zora Neale Hurston\"",
+      "url": "https://www.britannica.com/biography/Zora-Neale-Hurston",
+      "note": "作者生平与哈莱姆文艺复兴位置；核对 1937 年小说出版与佛罗里达民俗取材背景。"
     }
   ],
   "image_ids": [
-    "cma-162312-janie-crawford",
-    "cma-144732-janie-crawford",
-    "cma-296862-janie-crawford"
+    "cma-103972-cemetery-hill",
+    "cma-125058-rainbow-bridge",
+    "cma-144732-janie-crawford"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Sand Dunes, Carson Desert, Nevada",
-    "Cleveland Museum of Art, CC0: Storm in the Mountains",
-    "Cleveland Museum of Art, CC0: Oriental Poppy Table Lamp"
+    "Cleveland Museum of Art, CC0: Our Hill from Dumstown, Ohio, 1830s 风景油画；美国南方乡野丘陵参照，非小说场景。",
+    "Cleveland Museum of Art, CC0: The Clove—A Storm Scene in the Catskills, c.1827–28 风暴风景油画；飓风风暴氛围参照。",
+    "Cleveland Museum of Art, CC0: Storm in the Mountains, 1847 风景油画；风雨旷野参照，非小说现场。"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "故事涉及疾病、暴力与死亡，以概述处理。",
+  "content_note_en": "The story involves illness, violence, and death, handled in summary.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

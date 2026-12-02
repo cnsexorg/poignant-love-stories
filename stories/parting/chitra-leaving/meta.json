@@ -12,56 +12,50 @@
   "bond": "self",
   "form": "drama",
   "motifs": [
-    "princess",
-    "warrior",
-    "disguise",
-    "choice"
+    "bow",
+    "man's clothing",
+    "bracelets",
+    "forest",
+    "borrowed beauty"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "Rabindranath Tagore, Chitra",
-      "url": "https://openlibrary.org/search?q=Rabindranath%20Tagore%2C%20Chitra",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Rabindranath Tagore, Chitra, a Play in One Act, Project Gutenberg eBook #2502",
+      "url": "https://www.gutenberg.org/ebooks/2502",
+      "note": "独幕剧全文：奇陀罗以男装习武、林中遇见阿周那、换下男装戴手镯脚钏、向爱神求一季美貌、最后一个夜里卸去借来之美等情节依此核对。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica, \"Rabindranath Tagore\"",
+      "url": "https://www.britannica.com/biography/Rabindranath-Tagore",
+      "note": "核对剧本原名 Chitrangada（1892），英译 Chitra（1913）；题材取自《摩诃婆罗多》。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Leaving the Palace",
-      "url": "https://www.britannica.com/search?query=Leaving%20the%20Palace",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: princess",
-      "url": "https://www.metmuseum.org/art/collection/search?q=princess",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleveland Museum of Art, A blindfolded suitor is brought before a princess, 1755",
+      "url": "https://www.clevelandart.org/art/170872",
+      "note": "配图来源与 CC0 授权；印度拉杰普特细密画，王宫与求婚题材，非剧中现场。"
     }
   ],
   "image_ids": [
     "cma-170872-chitra-leaving",
-    "cma-151020-chitra-leaving",
-    "met-37955-rama-hermitage"
+    "cma-314452-krishna-arjuna",
+    "cma-151020-chitra-leaving"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: A blindfolded suitor is brought before a princess (recto)",
-    "Cleveland Museum of Art, CC0: Lovers (Mithuna)",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: A blindfolded suitor is brought before a princess, 1755 细密画；王宫求婚题材参照，非剧中人物。",
+    "Cleveland Museum of Art, CC0: Maharana Ari Singh II of Mewar with His Consort on a Terrace, c.1761；印度王族夫妇露台场景，非剧中现场。",
+    "Cleveland Museum of Art, CC0: Lovers (Mithuna), 1000s 砂石雕；南亞情爱母题参照，非叙事现场。"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《离开王宫》以印度·曼尼普尔的战乱与离散为背景，相关段落只作概述，不描写战斗与死亡细节。",
   "content_note_en": "In \"Leaving the Palace\", conflict and migration frame the story. The narrative does not dwell on battle or death.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

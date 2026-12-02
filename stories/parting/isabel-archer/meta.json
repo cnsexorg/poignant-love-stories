@@ -8,60 +8,54 @@
   "culture": "europe",
   "place": "意大利·罗马",
   "era": "modern",
-  "year_label": "约 1881 年",
+  "year_label": "1881 年",
   "bond": "self",
   "form": "novel",
   "motifs": [
+    "letters",
+    "shawl",
+    "inheritance",
     "marriage",
-    "choice",
-    "freedom",
-    "return"
+    "choice"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "Henry James, The Portrait of a Lady",
-      "url": "https://openlibrary.org/search?q=Henry%20James%2C%20The%20Portrait%20of%20a%20Lady",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Henry James, The Portrait of a Lady, vol. I, Project Gutenberg eBook #2833",
+      "url": "https://www.gutenberg.org/ebooks/2833",
+      "note": "小说全文：伊莎贝尔、拉尔夫、奥斯蒙德、潘西、古德伍德、沃伯顿勋爵与麦尔夫人的关系，六万英镑遗产与婚后处境依此核对。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: An Afternoon in Rome",
-      "url": "https://www.britannica.com/search?query=An%20Afternoon%20in%20Rome",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Pennsylvania State University, The Portrait of a Lady: A Digital Companion, Introduction",
+      "url": "https://portraitofalady.la.psu.edu/introduction/",
+      "note": "大学数字项目：核对小说在詹姆斯早期创作中的位置、伊莎贝尔的自由主题与婚姻困境。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: marriage",
-      "url": "https://www.metmuseum.org/art/collection/search?q=marriage",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "LitCharts, The Portrait of a Lady: Isabel Archer character analysis",
+      "url": "https://www.litcharts.com/lit/the-portrait-of-a-lady/characters/isabel-archer",
+      "note": "人物分析参照：伊莎贝尔的性格、继承遗产前后的选择与结局中的歧义。"
     }
   ],
   "image_ids": [
-    "cma-111066-isabel-archer",
-    "cma-129843-isabel-archer",
-    "met-340717-hector-farewell"
+    "cma-122349-pride-prejudice-entail",
+    "cma-143665-paolo-francesca",
+    "cma-111066-isabel-archer"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Saint Jerome in a Landscape",
-    "Cleveland Museum of Art, CC0: Landscape with Saint Jerome and Two Lions",
-    "The Metropolitan Museum of Art, CC0: Hector taking leave of Andromache: the Fright of Astyanax"
+    "Cleveland Museum of Art, CC0: Portrait of the Ladies Amabel and Mary Jemima Yorke, 1760–61 双人少女肖像；欧洲年轻女性形象参照，非小说人物。",
+    "Cleveland Museum of Art, CC0: The Fountains of Rome, plate 21, c.1660s 铜版画；罗马城市地貌参照，非小说现场。",
+    "Cleveland Museum of Art, CC0: Saint Jerome in a Landscape, c.1610–12 风景油画；独处空间氛围参照，非小说人物。"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }
