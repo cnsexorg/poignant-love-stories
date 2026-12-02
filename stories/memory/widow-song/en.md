@@ -2,11 +2,11 @@
 
 ## I
 
-In a period the sources leave deliberately vague, in Africa, The Widow’s Song begins without ceremony: In a village courtyard, a woman sits beside her husband’s drum; the drum is covered with cloth. Dust rises from the red-earth road; the shadow of a baobab stretches long. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In Africa in a period the sources leave deliberately vague, The Widow’s Song begins to be told. It does not pretend to be a document: In a village courtyard, a woman sits beside her husband’s drum; the drum is covered with cloth. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around The Widow’s Song was not neutral. Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. In such a world, kinship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Widow’s Song begins there, not in feeling but in permission.
+The Widow’s Song is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She sings the song he taught her, stops halfway, and the village sings the rest.
 
 ## IV
 
-If one object is to be found in The Widow’s Song, later tellers often add a calabash. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Widow’s Song, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Widow’s Song, the turn is not a thunderclap. It is a small misalignment
 
 ## VI
 
-The next year she gives the drum to her daughter. The place around The Widow’s Song does not pause: Someone sings his name at the funeral; someone works the story into a drum pattern. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Widow’s Song, the street keeps its name but not its meaning.
+The next year she gives the drum to her daughter. The story does not explain everything. a name inside a drum pattern preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

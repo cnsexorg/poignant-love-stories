@@ -2,11 +2,11 @@
 
 ## I
 
-In Europe, in 1847, the story of The Moor begins with a small, ordinary moment. On the Yorkshire moors, Catherine stands in the heather; she has just agreed to marry Edgar. Ivy turns its leaves on the stone wall; church bells carry across the river. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In Europe in 1847, The Moor begins to be told. It does not pretend to be a document: On the Yorkshire moors, Catherine stands in the heather; she has just agreed to marry Edgar. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which The Moor must pass. Selfhood was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand The Moor, do not ask which dynasty it belongs to. Ask how it arranges selfhood: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She tells Nelly that she loves Heathcliff but that marrying him would lower her.
 
 ## IV
 
-What keeps The Moor alive is often not the grand scene but a small thing later tellers add: a ring cut with a family crest. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Moor alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Moor, there is a small concession, then a sma
 
 ## VI
 
-After her death, Heathcliff calls her name at the window; her ghost walks the moor. Afterward, the world of The Moor goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Moor, the street keeps its name but not its meaning.
+After her death, Heathcliff calls her name at the window; her ghost walks the moor. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

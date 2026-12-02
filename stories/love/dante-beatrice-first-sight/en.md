@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The White Dress in Florence starts in Europe in 1274. Nothing announces it: At nine, Dante sees Beatrice in the streets of Florence, dressed in crimson. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The White Dress in Florence is a poem, set in Europe in 1274. It begins with an ordinary moment: At nine, Dante sees Beatrice in the streets of Florence, dressed in crimson. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which The White Dress in Florence must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The White Dress in Florence is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ Nine years later he sees her again in white; she greets him, and he goes home to
 
 ## IV
 
-If one object is to be found in The White Dress in Florence, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The White Dress in Florence, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ In The White Dress in Florence, the turn is not a thunderclap. It is a small mis
 
 ## VI
 
-She marries another man and dies at twenty-four; Dante makes her his guide in the Divine Comedy. Afterward, the world of The White Dress in Florence goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The White Dress in Florence, the street keeps its name but not its meaning.
+She marries another man and dies at twenty-four; Dante makes her his guide in the Divine Comedy. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

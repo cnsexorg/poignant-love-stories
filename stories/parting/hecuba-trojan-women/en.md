@@ -2,11 +2,11 @@
 
 ## I
 
-In a period the sources leave deliberately vague, in Europe, The Women of Troy begins without ceremony: On the ruins of Troy, Hecuba sits in the ashes; her husband and sons are dead. Ivy turns its leaves on the stone wall; church bells carry across the river. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In Europe in a period the sources leave deliberately vague, The Women of Troy begins to be told. It does not pretend to be a document: On the ruins of Troy, Hecuba sits in the ashes; her husband and sons are dead. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around The Women of Troy was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, kinship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Women of Troy begins there, not in feeling but in permission.
+The Women of Troy is a play, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ The Greeks take her daughter to a grave and give her daughter-in-law to a genera
 
 ## IV
 
-If one object is to be found in The Women of Troy, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Women of Troy, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Women of Troy is quiet enough that no one recognizes it at the t
 
 ## VI
 
-At the end she becomes a dog and leaps into the sea. The place around The Women of Troy does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Women of Troy, the street keeps its name but not its meaning.
+At the end she becomes a dog and leaps into the sea. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

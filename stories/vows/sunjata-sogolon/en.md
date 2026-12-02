@@ -2,11 +2,11 @@
 
 ## I
 
-In 1235, in Africa, The Lion Mother begins without ceremony: In Mali, Sogolon gives birth to Sundiata; he cannot stand. Dust rises from the red-earth road; the shadow of a baobab stretches long. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In Africa, in 1235—this is the setting of The Lion Mother, not a date in an archive. The narrative begins with a small moment: In Mali, Sogolon gives birth to Sundiata; he cannot stand. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around The Lion Mother was not neutral. Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. In such a world, kinship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Lion Mother begins there, not in feeling but in permission.
+The Lion Mother is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She carries him through years of exile; when people mock him, she tells him he i
 
 ## IV
 
-Tellers of The Lion Mother often add one small object: a calabash. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Lion Mother often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Lion Mother, there is a small concession, the
 
 ## VI
 
-He stands, returns to Mali, and takes back the kingdom. Afterward, the world of The Lion Mother goes on. Someone sings his name at the funeral; someone works the story into a drum pattern. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Lion Mother, the street keeps its name but not its meaning.
+He stands, returns to Mali, and takes back the kingdom. The story does not explain everything. a name inside a drum pattern preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

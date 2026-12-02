@@ -2,11 +2,11 @@
 
 ## I
 
-The story of Another Window starts in the Middle East and Persia in 1955. Nothing announces it: In Tehran, Forough Farrokhzad tells her husband: I want to write poetry. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In the Middle East and Persia in 1955, Another Window begins to be told. It does not pretend to be a document: In Tehran, Forough Farrokhzad tells her husband: I want to write poetry. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around Another Window was not neutral. Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Another Window begins there, not in feeling but in permission.
+The world inside Another Window has rules, but they are the rules of a a poem, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ He refuses; she divorces him and loses custody of her son. With that step, the m
 
 ## IV
 
-If one object is to be found in Another Window, later tellers often add a small brass box for spice. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in Another Window, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in Another Window is quiet enough that no one recognizes it at the time
 
 ## VI
 
-She writes that she will look at the moon from another window, and later dies in a car crash. Afterward, the world of Another Window goes on. Someone leaves them a garden in a poem; someone tells the story to a passing caravan. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Another Window, the street keeps its name but not its meaning.
+She writes that she will look at the moon from another window, and later dies in a car crash. The story does not explain everything. a line of poetry preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

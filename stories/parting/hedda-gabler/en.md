@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Pistol starts in Europe in 1890. Nothing announces it: In a Christiania drawing room, Hedda Gabler plays with a pistol; she is newly married and already bored. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The Pistol is a play, set in Europe in 1890. It begins with an ordinary moment: In a Christiania drawing room, Hedda Gabler plays with a pistol; she is newly married and already bored. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which The Pistol must pass. Selfhood was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The Pistol is a play, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She burns another man’s manuscript and gives a pistol to a desperate man; afte
 
 ## IV
 
-If one object is to be found in The Pistol, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Pistol, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Pistol is quiet enough that no one recognizes it at the time: a 
 
 ## VI
 
-She goes into the inner room and shoots herself in the temple. The place around The Pistol does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Pistol, the street keeps its name but not its meaning.
+She goes into the inner room and shoots herself in the temple. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

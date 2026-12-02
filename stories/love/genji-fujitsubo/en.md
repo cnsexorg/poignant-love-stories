@@ -2,11 +2,11 @@
 
 ## I
 
-In East Asia beyond China, around the 11th century, the story of The Curtain of Fujitsubo begins with a small, ordinary moment. In the palace at Kyoto, Genji sees his father’s consort Fujitsubo; she resembles his dead mother. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In East Asia beyond China, around the 11th century—this is the setting of The Curtain of Fujitsubo, not a date in an archive. The narrative begins with a small moment: In the palace at Kyoto, Genji sees his father’s consort Fujitsubo; she resembles his dead mother. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. That is the narrow door through which The Curtain of Fujitsubo must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The world inside The Curtain of Fujitsubo has rules, but they are the rules of a a chapter of a novel, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ They speak through a curtain, then become lovers; she bears the future Emperor R
 
 ## IV
 
-If one object is to be found in The Curtain of Fujitsubo, later tellers often add a folding fan. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Curtain of Fujitsubo, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Curtain of Fujitsubo, the turn is not a thunderclap. It is a small misali
 
 ## VI
 
-She takes vows, and he carries the secret all his life. The place around The Curtain of Fujitsubo does not pause: Someone sets a small stone in a temple; someone copies the story into a miscellany. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Curtain of Fujitsubo, the street keeps its name but not its meaning.
+She takes vows, and he carries the secret all his life. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

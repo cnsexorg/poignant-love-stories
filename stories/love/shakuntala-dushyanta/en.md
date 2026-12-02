@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Garland in the Hermitage starts in South Asia in a period the sources leave deliberately vague. Nothing announces it: In the hermitage, King Dushyanta sees Shakuntala watering the flowers; she turns, and he sees her eyes. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The Garland in the Hermitage is a play, set in South Asia in a period the sources leave deliberately vague. It begins with an ordinary moment: In the hermitage, King Dushyanta sees Shakuntala watering the flowers; she turns, and he sees her eyes. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-The world around The Garland in the Hermitage was not neutral. Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Garland in the Hermitage begins there, not in feeling but in permission.
+The world inside The Garland in the Hermitage has rules, but they are the rules of a a play, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ He marries her, but back in the city a sage’s curse makes him forget; she come
 
 ## IV
 
-What keeps The Garland in the Hermitage alive is often not the grand scene but a small thing later tellers add: a bracelet worn on the wrist. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Garland in the Hermitage alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Garland in the Hermitage, there is a small co
 
 ## VI
 
-A ring restores his memory, and she bears his child in heaven. The place around The Garland in the Hermitage does not pause: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Garland in the Hermitage, the street keeps its name but not its meaning.
+A ring restores his memory, and she bears his child in heaven. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

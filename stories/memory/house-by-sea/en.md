@@ -2,11 +2,11 @@
 
 ## I
 
-In 1900, in Europe, The House by the Sea begins without ceremony: On the Cornish coast, a house faces a lighthouse; there is no one at the window. Ivy turns its leaves on the stone wall; church bells carry across the river. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+The House by the Sea is a chapter of a novel, set in Europe in 1900. It begins with an ordinary moment: On the Cornish coast, a house faces a lighthouse; there is no one at the window. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-The world around The House by the Sea was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, homeland was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The House by the Sea begins there, not in feeling but in permission.
+To understand The House by the Sea, do not ask which dynasty it belongs to. Ask how it arranges homeland: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ A painter comes every summer and paints the same window for thirty years. With t
 
 ## IV
 
-Tellers of The House by the Sea often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The House by the Sea often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The House by the Sea is quiet enough that no one recognizes it at th
 
 ## VI
 
-After his death, people find a woman at the window in every painting. Later, people found their own ways to put The House by the Sea away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The House by the Sea, the street keeps its name but not its meaning.
+After his death, people find a woman at the window in every painting. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a parish register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

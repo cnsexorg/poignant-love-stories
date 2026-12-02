@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Pink Dolphin starts in the Americas in a period the sources leave deliberately vague. Nothing announces it: On the Amazon at night, a man in white comes out of the water; he wears a hat to hide the blowhole on his head. Reeds bend by the river; smoke rises from a wooden house. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In the Americas in a period the sources leave deliberately vague, The Pink Dolphin begins to be told. It does not pretend to be a document: On the Amazon at night, a man in white comes out of the water; he wears a hat to hide the blowhole on his head. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around The Pink Dolphin was not neutral. Indigenous kin networks collide with colonial law, while steamship tickets and customs forms decide who may stay. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Pink Dolphin begins there, not in feeling but in permission.
+The world inside The Pink Dolphin has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ He walks into a riverside dance and dances with a girl; before dawn he returns t
 
 ## IV
 
-Tellers of The Pink Dolphin often add one small object: a patched cloth bag. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Pink Dolphin often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Pink Dolphin is quiet enough that no one recognizes it at the ti
 
 ## VI
 
-The girl later has a child; people say the father is the pink dolphin. Afterward, the world of The Pink Dolphin goes on. Someone lights a candle in a church; someone writes a name into an immigration register. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Pink Dolphin, the street keeps its name but not its meaning.
+The girl later has a child; people say the father is the pink dolphin. The story does not explain everything. a line in an immigration register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

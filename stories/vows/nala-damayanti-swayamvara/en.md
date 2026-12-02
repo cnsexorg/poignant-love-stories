@@ -2,11 +2,11 @@
 
 ## I
 
-The story of Damayanti Chooses starts in South Asia in a period the sources leave deliberately vague. Nothing announces it: In the palace of Vidarbha, Damayanti is to choose a husband; gods and kings assemble. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In South Asia, in a period the sources leave deliberately vague—this is the setting of Damayanti Chooses, not a date in an archive. The narrative begins with a small moment: In the palace of Vidarbha, Damayanti is to choose a husband; gods and kings assemble. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. That is the narrow door through which Damayanti Chooses must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand Damayanti Chooses, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She sees only Nala; the gods take his form, and four identical figures stand bef
 
 ## IV
 
-What keeps Damayanti Chooses alive is often not the grand scene but a small thing later tellers add: a bracelet worn on the wrist. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps Damayanti Chooses alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in Damayanti Chooses is quiet enough that no one recognizes it at the t
 
 ## VI
 
-She recognizes his feet and garlands him; after the wedding, their exile begins. Later, people found their own ways to put Damayanti Chooses away: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Damayanti Chooses, the street keeps its name but not its meaning.
+She recognizes his feet and garlands him; after the wedding, their exile begins. Then the narrative closes the door quietly: a sung episode at a temple fair keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

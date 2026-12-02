@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Choice in the Forest starts in South Asia in a period the sources leave deliberately vague. Nothing announces it: In the forest, Savitri sees Satyavan gathering wood; she knows he has only a year to live, and chooses him anyway. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The Choice in the Forest is an epic, set in South Asia in a period the sources leave deliberately vague. It begins with an ordinary moment: In the forest, Savitri sees Satyavan gathering wood; she knows he has only a year to live, and chooses him anyway. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-The world around The Choice in the Forest was not neutral. Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Choice in the Forest begins there, not in feeling but in permission.
+To understand The Choice in the Forest, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ A year later Death comes for him; she follows Death and wins her husband back wi
 
 ## IV
 
-If one object is to be found in The Choice in the Forest, later tellers often add a bracelet worn on the wrist. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Choice in the Forest, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Choice in the Forest is quiet enough that no one recognizes it a
 
 ## VI
 
-She brings home not only a husband, but all the days that follow. The place around The Choice in the Forest does not pause: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Choice in the Forest, the street keeps its name but not its meaning.
+She brings home not only a husband, but all the days that follow. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 20th century, in China, The Spoken Genealogy begins without ceremony: In an old house in Jiangnan, a grandmother recites the family genealogy in dialect; she stops at her great-grandfather’s name. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In China, around the 20th century—this is the setting of The Spoken Genealogy, not a date in an archive. The narrative begins with a small moment: In an old house in Jiangnan, a grandmother recites the family genealogy in dialect; she stops at her great-grandfather’s name. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around The Spoken Genealogy was not neutral. Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In such a world, kinship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Spoken Genealogy begins there, not in feeling but in permission.
+The Spoken Genealogy is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She says he came from north of the river with a carrying pole; she never met him
 
 ## IV
 
-Tellers of The Spoken Genealogy often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Spoken Genealogy often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Spoken Genealogy, the turn is not a thunderclap. It is a small misalignme
 
 ## VI
 
-Her granddaughter records it and later plays it for her own child. The place around The Spoken Genealogy does not pause: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Spoken Genealogy, the street keeps its name but not its meaning.
+Her granddaughter records it and later plays it for her own child. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

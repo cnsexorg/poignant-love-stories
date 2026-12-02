@@ -2,11 +2,11 @@
 
 ## I
 
-In China, in the 4th century BCE, the story of The Tree of Longing begins with a small, ordinary moment. In the palace of Song, King Kang takes a liking to He Shi, Han Ping’s wife; Han Ping is sent to build walls. Rain runs down the roof tiles; bamboo shadows move across the paper window. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+The Tree of Longing is a folktale, set in China in the 4th century BCE. It begins with an ordinary moment: In the palace of Song, King Kang takes a liking to He Shi, Han Ping’s wife; Han Ping is sent to build walls. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-To understand The Tree of Longing, begin with the rules of China: Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+To understand The Tree of Longing, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She writes him a letter in riddles; he reads it and kills himself; she jumps fro
 
 ## IV
 
-Tellers of The Tree of Longing often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Tree of Longing often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Tree of Longing, there is a small concession,
 
 ## VI
 
-The king buries them apart, and a tree grows from each grave, their roots joined. Later, people found their own ways to put The Tree of Longing away: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Tree of Longing, the street keeps its name but not its meaning.
+The king buries them apart, and a tree grows from each grave, their roots joined. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

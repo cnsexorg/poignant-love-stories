@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Lost Ring starts in South Asia in a period the sources leave deliberately vague. Nothing announces it: Shakuntala comes to the palace pregnant, but Dushyanta does not recognize her. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The Lost Ring is a play, set in South Asia in a period the sources leave deliberately vague. It begins with an ordinary moment: Shakuntala comes to the palace pregnant, but Dushyanta does not recognize her. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-The world around The Lost Ring was not neutral. Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Lost Ring begins there, not in feeling but in permission.
+The world inside The Lost Ring has rules, but they are the rules of a a play, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ She reaches for the ring he gave her, but it fell into a river on the way; she i
 
 ## IV
 
-What keeps The Lost Ring alive is often not the grand scene but a small thing later tellers add: a bracelet worn on the wrist. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Lost Ring alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Lost Ring, there is a small concession, then 
 
 ## VI
 
-A fisherman finds the ring inside a fish, and the king remembers. Later, people found their own ways to put The Lost Ring away: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Lost Ring, the street keeps its name but not its meaning.
+A fisherman finds the ring inside a fish, and the king remembers. The story does not explain everything. a sung episode at a temple fair preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

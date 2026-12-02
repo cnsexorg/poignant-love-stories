@@ -2,11 +2,11 @@
 
 ## I
 
-In South Asia, in a period the sources leave deliberately vague, the story of The Second Fire begins with a small, ordinary moment. In Ayodhya, Rama hears the people question Sita’s purity; he sends her to the forest. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In South Asia in a period the sources leave deliberately vague, The Second Fire begins to be told. It does not pretend to be a document: In Ayodhya, Rama hears the people question Sita’s purity; he sends her to the forest. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around The Second Fire was not neutral. Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Second Fire begins there, not in feeling but in permission.
+The world inside The Second Fire has rules, but they are the rules of a an epic, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ She is pregnant and lives in Valmiki’s hermitage; when her sons are grown, she
 
 ## IV
 
-If one object is to be found in The Second Fire, later tellers often add a bracelet worn on the wrist. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Second Fire, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Second Fire, the turn is not a thunderclap. It is a small misalignment, a
 
 ## VI
 
-The fire does not burn her; the earth opens and takes her back. Later, people found their own ways to put The Second Fire away: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Second Fire, the street keeps its name but not its meaning.
+The fire does not burn her; the earth opens and takes her back. The story does not explain everything. a sung episode at a temple fair preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

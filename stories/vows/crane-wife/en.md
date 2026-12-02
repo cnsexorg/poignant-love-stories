@@ -2,11 +2,11 @@
 
 ## I
 
-In a period the sources leave deliberately vague, in East Asia beyond China, The Crane Wife begins without ceremony: In a snow country, a man rescues an injured crane; the next day a woman knocks at his door. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+The Crane Wife is a folktale, set in East Asia beyond China in a period the sources leave deliberately vague. It begins with an ordinary moment: In a snow country, a man rescues an injured crane; the next day a woman knocks at his door. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. That is the narrow door through which The Crane Wife must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand The Crane Wife, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She marries him and weaves cloth; she says, do not look while I weave. With that
 
 ## IV
 
-What keeps The Crane Wife alive is often not the grand scene but a small thing later tellers add: a folding fan. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Crane Wife alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Crane Wife, there is a small concession, then
 
 ## VI
 
-He looks and sees a crane plucking its own feathers; she flies away and never returns. Afterward, the world of The Crane Wife goes on. Someone sets a small stone in a temple; someone copies the story into a miscellany. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Crane Wife, the street keeps its name but not its meaning.
+He looks and sees a crane plucking its own feathers; she flies away and never returns. The story does not follow everyone afterward; it leaves the camera in that place. What an entry in a temple death register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

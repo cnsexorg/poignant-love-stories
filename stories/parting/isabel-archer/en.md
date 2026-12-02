@@ -2,11 +2,11 @@
 
 ## I
 
-In Europe, in 1881, the story of An Afternoon in Rome begins with a small, ordinary moment. On an afternoon in Rome, Isabel Archer sits in a garden; two men love her. Ivy turns its leaves on the stone wall; church bells carry across the river. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In Europe, in 1881—this is the setting of An Afternoon in Rome, not a date in an archive. The narrative begins with a small moment: On an afternoon in Rome, Isabel Archer sits in a garden; two men love her. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand An Afternoon in Rome, begin with the rules of Europe: Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In that arrangement, selfhood was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+An Afternoon in Rome is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She chooses Osmond because he is poor, tasteful, and needs her; after marriage s
 
 ## IV
 
-What keeps An Afternoon in Rome alive is often not the grand scene but a small thing later tellers add: a ring cut with a family crest. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps An Afternoon in Rome alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in An Afternoon in Rome is quiet enough that no one recognizes it at th
 
 ## VI
 
-She could leave but returns to him; she says she has promised. Later, people found their own ways to put An Afternoon in Rome away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember An Afternoon in Rome, the street keeps its name but not its meaning.
+She could leave but returns to him; she says she has promised. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

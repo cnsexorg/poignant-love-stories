@@ -2,11 +2,11 @@
 
 ## I
 
-In China, around the 3th century, the story of The Peacocks Fly Southeast begins with a small, ordinary moment. In Lujiang, Liu Lanzhi rises before dawn to weave; her mother-in-law says she is too slow. Rain runs down the roof tiles; bamboo shadows move across the paper window. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In China, around the 3th century—this is the setting of The Peacocks Fly Southeast, not a date in an archive. The narrative begins with a small moment: In Lujiang, Liu Lanzhi rises before dawn to weave; her mother-in-law says she is too slow. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which The Peacocks Fly Southeast must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The Peacocks Fly Southeast is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She is sent home, her brother forces a new marriage; Jiao Zhongqing comes to her
 
 ## IV
 
-What keeps The Peacocks Fly Southeast alive is often not the grand scene but a small thing later tellers add: a locked wooden box. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Peacocks Fly Southeast alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Peacocks Fly Southeast is quiet enough that no one recognizes it
 
 ## VI
 
-She drowns herself, he hangs himself; the two families bury them side by side. Later, people found their own ways to put The Peacocks Fly Southeast away: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Peacocks Fly Southeast, the street keeps its name but not its meaning.
+She drowns herself, he hangs himself; the two families bury them side by side. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

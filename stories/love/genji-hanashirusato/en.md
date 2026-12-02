@@ -2,11 +2,11 @@
 
 ## I
 
-In East Asia beyond China, around the 11th century, the story of The Garden of Hanachirusato begins with a small, ordinary moment. In a Kyoto garden, Hanachirusato is neither beautiful nor ambitious; Genji comes to her when he is unhappy. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+The Garden of Hanachirusato is a chapter of a novel, set in East Asia beyond China around the 11th century. It begins with an ordinary moment: In a Kyoto garden, Hanachirusato is neither beautiful nor ambitious; Genji comes to her when he is unhappy. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-The world around The Garden of Hanachirusato was not neutral. House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. In such a world, friendship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Garden of Hanachirusato begins there, not in feeling but in permission.
+To understand The Garden of Hanachirusato, do not ask which dynasty it belongs to. Ask how it arranges friendship: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She makes tea and shelters him; later he rarely visits, but she still cares for 
 
 ## IV
 
-What keeps The Garden of Hanachirusato alive is often not the grand scene but a small thing later tellers add: a folding fan. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Garden of Hanachirusato alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Garden of Hanachirusato, there is a small con
 
 ## VI
 
-In her garden, the flowers open every year. Later, people found their own ways to put The Garden of Hanachirusato away: Someone sets a small stone in a temple; someone copies the story into a miscellany. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Garden of Hanachirusato, the street keeps its name but not its meaning.
+In her garden, the flowers open every year. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

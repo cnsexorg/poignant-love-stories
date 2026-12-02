@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Lamp across the Strait starts in Europe in a period the sources leave deliberately vague. Nothing announces it: On the Hellespont, Hero lights a lamp in her tower; every night Leander swims across to see her. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In Europe in a period the sources leave deliberately vague, The Lamp across the Strait begins to be told. It does not pretend to be a document: On the Hellespont, Hero lights a lamp in her tower; every night Leander swims across to see her. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which The Lamp across the Strait must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand The Lamp across the Strait, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ A storm blows out the lamp, and he loses his way in the dark and drowns. One ges
 
 ## IV
 
-Tellers of The Lamp across the Strait often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Lamp across the Strait often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Lamp across the Strait, the turn is not a thunderclap. It is a small misa
 
 ## VI
 
-Hero sees his body and jumps from the tower. Later, people found their own ways to put The Lamp across the Strait away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Lamp across the Strait, the street keeps its name but not its meaning.
+Hero sees his body and jumps from the tower. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a parish register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

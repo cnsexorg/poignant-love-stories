@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 4th century, in China, The Eighteen-Mile Farewell begins without ceremony: Zhu Yingtai dresses as a boy to study in Hangzhou and meets Liang Shanbo on the road. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In China around the 4th century, The Eighteen-Mile Farewell begins to be told. It does not pretend to be a document: Zhu Yingtai dresses as a boy to study in Hangzhou and meets Liang Shanbo on the road. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-To understand The Eighteen-Mile Farewell, begin with the rules of China: Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+To understand The Eighteen-Mile Farewell, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ They study together for three years; she hints, he does not understand; when he 
 
 ## IV
 
-What keeps The Eighteen-Mile Farewell alive is often not the grand scene but a small thing later tellers add: a locked wooden box. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Eighteen-Mile Farewell alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Eighteen-Mile Farewell, the turn is not a thunderclap. It is a small misa
 
 ## VI
 
-Her family betroths her to Ma Wencai; Shanbo dies, and she throws herself into his grave, from which two butterflies rise. The place around The Eighteen-Mile Farewell does not pause: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Eighteen-Mile Farewell, the street keeps its name but not its meaning.
+Her family betroths her to Ma Wencai; Shanbo dies, and she throws herself into his grave, from which two butterflies rise. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

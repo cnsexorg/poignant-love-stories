@@ -2,11 +2,11 @@
 
 ## I
 
-In 1976, in Africa, The Bride Price begins without ceremony: In a Lagos school, Aku-nna falls in love with a poor teacher; her stepfather has already agreed to another bride price. Dust rises from the red-earth road; the shadow of a baobab stretches long. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In Africa in 1976, The Bride Price begins to be told. It does not pretend to be a document: In a Lagos school, Aku-nna falls in love with a poor teacher; her stepfather has already agreed to another bride price. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. That is the narrow door through which The Bride Price must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The Bride Price is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She runs away and marries; her husband cannot pay the full price, and her mother
 
 ## IV
 
-Tellers of The Bride Price often add one small object: a calabash. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Bride Price often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Bride Price, there is a small concession, the
 
 ## VI
 
-She dies in childbirth; her husband learns only then that she feared her mother’s curse. Later, people found their own ways to put The Bride Price away: Someone sings his name at the funeral; someone works the story into a drum pattern. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Bride Price, the street keeps its name but not its meaning.
+She dies in childbirth; her husband learns only then that she feared her mother’s curse. The story does not follow everyone afterward; it leaves the camera in that place. What a name inside a drum pattern preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

@@ -2,11 +2,11 @@
 
 ## I
 
-The story of Calypso’s Island starts in Europe in a period the sources leave deliberately vague. Nothing announces it: On the shore of Ogygia, Calypso sees Odysseus clinging to a mast; she takes him into her cave. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In Europe, in a period the sources leave deliberately vague—this is the setting of Calypso’s Island, not a date in an archive. The narrative begins with a small moment: On the shore of Ogygia, Calypso sees Odysseus clinging to a mast; she takes him into her cave. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand Calypso’s Island, begin with the rules of Europe: Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The world inside Calypso’s Island has rules, but they are the rules of a an epic, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ She keeps him seven years and offers him immortality; every day he sits by the s
 
 ## IV
 
-Tellers of Calypso’s Island often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Calypso’s Island often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In Calypso’s Island, there is a small concession, 
 
 ## VI
 
-Athena asks Zeus to release him; he builds a raft, and Calypso stands on the cliff and does not stop him. The place around Calypso’s Island does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Calypso’s Island, the street keeps its name but not its meaning.
+Athena asks Zeus to release him; he builds a raft, and Calypso stands on the cliff and does not stop him. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

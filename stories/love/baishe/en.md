@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Borrowed Umbrella starts in China around the 12th century. Nothing announces it: At West Lake in Hangzhou, Bai Suzhen and Xiaoqing meet Xu Xian by the Broken Bridge; it rains, and she borrows his umbrella. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In China around the 12th century, The Borrowed Umbrella begins to be told. It does not pretend to be a document: At West Lake in Hangzhou, Bai Suzhen and Xiaoqing meet Xu Xian by the Broken Bridge; it rains, and she borrows his umbrella. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which The Borrowed Umbrella must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The world inside The Borrowed Umbrella has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ They open a medicine shop and heal the poor; Fahai says she is a snake, and real
 
 ## IV
 
-What keeps The Borrowed Umbrella alive is often not the grand scene but a small thing later tellers add: a locked wooden box. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Borrowed Umbrella alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Borrowed Umbrella is quiet enough that no one recognizes it at t
 
 ## VI
 
-The waters flood Jinshan, and she is buried beneath the Leifeng Pagoda. The place around The Borrowed Umbrella does not pause: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Borrowed Umbrella, the street keeps its name but not its meaning.
+The waters flood Jinshan, and she is buried beneath the Leifeng Pagoda. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

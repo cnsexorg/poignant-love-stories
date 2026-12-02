@@ -2,11 +2,11 @@
 
 ## I
 
-In China, in 1155, the story of Shen Garden begins with a small, ordinary moment. In Shen Garden at Shaoxing, Lu You is old; he walks in alone, and the poems are still on the wall. Rain runs down the roof tiles; bamboo shadows move across the paper window. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In China, in 1155—this is the setting of Shen Garden, not a date in an archive. The narrative begins with a small moment: In Shen Garden at Shaoxing, Lu You is old; he walks in alone, and the poems are still on the wall. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which Shen Garden must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+Shen Garden is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ He sees his own young handwriting and Tang Wan’s answer; half the plaster has 
 
 ## IV
 
-What keeps Shen Garden alive is often not the grand scene but a small thing later tellers add: a locked wooden box. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps Shen Garden alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In Shen Garden, the turn is not a thunderclap. It is a small misalignment, a sen
 
 ## VI
 
-He writes that even beauties turn to dust, and dreams end too soon. Afterward, the world of Shen Garden goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Shen Garden, the street keeps its name but not its meaning.
+He writes that even beauties turn to dust, and dreams end too soon. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

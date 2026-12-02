@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Story in Venice starts in Europe in 1603. Nothing announces it: In Venice, Othello tells Desdemona the story of his wars; she listens with tears. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In Europe, in 1603—this is the setting of The Story in Venice, not a date in an archive. The narrative begins with a small moment: In Venice, Othello tells Desdemona the story of his wars; she listens with tears. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around The Story in Venice was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Story in Venice begins there, not in feeling but in permission.
+To understand The Story in Venice, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She marries him against her father’s will; Iago whispers that she is unfaithfu
 
 ## IV
 
-If one object is to be found in The Story in Venice, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Story in Venice, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Story in Venice, there is a small concession,
 
 ## VI
 
-He smothers her in bed, and kills himself when he learns the truth. Afterward, the world of The Story in Venice goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Story in Venice, the street keeps its name but not its meaning.
+He smothers her in bed, and kills himself when he learns the truth. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

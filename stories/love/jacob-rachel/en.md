@@ -2,11 +2,11 @@
 
 ## I
 
-The story of Seven Years at the Well starts in the Middle East and Persia in a period the sources leave deliberately vague. Nothing announces it: At the well in Haran, Jacob sees Rachel coming with her sheep; he rolls away the stone and waters them. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In the Middle East and Persia in a period the sources leave deliberately vague, Seven Years at the Well begins to be told. It does not pretend to be a document: At the well in Haran, Jacob sees Rachel coming with her sheep; he rolls away the stone and waters them. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. That is the narrow door through which Seven Years at the Well must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+Seven Years at the Well is a myth, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ He serves her father seven years, but is given her sister Leah first; he waits a
 
 ## IV
 
-If one object is to be found in Seven Years at the Well, later tellers often add a small brass box for spice. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in Seven Years at the Well, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In Seven Years at the Well, there is a small concess
 
 ## VI
 
-He loves Rachel all his life, and she dies on the road to Bethlehem. Afterward, the world of Seven Years at the Well goes on. Someone leaves them a garden in a poem; someone tells the story to a passing caravan. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Seven Years at the Well, the street keeps its name but not its meaning.
+He loves Rachel all his life, and she dies on the road to Bethlehem. Then the narrative closes the door quietly: a line of poetry keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

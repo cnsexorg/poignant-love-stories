@@ -2,11 +2,11 @@
 
 ## I
 
-In China, in 809, the story of Grief begins with a small, ordinary moment. In an old Chang’an house, Yuan Zhen opens Wei Cong’s box; inside are clothes she mended. Rain runs down the roof tiles; bamboo shadows move across the paper window. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+Grief is a poem, set in China in 809. It begins with an ordinary moment: In an old Chang’an house, Yuan Zhen opens Wei Cong’s box; inside are clothes she mended. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-To understand Grief, begin with the rules of China: Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The world inside Grief has rules, but they are the rules of a a poem, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ He writes how she pulled a gold hairpin to buy wine and fed him wild greens; he 
 
 ## IV
 
-Tellers of Grief often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Grief often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in Grief is quiet enough that no one recognizes it at the time: a lette
 
 ## VI
 
-He later becomes a high official with a great salary, and she is gone. Later, people found their own ways to put Grief away: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Grief, the street keeps its name but not its meaning.
+He later becomes a high official with a great salary, and she is gone. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

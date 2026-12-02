@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Tomb in Verona starts in Europe in a period the sources leave deliberately vague. Nothing announces it: In a Verona convent, an empty stone coffin is called “Juliet’s tomb”; visitors throw coins into it. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In Europe, in a period the sources leave deliberately vague—this is the setting of The Tomb in Verona, not a date in an archive. The narrative begins with a small moment: In a Verona convent, an empty stone coffin is called “Juliet’s tomb”; visitors throw coins into it. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around The Tomb in Verona was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Tomb in Verona begins there, not in feeling but in permission.
+The world inside The Tomb in Verona has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ No one knows whether she was really buried here; in the story, she wakes here. O
 
 ## IV
 
-If one object is to be found in The Tomb in Verona, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Tomb in Verona, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Tomb in Verona is quiet enough that no one recognizes it at the 
 
 ## VI
 
-The coffin is empty; the coins are full. Later, people found their own ways to put The Tomb in Verona away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Tomb in Verona, the street keeps its name but not its meaning.
+The coffin is empty; the coins are full. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

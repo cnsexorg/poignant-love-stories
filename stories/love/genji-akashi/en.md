@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 11th century, in East Asia beyond China, The Moon at Akashi begins without ceremony: On the coast at Akashi, Genji is in exile; the Akashi Lady plays the koto under the moon. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In East Asia beyond China around the 11th century, The Moon at Akashi begins to be told. It does not pretend to be a document: On the coast at Akashi, Genji is in exile; the Akashi Lady plays the koto under the moon. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. That is the narrow door through which The Moon at Akashi must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand The Moon at Akashi, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ He follows the music and finds her; she becomes pregnant, and when he returns to
 
 ## IV
 
-What keeps The Moon at Akashi alive is often not the grand scene but a small thing later tellers add: a folding fan. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Moon at Akashi alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Moon at Akashi, there is a small concession, 
 
 ## VI
 
-Their daughter later becomes empress, and only then does she enter the palace. Later, people found their own ways to put The Moon at Akashi away: Someone sets a small stone in a temple; someone copies the story into a miscellany. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Moon at Akashi, the street keeps its name but not its meaning.
+Their daughter later becomes empress, and only then does she enter the palace. The story does not explain everything. an entry in a temple death register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

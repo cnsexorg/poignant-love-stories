@@ -2,11 +2,11 @@
 
 ## I
 
-In the Middle East and Persia, around the 12th century, the story of The Wedding of Shirin begins with a small, ordinary moment. In the palace of Ctesiphon, Shirin finally marries Khusrow; she has waited for years. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+The Wedding of Shirin is a poem, set in the Middle East and Persia around the 12th century. It begins with an ordinary moment: In the palace of Ctesiphon, Shirin finally marries Khusrow; she has waited for years. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. That is the narrow door through which The Wedding of Shirin must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand The Wedding of Shirin, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ At the wedding, Khusrow’s son is watching; he later kills his father and marri
 
 ## IV
 
-If one object is to be found in The Wedding of Shirin, later tellers often add a small brass box for spice. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Wedding of Shirin, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Wedding of Shirin, the turn is not a thunderclap. It is a small misalignm
 
 ## VI
 
-Shirin smiles once at the wedding, and never again. The place around The Wedding of Shirin does not pause: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Wedding of Shirin, the street keeps its name but not its meaning.
+Shirin smiles once at the wedding, and never again. Then the narrative closes the door quietly: a line of poetry keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

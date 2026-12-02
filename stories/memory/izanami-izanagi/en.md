@@ -2,11 +2,11 @@
 
 ## I
 
-In a period the sources leave deliberately vague, in East Asia beyond China, The Slope to Yomi begins without ceremony: At the gate of Yomi, Izanagi calls Izanami to come back; she says she has eaten the food here. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In East Asia beyond China in a period the sources leave deliberately vague, The Slope to Yomi begins to be told. It does not pretend to be a document: At the gate of Yomi, Izanagi calls Izanami to come back; she says she has eaten the food here. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around The Slope to Yomi was not neutral. House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Slope to Yomi begins there, not in feeling but in permission.
+To understand The Slope to Yomi, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She asks him to wait and not look; he lights a fire and sees her rotting face. O
 
 ## IV
 
-What keeps The Slope to Yomi alive is often not the grand scene but a small thing later tellers add: a folding fan. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Slope to Yomi alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Slope to Yomi, the turn is not a thunderclap. It is a small misalignment,
 
 ## VI
 
-She chases him; he throws down peaches and his staff; at last he blocks the slope with a boulder. Later, people found their own ways to put The Slope to Yomi away: Someone sets a small stone in a temple; someone copies the story into a miscellany. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Slope to Yomi, the street keeps its name but not its meaning.
+She chases him; he throws down peaches and his staff; at last he blocks the slope with a boulder. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Big Road starts in the Americas in 1937. Nothing announces it: On a Florida road, Janie sits on the porch; she has just buried her third husband. Reeds bend by the river; smoke rises from a wooden house. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In the Americas, in 1937—this is the setting of The Big Road, not a date in an archive. The narrative begins with a small moment: On a Florida road, Janie sits on the porch; she has just buried her third husband. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-Indigenous kin networks collide with colonial law, while steamship tickets and customs forms decide who may stay. That is the narrow door through which The Big Road must pass. Selfhood was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The world inside The Big Road has rules, but they are the rules of a a chapter of a novel, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. selfhood is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ She remembers the pear tree when she was sixteen and the three men she married. 
 
 ## IV
 
-What keeps The Big Road alive is often not the grand scene but a small thing later tellers add: a patched cloth bag. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Big Road alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Big Road is quiet enough that no one recognizes it at the time: 
 
 ## VI
 
-She ties her headscarf and walks out onto the road; the horizon is ahead. Afterward, the world of The Big Road goes on. Someone lights a candle in a church; someone writes a name into an immigration register. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Big Road, the street keeps its name but not its meaning.
+She ties her headscarf and walks out onto the road; the horizon is ahead. The story does not explain everything. a line in an immigration register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

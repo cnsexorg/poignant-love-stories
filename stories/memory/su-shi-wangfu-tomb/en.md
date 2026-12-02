@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Short Pine Ridge starts in China in 1075. Nothing announces it: On the short pine ridge at Meishan, Wang Fu’s grave stands among the pines; Su Shi has not returned for ten years. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In China, in 1075—this is the setting of The Short Pine Ridge, not a date in an archive. The narrative begins with a small moment: On the short pine ridge at Meishan, Wang Fu’s grave stands among the pines; Su Shi has not returned for ten years. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around The Short Pine Ridge was not neutral. Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Short Pine Ridge begins there, not in feeling but in permission.
+The Short Pine Ridge is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ He dreams of her and writes that the heartbreak place is the moonlit night on th
 
 ## IV
 
-Tellers of The Short Pine Ridge often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Short Pine Ridge often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Short Pine Ridge is quiet enough that no one recognizes it at th
 
 ## VI
 
-He dies later in Changzhou and is not buried beside her. Later, people found their own ways to put The Short Pine Ridge away: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Short Pine Ridge, the street keeps its name but not its meaning.
+He dies later in Changzhou and is not buried beside her. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

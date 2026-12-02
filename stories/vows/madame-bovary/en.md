@@ -2,11 +2,11 @@
 
 ## I
 
-In Europe, in 1856, the story of Madame Bovary’s Ball begins with a small, ordinary moment. At a ball in Yonville, Emma sees men in tailcoats; she remembers the Paris of her books. Ivy turns its leaves on the stone wall; church bells carry across the river. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In Europe, in 1856—this is the setting of Madame Bovary’s Ball, not a date in an archive. The narrative begins with a small moment: At a ball in Yonville, Emma sees men in tailcoats; she remembers the Paris of her books. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which Madame Bovary’s Ball must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand Madame Bovary’s Ball, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She borrows money for clothes and takes two lovers; the bills pile up at the doo
 
 ## IV
 
-If one object is to be found in Madame Bovary’s Ball, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in Madame Bovary’s Ball, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in Madame Bovary’s Ball is quiet enough that no one recognizes it at 
 
 ## VI
 
-She swallows arsenic, and her husband finds the letters only after her death. Afterward, the world of Madame Bovary’s Ball goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Madame Bovary’s Ball, the street keeps its name but not its meaning.
+She swallows arsenic, and her husband finds the letters only after her death. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a parish register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

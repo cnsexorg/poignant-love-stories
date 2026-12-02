@@ -2,11 +2,11 @@
 
 ## I
 
-In a period the sources leave deliberately vague, in the Middle East and Persia, The Descendants of Ishmael begins without ceremony: In the desert of Mecca, Hagar holds Ishmael; the water skin is empty. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In the Middle East and Persia in a period the sources leave deliberately vague, The Descendants of Ishmael begins to be told. It does not pretend to be a document: In the desert of Mecca, Hagar holds Ishmael; the water skin is empty. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around The Descendants of Ishmael was not neutral. Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In such a world, kinship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Descendants of Ishmael begins there, not in feeling but in permission.
+The world inside The Descendants of Ishmael has rules, but they are the rules of a a myth, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. kinship is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ She lays him under a tree and walks away; an angel calls her back and shows her 
 
 ## IV
 
-Tellers of The Descendants of Ishmael often add one small object: a small brass box for spice. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Descendants of Ishmael often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Descendants of Ishmael, the turn is not a thunderclap. It is a small misa
 
 ## VI
 
-Ishmael grows up and has twelve sons; they become twelve tribes. Later, people found their own ways to put The Descendants of Ishmael away: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Descendants of Ishmael, the street keeps its name but not its meaning.
+Ishmael grows up and has twelve sons; they become twelve tribes. The story does not explain everything. a line of poetry preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

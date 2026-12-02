@@ -2,11 +2,11 @@
 
 ## I
 
-In 1813, in Europe, The Entailed Estate begins without ceremony: In the Bennet parlor, the mother counts: five daughters, no son, and the estate will go to a cousin. Ivy turns its leaves on the stone wall; church bells carry across the river. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+The Entailed Estate is a chapter of a novel, set in Europe in 1813. It begins with an ordinary moment: In the Bennet parlor, the mother counts: five daughters, no son, and the estate will go to a cousin. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which The Entailed Estate must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The Entailed Estate is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She pushes her daughters to marry; Elizabeth refuses Collins, and Darcy’s firs
 
 ## IV
 
-If one object is to be found in The Entailed Estate, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Entailed Estate, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Entailed Estate, the turn is not a thunderclap. It is a small misalignmen
 
 ## VI
 
-When Darcy saves the runaway Lydia, Elizabeth finally accepts him. The place around The Entailed Estate does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Entailed Estate, the street keeps its name but not its meaning.
+When Darcy saves the runaway Lydia, Elizabeth finally accepts him. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a parish register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

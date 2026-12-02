@@ -2,11 +2,11 @@
 
 ## I
 
-In Africa, in a period the sources leave deliberately vague, the story of The Rabbit in the Moon begins with a small, ordinary moment. The shadow on the moon looks like a rabbit; an African elder says it jumped into the fire. Dust rises from the red-earth road; the shadow of a baobab stretches long. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In Africa in a period the sources leave deliberately vague, The Rabbit in the Moon begins to be told. It does not pretend to be a document: The shadow on the moon looks like a rabbit; an African elder says it jumped into the fire. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around The Rabbit in the Moon was not neutral. Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. In such a world, devotion was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Rabbit in the Moon begins there, not in feeling but in permission.
+The world inside The Rabbit in the Moon has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. devotion is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ God tests the animals; the rabbit has no meat, so it lets the fire cook it. Afte
 
 ## IV
 
-If one object is to be found in The Rabbit in the Moon, later tellers often add a calabash. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Rabbit in the Moon, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Rabbit in the Moon, the turn is not a thunderclap. It is a small misalign
 
 ## VI
 
-God puts it back in the moon, to be seen forever. Afterward, the world of The Rabbit in the Moon goes on. Someone sings his name at the funeral; someone works the story into a drum pattern. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Rabbit in the Moon, the street keeps its name but not its meaning.
+God puts it back in the moon, to be seen forever. The story does not follow everyone afterward; it leaves the camera in that place. What a name inside a drum pattern preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

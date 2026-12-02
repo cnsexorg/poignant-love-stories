@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 8th century, in China, Peach Blossoms and a Face begins without ceremony: At a southern village near Chang’an, Cui Hu asks for water; a young woman opens the door, gives him a bowl, and leans against a peach tree. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+Peach Blossoms and a Face is a poem, set in China around the 8th century. It begins with an ordinary moment: At a southern village near Chang’an, Cui Hu asks for water; a young woman opens the door, gives him a bowl, and leans against a peach tree. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-To understand Peach Blossoms and a Face, begin with the rules of China: Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+To understand Peach Blossoms and a Face, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ When he returns the next year, the door is locked; he writes that the face is go
 
 ## IV
 
-Tellers of Peach Blossoms and a Face often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Peach Blossoms and a Face often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in Peach Blossoms and a Face is quiet enough that no one recognizes it 
 
 ## VI
 
-She comes home, reads the poem, and refuses food; when he returns, he holds her, and she wakes. Later, people found their own ways to put Peach Blossoms and a Face away: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Peach Blossoms and a Face, the street keeps its name but not its meaning.
+She comes home, reads the poem, and refuses food; when he returns, he holds her, and she wakes. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

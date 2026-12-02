@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Thread on Naxos starts in Europe in a period the sources leave deliberately vague. Nothing announces it: In Crete, Ariadne gives Theseus a ball of thread; he enters the labyrinth and kills the Minotaur. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In Europe, in a period the sources leave deliberately vague—this is the setting of The Thread on Naxos, not a date in an archive. The narrative begins with a small moment: In Crete, Ariadne gives Theseus a ball of thread; he enters the labyrinth and kills the Minotaur. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which The Thread on Naxos must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The world inside The Thread on Naxos has rules, but they are the rules of a a myth, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ She sails with him, but at Naxos he waits until she sleeps and takes the ship aw
 
 ## IV
 
-What keeps The Thread on Naxos alive is often not the grand scene but a small thing later tellers add: a ring cut with a family crest. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Thread on Naxos alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Thread on Naxos, there is a small concession,
 
 ## VI
 
-Dionysus finds her on the island and throws her crown into the sky, where it becomes a constellation. Later, people found their own ways to put The Thread on Naxos away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Thread on Naxos, the street keeps its name but not its meaning.
+Dionysus finds her on the island and throws her crown into the sky, where it becomes a constellation. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Night Without a Flute starts in South Asia in a period the sources leave deliberately vague. Nothing announces it: By the river at Brindavan, Radha waits until dark; Krishna does not come. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In South Asia, in a period the sources leave deliberately vague—this is the setting of The Night Without a Flute, not a date in an archive. The narrative begins with a small moment: By the river at Brindavan, Radha waits until dark; Krishna does not come. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand The Night Without a Flute, begin with the rules of South Asia: Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+To understand The Night Without a Flute, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She hears a flute, runs out, and finds it is only wind through bamboo; she sits 
 
 ## IV
 
-What keeps The Night Without a Flute alive is often not the grand scene but a small thing later tellers add: a bracelet worn on the wrist. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Night Without a Flute alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Night Without a Flute, the turn is not a thunderclap. It is a small misal
 
 ## VI
 
-He has gone to Mathura and never returns to the cowherd forest. The place around The Night Without a Flute does not pause: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Night Without a Flute, the street keeps its name but not its meaning.
+He has gone to Mathura and never returns to the cowherd forest. The story does not explain everything. a sung episode at a temple fair preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

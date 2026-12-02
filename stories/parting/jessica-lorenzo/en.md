@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Torch at the Window starts in Europe in 1596. Nothing announces it: On a Venetian night, Jessica stands at her window; below, Lorenzo holds a torch. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In Europe, in 1596—this is the setting of The Torch at the Window, not a date in an archive. The narrative begins with a small moment: On a Venetian night, Jessica stands at her window; below, Lorenzo holds a torch. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around The Torch at the Window was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Torch at the Window begins there, not in feeling but in permission.
+The Torch at the Window is a play, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She dresses as a boy and takes her father’s gold and jewels; they board a boat
 
 ## IV
 
-Tellers of The Torch at the Window often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Torch at the Window often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Torch at the Window, there is a small concess
 
 ## VI
 
-Her father rages in the city; she is already another man’s wife. The place around The Torch at the Window does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Torch at the Window, the street keeps its name but not its meaning.
+Her father rages in the city; she is already another man’s wife. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a parish register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

@@ -2,11 +2,11 @@
 
 ## I
 
-In Europe, in a period the sources leave deliberately vague, the story of Helen Comes Home begins with a small, ordinary moment. In Sparta, Menelaus sails away; Paris comes with gifts and ships. Ivy turns its leaves on the stone wall; church bells carry across the river. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In Europe, in a period the sources leave deliberately vague—this is the setting of Helen Comes Home, not a date in an archive. The narrative begins with a small moment: In Sparta, Menelaus sails away; Paris comes with gifts and ships. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand Helen Comes Home, begin with the rules of Europe: Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The world inside Helen Comes Home has rules, but they are the rules of a an epic, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ Helen goes with him, and the Trojan War lasts ten years; when the city falls, Me
 
 ## IV
 
-What keeps Helen Comes Home alive is often not the grand scene but a small thing later tellers add: a ring cut with a family crest. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps Helen Comes Home alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In Helen Comes Home, the turn is not a thunderclap. It is a small misalignment, 
 
 ## VI
 
-They return to Sparta as if nothing had happened; only the face in the mirror is older. Later, people found their own ways to put Helen Comes Home away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Helen Comes Home, the street keeps its name but not its meaning.
+They return to Sparta as if nothing had happened; only the face in the mirror is older. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

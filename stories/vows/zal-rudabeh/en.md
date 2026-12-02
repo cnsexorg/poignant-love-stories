@@ -2,11 +2,11 @@
 
 ## I
 
-The story of Zal and Rudabeh starts in the Middle East and Persia around the 10th century. Nothing announces it: In a tower in Kabul, Rudabeh sees Zal; his hair is white, like a bird’s. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+Zal and Rudabeh is an epic, set in the Middle East and Persia around the 10th century. It begins with an ordinary moment: In a tower in Kabul, Rudabeh sees Zal; his hair is white, like a bird’s. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. That is the narrow door through which Zal and Rudabeh must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+Zal and Rudabeh is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She lets down a rope and pulls him up; her father refuses, saying he was raised 
 
 ## IV
 
-What keeps Zal and Rudabeh alive is often not the grand scene but a small thing later tellers add: a small brass box for spice. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps Zal and Rudabeh alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in Zal and Rudabeh is quiet enough that no one recognizes it at the tim
 
 ## VI
 
-Zal brings priests and warriors to prove himself; they marry at last, and their son is Rostam. Afterward, the world of Zal and Rudabeh goes on. Someone leaves them a garden in a poem; someone tells the story to a passing caravan. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Zal and Rudabeh, the street keeps its name but not its meaning.
+Zal brings priests and warriors to prove himself; they marry at last, and their son is Rostam. The story does not follow everyone afterward; it leaves the camera in that place. What a line of poetry preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

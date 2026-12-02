@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Pillar in the River starts in China in a period the sources leave deliberately vague. Nothing announces it: Under the bridge, Weisheng waits for a woman; they have agreed to meet here. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In China in a period the sources leave deliberately vague, The Pillar in the River begins to be told. It does not pretend to be a document: Under the bridge, Weisheng waits for a woman; they have agreed to meet here. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-To understand The Pillar in the River, begin with the rules of China: Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The world inside The Pillar in the River has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ She does not come, and the river rises; he holds the pillar and will not leave. 
 
 ## IV
 
-Tellers of The Pillar in the River often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Pillar in the River often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Pillar in the River, the turn is not a thunderclap. It is a small misalig
 
 ## VI
 
-The water reaches his chest, his throat, and he still holds on. Later, people found their own ways to put The Pillar in the River away: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Pillar in the River, the street keeps its name but not its meaning.
+The water reaches his chest, his throat, and he still holds on. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

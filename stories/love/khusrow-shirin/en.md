@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Portrait in the Persian Court starts in the Middle East and Persia around the 12th century. Nothing announces it: Khusrow sees a portrait of Shirin and sends for her; she arrives first, but he has been deposed. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In the Middle East and Persia, around the 12th century—this is the setting of The Portrait in the Persian Court, not a date in an archive. The narrative begins with a small moment: Khusrow sees a portrait of Shirin and sends for her; she arrives first, but he has been deposed. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand The Portrait in the Persian Court, begin with the rules of the Middle East and Persia: Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The Portrait in the Persian Court is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ Farhad also loves her and cuts a channel through the mountain; Khusrow kills him
 
 ## IV
 
-Tellers of The Portrait in the Persian Court often add one small object: a small brass box for spice. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Portrait in the Persian Court often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Portrait in the Persian Court, there is a sma
 
 ## VI
 
-Shirin marries Khusrow at last, and loses him to his son. Later, people found their own ways to put The Portrait in the Persian Court away: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Portrait in the Persian Court, the street keeps its name but not its meaning.
+Shirin marries Khusrow at last, and loses him to his son. Then the narrative closes the door quietly: a line of poetry keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

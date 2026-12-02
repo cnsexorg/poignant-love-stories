@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Thatched Cottage starts in China in 760. Nothing announces it: By the Huanhua Stream in Chengdu, Du Fu builds a thatched cottage; the wind tears off the roof. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In China, in 760—this is the setting of The Thatched Cottage, not a date in an archive. The narrative begins with a small moment: By the Huanhua Stream in Chengdu, Du Fu builds a thatched cottage; the wind tears off the roof. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around The Thatched Cottage was not neutral. Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In such a world, homeland was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Thatched Cottage begins there, not in feeling but in permission.
+The Thatched Cottage is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ He writes, “how can I get a great house of ten thousand rooms,” and writes t
 
 ## IV
 
-Tellers of The Thatched Cottage often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Thatched Cottage often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Thatched Cottage is quiet enough that no one recognizes it at th
 
 ## VI
 
-After he leaves, the cottage is repaired again and again; now it is a park. Afterward, the world of The Thatched Cottage goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Thatched Cottage, the street keeps its name but not its meaning.
+After he leaves, the cottage is repaired again and again; now it is a park. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

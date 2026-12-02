@@ -2,11 +2,11 @@
 
 ## I
 
-In South Asia, around the 16th century, the story of Mirabai’s Temple begins with a small, ordinary moment. In a Rajasthan temple, Mirabai sees the image of Krishna; she puts a garland around his neck and calls him her husband. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In South Asia, around the 16th century—this is the setting of Mirabai’s Temple, not a date in an archive. The narrative begins with a small moment: In a Rajasthan temple, Mirabai sees the image of Krishna; she puts a garland around his neck and calls him her husband. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around Mirabai’s Temple was not neutral. Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In such a world, devotion was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Mirabai’s Temple begins there, not in feeling but in permission.
+Mirabai’s Temple is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She leaves the palace and sings from town to town; her husband’s family gives 
 
 ## IV
 
-Tellers of Mirabai’s Temple often add one small object: a bracelet worn on the wrist. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Mirabai’s Temple often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in Mirabai’s Temple is quiet enough that no one recognizes it at the 
 
 ## VI
 
-Legend says she walks into the temple at last and disappears before the image. Later, people found their own ways to put Mirabai’s Temple away: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Mirabai’s Temple, the street keeps its name but not its meaning.
+Legend says she walks into the temple at last and disappears before the image. The story does not explain everything. a sung episode at a temple fair preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

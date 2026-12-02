@@ -2,11 +2,11 @@
 
 ## I
 
-The story of Old Friends by the Sea starts in China in 1925. Nothing announces it: At a school in Beijing, Lu Yin and her friends sit by the sea; they say they will live together someday. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+Old Friends by the Sea is a chapter of a novel, set in China in 1925. It begins with an ordinary moment: At a school in Beijing, Lu Yin and her friends sit by the sea; they say they will live together someday. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which Old Friends by the Sea must pass. Selfhood was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand Old Friends by the Sea, do not ask which dynasty it belongs to. Ask how it arranges selfhood: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ After graduation some marry, some die; she writes their stories and her own. Aft
 
 ## IV
 
-Tellers of Old Friends by the Sea often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Old Friends by the Sea often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In Old Friends by the Sea, the turn is not a thunderclap. It is a small misalign
 
 ## VI
 
-She dies in childbirth at thirty-four; The Old Friends by the Sea remains. Later, people found their own ways to put Old Friends by the Sea away: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Old Friends by the Sea, the street keeps its name but not its meaning.
+She dies in childbirth at thirty-four; The Old Friends by the Sea remains. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

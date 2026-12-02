@@ -2,11 +2,11 @@
 
 ## I
 
-In South Asia, in a period the sources leave deliberately vague, the story of A Hundred Sons begins with a small, ordinary moment. On the field of Kurukshetra, Gandhari removes the blindfold she has worn all her life; she wants to see her dead sons. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In South Asia in a period the sources leave deliberately vague, A Hundred Sons begins to be told. It does not pretend to be a document: On the field of Kurukshetra, Gandhari removes the blindfold she has worn all her life; she wants to see her dead sons. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. That is the narrow door through which A Hundred Sons must pass. Kinship was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+A Hundred Sons is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She counts to a hundred and can name every one. After that gesture, neither of t
 
 ## IV
 
-If one object is to be found in A Hundred Sons, later tellers often add a bracelet worn on the wrist. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in A Hundred Sons, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in A Hundred Sons is quiet enough that no one recognizes it at the time
 
 ## VI
 
-She curses Krishna, saying his family will die out within thirty-six years. Afterward, the world of A Hundred Sons goes on. Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember A Hundred Sons, the street keeps its name but not its meaning.
+She curses Krishna, saying his family will die out within thirty-six years. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

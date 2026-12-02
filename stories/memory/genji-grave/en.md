@@ -2,11 +2,11 @@
 
 ## I
 
-In East Asia beyond China, around the 11th century, the story of Flowers at the Grave begins with a small, ordinary moment. In a Kyoto cemetery, Genji stands at Murasaki’s grave; he brings the wisteria she loved. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In East Asia beyond China around the 11th century, Flowers at the Grave begins to be told. It does not pretend to be a document: In a Kyoto cemetery, Genji stands at Murasaki’s grave; he brings the wisteria she loved. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. That is the narrow door through which Flowers at the Grave must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+Flowers at the Grave is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ He lays down the flowers and lights incense; the wind blows the smoke back into 
 
 ## IV
 
-If one object is to be found in Flowers at the Grave, later tellers often add a folding fan. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in Flowers at the Grave, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ In Flowers at the Grave, the turn is not a thunderclap. It is a small misalignme
 
 ## VI
 
-He stands until dark, then turns away. Afterward, the world of Flowers at the Grave goes on. Someone sets a small stone in a temple; someone copies the story into a miscellany. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Flowers at the Grave, the street keeps its name but not its meaning.
+He stands until dark, then turns away. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

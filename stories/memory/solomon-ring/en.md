@@ -2,11 +2,11 @@
 
 ## I
 
-The story of Solomon’s Ring starts in the Middle East and Persia in a period the sources leave deliberately vague. Nothing announces it: In Jerusalem, Solomon wears the ring; the name of God is engraved on it. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+Solomon’s Ring is a myth, set in the Middle East and Persia in a period the sources leave deliberately vague. It begins with an ordinary moment: In Jerusalem, Solomon wears the ring; the name of God is engraved on it. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. That is the narrow door through which Solomon’s Ring must pass. Devotion was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand Solomon’s Ring, do not ask which dynasty it belongs to. Ask how it arranges devotion: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ He uses it to command spirits and understand birds; he also uses it to find the 
 
 ## IV
 
-What keeps Solomon’s Ring alive is often not the grand scene but a small thing later tellers add: a small brass box for spice. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps Solomon’s Ring alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In Solomon’s Ring, the turn is not a thunderclap. It is a small misalignment, 
 
 ## VI
 
-After his death the ring disappears; legend says it is thrown into a river and spat out by a fish. Later, people found their own ways to put Solomon’s Ring away: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Solomon’s Ring, the street keeps its name but not its meaning.
+After his death the ring disappears; legend says it is thrown into a river and spat out by a fish. The story does not explain everything. a line of poetry preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

@@ -2,11 +2,11 @@
 
 ## I
 
-In East Asia beyond China, around the 11th century, the story of The Purple Herb at the Mountain Temple begins with a small, ordinary moment. Genji takes shelter at a mountain temple and sees a sickly little girl who resembles the woman he cannot love. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In East Asia beyond China, around the 11th century—this is the setting of The Purple Herb at the Mountain Temple, not a date in an archive. The narrative begins with a small moment: Genji takes shelter at a mountain temple and sees a sickly little girl who resembles the woman he cannot love. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. That is the narrow door through which The Purple Herb at the Mountain Temple must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The world inside The Purple Herb at the Mountain Temple has rules, but they are the rules of a a chapter of a novel, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ He watches her through the paper door and asks her name; she answers “Murasaki
 
 ## IV
 
-If one object is to be found in The Purple Herb at the Mountain Temple, later tellers often add a folding fan. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Purple Herb at the Mountain Temple, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Purple Herb at the Mountain Temple, there is 
 
 ## VI
 
-Years later she becomes the most constant woman in his life, and the last one he loses. The place around The Purple Herb at the Mountain Temple does not pause: Someone sets a small stone in a temple; someone copies the story into a miscellany. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Purple Herb at the Mountain Temple, the street keeps its name but not its meaning.
+Years later she becomes the most constant woman in his life, and the last one he loses. The story does not follow everyone afterward; it leaves the camera in that place. What an entry in a temple death register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

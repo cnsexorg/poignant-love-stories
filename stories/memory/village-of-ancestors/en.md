@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 20th century, in Africa, The Village of the Ancestors begins without ceremony: In an African village, a man who works in the city returns; he wears a suit and stands on a dirt road. Dust rises from the red-earth road; the shadow of a baobab stretches long. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In Africa around the 20th century, The Village of the Ancestors begins to be told. It does not pretend to be a document: In an African village, a man who works in the city returns; he wears a suit and stands on a dirt road. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-To understand The Village of the Ancestors, begin with the rules of Africa: Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. In that arrangement, homeland was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The Village of the Ancestors is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ He offers his mother money, and she refuses; she tells him to go and look at the
 
 ## IV
 
-What keeps The Village of the Ancestors alive is often not the grand scene but a small thing later tellers add: a calabash. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Village of the Ancestors alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Village of the Ancestors, there is a small co
 
 ## VI
 
-He squats, takes a handful of earth, puts it in his pocket, and returns to the city. The place around The Village of the Ancestors does not pause: Someone sings his name at the funeral; someone works the story into a drum pattern. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Village of the Ancestors, the street keeps its name but not its meaning.
+He squats, takes a handful of earth, puts it in his pocket, and returns to the city. The story does not explain everything. a name inside a drum pattern preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

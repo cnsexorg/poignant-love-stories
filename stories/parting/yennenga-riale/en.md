@@ -2,11 +2,11 @@
 
 ## I
 
-In Africa, around the 12th century, the story of Yennenga’s Flight begins with a small, ordinary moment. In the palace of Dagomba, Princess Yennenga mounts her horse and rides out of her father’s army; she will not marry the man he chose. Dust rises from the red-earth road; the shadow of a baobab stretches long. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In Africa, around the 12th century—this is the setting of Yennenga’s Flight, not a date in an archive. The narrative begins with a small moment: In the palace of Dagomba, Princess Yennenga mounts her horse and rides out of her father’s army; she will not marry the man he chose. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around Yennenga’s Flight was not neutral. Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Yennenga’s Flight begins there, not in feeling but in permission.
+Yennenga’s Flight is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ In the forest she meets the hunter Riale; he treats her wound, and she stays. Wi
 
 ## IV
 
-If one object is to be found in Yennenga’s Flight, later tellers often add a calabash. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in Yennenga’s Flight, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ In Yennenga’s Flight, the turn is not a thunderclap. It is a small misalignmen
 
 ## VI
 
-Their son later founds the Mossi kingdoms. The place around Yennenga’s Flight does not pause: Someone sings his name at the funeral; someone works the story into a drum pattern. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Yennenga’s Flight, the street keeps its name but not its meaning.
+Their son later founds the Mossi kingdoms. Then the narrative closes the door quietly: a name inside a drum pattern keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

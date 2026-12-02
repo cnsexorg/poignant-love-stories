@@ -2,11 +2,11 @@
 
 ## I
 
-In Europe, in a period the sources leave deliberately vague, the story of Helen Boards the Ship begins with a small, ordinary moment. On the Spartan coast, Paris hides his ship in a small bay; he comes to Helen with the judgment of the golden apple. Ivy turns its leaves on the stone wall; church bells carry across the river. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In Europe, in a period the sources leave deliberately vague—this is the setting of Helen Boards the Ship, not a date in an archive. The narrative begins with a small moment: On the Spartan coast, Paris hides his ship in a small bay; he comes to Helen with the judgment of the golden apple. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which Helen Boards the Ship must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The world inside Helen Boards the Ship has rules, but they are the rules of a an epic, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ Menelaus is away; Helen boards the ship and looks back once at the palace. With 
 
 ## IV
 
-Tellers of Helen Boards the Ship often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Helen Boards the Ship often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In Helen Boards the Ship, there is a small concessio
 
 ## VI
 
-The ship sails, and the kings of Greece begin to gather. Later, people found their own ways to put Helen Boards the Ship away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Helen Boards the Ship, the street keeps its name but not its meaning.
+The ship sails, and the kings of Greece begin to gather. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

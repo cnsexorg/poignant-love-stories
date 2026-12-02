@@ -2,11 +2,11 @@
 
 ## I
 
-In South Asia, in a period the sources leave deliberately vague, the story of The House of Five Husbands begins with a small, ordinary moment. In Indraprastha, Draupadi marries five brothers; every day she faces five husbands and one mother-in-law. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In South Asia in a period the sources leave deliberately vague, The House of Five Husbands begins to be told. It does not pretend to be a document: In Indraprastha, Draupadi marries five brothers; every day she faces five husbands and one mother-in-law. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. That is the narrow door through which The House of Five Husbands must pass. Kinship was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The House of Five Husbands is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She is lost in a dice game and dragged by the hair before the assembly; her five
 
 ## IV
 
-If one object is to be found in The House of Five Husbands, later tellers often add a bracelet worn on the wrist. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The House of Five Husbands, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The House of Five Husbands is quiet enough that no one recognizes it
 
 ## VI
 
-After exile she demands revenge; the war kills all her sons. Afterward, the world of The House of Five Husbands goes on. Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The House of Five Husbands, the street keeps its name but not its meaning.
+After exile she demands revenge; the war kills all her sons. Then the narrative closes the door quietly: a sung episode at a temple fair keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

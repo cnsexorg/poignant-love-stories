@@ -2,11 +2,11 @@
 
 ## I
 
-In a period the sources leave deliberately vague, in South Asia, The Descent of the Ganges begins without ceremony: In the Himalayas, the goddess Ganges is to come down to earth; the land cannot bear her waters. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In South Asia in a period the sources leave deliberately vague, The Descent of the Ganges begins to be told. It does not pretend to be a document: In the Himalayas, the goddess Ganges is to come down to earth; the land cannot bear her waters. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around The Descent of the Ganges was not neutral. Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In such a world, devotion was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Descent of the Ganges begins there, not in feeling but in permission.
+To understand The Descent of the Ganges, do not ask which dynasty it belongs to. Ask how it arranges devotion: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ Shiva lets her fall into his hair; the water winds there for seven years before 
 
 ## IV
 
-Tellers of The Descent of the Ganges often add one small object: a bracelet worn on the wrist. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Descent of the Ganges often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Descent of the Ganges, the turn is not a thunderclap. It is a small misal
 
 ## VI
 
-Ever since, the Ganges flows down from the mountains, washing the dead and watering the fields. The place around The Descent of the Ganges does not pause: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Descent of the Ganges, the street keeps its name but not its meaning.
+Ever since, the Ganges flows down from the mountains, washing the dead and watering the fields. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

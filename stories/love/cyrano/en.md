@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Voice Under the Balcony starts in Europe in 1640. Nothing announces it: Under a Paris balcony, Cyrano speaks the words of love for Christian; Roxane listens above. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In Europe, in 1640—this is the setting of The Voice Under the Balcony, not a date in an archive. The narrative begins with a small moment: Under a Paris balcony, Cyrano speaks the words of love for Christian; Roxane listens above. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around The Voice Under the Balcony was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Voice Under the Balcony begins there, not in feeling but in permission.
+The world inside The Voice Under the Balcony has rules, but they are the rules of a a play, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ She loves the words and thinks they come from Christian; Cyrano prompts him in t
 
 ## IV
 
-If one object is to be found in The Voice Under the Balcony, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Voice Under the Balcony, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Voice Under the Balcony, there is a small con
 
 ## VI
 
-Fourteen years later she learns whose voice it was. Afterward, the world of The Voice Under the Balcony goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Voice Under the Balcony, the street keeps its name but not its meaning.
+Fourteen years later she learns whose voice it was. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

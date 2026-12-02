@@ -2,11 +2,11 @@
 
 ## I
 
-The story of Antara in the Desert starts in the Middle East and Persia around the 6th century. Nothing announces it: At a tribal gathering, Antara sees Abla; she is a nobleman’s daughter, he is the son of a slave. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In the Middle East and Persia around the 6th century, Antara in the Desert begins to be told. It does not pretend to be a document: At a tribal gathering, Antara sees Abla; she is a nobleman’s daughter, he is the son of a slave. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. That is the narrow door through which Antara in the Desert must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand Antara in the Desert, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ He writes poetry and fights, winning battle after battle for the tribe; he hopes
 
 ## IV
 
-Tellers of Antara in the Desert often add one small object: a small brass box for spice. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Antara in the Desert often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in Antara in the Desert is quiet enough that no one recognizes it at th
 
 ## VI
 
-He keeps writing her, until her name becomes the longest echo in Arabic poetry. Afterward, the world of Antara in the Desert goes on. Someone leaves them a garden in a poem; someone tells the story to a passing caravan. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Antara in the Desert, the street keeps its name but not its meaning.
+He keeps writing her, until her name becomes the longest echo in Arabic poetry. Then the narrative closes the door quietly: a line of poetry keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

@@ -2,11 +2,11 @@
 
 ## I
 
-The story of Ahalya’s Stone starts in South Asia in a period the sources leave deliberately vague. Nothing announces it: In a hermitage in Mithila, Ahalya is Gautama’s wife; Indra takes Gautama’s form and comes to her. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In South Asia in a period the sources leave deliberately vague, Ahalya’s Stone begins to be told. It does not pretend to be a document: In a hermitage in Mithila, Ahalya is Gautama’s wife; Indra takes Gautama’s form and comes to her. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. That is the narrow door through which Ahalya’s Stone must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand Ahalya’s Stone, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ Gautama returns, sees Indra, and curses them; Ahalya becomes a stone. With that 
 
 ## IV
 
-If one object is to be found in Ahalya’s Stone, later tellers often add a bracelet worn on the wrist. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in Ahalya’s Stone, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in Ahalya’s Stone is quiet enough that no one recognizes it at the ti
 
 ## VI
 
-Years later, Rama’s foot touches the stone, and she returns to human form. The place around Ahalya’s Stone does not pause: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Ahalya’s Stone, the street keeps its name but not its meaning.
+Years later, Rama’s foot touches the stone, and she returns to human form. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

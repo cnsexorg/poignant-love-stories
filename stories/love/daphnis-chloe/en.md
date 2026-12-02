@@ -2,11 +2,11 @@
 
 ## I
 
-In Europe, around the 2th century, the story of Spring in the Pasture begins with a small, ordinary moment. In the pastures of Lesbos, Daphnis and Chloe herd sheep together; they do not know what love is. Ivy turns its leaves on the stone wall; church bells carry across the river. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+Spring in the Pasture is a chapter of a novel, set in Europe around the 2th century. It begins with an ordinary moment: In the pastures of Lesbos, Daphnis and Chloe herd sheep together; they do not know what love is. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-To understand Spring in the Pasture, begin with the rules of Europe: Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+Spring in the Pasture is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ Pirates carry Chloe off, and Daphnis follows to the sea; a city youth teaches hi
 
 ## IV
 
-If one object is to be found in Spring in the Pasture, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in Spring in the Pasture, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In Spring in the Pasture, there is a small concessio
 
 ## VI
 
-They discover they are the children of rich families, and return to the pasture to marry. Afterward, the world of Spring in the Pasture goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Spring in the Pasture, the street keeps its name but not its meaning.
+They discover they are the children of rich families, and return to the pasture to marry. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

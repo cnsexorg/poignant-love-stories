@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 12th century, in China, The Broken Bridge begins without ceremony: At the Broken Bridge in Hangzhou, the snow stops; the bridge is not broken, only the snow melts early in the middle. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+The Broken Bridge is a folktale, set in China around the 12th century. It begins with an ordinary moment: At the Broken Bridge in Hangzhou, the snow stops; the bridge is not broken, only the snow melts early in the middle. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-To understand The Broken Bridge, begin with the rules of China: Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The Broken Bridge is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ Bai Suzhen meets Xu Xian here; she borrows his umbrella, and he turns back. One 
 
 ## IV
 
-Tellers of The Broken Bridge often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Broken Bridge often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Broken Bridge, there is a small concession, t
 
 ## VI
 
-The bridge remains, but the people are gone; tourists take photographs on it. Afterward, the world of The Broken Bridge goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Broken Bridge, the street keeps its name but not its meaning.
+The bridge remains, but the people are gone; tourists take photographs on it. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

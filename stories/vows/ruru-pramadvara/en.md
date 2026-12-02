@@ -2,11 +2,11 @@
 
 ## I
 
-In South Asia, in a period the sources leave deliberately vague, the story of The Serpent’s Vow begins with a small, ordinary moment. In the forest, Ruru sees Pramadvara lying among flowers; a snake has bitten her. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In South Asia, in a period the sources leave deliberately vague—this is the setting of The Serpent’s Vow, not a date in an archive. The narrative begins with a small moment: In the forest, Ruru sees Pramadvara lying among flowers; a snake has bitten her. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. That is the narrow door through which The Serpent’s Vow must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand The Serpent’s Vow, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ He offers half his life to bring her back; Death releases her, and they marry. A
 
 ## IV
 
-Tellers of The Serpent’s Vow often add one small object: a bracelet worn on the wrist. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Serpent’s Vow often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Serpent’s Vow, the turn is not a thunderclap. It is a small misalignmen
 
 ## VI
 
-Later he is turned into a snake, and she finds him again. Afterward, the world of The Serpent’s Vow goes on. Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Serpent’s Vow, the street keeps its name but not its meaning.
+Later he is turned into a snake, and she finds him again. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 12th century, in the Middle East and Persia, Shirin’s Tomb begins without ceremony: In the garden of Ctesiphon, a spring flows before Shirin’s tomb; she had it built in her lifetime. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In the Middle East and Persia, around the 12th century—this is the setting of Shirin’s Tomb, not a date in an archive. The narrative begins with a small moment: In the garden of Ctesiphon, a spring flows before Shirin’s tomb; she had it built in her lifetime. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand Shirin’s Tomb, begin with the rules of the Middle East and Persia: Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The world inside Shirin’s Tomb has rules, but they are the rules of a a poem, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ After Khusrow dies she sits there every day; after her son is killed, she dies t
 
 ## IV
 
-Tellers of Shirin’s Tomb often add one small object: a small brass box for spice. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Shirin’s Tomb often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In Shirin’s Tomb, the turn is not a thunderclap. It is a small misalignment, a
 
 ## VI
 
-They bury her by the spring; the water sounds like her voice. The place around Shirin’s Tomb does not pause: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Shirin’s Tomb, the street keeps its name but not its meaning.
+They bury her by the spring; the water sounds like her voice. The story does not explain everything. a line of poetry preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

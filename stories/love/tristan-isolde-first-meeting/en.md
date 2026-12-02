@@ -2,11 +2,11 @@
 
 ## I
 
-In Europe, around the 12th century, the story of The Golden Hair from Ireland begins with a small, ordinary moment. Tristan comes to Ireland to fetch Isolde for the King of Cornwall; a swallow has carried a strand of her golden hair. Ivy turns its leaves on the stone wall; church bells carry across the river. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In Europe, around the 12th century—this is the setting of The Golden Hair from Ireland, not a date in an archive. The narrative begins with a small moment: Tristan comes to Ireland to fetch Isolde for the King of Cornwall; a swallow has carried a strand of her golden hair. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand The Golden Hair from Ireland, begin with the rules of Europe: Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The Golden Hair from Ireland is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ He sees her on the shore and she heals his wound; he teaches her the harp, not t
 
 ## IV
 
-What keeps The Golden Hair from Ireland alive is often not the grand scene but a small thing later tellers add: a ring cut with a family crest. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Golden Hair from Ireland alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Golden Hair from Ireland, there is a small co
 
 ## VI
 
-On the ship home, a love potion binds them to each other for life. Afterward, the world of The Golden Hair from Ireland goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Golden Hair from Ireland, the street keeps its name but not its meaning.
+On the ship home, a love potion binds them to each other for life. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

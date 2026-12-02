@@ -2,11 +2,11 @@
 
 ## I
 
-The story of Peace by the Lake starts in the Americas around the 15th century. Nothing announces it: By a great lake in North America, Hiawatha meets Deganawida; Deganawida brings the law of peace. Reeds bend by the river; smoke rises from a wooden house. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+Peace by the Lake is a folktale, set in the Americas around the 15th century. It begins with an ordinary moment: By a great lake in North America, Hiawatha meets Deganawida; Deganawida brings the law of peace. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-The world around Peace by the Lake was not neutral. Indigenous kin networks collide with colonial law, while steamship tickets and customs forms decide who may stay. In such a world, friendship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Peace by the Lake begins there, not in feeling but in permission.
+Peace by the Lake is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ Hiawatha has lost his daughters, but still agrees to unite five nations; they bu
 
 ## IV
 
-Tellers of Peace by the Lake often add one small object: a patched cloth bag. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Peace by the Lake often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In Peace by the Lake, the turn is not a thunderclap. It is a small misalignment,
 
 ## VI
 
-The Iroquois Confederacy lasts beneath that tree for centuries. The place around Peace by the Lake does not pause: Someone lights a candle in a church; someone writes a name into an immigration register. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Peace by the Lake, the street keeps its name but not its meaning.
+The Iroquois Confederacy lasts beneath that tree for centuries. The story does not follow everyone afterward; it leaves the camera in that place. What a line in an immigration register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

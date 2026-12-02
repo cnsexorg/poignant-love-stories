@@ -2,11 +2,11 @@
 
 ## I
 
-In South Asia, around the 5th century, the story of The Bound Lover begins with a small, ordinary moment. In the palace of Ujjain, Princess Vasavadatta loves Udayana; her father promises her to another man. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+The Bound Lover is a play, set in South Asia around the 5th century. It begins with an ordinary moment: In the palace of Ujjain, Princess Vasavadatta loves Udayana; her father promises her to another man. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. That is the narrow door through which The Bound Lover must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand The Bound Lover, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She dresses as a man and rides out of the city; Udayana waits in the forest. Aft
 
 ## IV
 
-What keeps The Bound Lover alive is often not the grand scene but a small thing later tellers add: a bracelet worn on the wrist. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Bound Lover alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Bound Lover is quiet enough that no one recognizes it at the tim
 
 ## VI
 
-They marry; later he is captured by an enemy king, and she goes to rescue him. The place around The Bound Lover does not pause: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Bound Lover, the street keeps its name but not its meaning.
+They marry; later he is captured by an enemy king, and she goes to rescue him. Then the narrative closes the door quietly: a sung episode at a temple fair keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

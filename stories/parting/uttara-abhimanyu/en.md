@@ -2,11 +2,11 @@
 
 ## I
 
-In South Asia, in a period the sources leave deliberately vague, the story of The Boy in the Chariot begins with a small, ordinary moment. In the camp at Kurukshetra, Uttara fastens Abhimanyu’s armor; he is sixteen. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In South Asia, in a period the sources leave deliberately vague—this is the setting of The Boy in the Chariot, not a date in an archive. The narrative begins with a small moment: In the camp at Kurukshetra, Uttara fastens Abhimanyu’s armor; he is sixteen. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around The Boy in the Chariot was not neutral. Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Boy in the Chariot begins there, not in feeling but in permission.
+The world inside The Boy in the Chariot has rules, but they are the rules of a an epic, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ He charges into the enemy formation and is surrounded by six generals; his chari
 
 ## IV
 
-If one object is to be found in The Boy in the Chariot, later tellers often add a bracelet worn on the wrist. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Boy in the Chariot, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Boy in the Chariot is quiet enough that no one recognizes it at 
 
 ## VI
 
-Uttara waits for him; their child is not yet born. The place around The Boy in the Chariot does not pause: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Boy in the Chariot, the street keeps its name but not its meaning.
+Uttara waits for him; their child is not yet born. The story does not explain everything. a sung episode at a temple fair preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

@@ -2,11 +2,11 @@
 
 ## I
 
-In East Asia beyond China, around the 11th century, the story of The Thin Robe of Utsusemi begins with a small, ordinary moment. In the house of the Governor of Kii, Genji enters Utsusemi’s room; she is married, and refuses him. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In East Asia beyond China around the 11th century, The Thin Robe of Utsusemi begins to be told. It does not pretend to be a document: In the house of the Governor of Kii, Genji enters Utsusemi’s room; she is married, and refuses him. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-To understand The Thin Robe of Utsusemi, begin with the rules of East Asia beyond China: House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+To understand The Thin Robe of Utsusemi, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She flees to her husband’s province; he follows, and comes back with only a th
 
 ## IV
 
-What keeps The Thin Robe of Utsusemi alive is often not the grand scene but a small thing later tellers add: a folding fan. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Thin Robe of Utsusemi alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Thin Robe of Utsusemi, the turn is not a thunderclap. It is a small misal
 
 ## VI
 
-She becomes the one woman he can never have. Later, people found their own ways to put The Thin Robe of Utsusemi away: Someone sets a small stone in a temple; someone copies the story into a miscellany. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Thin Robe of Utsusemi, the street keeps its name but not its meaning.
+She becomes the one woman he can never have. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

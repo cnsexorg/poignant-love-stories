@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Butterfly Grave starts in China around the 4th century. Nothing announces it: At a grave in Ningbo, two butterflies rise from the grass; people say they are Liang Shanbo and Zhu Yingtai. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The Butterfly Grave is a folktale, set in China around the 4th century. It begins with an ordinary moment: At a grave in Ningbo, two butterflies rise from the grass; people say they are Liang Shanbo and Zhu Yingtai. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which The Butterfly Grave must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The Butterfly Grave is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ The grave is empty; when Zhu Yingtai jumped in, it opened and closed. One gestur
 
 ## IV
 
-Tellers of The Butterfly Grave often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Butterfly Grave often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Butterfly Grave is quiet enough that no one recognizes it at the
 
 ## VI
 
-Every spring students come and release paper butterflies. Afterward, the world of The Butterfly Grave goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Butterfly Grave, the street keeps its name but not its meaning.
+Every spring students come and release paper butterflies. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

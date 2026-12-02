@@ -2,11 +2,11 @@
 
 ## I
 
-In 1934, in the Americas, Tender Is the Night begins without ceremony: At a New York ball, Zelda sees Scott; he is in uniform, and she dances the highest. Reeds bend by the river; smoke rises from a wooden house. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In the Americas, in 1934—this is the setting of Tender Is the Night, not a date in an archive. The narrative begins with a small moment: At a New York ball, Zelda sees Scott; he is in uniform, and she dances the highest. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand Tender Is the Night, begin with the rules of the Americas: Indigenous kin networks collide with colonial law, while steamship tickets and customs forms decide who may stay. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The world inside Tender Is the Night has rules, but they are the rules of a a chapter of a novel, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ They marry, spend, and fight; she breaks down mentally, and he drinks. With that
 
 ## IV
 
-Tellers of Tender Is the Night often add one small object: a patched cloth bag. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Tender Is the Night often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in Tender Is the Night is quiet enough that no one recognizes it at the
 
 ## VI
 
-He puts her in his novels, she hides his manuscripts; they never divorce. Afterward, the world of Tender Is the Night goes on. Someone lights a candle in a church; someone writes a name into an immigration register. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Tender Is the Night, the street keeps its name but not its meaning.
+He puts her in his novels, she hides his manuscripts; they never divorce. The story does not explain everything. a line in an immigration register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

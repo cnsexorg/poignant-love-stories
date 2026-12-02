@@ -2,11 +2,11 @@
 
 ## I
 
-In a period the sources leave deliberately vague, in China, The Wall Came Down begins without ceremony: At the Great Wall, Meng Jiangnu comes with winter clothes for her husband; the laborers say he died inside the wall. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+The Wall Came Down is a folktale, set in China in a period the sources leave deliberately vague. It begins with an ordinary moment: At the Great Wall, Meng Jiangnu comes with winter clothes for her husband; the laborers say he died inside the wall. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-The world around The Wall Came Down was not neutral. Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Wall Came Down begins there, not in feeling but in permission.
+The Wall Came Down is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She sits at the foot of the wall and weeps for three days; a section collapses a
 
 ## IV
 
-Tellers of The Wall Came Down often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Wall Came Down often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Wall Came Down, the turn is not a thunderclap. It is a small misalignment
 
 ## VI
 
-She wraps the bones and carries them home. Later, people found their own ways to put The Wall Came Down away: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Wall Came Down, the street keeps its name but not its meaning.
+She wraps the bones and carries them home. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

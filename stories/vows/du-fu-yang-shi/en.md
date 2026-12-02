@@ -2,11 +2,11 @@
 
 ## I
 
-In 756, in China, A Night of Moonlight begins without ceremony: During the An Lushan rebellion, Du Fu is trapped in Chang’an; his wife and children are in Fuzhou. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+A Night of Moonlight is a poem, set in China in 756. It begins with an ordinary moment: During the An Lushan rebellion, Du Fu is trapped in Chang’an; his wife and children are in Fuzhou. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which A Night of Moonlight must pass. Kinship was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+A Night of Moonlight is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ He sees the moon and writes of her watching it alone; the children are too young
 
 ## IV
 
-Tellers of A Night of Moonlight often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of A Night of Moonlight often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In A Night of Moonlight, there is a small concession
 
 ## VI
 
-He imagines her standing so long that the night dew wets her hair. The place around A Night of Moonlight does not pause: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember A Night of Moonlight, the street keeps its name but not its meaning.
+He imagines her standing so long that the night dew wets her hair. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

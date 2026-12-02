@@ -2,11 +2,11 @@
 
 ## I
 
-In 1235, in Africa, The Griot’s Kora begins without ceremony: In a Malian courtyard, Sundiata cannot stand; Balla Fasseke is his griot. Dust rises from the red-earth road; the shadow of a baobab stretches long. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In Africa, in 1235—this is the setting of The Griot’s Kora, not a date in an archive. The narrative begins with a small moment: In a Malian courtyard, Sundiata cannot stand; Balla Fasseke is his griot. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand The Griot’s Kora, begin with the rules of Africa: Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. In that arrangement, friendship was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+To understand The Griot’s Kora, do not ask which dynasty it belongs to. Ask how it arranges friendship: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ Balla sings for him and teaches him to walk; Sundiata rises and takes back his k
 
 ## IV
 
-Tellers of The Griot’s Kora often add one small object: a calabash. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Griot’s Kora often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Griot’s Kora, there is a small concession, 
 
 ## VI
 
-Balla’s son keeps singing his story, and the singing lasts seven hundred years. The place around The Griot’s Kora does not pause: Someone sings his name at the funeral; someone works the story into a drum pattern. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Griot’s Kora, the street keeps its name but not its meaning.
+Balla’s son keeps singing his story, and the singing lasts seven hundred years. The story does not explain everything. a name inside a drum pattern preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

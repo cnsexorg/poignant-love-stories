@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Seven Cities of Hausa starts in Africa around the 9th century. Nothing announces it: At the well of Daura, Bayajidda comes from Baghdad; he kills the serpent in the well and marries Queen Daurama. Dust rises from the red-earth road; the shadow of a baobab stretches long. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In Africa around the 9th century, The Seven Cities of Hausa begins to be told. It does not pretend to be a document: At the well of Daura, Bayajidda comes from Baghdad; he kills the serpent in the well and marries Queen Daurama. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-To understand The Seven Cities of Hausa, begin with the rules of Africa: Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The Seven Cities of Hausa is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She gives him a share of the throne, but he has another wife; her seven sons lat
 
 ## IV
 
-Tellers of The Seven Cities of Hausa often add one small object: a calabash. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Seven Cities of Hausa often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Seven Cities of Hausa, the turn is not a thunderclap. It is a small misal
 
 ## VI
 
-When he leaves, she stands at the gate and does not follow. The place around The Seven Cities of Hausa does not pause: Someone sings his name at the funeral; someone works the story into a drum pattern. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Seven Cities of Hausa, the street keeps its name but not its meaning.
+When he leaves, she stands at the gate and does not follow. The story does not explain everything. a name inside a drum pattern preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

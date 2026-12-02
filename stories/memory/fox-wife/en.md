@@ -2,11 +2,11 @@
 
 ## I
 
-In East Asia beyond China, in a period the sources leave deliberately vague, the story of The Fox Wife begins with a small, ordinary moment. On a mountain road at night, a man sees a woman weeping; he takes her home. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+The Fox Wife is a folktale, set in East Asia beyond China in a period the sources leave deliberately vague. It begins with an ordinary moment: On a mountain road at night, a man sees a woman weeping; he takes her home. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-The world around The Fox Wife was not neutral. House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Fox Wife begins there, not in feeling but in permission.
+The Fox Wife is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She marries him and bears a child; neighbors say she turns into a fox at night. 
 
 ## IV
 
-Tellers of The Fox Wife often add one small object: a folding fan. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Fox Wife often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Fox Wife, there is a small concession, then a
 
 ## VI
 
-He looks and sees a fox combing its hair; when she notices, she leaves. The place around The Fox Wife does not pause: Someone sets a small stone in a temple; someone copies the story into a miscellany. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Fox Wife, the street keeps its name but not its meaning.
+He looks and sees a fox combing its hair; when she notices, she leaves. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

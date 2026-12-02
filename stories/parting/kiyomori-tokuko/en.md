@@ -2,11 +2,11 @@
 
 ## I
 
-In East Asia beyond China, in 1185, the story of The Ships of the Heike begins with a small, ordinary moment. On the sea at Dan-no-ura, the Heike ships are retreating; Taira no Tokuko holds the young emperor. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In East Asia beyond China, in 1185—this is the setting of The Ships of the Heike, not a date in an archive. The narrative begins with a small moment: On the sea at Dan-no-ura, the Heike ships are retreating; Taira no Tokuko holds the young emperor. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. That is the narrow door through which The Ships of the Heike must pass. Kinship was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The Ships of the Heike is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She hangs the sacred jewel on the child and says: there is a capital beneath the
 
 ## IV
 
-Tellers of The Ships of the Heike often add one small object: a folding fan. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Ships of the Heike often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Ships of the Heike, there is a small concessi
 
 ## VI
 
-She jumps with him; the waves close, and the ships keep burning. Later, people found their own ways to put The Ships of the Heike away: Someone sets a small stone in a temple; someone copies the story into a miscellany. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Ships of the Heike, the street keeps its name but not its meaning.
+She jumps with him; the waves close, and the ships keep burning. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

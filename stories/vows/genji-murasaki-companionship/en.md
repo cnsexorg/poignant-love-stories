@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 11th century, in East Asia beyond China, Murasaki’s Later Years begins without ceremony: In Kyoto, Genji and Murasaki live together for many years; he still visits other women. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In East Asia beyond China, around the 11th century—this is the setting of Murasaki’s Later Years, not a date in an archive. The narrative begins with a small moment: In Kyoto, Genji and Murasaki live together for many years; he still visits other women. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around Murasaki’s Later Years was not neutral. House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Murasaki’s Later Years begins there, not in feeling but in permission.
+The world inside Murasaki’s Later Years has rules, but they are the rules of a a chapter of a novel, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ She stops arguing and only straightens his sleeve when he leaves; when she falls
 
 ## IV
 
-If one object is to be found in Murasaki’s Later Years, later tellers often add a folding fan. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in Murasaki’s Later Years, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in Murasaki’s Later Years is quiet enough that no one recognizes it a
 
 ## VI
 
-After her death he sees the clothes she left and cries aloud for the first time. Afterward, the world of Murasaki’s Later Years goes on. Someone sets a small stone in a temple; someone copies the story into a miscellany. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Murasaki’s Later Years, the street keeps its name but not its meaning.
+After her death he sees the clothes she left and cries aloud for the first time. The story does not follow everyone afterward; it leaves the camera in that place. What an entry in a temple death register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

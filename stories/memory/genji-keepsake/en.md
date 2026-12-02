@@ -2,11 +2,11 @@
 
 ## I
 
-In East Asia beyond China, around the 11th century, the story of Murasaki’s Box begins with a small, ordinary moment. In a Kyoto storehouse, Genji opens Murasaki’s box; inside are her letters and a small robe. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In East Asia beyond China, around the 11th century—this is the setting of Murasaki’s Box, not a date in an archive. The narrative begins with a small moment: In a Kyoto storehouse, Genji opens Murasaki’s box; inside are her letters and a small robe. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand Murasaki’s Box, begin with the rules of East Asia beyond China: House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+Murasaki’s Box is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ He spreads the letters out and sorts them by date; her handwriting grows fainter
 
 ## IV
 
-What keeps Murasaki’s Box alive is often not the grand scene but a small thing later tellers add: a folding fan. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps Murasaki’s Box alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In Murasaki’s Box, the turn is not a thunderclap. It is a small misalignment, 
 
 ## VI
 
-He puts the box back and never opens it again. Later, people found their own ways to put Murasaki’s Box away: Someone sets a small stone in a temple; someone copies the story into a miscellany. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Murasaki’s Box, the street keeps its name but not its meaning.
+He puts the box back and never opens it again. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

@@ -2,11 +2,11 @@
 
 ## I
 
-In China, around the 9th century, the story of The Tale of Yingying begins with a small, ordinary moment. At the Pujiu Temple in Puzhou, Zhang Sheng sees Cui Yingying; rebels surround the temple, and he sends for help. Rain runs down the roof tiles; bamboo shadows move across the paper window. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In China around the 9th century, The Tale of Yingying begins to be told. It does not pretend to be a document: At the Pujiu Temple in Puzhou, Zhang Sheng sees Cui Yingying; rebels surround the temple, and he sends for help. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around The Tale of Yingying was not neutral. Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Tale of Yingying begins there, not in feeling but in permission.
+The world inside The Tale of Yingying has rules, but they are the rules of a a chapter of a novel, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ Lady Cui makes them brother and sister; he writes love poems, Hongniang carries 
 
 ## IV
 
-If one object is to be found in The Tale of Yingying, later tellers often add a locked wooden box. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Tale of Yingying, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Tale of Yingying, there is a small concession
 
 ## VI
 
-He goes to the capital, fails the exam, calls her a dangerous beauty, marries another, and she marries another. The place around The Tale of Yingying does not pause: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Tale of Yingying, the street keeps its name but not its meaning.
+He goes to the capital, fails the exam, calls her a dangerous beauty, marries another, and she marries another. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

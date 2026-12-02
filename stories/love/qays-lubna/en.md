@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 7th century, in the Middle East and Persia, Lubna in the Desert begins without ceremony: Qays loves Lubna, but she marries another man; every day he rides to her door and recites a poem. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In the Middle East and Persia, around the 7th century—this is the setting of Lubna in the Desert, not a date in an archive. The narrative begins with a small moment: Qays loves Lubna, but she marries another man; every day he rides to her door and recites a poem. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around Lubna in the Desert was not neutral. Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Lubna in the Desert begins there, not in feeling but in permission.
+Lubna in the Desert is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ Her husband hears him and lets him come in to sit; he sits and looks at her. One
 
 ## IV
 
-What keeps Lubna in the Desert alive is often not the grand scene but a small thing later tellers add: a small brass box for spice. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps Lubna in the Desert alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In Lubna in the Desert, the turn is not a thunderclap. It is a small misalignmen
 
 ## VI
 
-After he dies, people find a lock of her hair under his pillow. Afterward, the world of Lubna in the Desert goes on. Someone leaves them a garden in a poem; someone tells the story to a passing caravan. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Lubna in the Desert, the street keeps its name but not its meaning.
+After he dies, people find a lock of her hair under his pillow. The story does not follow everyone afterward; it leaves the camera in that place. What a line of poetry preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

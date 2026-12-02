@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 13th century, in China, The Promise in the Western Wing begins without ceremony: At the Pujiu Temple, Zhang Sheng sees Cui Yingying; rebels surround the temple, and Lady Cui promises her to whoever saves them. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+The Promise in the Western Wing is a play, set in China around the 13th century. It begins with an ordinary moment: At the Pujiu Temple, Zhang Sheng sees Cui Yingying; rebels surround the temple, and Lady Cui promises her to whoever saves them. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-To understand The Promise in the Western Wing, begin with the rules of China: Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The world inside The Promise in the Western Wing has rules, but they are the rules of a a play, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ Zhang Sheng writes to General White Horse; Lady Cui then says Yingying is alread
 
 ## IV
 
-What keeps The Promise in the Western Wing alive is often not the grand scene but a small thing later tellers add: a locked wooden box. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Promise in the Western Wing alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Promise in the Western Wing, there is a small
 
 ## VI
 
-Hongniang helps them meet; Zhang Sheng goes to the capital, wins first place, and returns to marry her. The place around The Promise in the Western Wing does not pause: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Promise in the Western Wing, the street keeps its name but not its meaning.
+Hongniang helps them meet; Zhang Sheng goes to the capital, wins first place, and returns to marry her. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

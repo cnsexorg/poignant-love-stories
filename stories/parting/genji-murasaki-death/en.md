@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 11th century, in East Asia beyond China, The Last Rites begins without ceremony: In a Kyoto room, Murasaki is gravely ill; Genji sits by her bed, holding her hand. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In East Asia beyond China, around the 11th century—this is the setting of The Last Rites, not a date in an archive. The narrative begins with a small moment: In a Kyoto room, Murasaki is gravely ill; Genji sits by her bed, holding her hand. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. That is the narrow door through which The Last Rites must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The Last Rites is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She asks him not to look, saying she is no longer beautiful; he stays until her 
 
 ## IV
 
-What keeps The Last Rites alive is often not the grand scene but a small thing later tellers add: a folding fan. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Last Rites alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Last Rites is quiet enough that no one recognizes it at the time
 
 ## VI
 
-After her death he smells the incense on her clothes and thinks she is still in the next room. Afterward, the world of The Last Rites goes on. Someone sets a small stone in a temple; someone copies the story into a miscellany. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Last Rites, the street keeps its name but not its meaning.
+After her death he smells the incense on her clothes and thinks she is still in the next room. The story does not follow everyone afterward; it leaves the camera in that place. What an entry in a temple death register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

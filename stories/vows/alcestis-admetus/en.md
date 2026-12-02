@@ -2,11 +2,11 @@
 
 ## I
 
-In a period the sources leave deliberately vague, in Europe, The Queen Who Died Instead begins without ceremony: In Thessaly, Admetus may live if someone dies in his place; his parents refuse, and his wife Alcestis steps forward. Ivy turns its leaves on the stone wall; church bells carry across the river. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+The Queen Who Died Instead is a play, set in Europe in a period the sources leave deliberately vague. It begins with an ordinary moment: In Thessaly, Admetus may live if someone dies in his place; his parents refuse, and his wife Alcestis steps forward. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-The world around The Queen Who Died Instead was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, kinship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Queen Who Died Instead begins there, not in feeling but in permission.
+The Queen Who Died Instead is a play, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She dies, and he regrets it; Heracles, visiting as a guest, goes down to the und
 
 ## IV
 
-Tellers of The Queen Who Died Instead often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Queen Who Died Instead often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Queen Who Died Instead, the turn is not a thunderclap. It is a small misa
 
 ## VI
 
-When she returns she does not speak; he reaches for her, and she steps back. Later, people found their own ways to put The Queen Who Died Instead away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Queen Who Died Instead, the street keeps its name but not its meaning.
+When she returns she does not speak; he reaches for her, and she steps back. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a parish register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

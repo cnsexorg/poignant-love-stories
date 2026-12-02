@@ -2,11 +2,11 @@
 
 ## I
 
-In 1812, in Europe, The Promise in the Well begins without ceremony: At the castle well, the princess’s golden ball falls into the water; a frog says he will fetch it if she lets him come home with her. Ivy turns its leaves on the stone wall; church bells carry across the river. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In Europe in 1812, The Promise in the Well begins to be told. It does not pretend to be a document: At the castle well, the princess’s golden ball falls into the water; a frog says he will fetch it if she lets him come home with her. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-To understand The Promise in the Well, begin with the rules of Europe: Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The world inside The Promise in the Well has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ She agrees, takes the ball, and runs; the frog follows to the palace and knocks.
 
 ## IV
 
-If one object is to be found in The Promise in the Well, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Promise in the Well, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Promise in the Well is quiet enough that no one recognizes it at
 
 ## VI
 
-She refuses to open; the king says a promise must be kept; she throws the frog against the wall, and he becomes a prince. The place around The Promise in the Well does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Promise in the Well, the street keeps its name but not its meaning.
+She refuses to open; the king says a promise must be kept; she throws the frog against the wall, and he becomes a prince. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

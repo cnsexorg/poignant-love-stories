@@ -2,11 +2,11 @@
 
 ## I
 
-In 1677, in China, Drinking Water begins without ceremony: In a Beijing courtyard, Nalan Xingde writes by lamplight; his wife Lu has just died. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In China in 1677, Drinking Water begins to be told. It does not pretend to be a document: In a Beijing courtyard, Nalan Xingde writes by lamplight; his wife Lu has just died. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around Drinking Water was not neutral. Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Drinking Water begins there, not in feeling but in permission.
+To understand Drinking Water, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ He writes of her figure in the corridor, of “then I thought it ordinary”; he
 
 ## IV
 
-Tellers of Drinking Water often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Drinking Water often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In Drinking Water, the turn is not a thunderclap. It is a small misalignment, a 
 
 ## VI
 
-He dies at thirty-one; the poems remain, known as Drinking Water. The place around Drinking Water does not pause: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Drinking Water, the street keeps its name but not its meaning.
+He dies at thirty-one; the poems remain, known as Drinking Water. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

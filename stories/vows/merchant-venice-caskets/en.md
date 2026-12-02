@@ -2,11 +2,11 @@
 
 ## I
 
-In 1596, in Europe, The Three Caskets begins without ceremony: In Belmont, Portia’s father leaves a will: whoever chooses the right one of three caskets wins her. Ivy turns its leaves on the stone wall; church bells carry across the river. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In Europe, in 1596—this is the setting of The Three Caskets, not a date in an archive. The narrative begins with a small moment: In Belmont, Portia’s father leaves a will: whoever chooses the right one of three caskets wins her. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand The Three Caskets, begin with the rules of Europe: Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+To understand The Three Caskets, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ The Prince of Morocco chooses gold, the Prince of Aragon silver; Bassanio choose
 
 ## IV
 
-What keeps The Three Caskets alive is often not the grand scene but a small thing later tellers add: a ring cut with a family crest. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Three Caskets alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Three Caskets is quiet enough that no one recognizes it at the t
 
 ## VI
 
-He chooses rightly, because her father knew that a man who chooses lead will not look only at the surface. Afterward, the world of The Three Caskets goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Three Caskets, the street keeps its name but not its meaning.
+He chooses rightly, because her father knew that a man who chooses lead will not look only at the surface. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

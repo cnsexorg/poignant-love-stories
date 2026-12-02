@@ -2,11 +2,11 @@
 
 ## I
 
-In a period the sources leave deliberately vague, in South Asia, The Line of the Pandavas begins without ceremony: In Hastinapura, Arjuna’s grandson is lifted onto the throne; he is still a child. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In South Asia, in a period the sources leave deliberately vague—this is the setting of The Line of the Pandavas, not a date in an archive. The narrative begins with a small moment: In Hastinapura, Arjuna’s grandson is lifted onto the throne; he is still a child. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around The Line of the Pandavas was not neutral. Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In such a world, kinship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Line of the Pandavas begins there, not in feeling but in permission.
+The Line of the Pandavas is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ After the great war, only this descendant of the Pandavas remains; his name is P
 
 ## IV
 
-What keeps The Line of the Pandavas alive is often not the grand scene but a small thing later tellers add: a bracelet worn on the wrist. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Line of the Pandavas alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Line of the Pandavas is quiet enough that no one recognizes it a
 
 ## VI
 
-When he grows up, he hears the story of the war and asks how his father died. Later, people found their own ways to put The Line of the Pandavas away: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Line of the Pandavas, the street keeps its name but not its meaning.
+When he grows up, he hears the story of the war and asks how his father died. Then the narrative closes the door quietly: a sung episode at a temple fair keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

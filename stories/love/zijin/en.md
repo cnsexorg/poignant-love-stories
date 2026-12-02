@@ -2,11 +2,11 @@
 
 ## I
 
-In the 6th century BCE, in China, Waiting at the City Gate begins without ceremony: At the city gate, a woman waits for her lover; she walks back and forth, her jade pendants sounding in the wind. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+Waiting at the City Gate is a poem, set in China in the 6th century BCE. It begins with an ordinary moment: At the city gate, a woman waits for her lover; she walks back and forth, her jade pendants sounding in the wind. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which Waiting at the City Gate must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand Waiting at the City Gate, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She hears a sound and turns, but the street is empty; one day without him feels 
 
 ## IV
 
-If one object is to be found in Waiting at the City Gate, later tellers often add a locked wooden box. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in Waiting at the City Gate, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ In Waiting at the City Gate, the turn is not a thunderclap. It is a small misali
 
 ## VI
 
-The poem has no ending; it leaves only a figure who will not leave. Later, people found their own ways to put Waiting at the City Gate away: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Waiting at the City Gate, the street keeps its name but not its meaning.
+The poem has no ending; it leaves only a figure who will not leave. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

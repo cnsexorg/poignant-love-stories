@@ -2,11 +2,11 @@
 
 ## I
 
-In Europe, in 1879, the story of The Door Closing begins with a small, ordinary moment. In a Christiania drawing room, Nora puts her wedding ring on the table; Torvald asks whether she will leave the children. Ivy turns its leaves on the stone wall; church bells carry across the river. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In Europe, in 1879—this is the setting of The Door Closing, not a date in an archive. The narrative begins with a small moment: In a Christiania drawing room, Nora puts her wedding ring on the table; Torvald asks whether she will leave the children. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand The Door Closing, begin with the rules of Europe: Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In that arrangement, selfhood was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The world inside The Door Closing has rules, but they are the rules of a a play, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. selfhood is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ She says she must first become a human being; she picks up her bag and walks out
 
 ## IV
 
-What keeps The Door Closing alive is often not the grand scene but a small thing later tellers add: a ring cut with a family crest. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Door Closing alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Door Closing, the turn is not a thunderclap. It is a small misalignment, 
 
 ## VI
 
-The door closes downstairs; the whole house hears it. The place around The Door Closing does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Door Closing, the street keeps its name but not its meaning.
+The door closes downstairs; the whole house hears it. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

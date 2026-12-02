@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Wedding of Lady Aoi starts in East Asia beyond China around the 11th century. Nothing announces it: At the wedding in Kyoto, Genji sits beside Lady Aoi; she is four years older and higher in rank. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In East Asia beyond China around the 11th century, The Wedding of Lady Aoi begins to be told. It does not pretend to be a document: At the wedding in Kyoto, Genji sits beside Lady Aoi; she is four years older and higher in rank. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-To understand The Wedding of Lady Aoi, begin with the rules of East Asia beyond China: House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The Wedding of Lady Aoi is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ Neither will speak first; after the wedding they behave like two guests. After t
 
 ## IV
 
-What keeps The Wedding of Lady Aoi alive is often not the grand scene but a small thing later tellers add: a folding fan. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Wedding of Lady Aoi alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Wedding of Lady Aoi, the turn is not a thunderclap. It is a small misalig
 
 ## VI
 
-She dies after childbirth, and only then does he realize he was waiting for her to speak. Later, people found their own ways to put The Wedding of Lady Aoi away: Someone sets a small stone in a temple; someone copies the story into a miscellany. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Wedding of Lady Aoi, the street keeps its name but not its meaning.
+She dies after childbirth, and only then does he realize he was waiting for her to speak. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

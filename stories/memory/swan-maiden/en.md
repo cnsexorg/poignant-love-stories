@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Swan Maiden starts in Europe in a period the sources leave deliberately vague. Nothing announces it: By a northern lake, a hunter sees seven swans turn into women; they bathe in the water. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The Swan Maiden is a folktale, set in Europe in a period the sources leave deliberately vague. It begins with an ordinary moment: By a northern lake, a hunter sees seven swans turn into women; they bathe in the water. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-The world around The Swan Maiden was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Swan Maiden begins there, not in feeling but in permission.
+The world inside The Swan Maiden has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ He hides one feathered robe; the youngest swan cannot find it and stays to marry
 
 ## IV
 
-If one object is to be found in The Swan Maiden, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Swan Maiden, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Swan Maiden, there is a small concession, the
 
 ## VI
 
-Years later she finds the robe and flies away; he reaches the lake and sees only a swan. The place around The Swan Maiden does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Swan Maiden, the street keeps its name but not its meaning.
+Years later she finds the robe and flies away; he reaches the lake and sees only a swan. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

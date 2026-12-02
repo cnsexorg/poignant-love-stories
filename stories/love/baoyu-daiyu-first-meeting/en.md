@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 18th century, in China, Baoyu and Daiyu Meet begins without ceremony: In the flower hall of the Rong mansion, Baoyu lifts the curtain and sees a cousin he has never met. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+Baoyu and Daiyu Meet is a chapter of a novel, set in China around the 18th century. It begins with an ordinary moment: In the flower hall of the Rong mansion, Baoyu lifts the curtain and sees a cousin he has never met. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which Baoyu and Daiyu Meet must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+To understand Baoyu and Daiyu Meet, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ He says he has met her before, asks whether she has a jade, and when she says no
 
 ## IV
 
-Tellers of Baoyu and Daiyu Meet often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Baoyu and Daiyu Meet often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In Baoyu and Daiyu Meet, the turn is not a thunderclap. It is a small misalignme
 
 ## VI
 
-That piece of jade becomes the beginning of a lifetime of quarrels, tests, and attachment. Afterward, the world of Baoyu and Daiyu Meet goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Baoyu and Daiyu Meet, the street keeps its name but not its meaning.
+That piece of jade becomes the beginning of a lifetime of quarrels, tests, and attachment. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

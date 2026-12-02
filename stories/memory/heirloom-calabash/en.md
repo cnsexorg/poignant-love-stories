@@ -2,11 +2,11 @@
 
 ## I
 
-In Africa, in a period the sources leave deliberately vague, the story of The Calabash begins with a small, ordinary moment. In a village house, a grandmother gives an old calabash to her granddaughter; inside is her mother’s first milk tooth. Dust rises from the red-earth road; the shadow of a baobab stretches long. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+The Calabash is a folktale, set in Africa in a period the sources leave deliberately vague. It begins with an ordinary moment: In a village house, a grandmother gives an old calabash to her granddaughter; inside is her mother’s first milk tooth. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-To understand The Calabash, begin with the rules of Africa: Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. In that arrangement, kinship was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The world inside The Calabash has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. kinship is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ The calabash has passed through seven generations; each adds something: a seed, 
 
 ## IV
 
-What keeps The Calabash alive is often not the grand scene but a small thing later tellers add: a calabash. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Calabash alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Calabash, there is a small concession, then a
 
 ## VI
 
-The granddaughter later takes it to the city; she opens it and smells the earth of the village. The place around The Calabash does not pause: Someone sings his name at the funeral; someone works the story into a drum pattern. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Calabash, the street keeps its name but not its meaning.
+The granddaughter later takes it to the city; she opens it and smells the earth of the village. Then the narrative closes the door quietly: a name inside a drum pattern keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

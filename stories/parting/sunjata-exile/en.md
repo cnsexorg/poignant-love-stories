@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Exile of the Lion starts in Africa in 1235. Nothing announces it: Outside the gates of Mali, Sogolon carries Sundiata on her back; they have been driven from the palace. Dust rises from the red-earth road; the shadow of a baobab stretches long. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The Exile of the Lion is an epic, set in Africa in 1235. It begins with an ordinary moment: Outside the gates of Mali, Sogolon carries Sundiata on her back; they have been driven from the palace. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-To understand The Exile of the Lion, begin with the rules of Africa: Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. In that arrangement, kinship was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+To understand The Exile of the Lion, do not ask which dynasty it belongs to. Ask how it arranges kinship: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She works in strange villages while her son cannot stand; she tells him he is a 
 
 ## IV
 
-What keeps The Exile of the Lion alive is often not the grand scene but a small thing later tellers add: a calabash. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Exile of the Lion alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Exile of the Lion, the turn is not a thunderclap. It is a small misalignm
 
 ## VI
 
-Years later he rises and walks back to Mali; the gates open for him. Later, people found their own ways to put The Exile of the Lion away: Someone sings his name at the funeral; someone works the story into a drum pattern. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Exile of the Lion, the street keeps its name but not its meaning.
+Years later he rises and walks back to Mali; the gates open for him. Then the narrative closes the door quietly: a name inside a drum pattern keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

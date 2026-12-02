@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Son’s Blade starts in the Middle East and Persia around the 12th century. Nothing announces it: In Ctesiphon, the son of Khusrow and Shirin grows up; his gaze at his father grows colder. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The Son’s Blade is a poem, set in the Middle East and Persia around the 12th century. It begins with an ordinary moment: In Ctesiphon, the son of Khusrow and Shirin grows up; his gaze at his father grows colder. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-The world around The Son’s Blade was not neutral. Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In such a world, kinship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Son’s Blade begins there, not in feeling but in permission.
+The world inside The Son’s Blade has rules, but they are the rules of a a poem, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. kinship is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ He stages a coup and shuts his father in a dungeon; Khusrow says, I taught you t
 
 ## IV
 
-Tellers of The Son’s Blade often add one small object: a small brass box for spice. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Son’s Blade often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Son’s Blade is quiet enough that no one recognizes it at the t
 
 ## VI
 
-The son kills the father and is soon killed himself; Shirin sits between two graves. The place around The Son’s Blade does not pause: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Son’s Blade, the street keeps its name but not its meaning.
+The son kills the father and is soon killed himself; Shirin sits between two graves. Then the narrative closes the door quietly: a line of poetry keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

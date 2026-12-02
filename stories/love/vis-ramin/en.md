@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 11th century, in the Middle East and Persia, Vis and Ramin begins without ceremony: In the Persian court, Vis is betrothed to the old king Mobad; she sees the young Ramin. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In the Middle East and Persia, around the 11th century—this is the setting of Vis and Ramin, not a date in an archive. The narrative begins with a small moment: In the Persian court, Vis is betrothed to the old king Mobad; she sees the young Ramin. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. That is the narrow door through which Vis and Ramin must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The world inside Vis and Ramin has rules, but they are the rules of a a poem, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ They become lovers, Ramin is exiled, and Vis waits in the palace until her hair 
 
 ## IV
 
-What keeps Vis and Ramin alive is often not the grand scene but a small thing later tellers add: a small brass box for spice. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps Vis and Ramin alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In Vis and Ramin, the turn is not a thunderclap. It is a small misalignment, a s
 
 ## VI
 
-When he returns, they are no longer young. The place around Vis and Ramin does not pause: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Vis and Ramin, the street keeps its name but not its meaning.
+When he returns, they are no longer young. The story does not explain everything. a line of poetry preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

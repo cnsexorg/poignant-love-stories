@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 12th century, in the Middle East and Persia, The Portrait on the Rock begins without ceremony: Farhad is cutting stone at Mount Bisutun when he sees a portrait of Shirin on the rock. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+The Portrait on the Rock is a poem, set in the Middle East and Persia around the 12th century. It begins with an ordinary moment: Farhad is cutting stone at Mount Bisutun when he sees a portrait of Shirin on the rock. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-To understand The Portrait on the Rock, begin with the rules of the Middle East and Persia: Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The Portrait on the Rock is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ He falls in love with the painted face and goes to ask for her hand; Khusrow tel
 
 ## IV
 
-Tellers of The Portrait on the Rock often add one small object: a small brass box for spice. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Portrait on the Rock often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Portrait on the Rock, there is a small conces
 
 ## VI
 
-He cuts for years, and dies at last because of a false letter. The place around The Portrait on the Rock does not pause: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Portrait on the Rock, the street keeps its name but not its meaning.
+He cuts for years, and dies at last because of a false letter. Then the narrative closes the door quietly: a line of poetry keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

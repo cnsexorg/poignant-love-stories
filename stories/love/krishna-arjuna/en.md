@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Charioteer at Kurukshetra starts in South Asia in a period the sources leave deliberately vague. Nothing announces it: At Kurukshetra, Arjuna sees his relatives across the field and lays down his bow; Krishna drives his chariot. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In South Asia, in a period the sources leave deliberately vague—this is the setting of The Charioteer at Kurukshetra, not a date in an archive. The narrative begins with a small moment: At Kurukshetra, Arjuna sees his relatives across the field and lays down his bow; Krishna drives his chariot. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand The Charioteer at Kurukshetra, begin with the rules of South Asia: Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In that arrangement, friendship was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The world inside The Charioteer at Kurukshetra has rules, but they are the rules of a an epic, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. friendship is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ Krishna speaks the Bhagavad Gita: the fight is your duty, not your desire. One g
 
 ## IV
 
-What keeps The Charioteer at Kurukshetra alive is often not the grand scene but a small thing later tellers add: a bracelet worn on the wrist. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Charioteer at Kurukshetra alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Charioteer at Kurukshetra is quiet enough that no one recognizes
 
 ## VI
 
-Arjuna takes up his bow again; the conversation becomes India’s most important religious text. Later, people found their own ways to put The Charioteer at Kurukshetra away: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Charioteer at Kurukshetra, the street keeps its name but not its meaning.
+Arjuna takes up his bow again; the conversation becomes India’s most important religious text. The story does not explain everything. a sung episode at a temple fair preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

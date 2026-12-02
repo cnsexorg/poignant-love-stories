@@ -2,11 +2,11 @@
 
 ## I
 
-In East Asia beyond China, around the 10th century, the story of Five Impossible Gifts begins with a small, ordinary moment. In the bamboo cutter’s house, Kaguya-hime tells five suitors: bring me the treasures I name, and I will marry you. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In East Asia beyond China, around the 10th century—this is the setting of Five Impossible Gifts, not a date in an archive. The narrative begins with a small moment: In the bamboo cutter’s house, Kaguya-hime tells five suitors: bring me the treasures I name, and I will marry you. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand Five Impossible Gifts, begin with the rules of East Asia beyond China: House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+Five Impossible Gifts is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ They bring a false Buddha’s bowl, a false jeweled branch, a false fire-rat rob
 
 ## IV
 
-Tellers of Five Impossible Gifts often add one small object: a folding fan. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Five Impossible Gifts often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In Five Impossible Gifts, there is a small concessio
 
 ## VI
 
-At last she returns to the moon and marries no one. Later, people found their own ways to put Five Impossible Gifts away: Someone sets a small stone in a temple; someone copies the story into a miscellany. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Five Impossible Gifts, the street keeps its name but not its meaning.
+At last she returns to the moon and marries no one. The story does not follow everyone afterward; it leaves the camera in that place. What an entry in a temple death register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

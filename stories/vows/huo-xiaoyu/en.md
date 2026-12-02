@@ -2,11 +2,11 @@
 
 ## I
 
-Around the 9th century, in China, The Tale of Huo Xiaoyu begins without ceremony: In a Chang’an courtesan house, Huo Xiaoyu sees Li Yi; he is young, writes poetry, and claims the Longxi Li lineage. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In China, around the 9th century—this is the setting of The Tale of Huo Xiaoyu, not a date in an archive. The narrative begins with a small moment: In a Chang’an courtesan house, Huo Xiaoyu sees Li Yi; he is young, writes poetry, and claims the Longxi Li lineage. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around The Tale of Huo Xiaoyu was not neutral. Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Tale of Huo Xiaoyu begins there, not in feeling but in permission.
+To understand The Tale of Huo Xiaoyu, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ They live together, and he swears never to leave her; at home his mother betroth
 
 ## IV
 
-What keeps The Tale of Huo Xiaoyu alive is often not the grand scene but a small thing later tellers add: a locked wooden box. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Tale of Huo Xiaoyu alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Tale of Huo Xiaoyu, the turn is not a thunderclap. It is a small misalign
 
 ## VI
 
-Xiaoyu falls ill, and Li Yi dares not visit; after her death, every wife he takes seems to cast her shadow. Afterward, the world of The Tale of Huo Xiaoyu goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Tale of Huo Xiaoyu, the street keeps its name but not its meaning.
+Xiaoyu falls ill, and Li Yi dares not visit; after her death, every wife he takes seems to cast her shadow. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

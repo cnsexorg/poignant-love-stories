@@ -2,11 +2,11 @@
 
 ## I
 
-In the Middle East and Persia, in 2100, the story of The Friend of Uruk begins with a small, ordinary moment. Below the walls of Uruk, Gilgamesh sends a temple priestess to tame Enkidu; Enkidu comes in from the wild. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In the Middle East and Persia, in 2100—this is the setting of The Friend of Uruk, not a date in an archive. The narrative begins with a small moment: Below the walls of Uruk, Gilgamesh sends a temple priestess to tame Enkidu; Enkidu comes in from the wild. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. That is the narrow door through which The Friend of Uruk must pass. Friendship was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The world inside The Friend of Uruk has rules, but they are the rules of a an epic, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. friendship is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ They wrestle, become friends, kill Humbaba, and offend a goddess together. With 
 
 ## IV
 
-If one object is to be found in The Friend of Uruk, later tellers often add a small brass box for spice. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Friend of Uruk, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Friend of Uruk, the turn is not a thunderclap. It is a small misalignment
 
 ## VI
 
-Enkidu dies, and Gilgamesh fears death for the first time. Afterward, the world of The Friend of Uruk goes on. Someone leaves them a garden in a poem; someone tells the story to a passing caravan. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember The Friend of Uruk, the street keeps its name but not its meaning.
+Enkidu dies, and Gilgamesh fears death for the first time. The story does not follow everyone afterward; it leaves the camera in that place. What a line of poetry preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

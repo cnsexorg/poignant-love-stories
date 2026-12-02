@@ -2,11 +2,11 @@
 
 ## I
 
-In the Middle East and Persia, in a period the sources leave deliberately vague, the story of Rachel Weeps begins with a small, ordinary moment. On the road to Ramah, Rachel’s tomb stands by the way; her children are led past it into exile. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In the Middle East and Persia, in a period the sources leave deliberately vague—this is the setting of Rachel Weeps, not a date in an archive. The narrative begins with a small moment: On the road to Ramah, Rachel’s tomb stands by the way; her children are led past it into exile. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around Rachel Weeps was not neutral. Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In such a world, kinship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Rachel Weeps begins there, not in feeling but in permission.
+To understand Rachel Weeps, do not ask which dynasty it belongs to. Ask how it arranges kinship: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She weeps in the earth and will not be comforted, because her children are gone.
 
 ## IV
 
-Tellers of Rachel Weeps often add one small object: a small brass box for spice. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of Rachel Weeps often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In Rachel Weeps, the turn is not a thunderclap. It is a small misalignment, a se
 
 ## VI
 
-The prophet says they will return; she goes on weeping. Later, people found their own ways to put Rachel Weeps away: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Rachel Weeps, the street keeps its name but not its meaning.
+The prophet says they will return; she goes on weeping. The story does not follow everyone afterward; it leaves the camera in that place. What a line of poetry preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

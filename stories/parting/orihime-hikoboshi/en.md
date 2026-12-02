@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Bridge of the Seventh Night starts in East Asia beyond China in a period the sources leave deliberately vague. Nothing announces it: By the river of heaven, the Weaver weaves and the Cowherd tends cattle; they see each other across the water. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In East Asia beyond China in a period the sources leave deliberately vague, The Bridge of the Seventh Night begins to be told. It does not pretend to be a document: By the river of heaven, the Weaver weaves and the Cowherd tends cattle; they see each other across the water. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around The Bridge of the Seventh Night was not neutral. House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Bridge of the Seventh Night begins there, not in feeling but in permission.
+The world inside The Bridge of the Seventh Night has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ They marry and stop working; the Heavenly Emperor separates them and allows one 
 
 ## IV
 
-What keeps The Bridge of the Seventh Night alive is often not the grand scene but a small thing later tellers add: a folding fan. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Bridge of the Seventh Night alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Bridge of the Seventh Night, there is a small
 
 ## VI
 
-That night magpies build a bridge; if it rains, the bridge cannot form. Later, people found their own ways to put The Bridge of the Seventh Night away: Someone sets a small stone in a temple; someone copies the story into a miscellany. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Bridge of the Seventh Night, the street keeps its name but not its meaning.
+That night magpies build a bridge; if it rains, the bridge cannot form. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

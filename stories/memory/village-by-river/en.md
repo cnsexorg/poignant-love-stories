@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Village by the River starts in South Asia around the 20th century. Nothing announces it: By a river in Bengal, an old man sits at the ferry; he says the village across the water used to be ours too. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In South Asia around the 20th century, The Village by the River begins to be told. It does not pretend to be a document: By a river in Bengal, an old man sits at the ferry; he says the village across the water used to be ours too. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around The Village by the River was not neutral. Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In such a world, homeland was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Village by the River begins there, not in feeling but in permission.
+To understand The Village by the River, do not ask which dynasty it belongs to. Ask how it arranges homeland: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ After Partition the river became a border; his daughter married on the other sid
 
 ## IV
 
-Tellers of The Village by the River often add one small object: a bracelet worn on the wrist. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Village by the River often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Village by the River, there is a small conces
 
 ## VI
 
-Every day he sits at the ferry for a while and watches the boats. Later, people found their own ways to put The Village by the River away: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Village by the River, the street keeps its name but not its meaning.
+Every day he sits at the ferry for a while and watches the boats. The story does not explain everything. a sung episode at a temple fair preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

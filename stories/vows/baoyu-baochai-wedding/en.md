@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Golden and Jade Match starts in China around the 18th century. Nothing announces it: In the Rong mansion’s wedding hall, Baoyu thinks Daiyu is under the veil; he lifts it, smiling. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The Golden and Jade Match is a chapter of a novel, set in China around the 18th century. It begins with an ordinary moment: In the Rong mansion’s wedding hall, Baoyu thinks Daiyu is under the veil; he lifts it, smiling. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-To understand The Golden and Jade Match, begin with the rules of China: Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The Golden and Jade Match is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ It is Baochai; in the Xiaoxiang Lodge, Daiyu burns her poems and dies coughing b
 
 ## IV
 
-If one object is to be found in The Golden and Jade Match, later tellers often add a locked wooden box. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Golden and Jade Match, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Golden and Jade Match, there is a small conce
 
 ## VI
 
-Baoyu walks out of the hall and sees red everywhere. Later, people found their own ways to put The Golden and Jade Match away: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Golden and Jade Match, the street keeps its name but not its meaning.
+Baoyu walks out of the hall and sees red everywhere. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

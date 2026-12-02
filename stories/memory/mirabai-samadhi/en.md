@@ -2,11 +2,11 @@
 
 ## I
 
-The story of Mirabai’s Samadhi starts in South Asia around the 16th century. Nothing announces it: In a temple at Dwarka, a lute lies before Mirabai’s shrine; no one knows where she is buried. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+Mirabai’s Samadhi is a poem, set in South Asia around the 16th century. It begins with an ordinary moment: In a temple at Dwarka, a lute lies before Mirabai’s shrine; no one knows where she is buried. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-To understand Mirabai’s Samadhi, begin with the rules of South Asia: Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In that arrangement, devotion was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+To understand Mirabai’s Samadhi, do not ask which dynasty it belongs to. Ask how it arranges devotion: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ Legend says she walked into the temple and disappeared before the image; only an
 
 ## IV
 
-What keeps Mirabai’s Samadhi alive is often not the grand scene but a small thing later tellers add: a bracelet worn on the wrist. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps Mirabai’s Samadhi alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In Mirabai’s Samadhi, the turn is not a thunderclap. It is a small misalignmen
 
 ## VI
 
-Every day someone sings her songs there. The place around Mirabai’s Samadhi does not pause: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Mirabai’s Samadhi, the street keeps its name but not its meaning.
+Every day someone sings her songs there. Then the narrative closes the door quietly: a sung episode at a temple fair keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

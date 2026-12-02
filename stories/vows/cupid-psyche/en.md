@@ -2,11 +2,11 @@
 
 ## I
 
-In Europe, around the 2th century, the story of The Invisible Husband begins with a small, ordinary moment. In a palace on a mountain, Psyche marries a husband who comes only at night; he says, do not look at my face. Ivy turns its leaves on the stone wall; church bells carry across the river. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In Europe, around the 2th century—this is the setting of The Invisible Husband, not a date in an archive. The narrative begins with a small moment: In a palace on a mountain, Psyche marries a husband who comes only at night; he says, do not look at my face. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around The Invisible Husband was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Invisible Husband begins there, not in feeling but in permission.
+The Invisible Husband is a myth, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She takes a lamp and looks while he sleeps; a drop of wax falls on his shoulder,
 
 ## IV
 
-Tellers of The Invisible Husband often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Invisible Husband often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ The turn in The Invisible Husband is quiet enough that no one recognizes it at t
 
 ## VI
 
-She searches the world for him, completes Venus’s tasks, and becomes a goddess. The place around The Invisible Husband does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Invisible Husband, the street keeps its name but not its meaning.
+She searches the world for him, completes Venus’s tasks, and becomes a goddess. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

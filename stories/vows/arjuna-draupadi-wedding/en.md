@@ -2,11 +2,11 @@
 
 ## I
 
-In a period the sources leave deliberately vague, in South Asia, Draupadi’s Swayamvara begins without ceremony: At Draupadi’s swayamvara, she stands on the platform and the bow hangs above. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+Draupadi’s Swayamvara is an epic, set in South Asia in a period the sources leave deliberately vague. It begins with an ordinary moment: At Draupadi’s swayamvara, she stands on the platform and the bow hangs above. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
 
 ## II
 
-Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. That is the narrow door through which Draupadi’s Swayamvara must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+Draupadi’s Swayamvara is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ Kings fail to string it; a young brahmin rises and shoots through the rotating f
 
 ## IV
 
-What keeps Draupadi’s Swayamvara alive is often not the grand scene but a small thing later tellers add: a bracelet worn on the wrist. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps Draupadi’s Swayamvara alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In Draupadi’s Swayamvara, there is a small concess
 
 ## VI
 
-He is Arjuna; she garlands him, and later marries all five brothers. Afterward, the world of Draupadi’s Swayamvara goes on. Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Draupadi’s Swayamvara, the street keeps its name but not its meaning.
+He is Arjuna; she garlands him, and later marries all five brothers. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

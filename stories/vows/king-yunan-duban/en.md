@@ -2,11 +2,11 @@
 
 ## I
 
-In the Middle East and Persia, around the 9th century, the story of The Physician’s Head begins with a small, ordinary moment. In a Persian palace, the physician Duban cures King Yunan; the king gives him gold. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In the Middle East and Persia, around the 9th century—this is the setting of The Physician’s Head, not a date in an archive. The narrative begins with a small moment: In a Persian palace, the physician Duban cures King Yunan; the king gives him gold. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand The Physician’s Head, begin with the rules of the Middle East and Persia: Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In that arrangement, friendship was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The world inside The Physician’s Head has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. friendship is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ The vizier says a physician who can cure can also poison; the king believes him 
 
 ## IV
 
-Tellers of The Physician’s Head often add one small object: a small brass box for spice. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Physician’s Head often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ Nothing breaks all at once. In The Physician’s Head, there is a small concessi
 
 ## VI
 
-The physician says he will reveal the book’s secret first; he coats the pages with poison, and the king dies as he turns them. Later, people found their own ways to put The Physician’s Head away: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Physician’s Head, the street keeps its name but not its meaning.
+The physician says he will reveal the book’s secret first; he coats the pages with poison, and the king dies as he turns them. The story does not explain everything. a line of poetry preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

@@ -2,11 +2,11 @@
 
 ## I
 
-In Europe, in a period the sources leave deliberately vague, the story of The Web She Unwove begins with a small, ordinary moment. In the palace of Ithaca, Penelope weaves by day and unravels by night; she says she will choose a suitor when the cloth is done. Ivy turns its leaves on the stone wall; church bells carry across the river. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+In Europe, in a period the sources leave deliberately vague—this is the setting of The Web She Unwove, not a date in an archive. The narrative begins with a small moment: In the palace of Ithaca, Penelope weaves by day and unravels by night; she says she will choose a suitor when the cloth is done. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-The world around The Web She Unwove was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, kinship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Web She Unwove begins there, not in feeling but in permission.
+To understand The Web She Unwove, do not ask which dynasty it belongs to. Ask how it arranges kinship: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
 
 ## III
 
@@ -14,7 +14,7 @@ She weaves for three years, until a maid tells; the suitors force her to choose.
 
 ## IV
 
-What keeps The Web She Unwove alive is often not the grand scene but a small thing later tellers add: a ring cut with a family crest. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Web She Unwove alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Web She Unwove, the turn is not a thunderclap. It is a small misalignment
 
 ## VI
 
-Odysseus returns and kills them with a bow; she will not recognize him until he names the secret of their bed. The place around The Web She Unwove does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Web She Unwove, the street keeps its name but not its meaning.
+Odysseus returns and kills them with a bow; she will not recognize him until he names the secret of their bed. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

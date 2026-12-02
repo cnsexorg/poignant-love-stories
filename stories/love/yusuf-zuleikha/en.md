@@ -2,11 +2,11 @@
 
 ## I
 
-In a period the sources leave deliberately vague, in the Middle East and Persia, The Seven Rooms in Egypt begins without ceremony: In the palace of Egypt, Zuleikha sees the servant Yusuf; she dreams that she bows to him. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In the Middle East and Persia, in a period the sources leave deliberately vague—this is the setting of The Seven Rooms in Egypt, not a date in an archive. The narrative begins with a small moment: In the palace of Egypt, Zuleikha sees the servant Yusuf; she dreams that she bows to him. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. That is the narrow door through which The Seven Rooms in Egypt must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+The world inside The Seven Rooms in Egypt has rules, but they are the rules of a a poem, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ She builds seven rooms and leads him through them one by one, trying to make him
 
 ## IV
 
-If one object is to be found in The Seven Rooms in Egypt, later tellers often add a small brass box for spice. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+If one object is to be found in The Seven Rooms in Egypt, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Seven Rooms in Egypt, the turn is not a thunderclap. It is a small misali
 
 ## VI
 
-Years later, old and changed, she sees him again and is answered at last. Later, people found their own ways to put The Seven Rooms in Egypt away: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Seven Rooms in Egypt, the street keeps its name but not its meaning.
+Years later, old and changed, she sees him again and is answered at last. The story does not follow everyone afterward; it leaves the camera in that place. What a line of poetry preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

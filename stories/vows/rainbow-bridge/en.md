@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Rainbow Bridge starts in the Americas in a period the sources leave deliberately vague. Nothing announces it: On the Great Plains, a woman is lost in a thunderstorm; her husband searches along the river. Reeds bend by the river; smoke rises from a wooden house. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In the Americas, in a period the sources leave deliberately vague—this is the setting of The Rainbow Bridge, not a date in an archive. The narrative begins with a small moment: On the Great Plains, a woman is lost in a thunderstorm; her husband searches along the river. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand The Rainbow Bridge, begin with the rules of the Americas: Indigenous kin networks collide with colonial law, while steamship tickets and customs forms decide who may stay. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The world inside The Rainbow Bridge has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
 
 ## III
 
@@ -14,7 +14,7 @@ He sees a rainbow arch from the river to the horizon; she stands at the other en
 
 ## IV
 
-What keeps The Rainbow Bridge alive is often not the grand scene but a small thing later tellers add: a patched cloth bag. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+What keeps The Rainbow Bridge alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Rainbow Bridge, the turn is not a thunderclap. It is a small misalignment
 
 ## VI
 
-He steps onto the bridge, and it breaks; after that, whenever it rains, he sees her in the rainbow. The place around The Rainbow Bridge does not pause: Someone lights a candle in a church; someone writes a name into an immigration register. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Rainbow Bridge, the street keeps its name but not its meaning.
+He steps onto the bridge, and it breaks; after that, whenever it rains, he sees her in the rainbow. Then the narrative closes the door quietly: a line in an immigration register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

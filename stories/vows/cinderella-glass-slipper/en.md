@@ -2,11 +2,11 @@
 
 ## I
 
-In 1697, in Europe, The Glass Slipper begins without ceremony: At the prince’s ball, a girl in an old dress walks in; she wears glass slippers. Ivy turns its leaves on the stone wall; church bells carry across the river. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+In Europe, in 1697—this is the setting of The Glass Slipper, not a date in an archive. The narrative begins with a small moment: At the prince’s ball, a girl in an old dress walks in; she wears glass slippers. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
 
 ## II
 
-To understand The Glass Slipper, begin with the rules of Europe: Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The Glass Slipper is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ At midnight she runs down the steps and loses one; the prince takes the shoe fro
 
 ## IV
 
-Tellers of The Glass Slipper often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Glass Slipper often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Glass Slipper, the turn is not a thunderclap. It is a small misalignment,
 
 ## VI
 
-The stepsisters try it on until their toes bleed; Cinderella’s foot fits. Later, people found their own ways to put The Glass Slipper away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Glass Slipper, the street keeps its name but not its meaning.
+The stepsisters try it on until their toes bleed; Cinderella’s foot fits. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 

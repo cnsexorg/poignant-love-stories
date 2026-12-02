@@ -2,11 +2,11 @@
 
 ## I
 
-The story of The Cliff at Lesbos starts in Europe in the 6th century BCE. Nothing announces it: Sappho sees Phaon come ashore on Lesbos; he is a young ferryman. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+In Europe in the 6th century BCE, The Cliff at Lesbos begins to be told. It does not pretend to be a document: Sappho sees Phaon come ashore on Lesbos; he is a young ferryman. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
 
 ## II
 
-The world around The Cliff at Lesbos was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Cliff at Lesbos begins there, not in feeling but in permission.
+The Cliff at Lesbos is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
 
 ## III
 
@@ -14,7 +14,7 @@ She loves him, and he does not answer; she writes into the night, until only fra
 
 ## IV
 
-Tellers of The Cliff at Lesbos often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Tellers of The Cliff at Lesbos often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
@@ -22,7 +22,7 @@ In The Cliff at Lesbos, the turn is not a thunderclap. It is a small misalignmen
 
 ## VI
 
-Later readers fill in her poems again and again, but no one hears what she said last. The place around The Cliff at Lesbos does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Cliff at Lesbos, the street keeps its name but not its meaning.
+Later readers fill in her poems again and again, but no one hears what she said last. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
 
 ## VII
 
