@@ -1,0 +1,61 @@
+{
+  "id": "parting-divorce-medea-jason",
+  "title_zh": "美狄亚的船",
+  "title_en": "Medea's Ship",
+  "door": "parting",
+  "collection": "divorce",
+  "collection_order": 1,
+  "culture": "europe",
+  "place": "科尔基斯、伊俄尔科斯与科林斯（今格鲁吉亚与希腊）",
+  "era": "ancient",
+  "year_label": "欧里庇得斯《美狄亚》公元前 431 年首演",
+  "bond": "romantic",
+  "form": "drama",
+  "motifs": ["golden-fleece", "betrayal", "children", "exile", "sword", "fire"],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Euripides, Medea, translated by E. P. Coleridge, Internet Classics Archive",
+      "url": "https://classics.mit.edu/Euripides/medea.html",
+      "note": "美狄亚被弃、克瑞翁驱逐、赠与毒袍、杀死亲子与乘龙车离去的主要文本依据。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica, 'Medea', Greek mythology",
+      "url": "https://www.britannica.com/topic/Medea-Greek-mythology",
+      "note": "用于核对美狄亚的科尔基斯出身、帮助伊阿宋取得金羊毛、后续流亡与复仇传统。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Paulus Bor, The Disillusioned Medea, ca. 1640, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/435713",
+      "note": "十七世纪油画，表现美狄亚在幽暗室内独坐、手扶剑柄；用于被弃后的心理场景。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "René Boyvin, Medea Embarks with Jason, 1563, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/787840",
+      "note": "铜版画，表现美狄亚随伊阿宋登上阿尔戈号离开科尔基斯。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "René Boyvin, Medea Flees from Jason, 1563, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/787846",
+      "note": "铜版画，表现美狄亚持剑逃离、伊阿宋追赶；用于结局的图像传统。"
+    }
+  ],
+  "image_ids": ["met-435713-medea-disillusioned", "met-787840-medea-embarks", "met-787846-medea-flees"],
+  "image_plan": ["abandonment", "departure", "flight"],
+  "sensitivity": "content_note",
+  "content_note_zh": "故事包含配偶背叛、投毒与杀害亲生子女的情节，文中有概述但不作细节描写。",
+  "content_note_en": "The story includes betrayal, poisoning, and the killing of children. It is summarized, not graphically described.",
+  "status": "published",
+  "score": 94,
+  "published_at": "2026-12-02"
+}

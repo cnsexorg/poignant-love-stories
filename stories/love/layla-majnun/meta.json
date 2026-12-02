@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-layla-majnun",
+  "title_zh": "莱拉与麦吉农",
+  "title_en": "Layla and Majnun",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 1,
+  "culture": "middle-east-persia",
+  "place": "阿拉伯半岛·内志；波斯·甘贾",
+  "era": "medieval",
+  "year_label": "1188 年成诗；阿拉伯传说更早",
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": ["school", "madness", "desert", "forbidden-love", "verses", "grave"],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Nizami Ganjavi, Layli and Majnun, translated by Dick Davis, Penguin Classics, 2021",
+      "url": "https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780143133995",
+      "note": "尼扎米 1188 年长诗的现代英文译本出版页，附学堂初遇段落；用于情节主线、成诗年代与作者归属。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "A. Manley, 'Persian Miniatures as Textual Unconscious: Illustrations of Layli va Majnun in the 1431 Hermitage Khamsa', Rocky Mountain Review, 74.2 (2020)",
+      "url": "https://www.rmmla.org/assets/docs/Journal-Archives/2020-2029/74-2-2020-a-manley.pdf",
+      "note": "讨论 1431 年《五卷诗》抄本中莱拉与麦吉农插图与文本的关系；用于抄本年代、画师与图像解读。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "'The Desert as a Realm of Unbound Passion: Love and Madness in the Tale of Laylā and Majnūn', Senri Ethnological Studies 55",
+      "url": "https://minpaku.repo.nii.ac.jp/record/2835/files/SES55_009.pdf",
+      "note": "学术论文，说明尼扎米如何把阿拉伯贝都因传说改写为城市学堂背景，并讨论“爱的疯狂”母题。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "'Laila and Majnun at School', Folio from a Khamsa of Nizami of Ganja, 835 AH/1431–32 CE, The Metropolitan Museum of Art (55.121.39)",
+      "url": "https://www.metmuseum.org/art/collection/search/455041",
+      "note": "1431 年抄本插图，画师 Ja'far Baisunghuri；本文用来说明学堂场景的视觉传统，不当作历史现场。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "'Laila Visiting Majnun in the Desert', Folio from a Khamsa of Amir Khusrau Dihlavi, 1520–25, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/446291",
+      "note": "十六世纪印度—波斯细密画，展示莱拉到荒野探望麦吉农的后世图像版本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Becharam Das Dutta, Layla Visiting Majnun in the Desert, Kalighat, Calcutta, 1856, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/843752",
+      "note": "十九世纪加尔各答 Kalighat 版画，说明故事在南亚的通俗化传播。"
+    }
+  ],
+  "image_ids": ["met-455041-layla-school", "met-446291-layla-desert", "met-843752-layla-kalighat"],
+  "image_plan": ["school", "desert-meeting", "south-asian-reception"],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 94,
+  "published_at": "2026-12-02"
+}

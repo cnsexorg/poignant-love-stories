@@ -1,0 +1,61 @@
+{
+  "id": "vows-betrayal-dido-aeneas",
+  "title_zh": "迦太基的火焰",
+  "title_en": "The Fire of Carthage",
+  "door": "vows",
+  "collection": "betrayal",
+  "collection_order": 1,
+  "culture": "europe",
+  "place": "迦太基（今突尼斯）",
+  "era": "ancient",
+  "year_label": "公元前 1 世纪史诗；传说约公元前 12 世纪",
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": ["cave", "marriage", "departure", "pyre", "curse", "empire"],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Virgil, Aeneid, Book 4, translated by John Dryden, Internet Classics Archive",
+      "url": "https://classics.mit.edu/Virgil/aeneid.4.iv.html",
+      "note": "狄多与埃涅阿斯故事的主要文本依据：狩猎、山洞、朱庇特遣墨丘利、埃涅阿斯辩解、火葬堆与诅咒。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica, 'Dido', classical mythology",
+      "url": "https://www.britannica.com/topic/Dido",
+      "note": "核对狄多的推罗出身、建城、丈夫被杀，以及维吉尔对故事的改写。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Ferdinando Tacca, The suicide of Dido, Queen of Carthage, late 17th century, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/203950",
+      "note": "十七世纪青铜像，表现狄多之死；用于后世视觉传统。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Francesco Allegrini, The Departure of Aeneas Announced to Dido?, 1624–63, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/338013",
+      "note": "十七世纪草图，表现埃涅阿斯离开的消息传到狄多面前。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Workshop of Giovanni Maria Vasaro, Dish: Queen Dido of Carthage welcomes Aeneas and his son, ca. 1520, The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/460190",
+      "note": "十六世纪意大利彩陶盘，表现狄多迎接埃涅阿斯父子。"
+    }
+  ],
+  "image_ids": ["met-338013-dido-departure", "met-335932-dido-farewell", "met-460190-dido-welcome"],
+  "image_plan": ["departure-news", "farewell", "welcome"],
+  "sensitivity": "mention",
+  "content_note_zh": "故事包含自杀与火葬堆描写；本文以文学分析为主，不描写具体自伤细节。",
+  "content_note_en": "This story mentions suicide and a funeral pyre; the essay focuses on literary interpretation rather than graphic detail.",
+  "status": "published",
+  "score": 93,
+  "published_at": "2026-12-02"
+}
