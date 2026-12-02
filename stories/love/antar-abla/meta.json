@@ -15,30 +15,45 @@
     "desert",
     "war",
     "poetry",
-    "slave"
+    "slave",
+    "black horse"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "Antara ibn Shaddad, Mu‘allaqa",
-      "url": "https://openlibrary.org/search?q=Antara%20ibn%20Shaddad%2C%20Mu%E2%80%98allaqa",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Antarah ibn Shaddād, The Muʿallaqa, Arabic text and English translation, The Arabic Poetry",
+      "url": "https://thearabicpoetry.com/poem.php?id=14",
+      "note": "悬诗原文与英译依此页核对：开篇焦沃平原阿布拉旧营、四十余头乳驼、羚羊般颈项、遣女婢探讯、黑战马与矛剑战阵、「禁物」之叹；人物出身与部族战争背景由页边生平小传及 Britannica 互证。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Antara in the Desert",
-      "url": "https://www.britannica.com/search?query=Antara%20in%20the%20Desert",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'ʿAntarah ibn Shaddād'",
+      "url": "https://www.britannica.com/biography/Antarah-ibn-Shaddad",
+      "note": "核对其父沙达德、生母祖比巴黑奴身份、以战功获自由与父系承认、Abs 与 Dhubyān 之战、后为《安塔拉传奇》主人公；传奇情节与悬诗原文分开处理。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Mirror Case with Lid, 1000s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/113109",
+      "note": "波斯黑漆描金镜匣，中东器物传统；作为悬诗时代之后阿拉伯—波斯工艺文化的氛围参照，不绘安塔拉。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Lampas fragment with blossoms in ogival lattice, 1200s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/95152",
+      "note": "中东织锦残片，花卉与连拱纹样，作为丝绸织物与部落华美装饰的物质参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Nishapur Figural Bowl, 900s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/135708",
+      "note": "尼沙普尔釉下彩陶碗，带人物与骑手纹样，作为中东民间器用与人物造型参照。"
     }
   ],
   "image_ids": [
@@ -52,9 +67,9 @@
     "Cleveland Museum of Art, CC0: Nishapur Figural Bowl"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《沙漠里的安塔拉》把约 6 世纪的阿拉伯·内志沙漠放在战争阴影下，死亡与流离只作为背景带过。",
+  "content_note_zh": "《沙漠里的安塔拉》把约 6 世纪的阿拉伯内志沙漠放在战争阴影下，死亡与流离只作为背景带过。",
   "content_note_en": "\"Antara in the Desert\" is set against war and displacement; death and violence are kept in the background and summarized.",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

@@ -1,45 +1,21 @@
 # The Green Dress in Avignon
 
-## I
+On the morning of April 6, 1327, a Friday, at the first office of prayer, few candles burned in the church of Saint Clare in Avignon. The smoke clung to the rafters; the stone floor was cold through the soles of his boots. Petrarch knelt among the congregation and looked up to see a woman standing in the front row. Against the browns and blacks around her, the color of her dress stood out, and he would write that color over and over in his poems, setting it down as green.
 
-In Europe in 1327, The Green Dress in Avignon begins to be told. It does not pretend to be a document: Petrarch sees Laura in a church in Avignon, wearing green. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+He was twenty-three that year. He had been born in Arezzo, the son of a Florentine lawyer exiled to Avignon. His family had sent him first to Montpellier and then to Bologna to study law. When his father died, he left the legal documents behind, returned to Avignon, took minor ecclesiastical orders, and entered the household of Cardinal Colonna. He read widely in Latin, wrote elegant letters, and handled the church's correspondence; he was not poor, but he had no settled place to rest. He moved through the streets of the city on errands for the cardinal, his letters going back and forth, and his mind stayed suspended, no matter what he did willing to settle for long.
 
-## II
+The woman was called Laura. She was a married woman of Avignon, her station and condition beyond his reach. What stood between them was not only rank: the church filled and emptied, he never stepped forward to speak, and she never glanced toward him. No record preserves a single exchange between them face to face. He had seen her among the worshippers, and after that he kept the feeling to himself, never laying it in her hands.
 
-The world inside The Green Dress in Avignon has rules, but they are the rules of a a poem, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+After that he met her often, in church, in the street, along the river. The wind her skirt raised as she passed, the lashes lowered when she prayed, he kept all of it. Back at his rooms he turned these things into short poems in Italian, line after line pressed onto the paper. The verses described her gaze, the roads she walked, the color of her dress, and his own being caught in this thought with no way out. He noted the hour she appeared, the people who walked beside her, the direction she turned, yet never let these notes reach her.
 
-## III
+Someone in the household came upon his sheaf of poems and asked what he was writing. He closed the pages and said they were only sentences not worth sending out. The questioner smiled and let the matter drop. None of those poems was ever delivered to Laura. He wrote for himself, and for the years to come. The sheaf thickened, and he marked in the margins which poems were written while she lived and which after she was gone; the handwriting of those marks changed several times as the years passed.
 
-He never speaks to her; he writes poems instead. She marries, has children, and dies of the plague twenty-one years later. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Green Dress in Avignon, that is where the ordinary and the irreversible meet.
+So twenty-one years passed. He left Avignon and lived for a time by the spring at Vaucluse, listening to water come out of the rock and fall into the pool, day and night without stopping. There he read, wrote letters, and turned his old poems over, wearing down the words. Laura stayed in Avignon, married and keeping her house; each walked a separate road, and between them there was never a road that let one draw near. Sometimes he returned to the city and saw her from afar among the church congregation, and went back to add another poem; she knew nothing of the manuscript, nothing of how her every movement had been kept in writing.
 
-## IV
+Once written, the poems were shown only to a small circle of literary acquaintances, never allowed to pass toward Laura's side. He pressed one poem into his folder, then another, like sealing unsendable letters one after another into a drawer. When others praised the elegance of his Italian, he smiled and did not say whom the lines were for.
 
-Tellers of The Green Dress in Avignon often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+On April 6, 1348, another April 6. The plague spread through Avignon, and Laura died that day. From the morning he had looked up at her in church to her death was twenty-one years, three times seven. The poems he wrote afterward fell into two piles: those written while she lived, and those written after she was gone.
 
-## V
+After she died he kept revising the poems. He traveled through the churches and monasteries of Italy, collecting ancient manuscripts, carrying his verses with him on the road, changing a line whenever one came to him. Old phrases were struck out and rewritten; some pieces passed through several drafts, until at last even the details of that first sighting were worn down to an outline. He lived to seventy, in the small village of Arquà, and was still correcting the song cycle he had written for Laura in his old age. Laura herself never knew the weight of that cycle; what she had seen was a young cleric standing far off in church.
 
-The turn in The Green Dress in Avignon is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-He keeps writing her until he is old, until the poems run to thousands of lines. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a parish register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Green Dress in Avignon was later told as a poem, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a parish register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Green Dress in Avignon again, and the ending matters less than the reason they found in 1327, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read The Green Dress in Avignon today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Green Dress in Avignon end another way? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Green Dress in Avignon alive.
-
-## XI
-
-What stays from The Green Dress in Avignon is not whether the ending was sad or happy, but how they lived their way to that step. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Green Dress in Avignon is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+He left a note in the margin of his own copy of Virgil, recording two dates: the first sighting in the church of Saint Clare on April 6, 1327, and her death on April 6, 1348. That manuscript later passed to the Ambrosian Library in Milan, and the handwriting of the note remains there. The three hundred-odd poems were arranged in order, those in her lifetime and those after her death, gathered in one book. The green of that dress, with the church smoke and the cool stone floor, stayed in the verses and was never carried back to her.

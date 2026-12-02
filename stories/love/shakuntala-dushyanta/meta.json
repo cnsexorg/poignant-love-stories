@@ -22,40 +22,33 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Kalidasa, Abhijnanashakuntala",
-      "url": "https://openlibrary.org/search?q=Kalidasa%2C%20Abhijnanashakuntala",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Kalidasa, Abhijnanashakuntala, trans. Sir William Jones (1789), e-text hosted by Columbia University, Institute for Advanced Studies on Asia",
+      "url": "http://www.columbia.edu/itc/mealac/pritchett/00litlinks/shakuntala_jones/",
+      "note": "国王猎鹿入净修林、与沙恭达罗相识、赠指环、干闼婆成婚、杜尔婆娑诅咒、指环落水被鱼吞、朝堂不认、渔夫献环、林间与亲子婆罗重逢等情节，依此剧七幕核对；人物关系与结局以剧本为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Garland in the Hermitage",
-      "url": "https://www.britannica.com/search?query=The%20Garland%20in%20the%20Hermitage",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Women enjoying the river at the forest's edge (recto) and flowering marigold (verso), Cleveland Museum of Art (170890)",
+      "url": "https://www.clevelandart.org/art/170890",
+      "note": "十八世纪印度细密画，林边河畔女子与金盏花，作为净修林环境与女子群像的南亚视觉参照；画作不临具体剧情。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: ring",
-      "url": "https://www.metmuseum.org/art/collection/search?q=ring",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Pair of Bangles, Cleveland Museum of Art (147562)",
+      "url": "https://www.clevelandart.org/art/147562",
+      "note": "古印度鎏金铜镯，作为指环/手饰信物的同文化器用参照；年代早于剧本成书。"
     }
   ],
   "image_ids": [
     "cma-170890-shakuntala-dushyanta",
-    "cma-169337-shakuntala-dushyanta",
+    "cma-147562-damayanti-bangle",
     "met-37955-rama-hermitage"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Women enjoying the river at the forest’s edge (recto) and flowering marigold (verso)",
-    "Cleveland Museum of Art, CC0: Dancing Child-Saint Sambandar",
+    "Cleveland Museum of Art, CC0: Women enjoying the river at the forest's edge (recto) and flowering marigold (verso)",
+    "Cleveland Museum of Art, CC0: Pair of Bangles",
     "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
   ],
   "sensitivity": "none",

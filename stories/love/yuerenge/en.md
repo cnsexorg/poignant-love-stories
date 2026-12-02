@@ -1,45 +1,21 @@
 # The Song of the Boatman
 
-## I
+Midway on the new waters, the oars rose and fell, the water knocking against the hull one stroke after another. The Yue boatman held his oar and began to sing under his breath. The bells and drums had just fallen quiet; on the river there was only his voice, carrying the damp air, reaching the cabin on the wind. Lord Zixi of E sat in his blue-feathered boat, a green canopy above him, oxhide-tail ornaments hanging at its edge, embroidered matting spread across the deck. He listened for a while, his brow moving, and understood none of it.
 
-The Song of the Boatman is a poem, set in China in the 6th century BCE. It begins with an ordinary moment: On Lord Zixi’s boat, a Yue boatman rows and sings a song the lord cannot understand. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+Zixi was the king of Chu's own younger brother, held the office of chief minister, and bore the rank of Zhigui. That day he had sailed out with full ceremony: embroidered silk bright in the daylight, bells struck and drums beaten, until people along both banks turned to look. The oarsman came from Yue and spoke the speech of Yue, which did not meet the speech of Chu. As he rowed he sang, singing what was in his own heart, the melody rising and falling, the lines drawn out long at the ends. The river wind scattered the song and gathered it again; the Chu attendants in the cabin exchanged glances, none able to take up the thread.
 
-## II
+The song drifted once around the river. The Chu attendants in the cabin could not make it out either. Zixi set down his cup and said, in the words recorded in the account: "I do not understand the Yue song. Try to explain it to me in the speech of Chu." Only then did the attendants think to call the interpreter who knew the Yue tongue. The interpreter stood at the bow, heard the song through from beginning to end, set down the sounds line by line, repeated the vowels under his breath several times, and only then began to render it in Chu speech.
 
-To understand The Song of the Boatman, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+The interpreter first set down the Yue original as transcribed sounds, then rendered the sense in Chu. The translated words said: what night is this, that the boat moves among the islet currents; what day is this, that I may sit in the same boat with the prince. Received with kindness past shame, my heart stays tangled and will not loosen, only because I have met the prince. The mountain has trees, the trees have branches; my heart is glad of you, and you do not know it. As each line was spoken, the boat fell quiet, and only the oar stirred softly in the water.
 
-## III
+Zixi was silent for a moment after he heard it. The river wind lifted a corner of the green canopy, and the water broke into patches of light. He raised his long sleeve, walked to the bow, put his arms around the oarsman, and took up the embroidered quilt beside him to lay over the man, wrapping him and his oar together in the coverlet. No one on the boat spoke aloud at the sight. The boatman still clutched his oar; the silk of the quilt lay warm against his arm.
 
-The song says the mountain has trees, the trees have branches, and the heart loves you, but you do not know; Zixi has it translated and covers the boatman with an embroidered quilt. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Song of the Boatman is not whether they dared, but whether there was anywhere left to stand after daring. For The Song of the Boatman, that is where the ordinary and the irreversible meet.
+The Yue original survived only as a string of transcribed characters, awkward to read, its sounds wholly unlike Chu speech. The interpreter rendered the sense into Chu verse; how the Yue man had formed his vowels, where he raised the melody, where he let it fall, none of that was written down. What reaches the present is the song after it had been turned into the speech of Chu. The original melody scattered on the river and went off with the current.
 
-## IV
+The weight of the song rests on the three words "you do not know it." The boatman sang across a whole stretch of river, and the prince understood only after the interpreter opened his mouth. Until then, the feeling had been pressed into the oar strokes and the Yue words, held apart between two languages like water between two banks. He had not stepped forward to speak for himself; he had lent the words to the tune and sent them out on the wind. Once the prince turned back to him after understanding, the song was already finished, and he had no second line to send across.
 
-If one object is to be found in The Song of the Boatman, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+A Chu nobleman on excursion kept fixed rules for boat, bells, drums, and dress. The Yue oarsman and the prince stood far apart in station: one at the oar, one in the cabin, and custom gave them no ground to talk. The boatman sang this song because words that could not be spoken face to face were entrusted to the tune. Zixi's response, once he understood, was to lift his sleeve and cover the man with the quilt. What passed between them afterward, the song does not say; when the boat reached shore and each went his way, that too lies outside the verse.
 
-## V
+Liu Xiang compiled the Shuo Yuan and kept this anecdote in the chapter "Good Persuasion." There it serves Zhuang Xin's argument to Lord Xiangcheng: first the story of the prince of E sailing and receiving the song, how even a single Yue oarsman could share his heart's desire; then the matter at hand. The prince of E's episode sits inside the parable, a riverside story nested in persuasion. The compiler preserved it to make a case in argument; the boatman's origin and name did not come down with it.
 
-The turn in The Song of the Boatman is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-The song became the oldest and quietest secret love in Chinese literature. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Song of the Boatman into a poem. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread The Song of the Boatman, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The Song of the Boatman survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Song of the Boatman have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Song of the Boatman alive.
-
-## XI
-
-The Song of the Boatman leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Song of the Boatman is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Today the original pronunciation of the Yue song cannot be recovered. Only the Chu translation has survived: what night is this, to share the prince's boat; the mountain has trees, the trees have branches, my heart delights in you, and you do not know it. The lines are preserved in the scrolls of the Shuo Yuan. The river wind, the oar strokes, and that embroidered quilt did not survive alongside the writing.

@@ -22,39 +22,46 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Abu al-Faraj al-Isfahani, Kitab al-Aghani",
-      "url": "https://openlibrary.org/search?q=Abu%20al-Faraj%20al-Isfahani%2C%20Kitab%20al-Aghani",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Qays and Lubna: fragments from Kitab al-Aghani, edited and analyzed in CEJSH journal record",
+      "url": "https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.f3e13565-91e1-3f73-b03f-8d9f36fa97f9",
+      "note": "辑录《诗歌集成》中凯斯·伊本·达里赫与卢布娜条目所附散文与诗行片段；两人族属、别离与以诗寄名的本事以此条为据。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Adam Talib, Abbasid Pastoral Love Poetry (course guide, University of Washington)",
+      "url": "https://adamtalib.com/pdfs/TALIB-Abbasid-Pastoral-UW34-2026.pdf",
+      "note": "早期阿拉伯情诗传统的学术梳理，用于核对凯斯—卢布娜一类情侣诗人在诗史中的位置；不以此改写本事细节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Lubna in the Desert",
-      "url": "https://www.britannica.com/search?query=Lubna%20in%20the%20Desert",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Cleveland Museum of Art, Luster Wall Tile with a Couple (94963)",
+      "url": "https://www.clevelandart.org/art/94963",
+      "note": "波斯釉面砖上的成对人物，作近东情侣题材视觉参照；年代与地域均晚于故事背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleveland Museum of Art, Fragment with Inscription (137341)",
+      "url": "https://www.clevelandart.org/art/137341",
+      "note": "带阿拉伯铭文的织物残片，与诗行口传母题互参；铭文内容不与故事挂钩。"
     }
   ],
   "image_ids": [
     "cma-94963-qays-lubna",
     "cma-137341-qays-lubna",
-    "cma-118474-qays-lubna"
+    "cma-123491-vis-ramin"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Luster Wall Tile with a Couple",
     "Cleveland Museum of Art, CC0: Fragment with Inscription",
-    "Cleveland Museum of Art, CC0: Garden Scene with a Master Instructing a Student in a Pavilion"
+    "Cleveland Museum of Art, CC0: Textile Fragment with Rose and Nightingale"
   ],
-  "sensitivity": "mention",
-  "content_note_zh": "《沙漠里的卢布娜》以阿拉伯·内志为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",
-  "content_note_en": "\"Lubna in the Desert\" is grounded in grief for family and friends; the telling remains restrained and avoids graphic death scenes.",
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

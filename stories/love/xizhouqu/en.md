@@ -1,45 +1,21 @@
 # Song of the Western Isle
 
-## I
+When the plum blossoms opened, she went down to the western isle and broke a branch of plum to send across to the north bank. The river wind swayed the flowering stem, and petals fell onto her sleeve. A wide stretch of water lay between the isle and the north bank; when the spring raised the river, the ferry took half a day to cross. The north bank was where he stayed. She did not know whether the branch could cross the river, or whether it would still be open when he received it, but she held it in her hand first, before trusting it to anyone.
 
-Song of the Western Isle is a poem, set in China in a period the sources leave deliberately vague. It begins with an ordinary moment: In spring on the Western Isle, a woman breaks a plum branch to send across the river. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+She wore a single robe the color of apricot red, her temples blackened and combed smooth like the feathers of a newly fledged crow. The water beside the shore held her reflection; red robe and black hair stood out against the gray-green water. She stood a moment, raised the branch to her nose to smell it, then handed the plum to a passer-by, asking him to send her greeting when he reached the north bank. She watched him board until the boat's outline turned the headland of the isle, then turned back toward home.
 
-## II
+Where the western isle lay, the song does not say plainly; only that two oars' strokes bring you to the crossing at the bridgehead. A few black-canopied boats were moored by the ferry, the boatmen squatting on deck waiting for passengers. As the light failed, shrikes flew against the dusk, and wind passed through the tallow tree before her door, its leaves turning over one layer after another in a dry rustle. Her house stood under that tree, a small courtyard behind a fence, the wicket door half shut.
 
-To understand Song of the Western Isle, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+Hearing oars, she ran to open the door; the green jeweled hairpin in her head showed first through the doorway. There was no one outside, only the wind swaying the tree shadows. She drew the half-open door shut again and leaned against it a moment, then turned away and went out to the south pond to gather red lotuses. Pond water met the sky; lotus stems stood thick across the surface, red seed pods and green leaves spreading to the distance, a shallow path worn in the mud at the pond's edge.
 
-## III
+Deep into autumn, the lotuses of the south pond had grown taller than a person's head. She parted the leaves and waded to the pond's center, bending her head to turn the lotus seeds in her hand, the seeds blue-green as the pond water. When the lotus stem was pulled free, fibers drew at the break, and pond water splashed her sleeve. She tucked the seed pod into the sleeve at her breast; the heart of the lotus was red through and through. Of the whole pond, she had chosen only this one stem, clutching it in her sleeve like a sentence she dared not speak aloud.
 
-She waits from spring to autumn, picking lotus, watching the river, dreaming; in the dream she reaches the Western Isle, and wakes to water. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Song of the Western Isle, that is where the ordinary and the irreversible meet.
+When the lotuses were gathered, she thought of him, and he still had not come. She washed her hands at the pond edge, droplets falling through her fingers back into the water. She looked up at the wild geese crossing the sky. The flock flew in line, one after another over the western isle, their cries falling onto the pond surface, broken and scattered by the wind. The geese could fly north; she did not know which one would take a message for her, carrying word that she had gathered lotus in the south pond.
 
-## IV
+Looking at the geese was not enough. She climbed the green riverside tower. It was wooden, the handrail worn smooth, and from the rail she could see the boats coming and going on the water. She watched from the tower all day; boats passed and boats returned, sail after sail going by, and the one carrying him never appeared. The railing curved in twelve bends, her hand resting on it, her skin pale as jade, her fingertips chilled by the river wind.
 
-What keeps Song of the Western Isle alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The sun slanted west. She rolled up the curtain. The sky stayed high on its own; the river swayed in the wind into an empty stretch of green. The waterway below was as long as the thought in her heart, long and unbroken. She leaned on the rail and watched water birds skim across the surface. She said to herself, you grieve, and I grieve too; across this river, the two griefs could not be told apart, and neither could take the other's place.
 
-## V
+The south wind came off the river, brushing her sleeve and the railing at the tower head. She thought: if the south wind knew what was in my heart, it would blow my dream over to the western isle. The wind passed; the dream did not cross the river. She stayed at the tower head, listening to the water knock against the bank, one stroke after another, until dusk had covered the whole river.
 
-The turn in Song of the Western Isle is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-The southern wind turns her waiting into a long song. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Song of the Western Isle was later told as a poem, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read Song of the Western Isle again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Song of the Western Isle today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Song of the Western Isle have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Song of the Western Isle alive.
-
-## XI
-
-Song of the Western Isle leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Song of the Western Isle is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+This song is a folk lyric handed down from the Southern Dynasties, its composer unnamed, preserved among the miscellaneous yuefu songs in the Yuefu Shiji. It keeps neither person's name, nor does it say whether the two ever met afterward. The road that survives runs from spring to autumn: breaking plum, gathering lotus, watching geese, climbing the tower. The wind carries the dream back to the western isle, while the person still stays on this side of the river.

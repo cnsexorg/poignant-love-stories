@@ -1,45 +1,29 @@
 # The Laurel Tree
 
-## I
+After Apollo killed the Python at Delphi, he came back among the rivers, bow still at his side. He saw the boy god Cupid working with that bow and laughed, saying that at his age the weapon was no fit match; bows belonged to hunters and warriors. Cupid did not argue. He drew out two arrows instead.
 
-In Europe in a period the sources leave deliberately vague, The Laurel Tree begins to be told. It does not pretend to be a document: Apollo mocks Cupid’s bow; Cupid shoots him with a golden arrow and Daphne with a leaden one. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The hills around Delphi still carried the reptile's reek, and Apollo walked along the stream with the ease of a hunter after his kill. Cupid sat in a nearby bush, handling two small bows with arrows on the string. Apollo glanced at the bow and spoke lightly, saying a young god had no business with such a weapon.
 
-## II
+One was gold, its head carrying a spark, and it pierced Apollo's heart. The other was lead, cold, and it pierced the heart of Daphne, daughter of a river god. The gold arrow lit love at first sight in him; the lead arrow made her turn from any man who drew near. Both were fixed in the same moment: his longing to chase burned hotter, her wish to flee left no room to turn.
 
-The world inside The Laurel Tree has rules, but they are the rules of a a myth, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+Daphne was the daughter of the river god Peneus, raised among woods and waters, hunting and drawing spring water with the nymphs. She kept away from crowds and loved the thickest places of the trees. Apollo had seen her once; once the gold arrow worked, he saw only her shadow.
 
-## III
+Apollo saw Daphne in the woods. She was at a spring with the mountain nymphs, hair bound up, barefoot. He called to her, his words carrying goodwill. She turned and ran before his words finished, her steps faster than his voice. He gave chase. She went through thickets and along the stream bank, her hair loose, her robe lifted by the wind. Branches brushed her arms; she kept forward, feet avoiding stones and shallows. He called after her to slow down, saying he was no wild man blocking the road. He named himself a god and sent promises along with his steps; she took none of it in.
 
-He chases her; at the river she begs her father to change her into a tree; he holds the bark, still warm. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Laurel Tree, that is where the ordinary and the irreversible meet.
+The animals were startled up by their running, birds scattering from the treetops. Apollo was not slow, yet she fled without a moment's hesitation; the gap between them closed and opened, always one step short. Behind her he named himself a god and promised her an honorable place; she did not hear, as it were, and kept her running in a straight line. The nymphs at the spring had scattered into the woods, and no one was there to stop the man behind her.
 
-## IV
+The slip lay in those two arrows. Gold and lead pinned their feelings in opposite directions: the closer he came, the more she had to flee. Across an open meadow he was only a few steps behind, his hand nearly on her shoulder; she already saw the Peneus ahead, running through the Thessalian plain.
 
-What keeps The Laurel Tree alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Daphne reached the bank and, her strength spent, called to her river-god father to keep her safe and change the shape she had. The river heard her plea. Her feet took root in the bank; bark spread over her skin, her hair turned to leaves, her arms to branches, her body enclosed section by section in laurel wood. Apollo, reaching the bank, laid his hand on a branch that had just grown.
 
-## V
+The tree stood on the bank, green in leaf. Roots had taken hold in the damp bank, branches reaching over the water, leaves brushing lightly in the wind. Apollo stood beside it, unable to recognize the runner he had been after, only the shape Daphne had left behind. He reached out and touched the bark; the feel was no longer human skin. He reached out and broke off a branch, declaring the laurel his own: from then on, the wreaths worn by the victorious would be woven from its leaves.
 
-In The Laurel Tree, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+The river ran calm past the bank's root, the new laurel leaves brushing the water. Apollo stood before the tree for a long while, the broken branch in his hand, and gave chase no further. The god's feeling settled on a tree, and its place was henceforth under his protection.
 
-## VI
+The laurel branch is the object left by this account. The person was not kept; what remained was an evergreen tree. In later contests and gatherings of verse, the victor's crown was woven of laurel, leaves bound around the head, like a mark woven out of the chase that never caught up. The winning man wore it, and those praised in verse were adorned with it as well; the leaves stayed green through the seasons.
 
-He takes the laurel leaves and makes a crown. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a parish register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+This account follows Book I of Ovid's Metamorphoses. The Python, the two arrows, the chase, the transformation at the riverbank, and the claim to the laurel all follow that book. The division of arrows into gold and lead and the order of the change are devices of the poem. The characters' appeals are given in outline, not passed off as the original verse.
 
-## VII
+Cupid said no more about the two arrows afterward. The golden one's end stayed in the chase and the wreath; the lead one's end stopped at the tree on the bank. Archer and quarry were both given their directions by those two small shots.
 
-Later tellers turn The Laurel Tree into a myth. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Laurel Tree to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Laurel Tree survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Laurel Tree have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Laurel Tree alive.
-
-## XI
-
-So what The Laurel Tree leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Laurel Tree is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Rivers and shoreline shrubs still stand on the Thessalian plain today. The laurel grows as an evergreen small tree in Mediterranean gardens, its leaves aromatic; crowns in contest imagery still follow the old pattern of leaves bound in a ring.

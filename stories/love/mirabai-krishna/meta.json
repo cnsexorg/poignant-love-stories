@@ -15,53 +15,61 @@
     "temple",
     "song",
     "devotion",
-    "persecution"
+    "krishna",
+    "widowhood"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "Mirabai, bhajans; hagiographic tradition",
-      "url": "https://openlibrary.org/search?q=Mirabai%2C%20bhajans%3B%20hagiographic%20tradition",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Mirabai: life, works and attributed songs, The Conscious Library",
+      "url": "https://theconsciouslibrary.com/en/masters/mirabai",
+      "note": "核对生平框架：迈尔塔罗陀氏族出身、嫁博杰·拉杰、自认嫁克里希纳、宫廷冷遇、传说德瓦尔卡隐身；页面同时标注约1498–1547年代存疑、存世抄本多晚于十八世纪、作品归属争议，正文据此区分史实与传说。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Mirabai’s Temple",
-      "url": "https://www.britannica.com/search?query=Mirabai%E2%80%99s%20Temple",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Mira Bai: A Study of Her Life and Devotion, Shodhganga thesis, ch. 4",
+      "url": "https://shodhganga.inflibnet.ac.in/bitstream/10603/501208/8/08_chapter%204.pdf",
+      "note": "学术论文中关于婆家冷遇、拒拜家族女神、下毒与解救传说、在像前歌舞对话等情节的汇编；各本传记出入处正文未写成确定史实。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: temple",
-      "url": "https://www.metmuseum.org/art/collection/search?q=temple",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Radha and Krishna meet in the forest during a storm, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/170893",
+      "note": "印度拉达—克里希纳相会绘画，黑天林中相恋题材；作为米拉拜颂歌中克里希纳意象的同文化视觉参照，不绘米拉拜本人。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Sakhi persuades Radha to meet Krishna, from a Gita Govinda of Jayadeva, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/154754",
+      "note": "《牧童歌》插图，拉达与克里希纳的情诗传统，与米拉拜以柔爱之忆（madhurya bhava）颂神的诗体脉络同属印度虔爱传统。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Dohra (Song) Five: Bhairava Raga, Kitab-i Nauras, Bijapur, 1570–1627, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/170847",
+      "note": "印度宫廷歌集彩绘手稿，乐调与歌辞并陈，作为虔敬短歌在印度音乐中流传的器物参照。"
     }
   ],
   "image_ids": [
-    "cma-314249-mirabai-krishna",
-    "cma-170847-mirabai-krishna",
-    "met-37955-rama-hermitage"
+    "cma-170893-shakuntala-recognition",
+    "cma-154754-mirabai-samadhi",
+    "cma-170847-mirabai-krishna"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Stone sculptures in a Shiva temple",
-    "Cleveland Museum of Art, CC0: Dohra (Song) Five: Bhairava Raga, from a Kitab-i Nauras of Sultan Ibrahim Adil Shah of Bijapur (1570–1627)",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Radha and Krishna meet in the forest during a storm",
+    "Cleveland Museum of Art, CC0: Sakhi persuades Radha to meet Krishna, from a Gita Govinda",
+    "Cleveland Museum of Art, CC0: Dohra (Song) Five: Bhairava Raga, Kitab-i Nauras"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及宗教或政治迫害，以概述处理。",
-  "content_note_en": "The story involves religious or political persecution, handled in summary.",
+  "content_note_zh": "故事涉及宗教或家族迫害，下毒、隐身等情节标注为后世传说，以概述处理。",
+  "content_note_en": "The story involves religious or familial persecution; poisoning and the vanishing are flagged as later legend and summarized.",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

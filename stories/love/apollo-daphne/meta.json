@@ -22,39 +22,46 @@
     {
       "type": "myth",
       "primary": true,
-      "citation": "Ovid, Metamorphoses, Book I",
-      "url": "https://archive.org/search?query=Ovid%2C%20Metamorphoses%2C%20Book%20I",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Ovid, Metamorphoses Book I, MIT Classics",
+      "url": "https://classics.mit.edu/Ovid/metam.1.first.html",
+      "note": "阿波罗射杀巨蟒、讥诮丘普特、金铅双箭、林间追逐、珀涅俄斯河畔变形与月桂归属，情节次序依此卷。"
+    },
+    {
+      "type": "myth",
+      "primary": false,
+      "citation": "Ovid, Metamorphoses (Latin text), Perseus Digital Library",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0029",
+      "note": "拉丁原文对读，用于核对箭簇、河名与变身顺序的古典表述；不据此增饰场景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Laurel Tree",
-      "url": "https://www.britannica.com/search?query=The%20Laurel%20Tree",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Cleveland Museum of Art, Thalia from Tarocchi: Apollo and the Muses (106358)",
+      "url": "https://www.clevelandart.org/art/106358",
+      "note": "文艺复兴塔罗牌版画中的阿波罗与众缪斯，作阿波罗形象的古典参照；画面与达芙妮情节无关。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleveland Museum of Art, Head of a Woman, marble, 300–200 BCE (97197)",
+      "url": "https://www.clevelandart.org/art/97197",
+      "note": "希腊古典时期女性头像石雕，作达芙妮身份的古风工艺参照；头像并非达芙妮肖像。"
     }
   ],
   "image_ids": [
+    "cma-106358-ovid-exile",
     "cma-97197-apollo-daphne",
-    "cma-168322-apollo-daphne",
-    "cma-95718-apollo-daphne"
+    "cma-109342-odysseus-penelope-family"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Head of a Woman",
-    "Cleveland Museum of Art, CC0: Icon of the Mother of God and Infant Christ (Virgin Eleousa)",
-    "Cleveland Museum of Art, CC0: Ecclesiastical Embroidery (Epimanikion)"
+    "Cleveland Museum of Art, CC0: Thalia from Tarocchi: Apollo and the Muses",
+    "Cleveland Museum of Art, CC0: Head of a Woman, marble",
+    "Cleveland Museum of Art, CC0: Terracotta Statue of Aphrodite"
   ],
-  "sensitivity": "content_note",
-  "content_note_zh": "故事涉及性暴力、强迫关系或女性身体受审的情节，以概述处理，不描写细节。",
-  "content_note_en": "The story involves sexual violence, coercion, or a trial of a woman’s body, handled in summary without graphic detail.",
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

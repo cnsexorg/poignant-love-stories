@@ -1,45 +1,23 @@
 # The Evening Faces of Gojo
 
-## I
+When the Shining Prince Genji was seventeen, he went to Gojo to visit his ailing old wet nurse. The carriage stopped at the lane mouth; he got down and walked between the low earthen walls on either side. This was not the quarter he usually moved through; the houses were old, and everyday clothes hung out to dry in the courtyards. Passing the fence of the neighboring yard, he saw a clump of moonflower climbing the wall, several white blossoms open at evening, petals thin enough to let light through. Taken with the sight, he told his retainer Koremitsu to pluck one for him.
 
-In East Asia beyond China, around the 11th century—this is the setting of The Evening Faces of Gojo, not a date in an archive. The narrative begins with a small moment: Genji passes a ruined house on Gojo and sees a white evening glory blooming on the wall. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+As Koremitsu reached the fence, a young woman came out of the neighboring door, holding a fan in her hands. She held the fan out to him and said the flower was awkward to carry, so please lay it on the fan. When Genji took the flower back, he noticed a short poem written on the fan, the slender handwriting of a woman. The lines were graceful, comparing the neglected white blossom on the fence to just the right effect. He could not guess which lady might live in such a humble house, and told Koremitsu to find out where she came from.
 
-## II
+After several days of inquiry, Koremitsu reported back what he had learned. Genji arranged to meet her. Her nature was quiet; she spoke in a soft voice, her dress without adornment, her rooms plainly furnished, nothing like the high-ranking consorts and ladies-in-waiting who kept their state at court. He was drawn to this stillness, and after a few visits he came to call often. The days they had together were few; when they met, poems were mostly exchanged across a screen, and they spoke of flowers and wind. She never spoke of her own origins, and he did not press her.
 
-The world inside The Evening Faces of Gojo has rules, but they are the rules of a a chapter of a novel, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+Once, in a rainy-night conversation, To-no-Chujo had mentioned a gentle woman he kept hidden outside, describing her general appearance. Genji had noted it at the time without meeting her. When he encountered her in this Gojo courtyard, he thought she resembled the woman his friend had spoken of, but he did not ask into it.
 
-## III
+What he did not know was that she had been his good friend To-no-Chujo's hidden wife, with a three-year-old daughter. To escape the jealousy of his principal wife, she had withdrawn to this humble lodging in Gojo, even her name kept out of sight. Her lady-in-waiting Ukon had stayed with her; these facts came to light only after she died.
 
-A woman inside hands him a fan with her name written on it; he takes her to a deserted house, and in the night she dies in his arms. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Evening Faces of Gojo is not whether they dared, but whether there was anywhere left to stand after daring. For The Evening Faces of Gojo, that is where the ordinary and the irreversible meet.
+On the night of the fifteenth-day full moon of the eighth month, Genji stayed at her lodging. The moon was bright over the courtyard, and they sat talking for a while. The night wind was cool; she drew her thin robe around her and answered his words softly. Toward dawn, thinking the place too secluded and the house dilapidated, afraid she would be left to some distress, he took her to a grand deserted mansion nearby. The house had once been lived in, long untended; dust lay on the pillars, weeds grew in the garden, and the doors creaked when pushed open. Old screens in the room were dusty, and cobwebs hung in the corners. They settled in a room, and the candle flame wavered in the draft through the hall.
 
-## IV
+At night he dreamed first. In the dream a beautiful woman stood in the room; when he woke, she was standing beside Yugao's pillow. In the legend, this was the living spirit of the Rokujo Haven, the high-born princess from a former emperor's line who had once been Genji's own lover, her resentment taking shape as a spirit. Yugao could not bear the sight; her face went white, she stopped breathing, and did not wake again.
 
-What keeps The Evening Faces of Gojo alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+Genji held her and called her name, but she did not answer. In the candlelight her hand went slowly cold. He did not know whom to call, and kept her in his arms until full daylight. When Koremitsu heard and came, he set about arranging the aftermath quietly, so the matter would not spread through the town.
 
-## V
+The funeral was arranged quietly by Koremitsu. The pyre smoke rose into the sky and dispersed into a single wisp of cloud. Genji watched from a distance and recited a waka: seeing the smoke that was the beloved one's self melt into the clouds, even the evening sky grows intimate.
 
-Nothing breaks all at once. In The Evening Faces of Gojo, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+After she was buried, Genji fell ill with grief and kept to his bed for twenty days. While he was ill, Ukon told him in detail where she had come from, and of the daughter she had borne To-no-Chujo; only then did he understand whom he had met in that humble lodging. Later Ukon was placed in his Nijō residence; what became of the three-year-old daughter, the tale does not write further.
 
-## VI
-
-For the first time he understands that women can die. The story does not explain everything. an entry in a temple death register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Evening Faces of Gojo into a chapter of a novel. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in an entry in a temple death register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread The Evening Faces of Gojo, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read The Evening Faces of Gojo today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Evening Faces of Gojo have gone elsewhere? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Evening Faces of Gojo alive.
-
-## XI
-
-So what The Evening Faces of Gojo leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Evening Faces of Gojo is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Yugao is the evening-face flower. She left no real name in this tale, and the book calls her by the flower instead. The flower opens at dusk and closes before night deepens; the days he had with her were just as short. How many times that clump of white blossoms by the fence opened and faded afterward, and in whose hands the inscribed fan ended up, the tale does not say again.

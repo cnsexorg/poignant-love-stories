@@ -13,55 +13,56 @@
   "form": "poetry",
   "motifs": [
     "waiting",
-    "gate",
-    "jade",
-    "time"
+    "gate tower",
+    "jade pendant",
+    "blue collar",
+    "absence"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "《诗经·郑风·子衿》",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E8%AF%97%E7%BB%8F%C2%B7%E9%83%91%E9%A3%8E%C2%B7%E5%AD%90%E8%A1%BF%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "《诗经·郑风·子衿》（中国哲学书电子化计划 Ctext，James Legge 英译）",
+      "url": "https://ctext.org/book-of-poetry/zi-jin",
+      "note": "三章原文与 Legge 英译均依此页：青青子衿、青青子佩、城阙等候、一日不见如三月，诗中人物衣着、佩玉与地点细节以此为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Waiting at the City Gate",
-      "url": "https://www.britannica.com/search?query=Waiting%20at%20the%20City%20Gate",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "View of Changmen Gate in Suzhou, 1700s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/396870",
+      "note": "清代城门版画，城楼、门道与出入行人齐备，作为城阙高台等候场景的同文化建筑参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: waiting",
-      "url": "https://www.metmuseum.org/art/collection/search?q=waiting",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Landscape Album in Various Styles: Shibiao Waiting for the Moon, 1684, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/132923",
+      "note": "水墨设色册页，单人等待望月的构图，用作台上徘徊等候这一动作的视觉参照。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Landscape Album in Various Styles: Landscape with Artist on a Bridge, 1684, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/132929",
+      "note": "同期山水册页，人物独立桥上眺望景致，同属中国登临远望题材；不绘诗中女子。"
     }
   ],
   "image_ids": [
     "cma-396870-zijin",
     "cma-132923-zijin",
-    "met-51081-plowing-weaving"
+    "cma-132929-west-lake-broken-bridge"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: View of Changmen Gate in Suzhou",
     "Cleveland Museum of Art, CC0: Landscape Album in Various Styles: Shibiao Waiting for the Moon",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Landscape Album in Various Styles: Landscape with Artist on a Bridge"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

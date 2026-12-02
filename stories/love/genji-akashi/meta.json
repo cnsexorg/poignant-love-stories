@@ -12,49 +12,56 @@
   "bond": "romantic",
   "form": "novel",
   "motifs": [
-    "exile",
     "moon",
-    "daughter",
-    "separation"
+    "exile",
+    "koto",
+    "sea"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "《源氏物语》明石卷",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AF%AD%E3%80%8B%E6%98%8E%E7%9F%B3%E5%8D%B7",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "紫式部《源氏物语》明石卷，日本文本典藏（JTI）",
+      "url": "https://jti.lib.virginia.edu/japanese/genji/original.html",
+      "note": "须磨流转后至明石、入道父女、所生女儿、召回返都与后来接迎，情节次序依明石卷原文；人物称谓取通行汉译。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Moon at Akashi",
-      "url": "https://www.britannica.com/search?query=The%20Moon%20at%20Akashi",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Litcharts, The Tale of Genji: Summary",
+      "url": "https://www.litcharts.com/lit/the-tale-of-genji/summary",
+      "note": "全书章节脉络与人物关系的现代导读，用于核对明石卷在全书结构中的位置；不以此改写原文情节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleveland Museum of Art, Moon-Viewing Promontory (152499)",
+      "url": "https://www.clevelandart.org/art/152499",
+      "note": "海岸岬角望月的浮世绘，作海上月夜场景参照；画面与源氏故事无涉。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Album of Illustrations for the Tale of Genji (136664)",
+      "url": "https://www.clevelandart.org/art/136664",
+      "note": "《源氏物语》绘卷册页，作日本中世物语视觉语境参照；具体画页不指明对应明石情节。"
     }
   ],
   "image_ids": [
     "cma-152499-genji-akashi",
-    "cma-152184-genji-akashi",
+    "cma-136664-genji-murasaki-first-meeting",
     "cma-106965-genji-akashi"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The Moon-Viewing Promontory, from One Hundred Views of Famous Places in Edo",
-    "Cleveland Museum of Art, CC0: Water-Moon Kannon",
+    "Cleveland Museum of Art, CC0: Moon-Viewing Promontory",
+    "Cleveland Museum of Art, CC0: Album of Illustrations for the Tale of Genji",
     "Cleveland Museum of Art, CC0: Full Moon on Kanazawa, Musashi"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

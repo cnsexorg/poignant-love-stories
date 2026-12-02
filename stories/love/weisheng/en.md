@@ -1,45 +1,21 @@
 # The Pillar in the River
 
-## I
+Weisheng reached the space under the bridge before dusk had fully settled. The bridge was wood and stone: thick planks on the deck, several pillars below holding up the span, their stone footings driven into the riverbed. River wind ran between the piers and stirred the gravel at the bottom with a soft rustle. He took his stand by the pillar that met the water, his hand finding the dark wood grain where floods had soaked the post, his knuckles against the timber, waiting for the woman he had agreed to meet.
 
-In China in a period the sources leave deliberately vague, The Pillar in the River begins to be told. It does not pretend to be a document: Under the bridge, Weisheng waits for a woman; they have agreed to meet here. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The river was the crossing between the two banks, the bridge at the east end of the town. Farmland lay on the east shore, the market on the west. On market days the bridge was crowded with pole-carriers and hand carts; when there was no market, the span stood empty but for the sound of the water. The appointment had been fixed a few days before. In the oral telling, the two had agreed to meet beneath the bridge and not to leave before the other came. Her village lay across the river; the crossing went around a field, then followed the embankment for a stretch. Weisheng finished his meal and set out a quarter of an hour early, choosing the place first: which pillar stood out of the wind, which stone was dry enough to sit on, which crack in the masonry the floodwater reached. He draped the outer coat he had brought over the dry stone and stood leaning against the pillar.
 
-## II
+The sun sank toward the river. Workers crossed the bridge one after another on their way home, their footsteps passing over the planks above him, the boards trembling faintly under the tread; no one looked down into the space below. A man led a buffalo, its hooves striking the deck, the sound mixing with the water. The river had been shallow, pebbles visible on the bed, but rain had fallen upstream, and the color slowly turned muddy, the current moving faster. Standing by the pillar, Weisheng listened to the water rise in sound, wave after wave, and glanced now and then toward the road they were to come by.
 
-The world inside The Pillar in the River has rules, but they are the rules of a a folktale, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+The appointed woman did not come.
 
-## III
+He thought at first she had been delayed on the field path, and stayed where he was. A water bird skimmed the surface, then doubled back. The water reached the first stone step, cold seeping through his trouser legs. He edged closer to the pillar and did not loosen his hand. Another stretch passed, and the surface climbed to that old crack in the masonry; waves struck the pier with a hollow, muffled thud. Someone crossing above looked down and saw him still below, calling to him to climb out and shelter from the water. He answered, but his body stayed beneath the bridge.
 
-She does not come, and the river rises; he holds the pillar and will not leave. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Pillar in the River is not whether they dared, but whether there was anywhere left to stand after daring. For The Pillar in the River, that is where the ordinary and the irreversible meet.
+The slip was the flood rising while she did not arrive. What held her up on the road the legend does not preserve; what the record keeps is the order of things: an appointment first, then the high water, and no step away on his part. The water kept climbing, past the knees, past the waist. He gripped the pillar and held himself fixed to the spot, so the current could not drag him aside. By the time the river fell back, he had stopped breathing.
 
-## IV
+The light thinned layer by layer. The glow leaking through the plank cracks narrowed, and the reflection on the water turned gray. He shifted the pillar to his other hand, gathered his sleeve with the other, and the stone under his feet was already ringed by water. A dog barked in the distance; voices of people folding up their stalls carried over the river, too muffled to make out. He looked toward the village road. No one was in sight.
 
-Tellers of The Pillar in the River often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+This passage under the bridge is preserved in the "Robber Zhi" chapter of Zhuangzi. The original runs to barely twenty characters: Weisheng made an appointment with a woman beneath a bridge; she did not come; when the water rose he did not leave, and died holding the bridge pillar. Beyond the date and the name, the details grew out of oral telling. Who called to him from the bridge, what he said last, on which stone his coat lay, no text has kept. The river's name, the bridge's site, and the woman's clan differ from one record to another; the telling here keeps only the shared episode.
 
-## V
+Afterward, whenever keeping a promise was spoken of, Weisheng's name was brought forward, bound up with the pillar he held. Some took him as the model of a person who keeps faith: a promised place is the place to wait, however dangerous the water. Others said he clung too rigidly and could not bend; when the flood came he ought to have climbed out and fixed another meeting. Both sides used the same pillar, the same rising flood.
 
-In The Pillar in the River, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-The water reaches his chest, his throat, and he still holds on. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Pillar in the River are rarely the people who lived it. They shape it into a folktale and choose details according to their own time; a line in a local gazetteer keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Pillar in the River again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read The Pillar in the River today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Pillar in the River be different? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Pillar in the River alive.
-
-## XI
-
-What stays from The Pillar in the River is not whether the ending was sad or happy, but how they lived their way to that step. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Pillar in the River is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Bridges have been replaced several times; the river remains. Spring floods and autumn freshets run high year after year, and the cracks below the crossing hold the marks of old waterlines. The people using the ferry change again and again: women washing clothes, a boy driving buffalo, a traveler resting. Yet the account attached to that pillar stays the same: appointed beneath the bridge, holding the post and not leaving.

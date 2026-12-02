@@ -1,47 +1,19 @@
 # The Garland in the Hermitage
 
-## I
+King Dushyanta drew his bow in pursuit of a deer. The animal slipped deeper into the woods and the arrow went wide, glancing off its antlers into the brush. He lowered the bow and followed the hoofprints through a thicket of sandalwood, the dew soaking his boot soles. Ahead lay a hermitage: grass-roofed huts, ochre robes drying on a line, a stream so clear the pebbles showed through it, the air smelling of wet earth and firewood. His attendants waited at the edge of the grove. He walked up the slope alone and saw three young women watering vines beneath a trellis. One of them held a marigold at her temple, her forehead hair stuck to the skin with sweat.
 
-The Garland in the Hermitage is a play, set in South Asia in a period the sources leave deliberately vague. It begins with an ordinary moment: In the hermitage, King Dushyanta sees Shakuntala watering the flowers; she turns, and he sees her eyes. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+The woman was Shakuntala, the adopted daughter of the sage Kanva. Her birth father was the sage Vishvamitra and her mother the nymph Menaka; left at the hermitage as an infant, she had been raised by Kanva. She knew every path in the wood, dressed wounds on deer, and copied prayers for the huts. With her friends Priyamvada and Anasuya she tended the vines, banking soil around new shoots and hanging garlands on the branches; the wooden watering ladle knocked against the stone basin with a clear note. The king watched from behind a tree for a long time and asked who the watering girl was. The friends exchanged glances, stepped aside with a smile, and left Shakuntala alone by the trellis.
 
-## II
+The first barrier was the hermitage's custom. A royal visitor did not lightly enter the household of holy men, and she answered with her head bowed, her eyes on her own toes. The king gave his name first: he was the king of Magadha, traveling on the hunt and straying into the grove, he said, sorry to disturb the quiet of the forest. Only then did she lift her eyes and return his greeting, her voice soft. One of the friends teased her that this guest had seen plenty of court women and she need not be shy; she reddened and turned to water the roots. They talked across the trellis, from the kinds of vines to the birds and beasts of the wood, where deer came to drink at which tree, and where wildflowers grew on which slope. Wind shook petals onto her shoulder; she brushed them away, and the king did not move.
 
-The world inside The Garland in the Hermitage has rules, but they are the rules of a a play, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+The second barrier was parting. The king took his signet ring and slipped it onto her finger, saying it was the token by which he would know her when he sent his chariot from the capital. They were married in the grove by the gandharva rite, consent given freely before any parents were consulted. After some days a dispatch caught up with him in the wood, summoning the king back to the city. Before leaving he repeated again and again that she had only to show him the ring and he would know her. She saw him to the forest track. The ring was cool at the base of her finger, and his chariot track was soon buried under dust.
 
-## III
+Shakuntala carried their child and sat each day at the hermitage doorway thinking of him. Lost in thought, she let guests enter without a proper greeting. One day the short-tempered sage Durvasa arrived, found his welcome neglected, and laid a curse: the king would forget her until she brought forth the token ring. The curse settled and she did not know it. Kanva sent her toward the capital. While she bathed in a river on the way, the ring slipped off and sank into the water, swallowed by a large fish.
 
-He marries her, but back in the city a sage’s curse makes him forget; she comes to him pregnant, and he does not know her. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Garland in the Hermitage, that is where the ordinary and the irreversible meet.
+At the palace she stood in the assembly hall and told her story, naming the people who had been with her in the grove, saying she had waited there for the chariot he promised. The king studied her a long while and said he knew no such woman. She reached for the ring and found her finger bare. The court looked on, and her words could not be answered. She asked him to recall the trellis, the stream, the words at parting, and to retell the day they were married in the wood. The king only shook his head and said she had mistaken him. Voices murmured among the court; some bent over the registers. She was led out by the attendants and later carried back to the forest by nymphs.
 
-## IV
+The ring ended in a fisherman's hands. He had cast his net in a bend of the river and caught a heavy-bellied fish. Cutting it open, he found no food inside, only a stone-set ring bearing the royal stamp. He dared not keep it and carried it to the palace guards to examine. The king took the ring; its face was smoothed by the fish's belly, and memory returned layer by layer: the hermitage slope, the woman beneath the trellis, the hand that had received the ring at parting. He remembered the chariot he had promised, and regret came after him. He sat alone in the hall after court dismissed, until the lamps were lit.
 
-Tellers of The Garland in the Hermitage often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+Later the king rode out to hunt and reached another woodland dwelling. A boy played under a tree with a lion cub, holding a tiger whelp in his hands, with no one watching over him, and the beasts did not shy from him. The boy's courage and features resembled his. A voice came from the hut doorway: it was Shakuntala, the years in the grove leaving fine lines at her temples. They met again in the wood, and this time they did not need the ring to know each other. The ring had long rested in a palace casket; the token that recognized them now was the grown child.
 
-## V
-
-The turn in The Garland in the Hermitage is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-A ring restores his memory, and she bears his child in heaven. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Garland in the Hermitage are rarely the people who lived it. They shape it into a play and choose details according to their own time; a sung episode at a temple fair keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Garland in the Hermitage again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The Garland in the Hermitage survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Garland in the Hermitage end another way? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Garland in the Hermitage alive.
-
-## XI
-
-The Garland in the Hermitage leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Garland in the Hermitage is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
-
-The ring fell into the water while Shakuntala was crossing the river. She did not hear it drop; she only saw her reflection tremble on the surface. Years later, when a fisherman cut it from a fish, the name inside had been worn by the water to a single stroke.
+The boy was Bharata. The tradition says he became a ruler, and tribes and lands were divided down his line through the generations. In the woodlands of northern India the old sage settlements still leave their traces, grass roofs long since replaced by brick and tile. The trellis puts out new branches every year, marigolds flower by the stream, and children chase one another by the trees, not knowing who was the boy who once played with a tiger whelp.

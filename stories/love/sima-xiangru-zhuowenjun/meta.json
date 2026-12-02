@@ -14,49 +14,42 @@
   "motifs": [
     "qin",
     "elopement",
-    "wine",
-    "love"
+    "wine shop",
+    "music"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "《史记·司马相如列传》",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E5%8F%B2%E8%AE%B0%C2%B7%E5%8F%B8%E9%A9%AC%E7%9B%B8%E5%A6%82%E5%88%97%E4%BC%A0%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "司马迁《史记》卷一百十七·司马相如列传（全文录文镜像）",
+      "url": "https://www.quanxue.cn/ls_zhengshi/shiji/shiji117.html",
+      "note": "王吉相邀临邛、卓家宴会、以琴心挑之、文君夜奔相如、成都家徒四壁、返临邛设酒舍当垆、卓王孙分僮百人钱百万等情节，均依此篇核对；后世琴歌《凤求凰》题名属传说传统，未写入正文。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Qin Song",
-      "url": "https://www.britannica.com/search?query=The%20Qin%20Song",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Paintings after Ancient Masters: Portrait of Zhongqing in a Landscape, Cleveland Museum of Art (149614)",
+      "url": "https://www.clevelandart.org/art/149614",
+      "note": "长卿为司马相如字，此册页作为人物衣冠与山水环境的同文化参照；画作不临卓家宴饮现场。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: qin",
-      "url": "https://www.metmuseum.org/art/collection/search?q=qin",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Wine Cup with Monochrome Red Glaze, Cleveland Museum of Art (120216)",
+      "url": "https://www.clevelandart.org/art/120216",
+      "note": "清代红釉瓷杯，作为酒舍器物的中国古代器用参照；年代晚于史实年代。"
     }
   ],
   "image_ids": [
-    "cma-120216-sima-xiangru-zhuowenjun",
     "cma-149614-sima-xiangru-zhuowenjun",
-    "met-51081-plowing-weaving"
+    "cma-120216-sima-xiangru-zhuowenjun",
+    "cma-135007-zhuowenjun-simaxiangru"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Wine Cup with Monochrome Red Glaze",
     "Cleveland Museum of Art, CC0: Paintings after Ancient Masters: Portrait of Zhongqing in a Landscape",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Wine Cup with Monochrome Red Glaze",
+    "Cleveland Museum of Art, CC0: Wine Cup with Children at Play"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

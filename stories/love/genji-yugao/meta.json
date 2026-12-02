@@ -13,48 +13,63 @@
   "form": "novel",
   "motifs": [
     "secret",
-    "flower",
+    "moonflower",
+    "fan",
     "ruin",
-    "death"
+    "funeral smoke"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "《源氏物语》夕颜卷",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AF%AD%E3%80%8B%E5%A4%95%E9%A2%9C%E5%8D%B7",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Murasaki Shikibu, The Tale of Genji, 'Yugao' chapter, summary and embedded funeral waka (Helen McCullough translation), Willamette University",
+      "url": "https://people.willamette.edu/~rloftus/yugao.html",
+      "note": "夕颜卷情节依据：五条篱边摘花、女子扇面题诗、惟光探访、八月十五夜迁入荒宅、六条御息所生魂、夕颜惊逝、惟光料理葬礼；葬礼和歌日文原句与 McCullough 英译依此页核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Evening Faces of Gojo",
-      "url": "https://www.britannica.com/search?query=The%20Evening%20Faces%20of%20Gojo",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Columbia University, Asia for Educators: The Tale of Genji, Plot Outline and Analysis of 'Yûgao'",
+      "url": "http://www.columbia.edu/itc/eacp/japanworks/special/japan_600ce_genji.htm",
+      "note": "核对平安朝身份等级、隔屏赠诗的交往习俗、源氏十七岁、夕颜地位低微、六条御息所灵体争议等背景；不把学界推测写成小说明文。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Scenes from the Tale of Genji, six-panel folding screen, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/683744",
+      "note": "《源氏物语》场景屏风画，平安京屋舍与人物群像，作为物语卷章的同文化视觉参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Album of Illustrations for the Tale of Genji, 1600s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/136664",
+      "note": "源氏物语绘卷册页，室内女房与屏风场景，用于平安贵族内室氛围参照；不绘夕颜本人。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Letter Box, 1700s, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/146718",
+      "note": "黑漆描金书信匣，对应物语中扇面赠诗、书札往来的器物传统；日本近代工艺，不作年代同期物证。"
     }
   ],
   "image_ids": [
     "cma-683744-genji-yugao",
-    "cma-161671-genji-yugao",
-    "cma-103359-genji-yugao"
+    "cma-136664-genji-murasaki-first-meeting",
+    "cma-146718-genji-keepsake"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Scenes from the Tale of Genji",
-    "Cleveland Museum of Art, CC0: Autumn Evening with Full Moon on Musashino Plain",
-    "Cleveland Museum of Art, CC0: Evening View of the Eight Famous Places near Kanazawa Under Full Moon in Musashi Province"
+    "Cleveland Museum of Art, CC0: Album of Illustrations for the Tale of Genji",
+    "Cleveland Museum of Art, CC0: Letter Box"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《五条的夕颜》把日本·京都的丧亲之痛放在故事背后，相关段落以克制笔触带过，不展开死亡场景。",
-  "content_note_en": "\"The Evening Faces of Gojo\" treats the loss of family and friends as background; the narrative stays restrained and does not describe death in detail.",
+  "content_note_zh": "《五条的夕颜》涉及女子受惊身亡与葬礼，相关段落以克制笔触带过，不展开死亡细节。",
+  "content_note_en": "\"The Evening Faces of Gojo\" treats the woman's death by fright and the funeral with restraint; no detailed death scene is described.",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

@@ -8,60 +8,60 @@
   "culture": "south-asia",
   "place": "印度·哈斯提纳普尔",
   "era": "ancient",
-  "year_label": "传说时代",
+  "year_label": "约 4–5 世纪",
   "bond": "romantic",
   "form": "drama",
   "motifs": [
     "ring",
     "curse",
-    "recognition",
-    "forest"
+    "forest",
+    "recognition"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "Kalidasa, Abhijnanashakuntala",
-      "url": "https://openlibrary.org/search?q=Kalidasa%2C%20Abhijnanashakuntala",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Kalidasa, Abhijnanashakuntalam (Sanskrit text with English translation), Wisdom Library",
+      "url": "https://www.wisdomlib.org/hinduism/book/abhijnana-shakuntalam-sanskrit-and-english",
+      "note": "净舍相识、干闼婆结合、临别指环、潭水滑脱、鱼腹得环、殿上不认与环归相认，情节次序依此剧作；诅咒一节为剧中设定。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Lost Ring",
-      "url": "https://www.britannica.com/search?query=The%20Lost%20Ring",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Cleveland Museum of Art, Women enjoying the river at the forest's edge (170890)",
+      "url": "https://www.clevelandart.org/art/170890",
+      "note": "林缘河畔女性场景印度细密画，作森林与水潭环境的视觉参照；画中人物并非莎恭达拉一行。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: ring",
-      "url": "https://www.metmuseum.org/art/collection/search?q=ring",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "The Metropolitan Museum of Art, View of a Hermitage in the Forest (37955)",
+      "url": "https://www.metmuseum.org/art/collection/search/37955",
+      "note": "林中净舍山水页，与修道人林居场景互参；题材为罗摩故事，不据此考订人物。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleveland Museum of Art, Pair of Bangles, gilt bronze (147562)",
+      "url": "https://www.clevelandart.org/art/147562",
+      "note": "古代印度臂钏金工，作指环一类随身信物的工艺参照；佩戴部位与戒指不同。"
     }
   ],
   "image_ids": [
-    "cma-170893-shakuntala-recognition",
-    "cma-150048-shakuntala-recognition",
-    "met-37955-rama-hermitage"
+    "cma-170890-shakuntala-dushyanta",
+    "met-37955-rama-hermitage",
+    "cma-147562-damayanti-bangle"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Radha and Krishna meet in the forest during a storm",
-    "Cleveland Museum of Art, CC0: Monkey General Hanuman",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Women enjoying the river at the forest's edge",
+    "The Metropolitan Museum of Art, CC0: View of a Hermitage in the Forest",
+    "Cleveland Museum of Art, CC0: Pair of Bangles, gilt bronze"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

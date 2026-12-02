@@ -1,45 +1,17 @@
 # The Thin Robe of Utsusemi
 
-## I
+Rain had fallen all day. Prince Genji sat on the veranda of the Kii lieutenant's house, watching the eaves water run in one line and strike the blue stone below. The iris in the garden was bent low, water beading at the leaf tips and spilling when the wind passed. Kogimi, the guide, was the lady's half-brother and served the prince; he now kept watch by the door in case any servant came past. Behind a bamboo blind two women played go, the stones striking the board, tap, tap, with uneven intervals, the lamplight yellowing the blind's shadow.
 
-In East Asia beyond China around the 11th century, The Thin Robe of Utsusemi begins to be told. It does not pretend to be a document: In the house of the Governor of Kii, Genji enters Utsusemi’s room; she is married, and refuses him. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+Genji had seen many beauties at court, but it was hearing Kogimi speak of his sister's character that brought him, on a pretext of calling, to the Kii lieutenant's residence. The lieutenant was posted to the eastern provinces, and only the women of the household kept watch over the house, so the inner gates were looser than usual. In the shadow of the blind, the slender-shouldered woman in a dark purple silk robe was Utsusemi; beside her, fair-skinned, full-bodied, and open in manner, sat another woman of the household. The game reached the middle stage, black and white tangled on the board. Utsusemi paused before each move; her companion played quickly and joked between stones. Utsusemi lifted her fringe to her ear, the motion light, a little ink on her fingertip. Genji watched from the dark a long while, noting first her back, then how she kept her body turned aside, never facing the man beyond the blind.
 
-## II
+The first approach ran through Kogimi. The prince sent word by the brother that the rainy night made it inconvenient to leave, and he would like to rest in the side room, his admiration carried in the phrasing. Utsusemi read the letter and did not answer at once. She told Kogimi to prepare a guest room and lay out bedding, her words drawing the line between rank and reputation clearly: she was a married woman, her husband away at his post, and the inner quarters were no place to receive a young noble; talk of it would soil both households. Kogimi ran back and forth twice, each answer warmed with courtesy and unmovable in refusal. He tried to put in a good word for his sister and was glared down, left bowing to both sides.
 
-To understand The Thin Robe of Utsusemi, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+Late at night the rain eased and a lantern went out along the corridor. Genji felt his way down the narrow hall, his soles on the wooden floor, and found Utsusemi's chamber. A small lamp burned, the curtain half-hung, the bedding folded neat. As he entered, the person who had slept in the bed woke with a rustle of cloth. In the dark his hand caught a sleeve; she had already slipped past him, pulled on a single silk robe, and stole out the rear door, her steps light into the garden rain. When he raised the lamp, only the other woman of the household remained in the room, startled upright, her hair loose, bewildered at what had happened. Utsusemi had left in such haste that her thin kouchigi robe lay by the pillow, its folds still holding warmth.
 
-## III
+Genji picked up the thin robe. It carried her scent, faint, the kind worn after incense had sunk in and spread a layer off, the cuffs still creased from the night. He folded the kouchigi into his own sleeve, returned to the guest room, and on folded paper wrote a poem by lamplight, sent back by Kogimi: the cicada's shell stayed on the branch while the person slipped away; with what then was he to know her? The brushwork was calm, yet he kept in mind how she had turned aside from the blind.
 
-She flees to her husband’s province; he follows, and comes back with only a thin robe she left behind. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Thin Robe of Utsusemi, that is where the ordinary and the irreversible meet.
+Utsusemi read the poem away from others. She scolded Kogimi first for leading the match and shaming the house; then, reading the prince's writing, she could not bring herself to tear it up at once, and set it by her pillow a while, her finger pressed to the edge. Next day she sent a reply poem by her brother, the phrasing proper: the cicada shell is a thing cast off by the body; for a gentleman to dwell on a garment was light treatment of her. The letter left no word of a second meeting, no ask when he might come again. With the poem went back the dried flower he had sent the day before.
 
-## IV
+Genji kept thinking of her after that. From time to time he sent waka poems by Kogimi, sometimes a seasonal blossom, sometimes a box of new incense. Utsusemi never failed in courtesy: gifts and answering poems came back complete, yet the verse grew more distant each time. She told her brother that if this traffic reached the Kii lieutenant's ears, both households would be embarrassed; she was no longer young and would not be drawn into the gossip of noble houses, nor let herself be a table talk after wine. Kogimi carried the words and dared not urge her further, walking with his head down between sister and prince. Genji met soft refusals several times; what he sent came back as it went, and he never entered that inner gate again.
 
-What keeps The Thin Robe of Utsusemi alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
-
-## V
-
-In The Thin Robe of Utsusemi, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-She becomes the one woman he can never have. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Thin Robe of Utsusemi into a chapter of a novel. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in an entry in a temple death register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread The Thin Robe of Utsusemi, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-The Thin Robe of Utsusemi survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Thin Robe of Utsusemi be different? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Thin Robe of Utsusemi alive.
-
-## XI
-
-So what The Thin Robe of Utsusemi leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Thin Robe of Utsusemi is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The kouchigi stayed in Genji's wardrobe. When he sorted his old belongings years later, he turned up this thin robe from that year; the silk pattern had dulled, fine fuzz at the cuffs, the incense down to a trace barely there. He folded it once more and pressed it to the bottom of the chest, like putting away a cicada shell cast on a summer tree. Letters and incense boxes in the chest remembered other people; this garment was never spoken of again, nor returned to its owner.

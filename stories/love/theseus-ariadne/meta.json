@@ -22,46 +22,46 @@
     {
       "type": "myth",
       "primary": true,
-      "citation": "Ovid, Metamorphoses, Book VIII; Catullus 64",
-      "url": "https://archive.org/search?query=Ovid%2C%20Metamorphoses%2C%20Book%20VIII%3B%20Catullus%2064",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Catullus, Carmen 64 (Peleus and Thetis; Ariadne on Naxos), Perseus Digital Library",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0003",
+      "note": "阿里阿德涅在纳克索斯岸睡去、醒来船已离岸、绝望呼告一节，依此篇长诗；呼告内容取其大意。"
+    },
+    {
+      "type": "myth",
+      "primary": false,
+      "citation": "Ovid, Metamorphoses Book VIII, MIT Classics",
+      "url": "https://classics.mit.edu/Ovid/metam.8.eighth.html",
+      "note": "克里特贡品、迷宫、弥诺陶洛斯与线团出通道的情节框架依此卷；两书分工在正文注出。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Thread on Naxos",
-      "url": "https://www.britannica.com/search?query=The%20Thread%20on%20Naxos",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Cleveland Museum of Art, Piping and Dancing Satyr (124395)",
+      "url": "https://www.clevelandart.org/art/124395",
+      "note": "希腊古风时期铜雕，作爱琴海神话世界的工艺参照；萨堤罗斯属狄俄尼索斯随从，不直接对应阿里阿德涅情节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: thread",
-      "url": "https://www.metmuseum.org/art/collection/search?q=thread",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleveland Museum of Art, Stemless Kylix (149013)",
+      "url": "https://www.clevelandart.org/art/149013",
+      "note": "古希腊银质浅杯，作岛上宴饮场景的器物参照；器表图像与本故事无关。"
     }
   ],
   "image_ids": [
     "cma-124395-theseus-ariadne",
     "cma-149013-theseus-ariadne",
-    "met-360210-pyramus-thisbe"
+    "cma-152322-odysseus-calypso"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Piping and Dancing Satyr",
     "Cleveland Museum of Art, CC0: Stemless Kylix",
-    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe"
+    "Cleveland Museum of Art, CC0: Relief Appliqué, Tritoness or Scylla"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

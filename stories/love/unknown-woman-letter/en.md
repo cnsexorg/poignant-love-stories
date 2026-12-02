@@ -1,45 +1,23 @@
 # Letter from an Unknown Woman
 
-## I
+R. came back to Vienna early in the morning after a three-day excursion into the mountains. At the station he bought a newspaper, and his eye on the date reminded him it was his forty-first birthday. He took a taxi home. His manservant told him two visitors had called and several telephone calls had come while he was away, then brought in the accumulated post on a tray. R. opened a couple of envelopes whose senders interested him, and set aside one letter that was oddly long. Tea was brought. He leaned back in his armchair, skimmed the paper, lit a cigar, and only then picked up the letter.
 
-In 1900, in Europe, Letter from an Unknown Woman begins without ceremony: In Vienna, a woman writes to the writer R. on her deathbed; she has loved only him all her life. Ivy turns its leaves on the stone wall; church bells carry across the river. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+It ran to about two dozen sheets, written in an agitated, feminine hand he did not recognize. He checked the envelope for an enclosure; there was none. Like the letter, the envelope bore no name or address. It opened with the words: To you, who never knew me. He paused, unsure whether the salutation was meant for him or for someone imagined. He sat up and began to read.
 
-## II
+The letter said: my child died yesterday. For three days and three nights she had wrestled with death at the boy's bedside, the fever shaking his burning body. She had held cold compresses to his forehead and held his restless hands, day and night, without leaving. On the third evening her strength gave out. She slept three or four hours in the hard chair, and in that time death took him. He lay in his narrow child's bed, his eyes closed, his hands folded over his white shirt, four candles burning at the four corners of the bed. She had carried the fifth candle over to the table where she was writing. She herself was feverish, her temples hammering, and she did not know whether she would finish the letter.
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which Letter from an Unknown Woman must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+She was thirteen when he moved into the same building, opposite their door. Her father was dead; her mother, an accountant's widow, wore mourning and the two of them lived a quiet, needy respectability. There was no nameplate on their door, and no one came to call. Before he moved in, the opposite door had held a noisy, quarrelsome household. She watched him come and go through the crack of their door, listened for his footsteps in the corridor, and memorized his coat, the walking stick he left by the entrance, the sound of his voice.
 
-## III
+Later her mother moved away with her. At eighteen she returned to Vienna and rented a room where she could look out on his lodging. One evening in a restaurant she sat at the table next to his. At the door he asked whether she was in a hurry; she said she had plenty of time, and agreed so readily that he looked surprised. They went upstairs together, past the gate where she had waited a thousand times as a child, past the stairs and the peephole. That night she gave herself to him; no man had touched her before. He did not notice, and she did not say.
 
-She was thirteen when he moved in next door; she comes close to him three times, and each time he fails to recognize her; she bears his child. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Letter from an Unknown Woman, that is where the ordinary and the irreversible meet.
+She left early the next morning, before the manservant arrived. He held her and looked at her for a long moment, as if dredging a distant, blurry memory, then kissed her. As she was leaving he asked whether she would take some flowers. He took four white roses from the blue crystal vase on his desk and gave them to her. She went to him two more nights. After that he said he had to go away on a journey, and not one line came from him afterward.
 
-## IV
+She bore the child alone. The maternity ward was crowded and damp; she gave birth under strange eyes, with no one waiting at her bedside. So that his child would not grow up in the narrow streets of the poor, she took wealthy men as lovers, one after another, to support herself and the boy. The child grew up to resemble him more and more: his eyes, his temper, his way of playing until he forgot everything else. He studied hard, spoke French like a little magpie, kept the neatest exercise books in his class, and in his black velvet jacket or white sailor jacket turned heads wherever he went. She kept him hidden where his father could not see him, never letting an accidental meeting happen.
 
-If one object is to be found in Letter from an Unknown Woman, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+Every year on his birthday she had a bunch of white roses sent to his house, exactly like the four he had given her that first night. For ten or eleven years he never asked who sent them. She did not know whether he ever remembered the woman who had once received roses from him; she no longer needed to know. It was enough that the flowers went out of the dark once a year, letting her relive that single evening.
 
-## V
+The last time they met was in his rooms. He looked at her as if memorizing her face, and she thought that now, at last, he would recognize her. He did not. He kissed her, and while she stood at the mirror smoothing her hair, she saw him quietly slip two high-denomination banknotes into her muff. She nearly cried out on the spot. On her way out she stopped at the vase of white roses on his desk and asked whether she might have one. He pulled one out at once and handed it over. She said: Perhaps the flowers were sent by a woman who loves you. He said: Perhaps. They were sent to me, and I don't know who sent them. She looked at him, shouting recognition in her heart, and he answered only with a friendly, stranger's smile.
 
-The turn in Letter from an Unknown Woman is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+In the hall she nearly collided with the manservant Johann. The old man stepped aside and opened the door, and in that one second a light of recognition came into his gaze; he had known her since her childhood. She drew the two banknotes out of her muff and pressed them into his hand, then hurried out.
 
-## VI
-
-The letter arrives after her death; he finishes it and still cannot remember her face. The place around Letter from an Unknown Woman does not pause: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember Letter from an Unknown Woman, the street keeps its name but not its meaning.
-
-## VII
-
-Later tellers turn Letter from an Unknown Woman into a letter. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read Letter from an Unknown Woman again, and the ending matters less than the reason they found in 1900, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Letter from an Unknown Woman today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Letter from an Unknown Woman be different? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Letter from an Unknown Woman alive.
-
-## XI
-
-So what Letter from an Unknown Woman leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Letter from an Unknown Woman is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Now the child was dead, and she had no one left in the world to love, while he still could not recognize her. At the end of the letter she wrote that the vase would be empty, that the little breath which had drifted around him once a year would die away too. She asked only one thing of him: that every year, on his birthday, he would buy some roses himself and put them in that vase. By the time she wrote this, her head was too heavy to lift. R. finished reading and raised his eyes from the letters on the tray. Outside, the Vienna morning had brightened fully, and he still could not bring her face to mind.

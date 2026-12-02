@@ -1,45 +1,17 @@
 # The Voice Under the Balcony
 
-## I
+Leaves lay scattered in the small Marais garden in Paris, and Cyrano de Bergerac waited by a tree for Roxane. He wore the short cloak of a Gascony cadet, his hand on his sword hilt, the words he had rehearsed lined up one after another on his tongue. Wind came over the garden wall and stirred the dust. Roxane stepped out of the house, her veil not yet lifted, her duenna behind her.
 
-In Europe, in 1640—this is the setting of The Voice Under the Balcony, not a date in an archive. The narrative begins with a small moment: Under a Paris balcony, Cyrano speaks the words of love for Christian; Roxane listens above. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Cyrano had come up from Gascony as a cadet. He fought hard, fenced fast, and kept friends among players and men of letters. He wrote verse and drew his sword in quarrels, giving way to no one with either pen or blade. The person he admired was his own cousin Roxane. He had kept the feeling under his tongue and never let it reach her ear. She was beautiful and quick, and moved among respectable houses; he knew his own nose too well. He mocked it aloud to others, but when it came to her he swallowed the words first.
 
-## II
+Roxane sat on the stone bench and thanked him for defending her a few days before. Cyrano gathered what he meant to say, his hand at his chest, ready to speak of how he had carried her for two years, how he remembered which colors she liked. He had barely begun when she said softly that she had fallen in love with a man named Christian de Neuvillette, a newly arrived cadet, handsome in face. Cyrano's grip on his hilt tightened until his knuckles whitened. She went on and asked her cousin to shelter this man, to arrange their meetings and keep him from harm in the regiment. Cyrano was quiet a moment, then promised: he would do as she asked, protect Christian, and let no one wrong him. His own declaration stayed in his throat and went down with the tea.
 
-The world inside The Voice Under the Balcony has rules, but they are the rules of a a play, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. love is shaped by that arrangement.
+Christian was good-looking but slow of speech. At mess he could not catch the jokes; the short note he sent Roxane came out dry and was set aside. She asked to meet him beneath her balcony, and he stood at the wall, searching his belly for one word of love and finding none. When Cyrano learned of it, he drew Christian into the dark and asked how many poems he knew, then revised his tone line by line, teaching him where to slow down and where to lower his voice. That night Roxane's window opened and she stood at the balcony rail, her ribbon lifted by the wind. Cyrano hugged the wall below, had Christian climb onto the bench, and hid in shadow, sending the words up one by one. What Roxane heard was Christian's voice with another man's rhythm beneath it. She asked why his words hung so halting. From the dark came the answer: the night was dark, and the words had to grope their way to her ear. She said the phrases grew bolder by the minute. A lute struck up a serenade from somewhere, its tone over the crickets by the wall. Cyrano pushed Christian toward the balcony and urged him up. The young man swung over the rail and stopped at her lips.
 
-## III
+They were married in secret. The ceremony made no noise. When the monk called at the house, he brought an order from Count de Guiche: the cadet company was summoned to the front at Arras. The wedding hour broke off, and Christian marched out with his unit.
 
-She loves the words and thinks they come from Christian; Cyrano prompts him in the dark, line by line. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Voice Under the Balcony is not whether they dared, but whether there was anywhere left to stand after daring. For The Voice Under the Balcony, that is where the ordinary and the irreversible meet.
+The siege was cold and rations ran short. Every night Cyrano wrote letters by the embers of the campfire, the edges of the paper crisping, and signed Christian's name, sending one after another across the strait. He wrote of the wet in the trenches, the stars, the longing he could not speak aloud, the look of her tree in autumn. Roxane read on until she traveled to the Arras camp to see him. She told Christian that what she loved now was the heart in the letters; even if his looks were plain, she would know him by that. Christian heard and understood that she loved the writer. He was about to tell her the truth when the guns opened on the position. He was shot and died in her arms, the words unfinished.
 
-## IV
+Fourteen years later Roxane lived in the convent garden. Once a week Cyrano came to read the news to her, to tell old stories of camp and theatre, sometimes to recite a new poem. The poplars had grown through another cycle of years, and neither spoke of that night before Arras. One day enemies settled with him: a timber beam fell from above and struck his shoulder. Wounded, he still walked into the garden and sat beside her. No lamp was lit. He asked for the old letter and read it line by line by starlight. The voice came rolling up from that night beneath the balcony, and Roxane recognized the man. She asked whether it had been him all along. Mortally hurt, Cyrano slid onto her lap. The words he had handed up to another man over those years were never spoken by himself again.
 
-If one object is to be found in The Voice Under the Balcony, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
-
-## V
-
-Nothing breaks all at once. In The Voice Under the Balcony, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-Fourteen years later she learns whose voice it was. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Voice Under the Balcony was later told as a play, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a parish register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Voice Under the Balcony again, and the ending matters less than the reason they found in 1640, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The Voice Under the Balcony survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Voice Under the Balcony have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Voice Under the Balcony alive.
-
-## XI
-
-So what The Voice Under the Balcony leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Voice Under the Balcony is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Wind passed through the convent poplars, and the letter rustled lightly between his fingers. A wick sputtered. Roxane held the letter from fourteen years before, sitting on the stone bench, her gown chilled by the night dew. The next week came, and the man never came back to read to her.

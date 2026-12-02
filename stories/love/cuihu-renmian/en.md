@@ -1,45 +1,29 @@
 # Peach Blossoms and a Face
 
-## I
+On the Qingming festival day, Cui Hu walked alone to a country house south of Chang'an. The courtyard ran to about one mu, thick with flowering trees and shrubs, willow green fresh this spring, so quiet there was no sound of anyone inside. His throat was dry from the road, dust on the hem of his sleeve. He knocked at the gate and knocked for a long time before a single eye showed through the crack, and a voice asked from behind the door who he was.
 
-Peach Blossoms and a Face is a poem, set in China around the 8th century. It begins with an ordinary moment: At a southern village near Chang’an, Cui Hu asks for water; a young woman opens the door, gives him a bowl, and leans against a peach tree. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+Cui Hu came from Boling. He was a handsome young man, reserved and solitary, not given to company. That spring he had failed the imperial examination and was out alone to clear his head. He had walked several li along the field path, caught sight of this house, and turned aside for a drink of water. He gave his name through the crack and said he was wandering on his own, thirsty after wine and travel. A pause followed inside. The bar moved, and the woman came out with a cup of water.
 
-## II
+She opened the gate, set out a seat for him, and asked him to sit. She did not draw close; she leaned instead against the slanting branch of a small peach tree. The bloom was dense on the branch, its shadow falling on her sleeve and the edge of her hair. Her eyes rested on him, her feeling plainly deep, her bearing graceful and warm. Between sips of water Cui Hu looked up at her. She did not turn away, then moved her gaze back to the blossoms. The rim of the cup still held the warmth where she had touched it; the water, drawn that morning from the well, carried a faint chill.
 
-To understand Peach Blossoms and a Face, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+There was no one else in the yard, only swallows under the eaves daubing their nest. They traded a few words at most: the season, the flowers, the roads south of the city. He asked who else lived in the house. She answered that her parents were alive and said no more. The sun shifted across the seat, and Cui Hu finished his water and took his leave.
 
-## III
+She walked him to the gate. She turned back inside as if she could hardly bear the parting. He walked a few steps, looked over his shoulder: the crack had closed. He went home with his own gaze lingering. After that day he never came again.
 
-When he returns the next year, the door is locked; he writes that the face is gone but the peach blossoms still laugh in the spring wind. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Peach Blossoms and a Face, that is where the ordinary and the irreversible meet.
+Back in the city he kept to his books and his fellow candidates. In the following spring the image of that gate rose now and then, but he put the thought down and did not set out. The year went empty.
 
-## IV
+The next Qingming, he suddenly thought of that gate and could not keep the feeling down. He went straight back. The wall and the door were as they had been, the trees still standing, but the gate was locked and barred fast, no sound of a person inside. He stood before it a while; the peach shadow lay across the door, blooming denser than the year before. He took up his brush and wrote a poem on the left door leaf: On this day last year, within this gate, a face and peach blossoms mirrored each other red. Where has that face gone now? The peach blossoms still smile in the spring wind.
 
-Tellers of Peach Blossoms and a Face often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+He left the southern suburbs after writing. Some days later, he happened to be in that part of the city again and walked out to the house once more. Before he reached the gate, he heard weeping inside, kept low, one wave after another. He knocked and asked who was there. An old man came out, looked him over, and asked, "Are you not Cui Hu?"
 
-## V
+"I am," Cui Hu answered.
 
-The turn in Peach Blossoms and a Face is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+The old man burst into tears. "You have killed my daughter."
 
-## VI
+Cui Hu stood frozen, unable to answer. The old man said his daughter had reached marriageable age, read books, and was still unmarried. Since the previous year she had often been distracted, as if something had slipped away from her; she could not settle to eat or to her work. That day she went out with the household; on coming home she saw writing on the left door leaf, read it, went inside, took to her bed, and would not eat for several days. She was dead now. The old man was elderly; he had counted on this daughter to hold up the home and marry into a proper house. Since she was gone, he said, had Cui Hu not killed her? He held Cui Hu and wept aloud.
 
-She comes home, reads the poem, and refuses food; when he returns, he holds her, and she wakes. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+Cui Hu was moved to grief and asked to be let in to mourn her. The room was plain; she still lay composed on the bed, her clothing orderly. He lifted her head and rested it on his thigh, weeping and calling to her: "I am here, I am here." After a while she opened her eyes. Within half a day she had revived. The old man, overjoyed, checked her breathing, steady now, and gave her to him in marriage.
 
-## VII
+The slip was the year he did not come back. After the first farewell, he let the season pass without knocking at that door again. When he returned the next year, the gate was locked and the woman no longer stood in the yard. On the third visit she had already lain several days without food. The peach branch still leaned by the gate; the ink on the door leaf had dried, and the one who read the poem had nearly been lost.
 
-Peach Blossoms and a Face was later told as a poem, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread Peach Blossoms and a Face, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-Peach Blossoms and a Face survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Peach Blossoms and a Face have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Peach Blossoms and a Face alive.
-
-## XI
-
-What stays from Peach Blossoms and a Face is not whether the ending was sad or happy, but how they lived their way to that step. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Peach Blossoms and a Face is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The two families were joined in marriage. Cui Hu later passed the examination and entered office. Every Qingming the peach tree at the southern village bloomed again, and the poem on the left door leaf stayed in the mouths of the neighborhood. Passers-by who remembered that gate thought first of the peach blossoms, then of the solitary traveler who had knocked asking for water.

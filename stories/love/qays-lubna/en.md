@@ -1,45 +1,21 @@
 # Lubna in the Desert
 
-## I
+The camp in Najd lay beside a grove of date palms. After sunset the sand still held the day's heat. Qays stood outside her tent, listening to the strings played inside. Camels knelt in the enclosure, turning their necks now and then until their bells gave a soft note. He waited for someone to come out. The tent flap lifted a corner, and Lubna stepped through, her skirt brushing the sand. The two stood a while under the palms, exchanging a few words about that day's grazing and the water.
 
-In the Middle East and Persia, around the 7th century—this is the setting of Lubna in the Desert, not a date in an archive. The narrative begins with a small moment: Qays loves Lubna, but she marries another man; every day he rides to her door and recites a poem. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+Qays ibn Dharih was of the Kindah tribe; Lubna was the daughter of the Hubab house. The two had grown up in the desert camps, meeting near the water and the palm grove. Tribe to tribe, contact went by pack animals and the road; young people had few chances to know each other, yet year after year they met on the same grazing ground. Their tents stood a few rope enclosures apart; driving the animals, drawing water, and sitting around to hear recitation, they kept each other in view. In the dry season the camp pitched near the well, women carding wool by the rope enclosures, children chasing foals; in the wet season the grazing moved to low ground, tents following the livestock through the migration. They met within such a shifting life, where a familiar face counted for more than anything.
 
-## II
+As the acquaintance deepened, Qays put his feeling into verse. He recited the lines around the camp fire, her name carried in them. Those who listened spread the word that the Kindah youth had his heart set on Lubna. She heard the poems and did not send a refusal back; when they met she kept to the manners of the tribe, yet her gaze lingered longer than usual. Short messages passed between them, carried by people of the same tribe, without crossing the manners of the kin.
 
-Lubna in the Desert is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+Camp affairs were settled among the men. Whose daughter was promised to whom went first by word between the two elders, then by bride gift and a fixed date. If young people had feelings of their own, they still had to ask the elders to open the matter; the two could not go to the house directly. Qays had watched other matches settle this way, and told his own elder what was on his mind.
 
-## III
+The suit was discussed between the elders. Qays's side sent a matchmaker with the intention of a bride gift to her family; the answer came back through the same intermediary: her kin would not allow the match, on grounds of standing and tribal consideration. The messenger left the matter at that, leaving no room for turning it around. The elders' word settled the camp; however the young people felt, they could not set it aside.
 
-Her husband hears him and lets him come in to sit; he sits and looks at her. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Lubna in the Desert, that is where the ordinary and the irreversible meet.
+The slip lay in the layer of intermediaries. The suit and the refusal both passed through middlemen; the two never talked it through face to face. After the kin's refusal, his household struck camp and moved to another grazing ground, while she stayed with her own people. Between the dunes the road broke; meeting again would depend on the tribes returning by chance to the same water. On the day the camp moved, the tents were taken down one by one, the camels loaded with household goods, and he looked back once at her tent's place, already hidden by the crowd and the dust.
 
-## IV
+After the separation, Qays did not take her name out of his verse. He went on writing, line after line carrying Lubna's name; listeners called him the maddened one of Lubna. On other grazing grounds he still asked after her, hearing she had remained with her kin; an account of her marrying another also appears in old records. The tradition says he never released the feeling afterward; some accounts say he died of longing. These endings differ from one source to another. The telling here keeps only what the accounts share: his verse carried her name down.
 
-What keeps Lubna in the Desert alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The verse is the object left by this account. The desert keeps no letters; wind smooths the tent cloth and the footprints, and only the lines passed mouth to mouth remain. Around a night fire someone recites a line, and the listeners know who it is for. Her name stays attached to the verse and does not move away with the camp. The lines reached other tribes; travelers recited them on the road, and the name traveled farther than the two people's footsteps. He asked after her on other grazing grounds, sending messages through passing travelers; the replies traveled on, and often never reached her. His verses still described her as she had been: the way she stood under the palms, the skirt brushing the sand. Whether the two met again in later years, the records do not agree, and this account leaves that ending open.
 
-## V
+The pair are recorded in the Kitab al-Aghani, compiled in the Abbasid period, within the early Arabic love-verse tradition. The clan links and names follow the record; the original wording of the poems is not quoted line by line but given in outline. The dialogue details in the camp are an oral-scene reconstruction.
 
-In Lubna in the Desert, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-After he dies, people find a lock of her hair under his pillow. The story does not follow everyone afterward; it leaves the camera in that place. What a line of poetry preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn Lubna in the Desert into a poem. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line of poetry is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read Lubna in the Desert again, and the ending matters less than the reason they found around the 7th century, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-Lubna in the Desert survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Lubna in the Desert be different? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Lubna in the Desert alive.
-
-## XI
-
-Lubna in the Desert leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Lubna in the Desert is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The sand of Najd still stretches ridge after ridge today, with palm groves kept beside the water. Wind sweeps the dune crest, and old footprints do not last many days; yet the verses that carry her name are still brought up wherever Arabic love poetry is spoken of.

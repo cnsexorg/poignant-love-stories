@@ -1,45 +1,25 @@
-# Mirabai’s Temple
+# Mirabai's Temple
 
-## I
+In the little town of Merta in Rajasthan, in the household of a Rathor noble, a girl grew up playing with a small image of Krishna. The dark-skinned figure leaned a flute against its shoulder; she fastened peacock feathers to it, fed it flower petals, and talked to it. She treated the image as a companion of her own age, feeding it, dressing it, settling it to sleep. The family thought it was a child's fancy and let her be. The girl would later be known as Mirabai.
 
-In South Asia, around the 16th century—this is the setting of Mirabai’s Temple, not a date in an archive. The narrative begins with a small moment: In a Rajasthan temple, Mirabai sees the image of Krishna; she puts a garland around his neck and calls him her husband. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+She was born toward the end of the fifteenth century; her father was Ratan Singh of the Rathor clan, and her grandfather Rao Duda held the fief at Merta. The clan was martial, and the household was visited by kinsmen on horseback in armor, yet she grew up in that courtyard with only the flute-playing dark image in her heart.
 
-## II
+When she grew up, the match was arranged by her family. At about sixteen she married into the Sisodia court of Mewar; her husband was Bhoj Raj, heir to Rana Sanga, and she lived in Chittor fort. By tradition, she had already given herself in marriage to Krishna; as she walked around the wedding fire, the vows she spoke in her heart were to another husband.
 
-Mirabai’s Temple is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+In her husband's house she refused to worship the family goddess Durga, and went each day to Krishna's temple instead, singing, dancing, and offering garlands before the image. Each morning she bathed and changed clothes, tied the garland around the image's neck with her own hands, then struck the clappers and sang to the tune. The women of the court could not abide her ways; a princess of the blood singing and dancing before a god's image struck them as unbecoming. Her mother-in-law pressed her to worship the family goddess and reprimanded her often, and slander circulated among the sisters-in-law. She answered that she had already surrendered her life to her Krishna.
 
-## III
+Her husband died young, and she became a young widow. The household's coldness did not stop with his death. In later hagiographic tradition, poison was sent to her and more dangerous traps were laid, from which she escaped through her trust in Krishna. These deadly episodes come from oral saint's lives, and the versions disagree; which of them can be made fast to fact is hard to say. What is settled is that her devotion and the court's rules could not fit together for long.
 
-She leaves the palace and sings from town to town; her husband’s family gives her poison and a bed of nails, and she survives both. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Mirabai’s Temple is not whether they dared, but whether there was anywhere left to stand after daring. For Mirabai’s Temple, that is where the ordinary and the irreversible meet.
+She left the palace, put on plain clothes, and wandered from place to place, singing as she went. She traveled through the countryside of Rajasthan and Braj, writing songs in the local dialects and singing them at temple doors, market edges, and gatherings of devotees. On the road she kept company with other wandering singers, lodging at temple porches at night and walking from village to village with the company by day. In the songs she calls Krishna her husband, the cowherd youth; she sings of waiting for his return, of how hard the days of separation are. Tradition holds that she became a disciple of Ravidas, the low-caste saint.
 
-## IV
+Her songs were not pieces written to entertain the world. With lute and clappers at her side, she sang to the image, sang to the open country, as if speaking to someone absent. Again and again the songs carry the shadow of the cowherd Krishna: wind in the forest, footprints along the Yamuna, a flute tune drifting from far off, the gopis looking for him among the cattle. She wove these into short lyric after short lyric, sang them out, and let others keep them and pass them on.
 
-Tellers of Mirabai’s Temple often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+When the song carried her away, she would dance, her hair loosening, the garland falling to her breast, the devotees around her joining in chorus. In the eyes of court custom such scenes were unbecoming; among the faithful they were the very form of devotion. The two ways of looking saw two different women.
 
-## V
+Her feeling had no place in the rules of her time. A widowed princess leaving her husband's house to follow an unseen god, singing devotional verses in the voice of a woman in love, was something clan and court could not tolerate. She did not argue her case to the world; she wrote song after song, putting words she could not speak aloud before others into the melodies.
 
-The turn in Mirabai’s Temple is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+More than a thousand padas are attributed to her; among scholars, only a few hundred can be traced with reasonable confidence to Mira herself, and most surviving manuscripts date after the eighteenth century. The details of her life are also disputed. Which villages she walked through, when she left Chittor, how long she stayed in Dwarka, the biographies differ. What comes through these transmissions is the voice in the songs, calling on Krishna again and again.
 
-## VI
+In legend she at last reached the Krishna temple at Dwarka. One day she walked into the inner shrine where the image stood, and the door closed behind her. When the others entered again, only the image was there, and the woman was gone. This vanishing into the shrine is a hagiographic addition; no one can say what actually happened that day.
 
-Legend says she walks into the temple at last and disappears before the image. The story does not explain everything. a sung episode at a temple fair preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Mirabai’s Temple was later told as a poem, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a sung episode at a temple fair preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read Mirabai’s Temple again, and the ending matters less than the reason they found around the 16th century, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-Mirabai’s Temple survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Mirabai’s Temple have gone elsewhere? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Mirabai’s Temple alive.
-
-## XI
-
-Mirabai’s Temple leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Mirabai’s Temple is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+After she was gone, the songs continued to be sung among the people. In temple congregations and in classical musical repertoire, the melodies of Rajasthan and Braj have been passed down generation after generation. The image stands quiet in its niche, flute across its arm, never answering; the one she sang to all her life never once came out of the forest to meet her.

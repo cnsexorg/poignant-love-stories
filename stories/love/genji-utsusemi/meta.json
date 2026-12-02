@@ -22,34 +22,34 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "《源氏物语》空蝉卷",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AF%AD%E3%80%8B%E7%A9%BA%E8%9D%89%E5%8D%B7",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "紫式部《源氏物语》第三帖·空蝉，与谢野晶子日文译本，青空文库",
+      "url": "https://www.aozora.gr.jp/cards/000052/files/5018_9760.html",
+      "note": "小君引线、纪伊守宅围棋夜会、源氏夜入居室、空蝉脱身留下小袿、赠答和歌、屡次推辞不再相见等情节，依此帖核对；人物身份（有夫之妇、年轻贵族）与拒绝结局以原作为准。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica, \"The Tale of Genji\"",
+      "url": "https://www.britannica.com/topic/The-Tale-of-Genji",
+      "note": "核对《源氏物语》成书年代（约 1010 年）、作者紫式部与宫廷女性写作背景；条目为工具书概述，不替代原帖情节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Thin Robe of Utsusemi",
-      "url": "https://www.britannica.com/search?query=The%20Thin%20Robe%20of%20Utsusemi",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Album of Illustrations for the Tale of Genji, Cleveland Museum of Art (136664)",
+      "url": "https://www.clevelandart.org/art/136664",
+      "note": "江户时代《源氏物语》画册册页，作为平安宫廷题材的日本视觉参照；画中并非空蝉一帖具体场景。"
     }
   ],
   "image_ids": [
+    "cma-136664-genji-murasaki-first-meeting",
     "cma-114211-genji-utsusemi",
-    "cma-150171-genji-utsusemi",
-    "cma-137057-genji-utsusemi"
+    "cma-147935-genji-grave"
   ],
   "image_plan": [
+    "Cleveland Museum of Art, CC0: Album of Illustrations for the Tale of Genji",
     "Cleveland Museum of Art, CC0: Portion of Text from the \"Wisps of Cloud\" (Usugumo) Chapter of The Tale of Genji",
-    "Cleveland Museum of Art, CC0: The Geisha Motozuru (?) of Kaideya as a Dancer in Court Robes (from the series The Parade in the Shimmachi District of Osaka)",
-    "Cleveland Museum of Art, CC0: Sun Bodhisattva (Nikkō Bosatsu)"
+    "Cleveland Museum of Art, CC0: Nō Costume (Nuihaku) with Blossoming Trees and Flowers"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

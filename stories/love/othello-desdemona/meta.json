@@ -1,7 +1,7 @@
 {
   "id": "love-pursuit-othello-desdemona",
-  "title_zh": "威尼斯的故事",
-  "title_en": "The Story in Venice",
+  "title_zh": "威尼斯的手帕",
+  "title_en": "The Handkerchief in Venice",
   "door": "love",
   "collection": "pursuit",
   "collection_order": 10,
@@ -22,45 +22,38 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "William Shakespeare, Othello",
-      "url": "https://openlibrary.org/search?q=William%20Shakespeare%2C%20Othello",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "William Shakespeare, Othello, Project Gutenberg eBook 1531",
+      "url": "https://www.gutenberg.org/ebooks/1531",
+      "note": "布拉班修家中听讲战事、私订终身、议事厅对质、苔丝狄蒙娜当庭择夫、奉命赴塞浦路斯、伊阿古离间、手帕落于卡西奥之手、疑心成祸与结局，依此剧核对；人物关系与悲剧结局以剧本为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Story in Venice",
-      "url": "https://www.britannica.com/search?query=The%20Story%20in%20Venice",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight, Cleveland Museum of Art (167673)",
+      "url": "https://www.clevelandart.org/art/167673",
+      "note": "十九世纪威尼斯夜景油画，作为故事开场城市环境的欧洲视觉参照；画作不临剧中场景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: war",
-      "url": "https://www.metmuseum.org/art/collection/search?q=war",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "View of the Doge's Palace, Venice, Cleveland Museum of Art (152765)",
+      "url": "https://www.clevelandart.org/art/152765",
+      "note": "威尼斯总督宫景观版画，作为城邦议事与权力空间的背景参照；年代晚于剧情年代。"
     }
   ],
   "image_ids": [
     "cma-167673-othello-desdemona",
-    "cma-126770-othello-desdemona",
-    "met-435713-medea-disillusioned"
+    "cma-152765-victoria-albert-wedding",
+    "cma-139817-hecuba-trojan-women"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight",
-    "Cleveland Museum of Art, CC0: Pope Pius VI Descending the Throne to Take Leave of the Doge in the Hall of Saints Giovanni e Paolo, 1782 and Pontifical Ceremony in Saints Giovanni e Paolo, Venice, 1782 (pair)",
-    "The Metropolitan Museum of Art, CC0: The Disillusioned Medea"
+    "Cleveland Museum of Art, CC0: View of the Doge's Palace, Venice",
+    "Cleveland Museum of Art, CC0: Model for a Fallen Warrior"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及暴力与死亡，相关情节以概述处理，不描写血腥细节。",
-  "content_note_en": "The story involves violence and death; these episodes are summarized rather than described graphically.",
+  "content_note_zh": "故事涉及谋杀与自尽，相关情节以克制笔触概述，不渲染血腥细节。",
+  "content_note_en": "The story involves murder and suicide; these episodes are summarized with restraint and without graphic detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

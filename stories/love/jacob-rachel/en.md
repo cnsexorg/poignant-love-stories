@@ -1,45 +1,15 @@
 # Seven Years at the Well
 
-## I
+Jacob fled his brother Esau and walked for many days, his sandals worn through and his bread bag nearly empty, until he reached the fields outside Haran. A stone well lay in the pasture, a great round stone rolled over its mouth, its surface scored with marks where livestock had rubbed against it. Several shepherds sat beside it, saying they would wait until the flocks gathered from all sides before they could roll the stone aside to water the animals. Jacob asked whether they knew Laban, and the shepherds pointed to dust in the distance: the woman driving the sheep over there was Laban's daughter Rachel.
 
-In the Middle East and Persia in a period the sources leave deliberately vague, Seven Years at the Well begins to be told. It does not pretend to be a document: At the well in Haran, Jacob sees Rachel coming with her sheep; he rolls away the stone and waters them. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+Rachel came to the well with her father's flock, the sheep nibbling as they walked, bells dragging through the dust. Jacob stepped forward and rolled the great stone off the mouth himself, so her sheep could drink first. The stone was heavy; he pushed it aside, his palms rubbed red, stone dust under his fingernails. The flock crowded to the trough, hooves wetting the mud, water spilling over the rim and running in a channel into the pasture. Jacob drew close to Rachel and kissed her, and wept aloud. He told her he was the son of her uncle Isaac, how he had slipped away over the matter of the birthright, and traveled out to throw himself on Laban's mercy. Rachel ran to tell her father. Laban came to the gate, embraced his nephew, and took Jacob into the house; he kept him a month, feeding him and watching whether he would work in the fields and by the pens. During that month Jacob mended fences and carried fodder; Rachel passed him a bowl of soup at the hearth. They spoke little, yet each watched the other's face.
 
-## II
+The first bride-price was seven years of labor. Laban asked what wages he wanted, and Jacob said he would serve seven years for the younger daughter Rachel, asking no other bride-price. Laban agreed. Those seven years passed to Jacob like a few days, because his heart held on Rachel. The flocks went out at dawn and came home at dusk; shearing, mending pens, moving pasture, the shearing season busy for whole months, calluses thick on his hands and cracked open in winter. Rachel came to the pens now and then with water, and they spoke across the sheep rail; she asked about his people at home, he asked where the flock grazed, half the words stopping before they reached their mouths. At night he lay in the hired men's shed, hearing the sheep ruminate in the pen, counting the days left, dividing the seven years into summers and shearing seasons. The years went by one after another, the lambs in the pens turning over several crops, his calluses forming and wearing down again.
 
-Seven Years at the Well is a myth, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+When the seven years were finished, Jacob asked Laban for Rachel, saying his work was complete and what they had agreed ought to be kept. Laban prepared the wedding feast and invited clansmen from nearby, the tables set through the night, bowls of wine passing one after another. In the dark he brought the elder daughter Leah into the bridal chamber under a veil, the lamplight held low so her face could not be made out. Next morning Jacob saw it was Leah beside him and understood. He went to Laban to challenge him. Laban said the local custom did not allow the younger to be married before the elder; let him finish this week of the wedding, and Rachel would be given to him, at the price of another seven years' service. Jacob had no other choice and agreed to another seven years. After the wedding week Rachel entered his house, and Jacob loved her more than Leah, and the warmth between the two households divided from that day.
 
-## III
+The second hardship was children. Rachel remained barren for years, watching Leah bear sons one after another—Reuben, Simeon, Levi, Judah—and grew anxious. She gave her maid Bilhah to Jacob so she might have a child through her; Leah gave her maid Zilpah in turn, and the two households added children in rotation. Rachel herself had no sign of it; at each birth in the house she stood aside in silence, complaining to Jacob at night. Jacob stayed in Laban's house many more years. Laban changed his wages ten times, altering the terms again and again. By selecting sheep by their markings, Jacob slowly built up the flock, and the herd grew day by day under his hand; Laban's sons looked more sour by the day, murmuring that he was carrying off the family estate.
 
-He serves her father seven years, but is given her sister Leah first; he waits another seven. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Seven Years at the Well is not whether they dared, but whether there was anywhere left to stand after daring. For Seven Years at the Well, that is where the ordinary and the irreversible meet.
+At last Rachel bore Joseph, overjoyed. Then, on the road to Bethlehem, she bore Benjamin and died in childbirth. Jacob led his household out of Haran, skirting Laban's territory, and at Mount Gilead made a covenant with Laban: stones heaped as a witness, an oath not to cross the boundary in pursuit of each other. When Rachel died, Jacob buried her by the roadside outside Bethlehem, not in the family burial ground. Wheat fields and bare slopes lined the road, and the traveler could see the mound from far off.
 
-## IV
-
-If one object is to be found in Seven Years at the Well, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
-
-## V
-
-Nothing breaks all at once. In Seven Years at the Well, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-He loves Rachel all his life, and she dies on the road to Bethlehem. Then the narrative closes the door quietly: a line of poetry keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell Seven Years at the Well are rarely the people who lived it. They shape it into a myth and choose details according to their own time; a line of poetry keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Reread Seven Years at the Well, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read Seven Years at the Well today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Seven Years at the Well have gone elsewhere? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Seven Years at the Well alive.
-
-## XI
-
-Seven Years at the Well leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Seven Years at the Well is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The well stands in the Haran pasture; the stone no longer sits where it did, but shepherds still gather there to water the flock, sheep bells coming in waves, dust lifted by the wind and settling again. By the roadside outside Bethlehem a stone heap is traditionally held to be Rachel's tomb; travelers circle it as they pass, the stones rounded by the years, low bushes growing beside it. The seven years Jacob promised by the well, and the seven years after them, are kept in this family record. The well remains where it was; those who drink from it have changed through the generations, and the water in the trough still reflects the sky.

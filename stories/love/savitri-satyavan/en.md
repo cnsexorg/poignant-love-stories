@@ -1,45 +1,19 @@
 # The Choice in the Forest
 
-## I
+King Ashvapati of Madra was past middle age and had no heir. He practiced austerities for years, and a daughter was born to his queen. The child's light filled the palace room at birth, and the king named her Savitri. She grew up radiant, and no young man in the land dared come forward to ask for her. The king said a daughter should choose her own husband. He prepared horses, carriages, and attendants and sent her out to travel the holy shrines and woodland settlements, to find a man worthy of her.
 
-The Choice in the Forest is an epic, set in South Asia in a period the sources leave deliberately vague. It begins with an ordinary moment: In the forest, Savitri sees Satyavan gathering wood; she knows he has only a year to live, and chooses him anyway. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+Savitri visited many places. She saw young men attached to court cities and youths living as hermits, and answered none of them. In one forest she saw a young man. He cut wood for his blind father and carried water for his mother, his hands busy and his speech short. He was Prince Satyavan of the kingdom of Shalva. After his father, King Dyumatsena, lost his sight, the family had been driven from the realm and lived in a grass hut in the woods, on wild fruit and what they hunted. Savitri stood behind a tree watching for a while. When her attendant asked whether they should call on other sons of nobles, she shook her head. Back at the palace she told her father whom she had chosen.
 
-## II
+The sage Narada was seated in the court. On hearing it he spoke: the prince was upright, quick, brave, and devoted to his parents, yet his lot was fixed; he would die within a year. The king urged his daughter to choose another, saying this match would make her a widow before long. Savitri stood in the hall and answered slowly: she had chosen one man in her heart and would not choose a second time; a choice once made could not be treated lightly. Narada, hearing how firmly she spoke, nodded and approved the match. The wedding was held before the forest hut, without drums or horns; neighboring hermits brought wild fruit and newly woven linen.
 
-To understand The Choice in the Forest, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+After the marriage Savitri put off her princess's dress and shared the woodland life with her parents-in-law. In the morning she lit the fire and pounded rice, the grains knocking softly in the mortar. Through the day she mended clothes, weaving new thread over the rents; in the evening she carried water from the stream, her hem brushing the dew. Satyavan went out to cut wood, and father and son stacked the faggots under the lean-to, sweat darkening their backs. She never spoke of palace life or complained of the forest's hard fare. When the old man's eyes failed, she guided him by the arm; when he coughed at night, she rose to heat water. The year's limit drew near day by day. Mindful of Narada's words, she fasted through the last three nights, stayed close to her parents-in-law, and set down everything she meant to say.
 
-## III
+The day before the year ended, Satyavan went into the hills as usual to cut wood. Savitri said she would go with him to carry the faggots and keep an eye on the elders. They crossed the open woodland, sunlight sifting through the leaves onto the axe handle, a woodpecker tapping the trunk somewhere in the grove. At a great tree Satyavan suddenly felt his head heavy and his limbs weak. He sat down and laid his head on her lap, gasping that he was sleepy. Savitri held him up; the axe fell among the roots, its edge tacky with pine resin. He did not wake again. The warmth left his body little by little against her knees.
 
-A year later Death comes for him; she follows Death and wins her husband back with three boons. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Choice in the Forest, that is where the ordinary and the irreversible meet.
+The messengers of Yama, lord of death, came into the wood and took the prince's soul. Savitri kept watch beside the body and saw the chariot of the underworld lord come along the forest path. She rose and followed. Step by step she went through the brush, over dry branches, her shoes wet with dew, her skirt caught by thorns and not stopped for it. Yama looked back and told her to return; the boundary between the living and the dead was fixed, and she, a living woman, should not follow further. She stopped and praised him for keeping justice and upholding the law, then asked that the two old people recover their sight and that their kingdom be restored to their line, free from the bullying of others. Yama granted each of these boons and urged her to turn home.
 
-## IV
+She still did not turn back. Yama halted his chariot and asked what more she wanted. Savitri asked that she and Satyavan have children to carry on the household, with a line of descendants. As Yama granted it, she answered quickly: if the husband could not return to life, from whom would the wife bear the children at her knees? Yama heard the meaning in her words, was silent a moment, and had to return the prince's soul to his body. A wind rose through the wood and the leaves rustled. Satyavan stirred against her lap and opened his eyes as if waking from sleep, asking first why he lay on the ground.
 
-If one object is to be found in The Choice in the Forest, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+They helped each other back to the hut. The elders waited at the doorway; seeing their son return, the blind father reached out to feel his face. Before long envoys came from Shalva: the man who had seized the throne was dead, and the people called their old ruler home. Dyumatsena recovered his sight, regained the crown, and Satyavan became heir. Savitri later bore sons, and the royal line ran down through the generations.
 
-## V
-
-The turn in The Choice in the Forest is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-She brings home not only a husband, but all the days that follow. The story does not follow everyone afterward; it leaves the camera in that place. What a sung episode at a temple fair preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Choice in the Forest are rarely the people who lived it. They shape it into an epic and choose details according to their own time; a sung episode at a temple fair keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Choice in the Forest to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Choice in the Forest survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Choice in the Forest have gone elsewhere? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Choice in the Forest alive.
-
-## XI
-
-The Choice in the Forest leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Choice in the Forest is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The great tree in the wood belongs to no one now, and the villages outside have changed through several rounds of owners. At the mountain pass where Satyavan cut wood, herders still drive their sheep down to rest on the slope, the bells carried on the wind. Children gather faggots near the old hut site, the axe sounds much as they did then, beat after beat on the dry leaves. The elders who speak of Savitri tell first of the stretch of forest she walked behind Death.

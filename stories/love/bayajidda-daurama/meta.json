@@ -22,39 +22,46 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "Hausa oral tradition, Bayajidda legend",
-      "url": "https://archive.org/search?query=Hausa%20oral%20tradition%2C%20Bayajidda%20legend",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "M. Hiskett, The Bayajida Legend in Hausa Folklore, Journal of African History (Cambridge Core)",
+      "url": "https://core-cms.prod.aop.cambridge.org/core/journals/journal-of-african-history/article/abs/bayajida-legend-in-hausa-folklore/83DDB223DA13DEA791789B8A7970F390",
+      "note": "辑录并校勘豪萨口传中的巴吉达传说：博尔努与 Garun Gabas 的家室、Kusugu 井与 Sarki 蛇、道拉玛联姻、巴沃及七城世系，人物与谱系框架据此。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Seven Cities of Hausa",
-      "url": "https://www.britannica.com/search?query=The%20Seven%20Cities%20of%20Hausa",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Historical Nigeria, Bayajida and the Making of the Hausa States",
+      "url": "https://historicalnigeria.com/bayajida-and-the-making-of-the-hausa-states/",
+      "note": "豪萨城邦起源传说的现代史述梳理，用于核对七城名号与地域背景；不把口传世系当作信史纪年。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleveland Museum of Art, Female Figure of a Pair (168759)",
+      "url": "https://www.clevelandart.org/art/168759",
+      "note": "西非女性木雕立像，作道拉女王形象的地域参照；造像族群与年代均不直接对应传说人物。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Woman's Shawl or Head Covering (674614)",
+      "url": "https://www.clevelandart.org/art/674614",
+      "note": "西非靛蓝染头巾织物，作当地女性服饰的材质参照；纹样不与故事挂钩。"
     }
   ],
   "image_ids": [
     "cma-168759-bayajidda-daurama",
     "cma-674614-bayajidda-daurama",
-    "cma-168757-bayajidda-daurama"
+    "cma-152343-yennenga-riale"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Female Figure of a Pair",
     "Cleveland Museum of Art, CC0: Woman's Shawl or Head Covering",
-    "Cleveland Museum of Art, CC0: Pair of Figures"
+    "Cleveland Museum of Art, CC0: Male Figure, possibly 1300s–1600s"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
   "content_note_en": "",
   "status": "published",
-  "score": 90,
+  "score": 85,
   "published_at": "2026-12-02"
 }

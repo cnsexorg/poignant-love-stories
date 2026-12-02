@@ -22,34 +22,34 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Edmond Rostand, Cyrano de Bergerac",
-      "url": "https://openlibrary.org/search?q=Edmond%20Rostand%2C%20Cyrano%20de%20Bergerac",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Edmond Rostand, Cyrano de Bergerac, Act III, balcony scene (English translation, Monadnock Valley Press)",
+      "url": "https://monadnock.net/rostand/cyrano1-act3.html",
+      "note": "阳台夜话、西拉诺藏于暗处代克里斯蒂安答话、罗克珊娜被词句打动、克里斯蒂安攀吻等情节依此剧第三幕核对；人物姓名、关系与结局（阿拉斯阵亡、十四年后修道院临终认声）以剧作为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Voice Under the Balcony",
-      "url": "https://www.britannica.com/search?query=The%20Voice%20Under%20the%20Balcony",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Under the Trees (from \"The Public Gardens\"), Cleveland Museum of Art (130457)",
+      "url": "https://www.clevelandart.org/art/130457",
+      "note": "十九世纪法国园林题材布面画，作为巴黎院落与树荫场景的欧洲视觉参照；年代晚于剧情背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Benjamin Fillon, Man of Letters, Cleveland Museum of Art (132487)",
+      "url": "https://www.clevelandart.org/art/132487",
+      "note": "蚀刻版画家文人肖像，对应剧中诗人与代写书信者的身份；画像并非西拉诺本人。"
     }
   ],
   "image_ids": [
     "cma-130457-cyrano",
     "cma-132487-cyrano",
-    "cma-166647-cyrano"
+    "cma-107063-manon-lescaut"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Under the Trees (from \"The Public Gardens\")",
     "Cleveland Museum of Art, CC0: Benjamin Fillon, Man of Letters",
-    "Cleveland Museum of Art, CC0: Landscape with Watermill"
+    "Cleveland Museum of Art, CC0: Prisoner of War Writing a Letter"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

@@ -1,45 +1,23 @@
 # Two Poems on the Wall of Shen Garden
 
-## I
+In the spring of the twenty-fifth year of the Shaoxing era, inside Shen Garden south of Yujì Temple, Lu You stood under a peach tree that had shed most of its blossom, the cup of yellow-sealed wine in his hand already warmed a second time. A pond lay between the covered walkways; palace-wall willows trailed on the water, and when the wind passed, the branches drew a fine sound from the surface. He looked up and saw two people walking along the colonnade at the far end. The hem of the woman's robe he knew. Beside her walked Zhao Shicheng, a kinsman of the local imperial house.
 
-In China, in 1155, the story of Two Poems on the Wall of Shen Garden begins with a small, ordinary moment. In Shen Garden in Shaoxing, Lu You meets his former wife Tang Wan; she sends him a cup of wine. Rain runs down the roof tiles; bamboo shadows move across the paper window. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+Other spring visitors drifted along the bank, their talk crossing the water. Lu You's hand was steady when he took the cup, yet his throat was tight. He knew that skirt, knew the way she wore her hairpin when she lowered her head. The years since the separation had not worn those images thin in his mind.
 
-## II
+The woman had been his first wife, Tang Wan, daughter of Tang Hong. By family ties she was also the niece of Lu's mother. They were close in age, matched in reading and calligraphy, and well suited to each other, but the mother-in-law would not accept her. She complained of her daughter-in-law day after day in front of her son and pressed him to send the wife away. Lu You could not resist the household pressure. He sent Tang Wan out as a divorced wife, yet could not bear a clean break, and rented a separate lodge outside the garden, where he visited her from time to time. The meetings were few, each one measured against the hour.
 
-The world around Two Poems on the Wall of Shen Garden was not neutral. Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Two Poems on the Wall of Shen Garden begins there, not in feeling but in permission.
+The mother found out and came with people to seal the place off. Tang had been moved out beforehand, yet the visits could no longer be hidden, and the two were cut off. Later Tang Wan married Zhao Shicheng. Lu You went back to his own rooms, gathered the old letters together, and sent no further word through anyone.
 
-## III
+On this spring outing the two parties met inside Shen Garden. Tang Wan saw Lu You and told Zhao what the meeting meant. Zhao did not turn him cold. A tray of dishes and a pot of wine were sent over: the food hot, the pot resting in a warmer, the cups set out for him across the pond. The garden held other visitors, and a pool lay between the walkways. The two never once sat down to speak privately. A servant brought Tang's message: rough weather in the spring chill, he should drink the wine while it was warm. Lu You acknowledged it. She lingered on the colonnade a moment, her glance passing over the cup in his hand, then walked on with her companion.
 
-He writes “Chaitoufeng” on the wall; she reads it and answers with a poem of her own; soon after, she falls ill. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Two Poems on the Wall of Shen Garden, that is where the ordinary and the irreversible meet.
+Halfway through the wine, his chest felt blocked. He rose and went to the garden wall. It was a whitewashed plaster surface, still holding the damp of winter this early in the year; his fingers on it felt cold. He took up the brush and wrote a ci poem, "Chaitoufeng," on the wall: the soft hand, the sealed wine, the city filled with spring color and willows by the palace wall. The east wind is cruel, glad feeling thin; one breast of sorrow, years of separation. Wrong, wrong, wrong. The spring is as before, she slimmer in vain, tears soaking the silk handkerchief red. Peach petals fall, the idle pool pavilion; the mountain oath remains, but a letter cannot reach. Do not, do not, do not.
 
-## IV
+He set the brush down. The ink on the wall was still wet. Later tradition says Tang Wan read that inscription where she stood, went back and answered with a ci of her own, its closing lines speaking of spring sorrow like a mountain and two people parted on a road. She had always been frail; after that return from the garden her spirits never recovered, and she died before long. These details belong to later retelling. What was actually said in the garden that day, and which line stood first on the wall, no record from the time can settle.
 
-If one object is to be found in Two Poems on the Wall of Shen Garden, later tellers often add a locked wooden box. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+The break began with the mother's raid on the lodge. Once the visits were sealed, the standing between them was severed. The wall poem came after that separation; a letter could not be delivered, and the old oath survived only as wet ink on plaster. On the day of the garden meeting, Zhao Shicheng was at her side, the wine came through servants, and across the pool they traded not one private sentence.
 
-## V
+Lu You's home was at Sanshan by Jianhu. For many years afterward, every time he entered the city he climbed Yujì Temple and looked toward Shen Garden, unable to settle his feelings. In his verses he wrote that the dream was broken and the fragrance gone, four decades already past. The peach tree in the garden bloomed again and again; the pool pavilion changed hands; the inscription on the wall was copied and carved, and kept within the garden.
 
-The turn in Two Poems on the Wall of Shen Garden is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+In his later years he entered Shen Garden once more. The old traces on the wall were still there, spring peach petals still falling on the idle pool. He sought nobody. He only added new verses beside the old inscription. Layer upon layer covered the plaster; later ink half hid the earlier characters, yet close to the wall they could still be made out.
 
-## VI
-
-Two poems remain on the wall, but the people never return. Afterward, the world of Two Poems on the Wall of Shen Garden goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Two Poems on the Wall of Shen Garden, the street keeps its name but not its meaning.
-
-## VII
-
-Two Poems on the Wall of Shen Garden was later told as a historical account, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read Two Poems on the Wall of Shen Garden again, and the ending matters less than the reason they found in 1155, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-Two Poems on the Wall of Shen Garden survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Two Poems on the Wall of Shen Garden be different? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Two Poems on the Wall of Shen Garden alive.
-
-## XI
-
-What stays from Two Poems on the Wall of Shen Garden is not whether the ending was sad or happy, but how they lived their way to that step. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Two Poems on the Wall of Shen Garden is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Today Shen Garden stands in Shaoxing. The pool is shallow and clear, palace-wall willows trail on the water. Visitors who reach the inscription wall can see the carved stone copy of Lu You's ci. On fine spring days peach petals settle on the stone base; layer by layer they fall, and the caretaker brushes them away, layer by layer.

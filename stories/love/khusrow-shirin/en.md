@@ -1,49 +1,15 @@
 # The Portrait in the Persian Court
 
-## I
+Khusrau Parviz unfolded a portrait in his palace chamber. The canvas had been brought from the Armenian highlands; the woman's brows were drawn with indigo, an amber pin at her temple, the folds of her robe outlined in pale ink. His attendants said this was Princess Shirin of those lands, her territory lying between pasture and mountain ridges. The king sat before the painting all night, candle wax dripping onto the corner of the desk, the silk rolled and unrolled, his fingertip rubbing the edge of the picture several times.
 
-The Portrait in the Persian Court is a poem, set in the Middle East and Persia around the 12th century. It begins with an ordinary moment: Khusrow sees a portrait of Shirin and sends for her; she arrives first, but he has been deposed. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+He had set his heart on her before his hands were free. In the last years of his father's reign the court was unstable, and a general rose in arms to contest the crown; Khusrau fled for a time to Byzantium, borrowed troops to win his realm back, and married Maryam, daughter of the Caesar, to hold that alliance together. State affairs piled up layer on layer, and the journey to see Shirin was put off again and again. He kept the portrait with him, hanging it on the tent wall on campaign, unsaddling and feeding his horse at night while he sat by the lamp to look at the painting, the pigments darkening in the candlelight. Her name traveled farther every year with caravans and minstrels. He heard guests speak of her pastures and herds, of the way she rode a horse, and pieced the person together from these fragments. His servants had asked after her kin and her whereabouts; what came back was always that the road was still far and the king's own affairs were not finished.
 
-## II
+When the situation settled, Khusrau set out on the road, his mount the famous steed Shabdiz, its iron shoes striking the mountain passes, mile after mile. Shirin also rode out from her territory with her attendants, and the two had agreed to meet at a spring. When the sun slanted west, she loosened her robe and dismounted to bathe in the stream. Khusrau had arrived first and hid behind the poplars on the far bank, watching the woman at the spring. Water passed over her arms; her outer robe lay drying on the stones, blue flowers growing along the bank. He did not speak at once, watching her tie up her hair, drops running off her shoulders back into the water, raising small ripples. This meeting matched the portrait; the person had breath and warmth that the silk lacked. They spoke a few words across the stream, studying each other, neither naming what came after.
 
-The Portrait in the Persian Court is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+Several barriers stood between them. Khusrau already had Maryam as his wife, and the Byzantine alliance rested on that marriage; Shirin would not be a secondary wife, nor be summoned into the palace by a single decree. Envoys carried words back and forth, and her answer was hard: before she saw him, the rank and the rites must be arranged, and her own kin must give their assent. Khusrau traveled between capital and border, answering the talk in court while gifts went in cartloads to her territory: brocade, spices, strings of gems, and new songs composed by minstrels. The envoys went twice; the first time her kin kept them outside the gate, the second time the gift list was carried into the tent. Of the gifts she kept part and sent part back, her answer keeping its measure; she heard the songs, but sent no word of a reply, and set no day.
 
-## III
+The other suitor was Farhad the stone carver. He worked the cliff faces and had also fallen for Shirin, willing to do what no one else could for her. Khusrau laid a command on him: cut a canal through Mount Bisotun to carry spring water across the ridge, and after the work was done he might state his request. Farhad took his chisel up the mountain, day after day cutting the rock, chips filling the slope, calluses thick on his palms, the canal nearly through, only one stretch of ridge left. Khusrau feared he would actually claim Shirin, and sent a messenger up the mountain with a false report that she had died. On hearing it Farhad leaped from the cliff; his body lay among the rock he had split. The work on the mountain stopped halfway, the chisel left on the stone ledge.
 
-Farhad also loves her and cuts a channel through the mountain; Khusrow kills him with a false letter. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Portrait in the Persian Court, that is where the ordinary and the irreversible meet.
+Some time later Maryam died, and the court no longer held the Byzantine tether. Khusrau formally sent an embassy to Shirin to ask for her hand: the gift list, the oath, and the restored lands all prepared, and the clan elders standing as guarantors. Shirin read the terms and at last consented. The wedding was held in the grassland camp, tents joined in a line, music sounding from afternoon into night, the herds stamping in the enclosure, guests seated by clan order. The portrait he had carried for years was hung at the side of the wedding tent, its silk already brittle, standing beside the real person under the lamps.
 
-## IV
-
-What keeps The Portrait in the Persian Court alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
-
-## V
-
-The turn in The Portrait in the Persian Court is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-Shirin marries Khusrow at last, and loses him to his son. The story does not explain everything. a line of poetry preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Portrait in the Persian Court was later told as a poem, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line of poetry preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Reread The Portrait in the Persian Court, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read The Portrait in the Persian Court today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Portrait in the Persian Court be different? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Portrait in the Persian Court alive.
-
-## XI
-
-The Portrait in the Persian Court leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Portrait in the Persian Court is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
-
-The iron chisel Farhad used on the mountain was later picked up and sold to a passing caravan. Shirin never saw the chisel; she knew only the marks in the portrait. She asked the painter who had carved the words into the cliff. The painter said: the wind, the rain, a man who refused to leave his name.
-
-A crack later opened in the frame of the portrait, passing exactly beside Shirin’s eye.
+Later Khusrau was murdered by his own son Shiruya, and Shirin ended her life before his body. What remained of the two was kept in verse and carved walls. Nizami wrote this stretch into a long poem in the Khamsa, line by line: the portrait, the flight, the spring, the canal, the wedding. The rock carvings on Mount Bisotun still stand, the figures' garment patterns worn shallow by wind and rain. Copies through the generations reproduce the portrait, the meeting at the spring, and the carver's fate, pigments of azurite and gamboge, gilded borders, the ink carried down the pages. Whoever turns to this volume remembers first the brittle painting on the tent wall.

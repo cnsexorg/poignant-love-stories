@@ -15,53 +15,61 @@
     "first-sight",
     "church",
     "green",
-    "sonnet"
+    "sonnet",
+    "marginal note"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "Petrarch, Canzoniere",
-      "url": "https://openlibrary.org/search?q=Petrarch%2C%20Canzoniere",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Petrarch, Canzoniere, sonnets 211 and 336, quoted in Teodolinda Barolini, 'The Self in the Labyrinth of Time', Columbia University Italian Department",
+      "url": "https://italian.columbia.edu/sites/italian.columbia.edu/files/content/Barolini%20Self%20in%20the%20Labyrinth%20of%20Time%20(1).pdf",
+      "note": "歌集第211首记一三三七年四月六日初见，第336首记一三四八年四月六日劳拉病逝；两个日期与「二十一年」的间隔依此核对，诗中意大利文原句随论文转引。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Green Dress in Avignon",
-      "url": "https://www.britannica.com/search?query=The%20Green%20Dress%20in%20Avignon",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'Petrarch'",
+      "url": "https://www.britannica.com/biography/Petrarch",
+      "note": "核对生平：阿维尼翁成长背景、弃法从诗文、在圣克莱尔教堂初见劳拉、劳拉不可及、歌集分生前死后两部分等史实框架。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: first-sight",
-      "url": "https://www.metmuseum.org/art/collection/search?q=first-sight",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Woman in a Striped Dress, c. 1900, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/123915",
+      "note": "欧洲女性全身像石版画，作为劳拉这一女性形象的同文化视觉参照；画作不绘劳拉本人。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Belt for a Lady's Dress, c. 1375–1400, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/112320",
+      "note": "十四世纪末欧洲女子腰带，珐琅鎏银，与彼特拉克所处年代相近，用于同时代女性服饰物质文化参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Toilet, from The Rape of the Lock, c. 1895–96, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/130369",
+      "note": "钢笔素描女子梳妆场景，欧洲室内女性日常题材；作为歌集所写女性仪容的氛围参照，不作人物肖像。"
     }
   ],
   "image_ids": [
     "cma-123915-petrarch-laura",
-    "cma-161634-petrarch-laura",
-    "met-338013-dido-departure"
+    "cma-112320-dante-beatrice-first-sight",
+    "cma-130369-browning-letters"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Woman in a Striped Dress",
-    "Cleveland Museum of Art, CC0: Funeral for Marie-Thérèse of Spain, Dauphine of France, in the Church of Nôtre Dame, Paris, on November 24, 1746",
-    "The Metropolitan Museum of Art, CC0: The Departure of Aeneas Announced to Dido?"
+    "Cleveland Museum of Art, CC0: Belt for a Lady's Dress",
+    "Cleveland Museum of Art, CC0: The Toilet, from The Rape of the Lock"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《阿维尼翁的绿衣》把法国·阿维尼翁的丧亲之痛放在故事背后，相关段落以克制笔触带过，不展开死亡场景。",
-  "content_note_en": "\"The Green Dress in Avignon\" treats the loss of family and friends as background; the narrative stays restrained and does not describe death in detail.",
+  "content_note_en": "\"The Green Dress in Avignon\" treats bereavement as background; the narrative stays restrained and does not describe death in detail.",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

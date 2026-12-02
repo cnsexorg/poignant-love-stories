@@ -22,33 +22,33 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Longus, Daphnis and Chloe",
-      "url": "https://openlibrary.org/search?q=Longus%2C%20Daphnis%20and%20Chloe",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Longus, Daphnis and Chloe (Thornley translation), e-text PDF hosted by the University of North Carolina Wilmington course pages",
+      "url": "https://people.uncw.edu/deagona/lit/Longus.pdf",
+      "note": "弃婴被牧人收养、同坡放牧、爱意觉醒、牧人斐勒塔斯点破、多尔孔求亲、海盗掳走克洛伊、达佛尼斯驾船追赶、潘神相助营救、信物核对与两家允婚等情节，依朗戈斯这部田园小说核对；人物关系与结局以原著为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Spring in the Pasture",
-      "url": "https://www.britannica.com/search?query=Spring%20in%20the%20Pasture",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Fragment of a Goat's Head, Cleveland Museum of Art (108868)",
+      "url": "https://www.clevelandart.org/art/108868",
+      "note": "古希腊羊头雕刻残片，作为牧场牲畜母题的同文化器用参照；年代晚于故事成书。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Piping and Dancing Satyr, Cleveland Museum of Art (124395)",
+      "url": "https://www.clevelandart.org/art/124395",
+      "note": "古希腊吹笛舞蹈萨堤罗斯雕像，对应田园牧歌中芦笛与歌舞的场景母题；神话形象，非故事人物。"
     }
   ],
   "image_ids": [
     "cma-108868-daphnis-chloe",
-    "cma-150092-daphnis-chloe",
+    "cma-124395-theseus-ariadne",
     "cma-109609-daphnis-chloe"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Fragment of a Goat's Head",
-    "Cleveland Museum of Art, CC0: Phiale (Libation Dish)",
+    "Cleveland Museum of Art, CC0: Piping and Dancing Satyr",
     "Cleveland Museum of Art, CC0: Necklace"
   ],
   "sensitivity": "mention",

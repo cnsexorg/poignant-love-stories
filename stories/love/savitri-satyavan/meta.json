@@ -22,41 +22,34 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "The Mahabharata, Vana Parva",
-      "url": "https://archive.org/search?query=The%20Mahabharata%2C%20Vana%20Parva",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "The Mahabharata, Vana Parva (Book of the Forest), Savitri episodes, Kisari Mohan Ganguli translation, IntraText Digital Library",
+      "url": "https://www.intratext.com/IXT/ENG0175/_P12.HTM",
+      "note": "莎维德丽出游择婿、选定萨谛梵、那罗陀预言一年之限、拒改婚约、林居奉养、随死神阎摩前行、逐层求得恩典并换回丈夫性命等情节，依《森林篇》马克遮德耶讲述的这一段核对；人物关系与结局以史诗文本为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Choice in the Forest",
-      "url": "https://www.britannica.com/search?query=The%20Choice%20in%20the%20Forest",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Rama's brothers Bharata and Shatrughna set out from Ayodhya to find Rama and Lakshmana in the forest, from a Ramayana (Rama's Journey), Cleveland Museum of Art (314378)",
+      "url": "https://www.clevelandart.org/art/314378",
+      "note": "十八世纪印度细密画，林中远行的人物与车马，作为森林行旅环境的南亚视觉参照；画中为《罗摩衍那》情节，不临莎维德丽场景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: choice",
-      "url": "https://www.metmuseum.org/art/collection/search?q=choice",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "A woman mistakes a cow for the Angel of Death, from a Lights of Canopus (Anwar-i Suhaili) of Kashifi, Cleveland Museum of Art (344611)",
+      "url": "https://www.clevelandart.org/art/344611",
+      "note": "十六世纪波斯—印度寓言细密画，女子与死亡使者相遇的母题，作为莎维德丽尾随死神一段的图像参照；画作并非同一故事。"
     }
   ],
   "image_ids": [
     "cma-314378-savitri-satyavan",
-    "cma-137220-savitri-satyavan",
-    "met-37955-rama-hermitage"
+    "cma-344611-gandhari-lament",
+    "cma-154793-gandhari-lament"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Rama’s brothers Bharata and Shatrughna set out from Ayodhya to find Rama and Lakshmana in the forest to inform them of the death of their father Dasharatha, from Chapter 77 of the Ayodhya Kanda (Book of Ayodhya) of a Ramayana (Rama’s Journey)",
-    "Cleveland Museum of Art, CC0: Shiva as Slayer of the Elephant Demon",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Rama's brothers Bharata and Shatrughna set out from Ayodhya to find Rama and Lakshmana in the forest",
+    "Cleveland Museum of Art, CC0: A woman mistakes a cow for the Angel of Death, from a Lights of Canopus",
+    "Cleveland Museum of Art, CC0: Standing Shiva Mahadeva"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《森林里的选择》以印度·森林为背景，写人与人之间的告别与哀悼；涉及死亡的段落都保持克制。",

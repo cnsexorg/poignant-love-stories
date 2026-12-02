@@ -22,46 +22,46 @@
     {
       "type": "myth",
       "primary": true,
-      "citation": "Ovid, Heroides XVIII–XIX; Musaeus, Hero and Leander",
-      "url": "https://archive.org/search?query=Ovid%2C%20Heroides%20XVIII%E2%80%93XIX%3B%20Musaeus%2C%20Hero%20and%20Leander",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Ovid, Heroides XVIII–XIX (Leander to Hero; Hero to Leander), Perseus Digital Library",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0085",
+      "note": "海峡夜泅、塔上明灯、风暴与失路两封书简的情节框架依此两组书信；人物身份与两岸地名据此核对。"
+    },
+    {
+      "type": "myth",
+      "primary": false,
+      "citation": "Commentary on the Heroides of Ovid, Perseus Digital Library",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0061",
+      "note": "书简本事与典故笺释，用于核对塔、灯、泅水等母题的古典出处；不据此增饰风暴细节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Lamp across the Strait",
-      "url": "https://www.britannica.com/search?query=The%20Lamp%20across%20the%20Strait",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Cleveland Museum of Art, Landscape with Tower at Seashore (132114)",
+      "url": "https://www.clevelandart.org/art/132114",
+      "note": "海岸塔楼素描，作塔与海场景的视觉参照；画作并非赫勒斯滂实景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: lamp",
-      "url": "https://www.metmuseum.org/art/collection/search?q=lamp",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleveland Museum of Art, The Submersion of Pharaoh's Army in the Red Sea (129875)",
+      "url": "https://www.clevelandart.org/art/129875",
+      "note": "海上风暴与沉没人马的木刻，作风浪水患氛围参照；题材与本故事无关。"
     }
   ],
   "image_ids": [
-    "cma-155863-hero-leander",
-    "cma-161642-hero-leander",
-    "met-360210-pyramus-thisbe"
+    "cma-132114-selkie",
+    "cma-129875-selkie",
+    "cma-155863-hero-leander"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Kandila (Collared Jar with Conical Foot)",
-    "Cleveland Museum of Art, CC0: Horse Figurine with Looped Legs",
-    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe"
+    "Cleveland Museum of Art, CC0: Landscape with Tower at Seashore",
+    "Cleveland Museum of Art, CC0: The Submersion of Pharaoh's Army in the Red Sea",
+    "Cleveland Museum of Art, CC0: Kandila (Collared Jar with Conical Foot)"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《海峡的灯》发生在传说时代的希腊·赫勒斯滂海峡，失去亲友是情节的底色；正文只作概述，不描写具体死亡。",
   "content_note_en": "In \"The Lamp across the Strait\", bereavement and mourning form the emotional background. The narrative keeps to the outline and does not describe death in detail.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

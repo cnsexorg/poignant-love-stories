@@ -1,45 +1,21 @@
 # Waiting at the City Gate
 
-## I
+As soon as the sky had cleared, she climbed to the raised walkway of the city gate. The steps were old, the brick worn into a shallow groove, and the wind poured through the gate tower, pressing her sleeve against her arm. She leaned on the parapet and looked down. The long street ran from the city gate out to the wards beyond; people who rose early carried their shoulder poles out through the gate, their footsteps carrying up to her and then scattering. A breakfast stall had set up by the gate, steam rising from its steamer, the calls of the vendor going up in waves. The one she waited for was not among them.
 
-Waiting at the City Gate is a poem, set in China in the 6th century BCE. It begins with an ordinary moment: At the city gate, a woman waits for her lover; she walks back and forth, her jade pendants sounding in the wind. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+She remembered the blue of his collar. A scholar's lapel was cut from blue cotton, washed soft, showing from behind his shoulder when he bowed his head. The thought of that blue made her heart loosen and sink, drifting downward without rest. She held the question she would put to him: though I cannot go to you, will you not send a word to me? She asked it again and again on the tower; the wind passed through the gate mouth, and no one carried it down for her.
 
-## II
+The walkway on the tower was short. She walked it one way and back. The jade at her girdle hung on a silk cord, tapping softly with each step, one note after another in time with the wind. She remembered again the pendant at his waist, the blue cord, the warm jade, making just such a fine small sound when he moved. She held the second question: though I cannot go to you, will you not come yourself?
 
-To understand Waiting at the City Gate, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+What stood between them the ode does not say. It may have been the distance between two households, the restraints of custom, or simply that neither would be the first to move. She did not descend from the gate tower to look for him, and he sent no word up to her. People came and went on the tower; the guards changed their watch, a water seller's load passed below, and she was still pacing that short stretch of walkway.
 
-## III
+Others passed across the platform: salt carriers leaning on the wall to rest, scholars bound for the examinations looking out over the countryside from the rail, guards checking those who entered and left. No one noticed whom she waited for. She kept out of their sight, leaning to one side of the parapet, and left the long street to itself.
 
-She hears a sound and turns, but the street is empty; one day without him feels like three months. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Waiting at the City Gate is not whether they dared, but whether there was anywhere left to stand after daring. For Waiting at the City Gate, that is where the ordinary and the irreversible meet.
+The gate tower stood over the main entrance of the old Zheng city. Everyone entering or leaving passed beneath it. She chose to wait there because if he came into the city or went out, he must pass this tower. The wind was high on the platform; the sun baked the brick of the parapet, and she stood a while out of the wind at the wall's foot, then walked back to the edge to look. Now and then acquaintances passed in a group in the street below; she stepped aside and waited until they had gone far, then returned to the wall.
 
-## IV
+The sun passed overhead and slanted west. She leaned on the parapet and watched the figures in the street walk home one after another; cooking smoke rose behind the roof ridges, and the air carried the smell of food. The wind turned cool. She did not go down. Now and then young men passed in a group, a flash of blue cloth, and she straightened to look; when they drew near, it was not him. Each time she mistook someone, she pressed her hand to the parapet and waited for the heartbeat to settle.
 
-If one object is to be found in Waiting at the City Gate, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+She remembered when they had met before. He had stood at the crossing below, collar blue, jade hanging at his waist; they had not spoken many words, and she had remembered it a long time. In those days he had slowed his steps as he passed her, the jade giving off a light sound; she had bowed her head and stepped aside, looking up again only after he had gone far. In those days the hours went quickly; a parting lasted only a few watches. Now that one day had passed without seeing him, her heart felt three months long. She turned this line over on the tower: one day without sight of you is like three months.
 
-## V
+Through all the waiting hours she went over every detail she could hold: the weave of the blue cloth of his collar, the color of the pendant cord, which way he looked first when he spoke. The finer these details grew, the more endless the day felt. The road below emptied several times, and the blue figure never appeared. She did not speak the waiting aloud, and no one on the tower came to tell her to go back.
 
-In Waiting at the City Gate, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-The poem has no ending; it leaves only a figure who will not leave. The story does not explain everything. a line in a local gazetteer preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn Waiting at the City Gate into a poem. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read Waiting at the City Gate to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-To read Waiting at the City Gate today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Waiting at the City Gate have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Waiting at the City Gate alive.
-
-## XI
-
-Waiting at the City Gate leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Waiting at the City Gate is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Dusk rose. The brick turned from warm to cool. She looked down the street one last time; the tree shadows at the far end had run together into a single mass where no person could be made out. The jade at her waist sounded once, and the wind carried that small sound away. She stood on the tower, and the awaited one never appeared. What she left behind was only these few questions to herself, and a figure pacing back and forth on the high platform.

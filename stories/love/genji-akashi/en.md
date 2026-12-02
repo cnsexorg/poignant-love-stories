@@ -1,49 +1,21 @@
 # The Moon at Akashi
 
-## I
+The night tide at Akashi Bay broke against the pines along the shore. Genji stood on the veranda of the guest house and watched the moon rise off the water. The tide carried the moon's reflection toward the veranda, then drew back, leaving a bright wet strip on the sand. He had been at this seaside in exile for some time now; news from the capital traveled far, and before him there were only water sounds, wind, and this one moon.
 
-In East Asia beyond China, around the 11th century—this is the setting of The Moon at Akashi, not a date in an archive. The narrative begins with a small moment: On the coast at Akashi, Genji is in exile; the Akashi Lady plays the koto under the moon. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+He had come from the capital, where an incident had offended the court. He first stayed at Suma, where the coastal wind was high and the thatched dwelling plain, living a neglected stretch of days. Few attendants came with him; his contact with the capital went by letter, and the sea mail often ran late. The spring wind carried salt, and listening to the tide at night he often could not sleep. Then he moved on to Akashi. His host there was a former provincial governor, now a lay priest, retired beside the sea; the household held only his daughter and a few women. The priest, reading in Genji's speech and bearing a man of standing, received him with courtesy and put him up in the house by the bay.
 
-## II
+The priest's daughter had been raised on the bay, gentle in manner, skilled on the koto, and careful in the way she received people. Genji often heard her play behind the blind; the strings were carried out of the courtyard by the sea wind and set down among the tide sounds. They met rarely and spoke with restraint. She saw to his seaside household, and he listened to her play, watching her do needlework on the veranda.
 
-To understand The Moon at Akashi, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+The two drew closer. The seaside days were long; their exchanges went by letter and by music. The priest meant to entrust his daughter to him, and Genji treated her differently from others. Late in spring she conceived, and bore him a daughter. The seaside rooms were plain; nurse and swaddling were acquired on the spot, and the child's crying mixed with the tide. Looking at the child, Genji thought of his mansion in the capital, knowing well that he would go back before long.
 
-## III
+The recall arrived at this time, permitting his return. The departure was fixed for the morning tide. Before leaving, he promised the priest and his daughter, in substance, that once he had settled in the capital he would send for them and would not leave mother and child behind at the seaside. The woman saw him to the boat; she did not say much more, only stood in the wind holding the child. The infant was wrapped in swaddling; she drew her robe around it and looked up once at the man on board.
 
-He follows the music and finds her; she becomes pregnant, and when he returns to the capital he leaves her behind. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Moon at Akashi is not whether they dared, but whether there was anywhere left to stand after daring. For The Moon at Akashi, that is where the ordinary and the irreversible meet.
+The slip came at the moment of departure. The capital-bound boat had to leave on the early tide; baggage, attendants, and memorials were loaded one item at a time, and the arrangements to take the mother and child along could not be settled before the boat sailed. Genji went on board first. The sail rose, and the craft moved out of Akashi Bay with the current. The people on shore grew smaller and smaller; the seaside house, the koto-playing woman, and the infant were all left behind.
 
-## IV
+The strait was not wide, yet letters had to go by passes and sea route. Once settled in the capital, he sent letter after letter; she replied from Akashi, writing that the child could sit, that the autumn tide had come in, that the pines had shed their leaves. The letters traveled with trade vessels and sometimes lay on the road a month or two before arriving. They told of the child's first words, of the old priest's health, of the rain over the bay. When the daughter was older, she was brought to the capital and raised under Murasaki's care. The woman remained at first in Akashi, keeping the seaside house and waiting for word from the capital. Mother and daughter were separated across the sea for years; only afterward was the woman able to join the capital.
 
-Tellers of The Moon at Akashi often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The moon is the object left by this chapter. The moon over Akashi Bay and the moon in the capital's garden shone on the same sky. When Genji saw the moon in the capital, he thought of the house by the bay; when she watched it rise on the bay, she knew the person in the capital watched it too. The koto stood at the side of the blind, dust gathering on its strings year after year; when she wanted to play, she brushed a layer off first.
 
-## V
+This account follows the Akashi chapter of The Tale of Genji. The people are figures of fiction; the seaside dwelling, the priest and his daughter, the daughter born there, and the later summons all follow the chapter's plot. The koto pieces and the wording of the letters are kept in outline here, not passed off as the original text's own words.
 
-Nothing breaks all at once. In The Moon at Akashi, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-Their daughter later becomes empress, and only then does she enter the palace. The story does not explain everything. an entry in a temple death register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Moon at Akashi into a chapter of a novel. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in an entry in a temple death register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Moon at Akashi to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Moon at Akashi survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Moon at Akashi end another way? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Moon at Akashi alive.
-
-## XI
-
-The Moon at Akashi leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Moon at Akashi is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
-
-At low tide, a small black reef appears in the bay at Akashi, shaped like a moon lying on its side. For many years after Genji left, the local people still called it “Murasaki’s Rock.” No one remembered where the name came from; they knew only that every Mid-Autumn someone set a lantern on the water.
-
-The lantern never drifted far; it always circled back to the reef.
+The Akashi shore still looks out on the sea moon today. Pine shadows lean over the water, and the night tide breaks on the stone beach again and again. Visitors stopping by the bay watch the moon rise from the surface and draw a long strip on the water; in the wind through the pines, a sound like strings stays in the memory of those on the shore.

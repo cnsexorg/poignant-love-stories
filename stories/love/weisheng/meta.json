@@ -15,53 +15,46 @@
     "bridge",
     "flood",
     "promise",
-    "death"
+    "pillar"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "《庄子·盗跖》",
-      "url": "https://archive.org/search?query=%E3%80%8A%E5%BA%84%E5%AD%90%C2%B7%E7%9B%97%E8%B7%96%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "《庄子·盗跖》尾生抱柱条",
+      "url": "https://ctext.org/zhuangzi/dao-zhi/zh",
+      "note": "载「尾生与女子期于梁下，女子不来，水至不去，抱梁柱而死」；此为口传轶事的早期文字载录，正文只据此句，桥上喊话、水痕等场景细节属口传重构。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Pillar in the River",
-      "url": "https://www.britannica.com/search?query=The%20Pillar%20in%20the%20River",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Cleveland Museum of Art, Dream Journey among Rivers and Mountains, no. 90 (136296)",
+      "url": "https://www.clevelandart.org/art/136296",
+      "note": "江河山水手卷，作桥下河水环境的视觉参照；不画故事人物。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: bridge",
-      "url": "https://www.metmuseum.org/art/collection/search?q=bridge",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cleveland Museum of Art, Landscape Album in Various Styles: Landscape with Artist on a Bridge (132929)",
+      "url": "https://www.clevelandart.org/art/132929",
+      "note": "桥上行人题材册页，与渡口桥景互参；画中情境与尾生故事无涉。"
     }
   ],
   "image_ids": [
     "cma-136296-weisheng",
-    "cma-95083-weisheng",
-    "met-51081-plowing-weaving"
+    "cma-132929-west-lake-broken-bridge",
+    "cma-149415-yuerenge"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Dream Journey among Rivers and Mountains, no. 90",
-    "Cleveland Museum of Art, CC0: Wrapper for the Tapestry Scroll Mingling of Clear and Muddy Water at the Junction of the Jing and Wei Rivers",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Landscape Album in Various Styles: Landscape with Artist on a Bridge",
+    "Cleveland Museum of Art, CC0: Boats at Anchor on West Lake at the City Gate"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《桥柱上的等待》写的是中国·桥梁的一段关系，丧亲与哀悼在其中若隐若现；叙述只保留情感轮廓，不描写死亡细节。",
   "content_note_en": "In \"The Pillar in the River\", farewell and mourning shape the story. Passages involving death are summarized rather than depicted.",
   "status": "published",
-  "score": 90,
+  "score": 86,
   "published_at": "2026-12-02"
 }

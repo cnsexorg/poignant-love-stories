@@ -14,54 +14,48 @@
   "motifs": [
     "letter",
     "anonymity",
-    "obsession",
-    "child"
+    "white roses",
+    "child",
+    "muff"
   ],
-  "source_type": "memoir",
+  "source_type": "literature",
   "sources": [
     {
-      "type": "memoir",
+      "type": "literature",
       "primary": true,
-      "citation": "Stefan Zweig, Brief einer Unbekannten",
-      "url": "https://openlibrary.org/search?q=Stefan%20Zweig%2C%20Brief%20einer%20Unbekannten",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Stefan Zweig, Brief einer Unbekannten, English translation hosted at shortsonline / xpressenglish",
+      "url": "https://xpressenglish.com/our-stories/unknown-woman/",
+      "note": "书信体中篇英译本全文：四十一岁生日收信、十三岁对门暗恋、三夜相会与四枝白玫瑰、独自生产、年赠白玫瑰、最后相遇被付钞票、门房认出、结尾空瓶之请，情节与对白均依此本核对。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Letter from an Unknown Woman",
-      "url": "https://www.britannica.com/search?query=Letter%20from%20an%20Unknown%20Woman",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Encyclopaedia Britannica, 'Stefan Zweig'",
+      "url": "https://www.britannica.com/biography/Stefan-Zweig",
+      "note": "核对作者生平与维也纳出身、心理小说笔法；不把传记细节混入中篇情节。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: letter",
-      "url": "https://www.metmuseum.org/art/collection/search?q=letter",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Stefan Zweig, 'Letter from an Unknown Woman' (1922), English text at Prospero's Isle",
+      "url": "https://www.prosperosisle.org/spip.php?article958",
+      "note": "另一版英译全文，用于核对书信体叙述顺序与结尾：女人死后信才被读到，男子始终未认出她。"
     }
   ],
   "image_ids": [
-    "cma-141642-unknown-woman-letter",
+    "cma-107063-manon-lescaut",
     "cma-140334-unknown-woman-letter",
-    "met-360210-pyramus-thisbe"
+    "cma-141642-unknown-woman-letter"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Virgin and Child",
+    "Cleveland Museum of Art, CC0: Prisoner of War Writing a Letter",
     "Cleveland Museum of Art, CC0: Portrait of a Child (Anton Peschka Jr.)",
-    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe"
+    "Cleveland Museum of Art, CC0: Virgin and Child"
   ],
   "sensitivity": "content_note",
   "content_note_zh": "故事涉及儿童死亡或产难，以克制笔触处理。",
   "content_note_en": "The story involves the death of a child or death in childbirth, handled with restraint.",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }
