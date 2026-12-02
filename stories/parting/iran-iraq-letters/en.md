@@ -1,45 +1,23 @@
 # Letters from the Trench
 
-## I
+The letter paper was issued by the unit, its ruled lines printed faint, the pencil stub worn down to a nub. He wrote on the earthen slope beside the trench, his knee the desk, one hand holding down a corner the wind kept lifting. Behind him rose the mud wall of the dugout, damp seeping up from the clay, and artillery sound rolled in from a distance every so often. He began with the family's names, asked after his mother's cough and his sister's schooling, then wrote of his own side: enough food, a place to sleep, no need to worry.
 
-In the Middle East and Persia, in a period the sources leave deliberately vague, the story of Letters from the Trench begins with a small, ordinary moment. In a trench at Khorramshahr, a young soldier writes to his mother; he says the sky here is very blue. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+On September 22, 1980, the war came across the border. The streets of Khorramshahr were surrounded first, and the city of Abadan went long without outside relief; he was among the first young men to volunteer for the front. When he left, his mother pressed a packet of home-baked flatbread into his hands at the door. The unit moved south toward the border, and letters followed the military post stage by stage, taking many days to reach the house.
 
-## II
+There was little that could be put in writing. The trench positions, the numbers of men, the supplies could not go on paper; halfway through a sentence he would cross out the awkward words, the pencil leaving a fuzzy nap on the page. His mother could not read much of the reply herself; a neighbor's child read it aloud to her. At the crossed-out places only gray marks remained on the paper, and she did not ask about them. She kept each letter in date order in a wooden chest, an old shirt he had left behind folded at the bottom.
 
-To understand Letters from the Trench, begin with the rules of the Middle East and Persia: Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In that arrangement, kinship was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+Life at home kept time to the rhythm of the letters. Each day after her work his mother waited for the postman at the mouth of the lane; until the mailbag appeared she stood by the wall watching people pass. When a letter arrived she felt its thickness first, then asked the neighbor's child to open and read it. His sister sat beside her while it was read, and at the part where her brother asked after her she looked down and smiled. When it was finished she folded the letter and filed it by date in the chest, closing the lid gently so the paper would not be creased.
 
-## III
+On days the military post arrived, men waited by the tent mouth. He wrote often, a letter every few days: the weather, what they had eaten, the stars seen at night. When he reached the part about wanting to come home, the pen stopped for a long time, and in the end he held it back. Letters from home traveled even slower; his mother had someone else write, the letters in large characters and short sentences, saying the pomegranate tree in the yard had borne fruit, that his sister had passed into school, and that he should keep himself well.
 
-He does not mention wounds or the dead; he asks whether the roses at home have opened. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Letters from the Trench, that is where the ordinary and the irreversible meet.
+Supplies came up to the front in stages: cloth, dry rations, medicine, and clothing donated from the rear. Parcels from home often held a knitted sweater, sized to his frame when he left; it was still hot when it reached him, and he folded it at the bottom of his pack. In his letter he thanked her, saying the sweater was thick and would serve. The parcel had passed through several transfers, its edges rubbed fuzzy, and when opened it still carried the smell of the home kitchen.
 
-## IV
+He was not the only one writing in the camp. Some finished a letter and left it with a man going home on leave; others kept their words in a notebook, meaning to hand it over when the war ended. On his night watch, the comrade beside him turned over a photograph sent from home, its edges softened by sweat. He had heard someone else's family letter read aloud, saying the mother had swept the courtyard clean and waited for him to return. He folded his own letter square and slipped it into the mailbag.
 
-Tellers of Letters from the Trench often add one small object: a small brass box for spice. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+What came from the rear grew thinner with each parcel. Sweaters were unraveled and knitted again, old cloth pieced into new wrappings; his mother wrote that everything that could be spared had been spared, only hoping he would be warm at the front. When a parcel reached him he felt the stitches of the sweater first; they were looser than before, and he knew how tight things were at home. He did not mention it in his reply, writing only that all was well.
 
-## V
+The war went on year after year. Fields along the border lay fallow, and the kin in the cities lived on rations. His mother's letters spoke little of hardship, only that neighbors helped one another and flour was weighed out by the allowance; she asked whether he was cold, whether another pair of shoes should be sent. He wrote back that shoes and socks were enough, that she should send nothing more, the parcel road being so long.
 
-The turn in Letters from the Trench is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+When the war stopped in the summer of 1988, he did not come home. Unit officers brought his effects to the door: a pack, several changes of clothes, a notebook full of writing. A short last letter was tucked inside the book, the handwriting rougher than before, saying that if he could not return, his mother should keep his photograph by the pomegranate tree. The officer finished speaking at the doorway and did not step inside; his mother took the notebook and stood on the threshold, and only looked down at the words after he had gone.
 
-## VI
-
-The letter is never sent; in his pocket is a photograph of his sister. Afterward, the world of Letters from the Trench goes on. Someone leaves them a garden in a poem; someone tells the story to a passing caravan. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Letters from the Trench, the street keeps its name but not its meaning.
-
-## VII
-
-Later tellers turn Letters from the Trench into a letter. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line of poetry is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read Letters from the Trench again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read Letters from the Trench today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Letters from the Trench have gone elsewhere? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Letters from the Trench alive.
-
-## XI
-
-What stays from Letters from the Trench is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Letters from the Trench is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Across eight years, the letters he wrote home filled a wooden chest. Some sheets carried soil stains and curled at the edges; some pencil words had run in rain. Later she had someone read the legible letters out, passage by passage, and at each one it was as if someone had walked past the door again on that day. She kept the notebook and the chest by her pillow, and in the night when she woke she could still feel the wooden lid under her hand.

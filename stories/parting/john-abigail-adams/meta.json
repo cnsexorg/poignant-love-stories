@@ -15,45 +15,46 @@
     "letters",
     "revolution",
     "farm",
-    "politics"
+    "post road",
+    "lawmaking"
   ],
   "source_type": "memoir",
   "sources": [
     {
       "type": "memoir",
       "primary": true,
-      "citation": "Adams Family Papers, Massachusetts Historical Society",
-      "url": "https://openlibrary.org/search?q=Adams%20Family%20Papers%2C%20Massachusetts%20Historical%20Society",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Massachusetts Historical Society, Adams Family Papers: Letter from Abigail Adams to John Adams, 31 March 1776 (manuscript, Adams Papers Digital Edition)",
+      "url": "https://www.masshist.org/database/5",
+      "note": "承载《记住妇女》一信的手稿记录；写信日期、地点（布伦特里）与信中措辞以此件为准。"
+    },
+    {
+      "type": "memoir",
+      "primary": false,
+      "citation": "Dickinson College, Letters between Abigail Adams and John Adams (1776), letters of 31 March and 14 April 1776, transcribed handout",
+      "url": "https://blogs.dickinson.edu/fys-pinsker/files/2025/09/Handout-Adams-Letters.pdf",
+      "note": "核对约翰 1776 年 4 月 14 日回信原文（“I cannot but laugh”、男性制度一段），两人书信往返的措辞依此。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Letters of the Revolution",
-      "url": "https://www.britannica.com/search?query=Letters%20of%20the%20Revolution",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Declaration Resources Project, Harvard University, “March Highlight: Remembering the Ladies”",
+      "url": "https://declaration.fas.harvard.edu/blog/march-ladies",
+      "note": "核对信件写作背景：大陆会议期间、波士顿撤离之后；并核对约翰回信的段落与两人书信往来规模。"
     }
   ],
   "image_ids": [
     "cma-155659-john-abigail-adams",
     "cma-162745-john-abigail-adams",
-    "cma-296868-john-abigail-adams"
+    "cma-141994-old-homestead"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Desk and Bookcase ",
-    "Cleveland Museum of Art, CC0: Moses Seymour Jr.",
-    "Cleveland Museum of Art, CC0: Pansy Border Table Lamp"
+    "Cleveland Museum of Art, CC0: Desk and Bookcase, c. 1780, mahogany",
+    "Cleveland Museum of Art, CC0: Portrait of Moses Seymour Jr., 1789",
+    "Cleveland Museum of Art, CC0: American Farm Scenes, Winter, 1853"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《独立战争的信》以美国·波士顿的战乱与离散为背景，相关段落只作概述，不描写战斗与死亡细节。",
-  "content_note_en": "In \"Letters of the Revolution\", conflict and migration frame the story. The narrative does not dwell on battle or death.",
+  "content_note_zh": "《独立战争的信》以美国独立战争为背景，战事只通过物价、补给与书信往来进入家庭，不描写战斗与伤亡场面。",
+  "content_note_en": "\"Letters of the Revolution\" is set against the American Revolution; the war reaches the household through prices, supplies, and correspondence, without battle scenes or casualties.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

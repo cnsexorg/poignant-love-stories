@@ -1,45 +1,25 @@
 # The Leningrad Diary
 
-## I
+The notebook was an ordinary exercise book, its ruled lines close together; she kept each day on the left page and left the right for later additions. On May 21, 1941, she wrote the first page in the shared flat on Mokhovaya Street. Outside it was still late spring; people walked the street, and the trams rang as usual. She was sixteen, at school, living in one room with her mother and Aka, an elderly woman who shared the apartment.
 
-The story of The Leningrad Diary starts in Europe in a period the sources leave deliberately vague. Nothing announces it: In a Leningrad apartment, Lena Mukhina writes in her diary: the bread is smaller again today. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The May entries still recorded the class timetable, classmates' names, the ice cream bought on the way home. She wrote about algebra quizzes and which shop sold fresh bread; there was no shadow of the war in the words yet. When the invasion came in June, men in the city began to be called up, and uniformed men appeared on the streets; she still went to school, and the diary began to note air-raid drills and the locations of shelters.
 
-## II
+In early September the city was ringed. On September 8, the last road out was cut, and the first air raid came that night. The diary recorded the sirens first, the footsteps running to the basement shelter at midnight, the long hours listening to explosions and anti-aircraft fire outside. The school windows were boarded with plywood, and lessons went on in the air-raid shelter; at home there was one room, and they ate twice a day.
 
-To understand The Leningrad Diary, begin with the rules of Europe: Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In that arrangement, kinship was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+On November 20 the ration was cut to 125 grams of bread a day. The ration card was nicknamed the smertnik, after the word for death. On November 21 she turned seventeen, lying in bed with a fever and writing in the diary; Aka had gone out to look for butter, groats, or pasta, and it was unknown when she would return. In the morning Aka had given her her portion of bread and 200 grams of sweets. She wrote in the book about the revolting emptiness in her stomach, how she wanted bread.
 
-## III
+Queuing was the business of winter. Aka stood for hours outside the bakery in temperatures that dropped into the minus thirties; frost had formed on her coat when she came home, the bread weighed out by the ration. The household had bought about five kilograms of carpenter's glue, boiled into jelly and shared out; later the cat was killed, noted in the diary in a single spare sentence, with enough meat left for two more meals. The little meat jelly she brought home from school, the two adults pretended not to see.
 
-She is sixteen; her mother and grandmother starve to death, and she writes down their deaths too. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Leningrad Diary, that is where the ordinary and the irreversible meet.
+The December entries grew shorter. Electricity was cut, trams stopped, water and sewage pipes froze; the room was kept warm by one stove. She still handed in schoolwork, and scolded herself in the diary for poor marks in algebra. On December 16 she recorded the monstrous hunger in the city: all cats and dogs had been eaten, people collapsed in the streets every day, and passersby no longer picked them up.
 
-## IV
+On January 2 the new year had come. Aka had died, at nine in the morning on her own birthday; Lena was not home at the time, out getting bread. When she returned she found Aka lying so quietly. In the book she wrote the thought she could hardly believe herself: if Aka died, it would be better for both her and her mother, since the ration would not have to be divided in three. She wrote that her heart had turned to stone, that she did not know how she could write such lines.
 
-If one object is to be found in The Leningrad Diary, later tellers often add a ring cut with a family crest. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+On January 3 she and her mother sat pressed against the dying stove; warmth washed over them, and their stomachs were full for a little while. They leaned together and spoke of what they would cook in the life ahead. Her mother said, "When we get back, first fry a pan of pork cracklings, and dip the bread in the hot fat." In the diary she went on: they would fry lots and lots, and eat until they were full; by then her fingers had gone numb.
 
-## V
+On February 8 her mother died. The diary held one line: Mama died yesterday morning. I am left alone. On February 11 the ration was increased: 500 grams for category I, 400 for II, 300 for III. She received a dry stationery ration from the union, and 400 grams of real white bread. In the diary she wrote that it had come just when the person was no longer here.
 
-Nothing breaks all at once. In The Leningrad Diary, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+After her mother died she spent the rest of the winter alone. She woke before dawn, lit the stove first, then took the ration card to queue for bread; on the way back she bought a little firewood and water. At night she wrote in the diary by the stove, noting how long the queue had taken that day, how many grams of bread she had received, how cold the room had grown. She counted the days in the book, waiting for the weather to warm and for word of when the city could be left.
 
-## VI
+During the siege she was later evacuated out of Leningrad along the Road of Life across Lake Ladoga, to Moscow. The exercise book went with her; from May to May 25 of the following year she kept writing day after day. It was cold on the road, and the pages were creased at the corners in her bag; still she wrote where she had reached each day, what she had eaten, who was beside her.
 
-She is evacuated to Gorky and survives; the diary stays in the city. Later, people found their own ways to put The Leningrad Diary away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Leningrad Diary, the street keeps its name but not its meaning.
-
-## VII
-
-The Leningrad Diary was later told as a historical account, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a parish register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Leningrad Diary to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Leningrad Diary survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Leningrad Diary be different? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Leningrad Diary alive.
-
-## XI
-
-What stays from The Leningrad Diary is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Leningrad Diary is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+After the war she grew up, worked, and settled in Moscow, where she died in August 1991. The exercise book survived as a diary, the marks of fingers and ink still on its pages. Her entries from May 1941 to May 25, 1942 were arranged in date order and later translated into foreign languages for publication.

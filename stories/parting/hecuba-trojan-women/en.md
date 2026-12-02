@@ -1,45 +1,25 @@
 # The Women of Troy
 
-## I
+The morning wind blew in from the smoking walls. Hecuba lay prostrate on the ground, her hair shorn, her queen's robe replaced by the coarse cloth of a captive. Outside the tents pressed the women Troy had left behind — mothers, wives, sisters — their dresses still dusted with the ash of the night before. Out at sea the Greek fleet lay at anchor, sails furled one by one, waiting for the wind to carry the women and the plunder aboard. The air smelled of charred wood mixed with the salt of the water; the dust at their feet had been trampled into wet mud that clung with a sticky sound.
 
-In Europe in a period the sources leave deliberately vague, The Women of Troy begins to be told. It does not pretend to be a document: On the ruins of Troy, Hecuba sits in the ashes; her husband and sons are dead. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+Before the city fell she was Priam's queen. Her son Hector had died at Achilles' hands; her husband and the rest of her sons went down before the gates. In one night she moved from the royal tent to the captive's row. No messenger brought the news; she read it herself in the firelight, watching which standard went down and which tent fell silent.
 
-## II
+Outside the tents the women sat pressed against one another. Some had been ladies of the royal household, some married into the city's great houses, some had just borne children. When the city broke the night before, soldiers had driven them out of their houses with only the clothes on their backs; jewelry was lost in the flight, and the heels had worn through their sandals. They counted the familiar faces left in the camp and stopped halfway; where the missing ones had gone, no one said. The damp of the sea carried ash down into their hair, and strands of it clung to their necks.
 
-The Women of Troy is a play, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+The Greek herald Talthybius walked into the camp carrying the roll of allotments. He called the names one by one, and at each name a soldier led the woman away. Cassandra was summoned first. A priestess of Apollo, she came out of the tent brandishing a torch, singing a marriage song no one could understand; the herald handed her over to Agamemnon's men. Hecuba stayed where she was and listened to her daughter's footsteps being led away.
 
-## III
+Cassandra's torch flickered across her face as she was led past her mother; Hecuba reached out to catch at something, and there was only wet earth in her hand.
 
-The Greeks take her daughter to a grave and give her daughter-in-law to a general; she counts them one by one. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Women of Troy is not whether they dared, but whether there was anywhere left to stand after daring. For The Women of Troy, that is where the ordinary and the irreversible meet.
+Next on the roll was Polyxena. The herald spoke it vaguely, saying only that she would attend Achilles' tomb. Andromache brought the truth back to the camp later: the girl had been sacrificed at the mound. Hecuba buried her face in her knees; the women by the tent wept in low voices, keeping the sound down lest the soldiers hear.
 
-## IV
+Andromache came over holding her son Astyanax, who did not yet understand what had happened. She was Hector's widow, and by the allotment she would go to Neoptolemus — the son of the man who had killed her husband. Hecuba urged her to endure, saying that if the boy grew to manhood he might one day avenge Troy. Andromache drew the child closer and asked her, "Must he be taken as well?" Hecuba did not answer at once. Hardly had she spoken when the herald came back.
 
-If one object is to be found in The Women of Troy, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+He brought a new decision: the Greeks would not let Hector's son live. The boy was to be thrown from the battlements. Andromache held him one last time and kissed him, then gave him up; as they were parted, he reached for the hem of her dress. She was led aboard Neoptolemus' ship, and the camp only fell quiet after the vessel had pushed off.
 
-## V
+Hecuba's own master was Odysseus. She said nothing when she heard the name — among the Trojans he was known for his cunning, and falling to him meant no dignity in the days ahead. When the roll was finished, the remaining women sorted into piles by their new masters: some gathered the few things they carried, some sat where they were and would not move. They asked one another who had been given to whom; at a familiar name someone sighed, or shifted a little aside.
 
-The turn in The Women of Troy is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+All morning the women waited between the tents, listening to the herald's voice carry across the sand. They had been wives and mothers in the same houses for years, and now each name decided which foreign shore she would see next. A woman who had kept the royal household went over the items she carried: a knot of keys, a pair of sandals, a strip of cloth her husband had worn. None of it would be hers in the Greek house; she held onto it anyway.
 
-## VI
+In the evening the herald came back carrying Astyanax's body. The child was wrapped in cloth, and he laid him on Hector's great shield. Andromache's ship was already far away; the boy was Hector's last surviving blood. Hecuba tucked the cloth at the edge of the shield, and seeing the wound on the child's forehead, she did not cry aloud again. She arranged the shield and the body together for burial. The shield had been Hector's, carrying its master from the field back to the rear camp, and now it carried his grandson into the earth.
 
-At the end she becomes a dog and leaps into the sea. The story does not explain everything. a line in a parish register preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Women of Troy into a play. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Reread The Women of Troy, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read The Women of Troy today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Women of Troy have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Women of Troy alive.
-
-## XI
-
-What stays from The Women of Troy is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Women of Troy is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The Greeks pressed them to move. The women were driven into the column on the shore, looking back at the smoking city. Hecuba stood at the end of the group, watching the walls and the royal tent she had lived in; she thought of throwing herself into the flames, but in the end did not move. The herald called out the order of embarkation ahead, and no one spoke the words she kept to herself.

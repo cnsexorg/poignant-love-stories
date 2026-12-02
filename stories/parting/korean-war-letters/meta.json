@@ -15,30 +15,32 @@
     "war",
     "separation",
     "letters",
-    "border"
+    "border",
+    "queue",
+    "reunion"
   ],
   "source_type": "memoir",
   "sources": [
     {
       "type": "memoir",
       "primary": true,
-      "citation": "Korean War oral histories; Red Cross family reunion records",
-      "url": "https://openlibrary.org/search?q=Korean%20War%20oral%20histories%3B%20Red%20Cross%20family%20reunion%20records",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "남북이산가족찾기 디지털박물관 연표（离散家属寻亲数字博物馆年表）",
+      "url": "https://reunion.unikorea.go.kr/reuni/home/museum/Yearbook.do?mid=SM00000261",
+      "note": "离散家属申报、幸存名单与书信往来的官方记录年表；1956 年 7,034 份申报、1957 年 337 名幸存者等数字以该记录为准。"
+    },
+    {
+      "type": "memoir",
+      "primary": false,
+      "citation": "국가기록원 2015년 6월 이달의 기록: KBS 이산가족찾기 특별생방송（韩国国家档案院月度记录）",
+      "url": "https://theme.archives.go.kr/next/monthly/viewMain.do?year=2015&month=06",
+      "note": "红十字会谈、1983 年 KBS 寻亲直播与 1985 年家属访问团的档案记录，核对寻亲事件的时间线。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Letters across the 38th Parallel",
-      "url": "https://www.britannica.com/search?query=Letters%20across%20the%2038th%20Parallel",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "American Red Cross, Reconnecting Families",
+      "url": "http://www.redcross.org/about-us/our-work/international-services/reconnecting-families.html",
+      "note": "红十字国际寻人网络的工作方式说明，核对冲突中离散家庭经组织传递简短消息的流程。"
     }
   ],
   "image_ids": [
@@ -47,14 +49,14 @@
     "cma-97713-korean-war-letters"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Jar with Four Auspicious Characters in Relief",
-    "Cleveland Museum of Art, CC0: Winter Landscape",
-    "Cleveland Museum of Art, CC0: Pitcher"
+    "Cleveland Museum of Art, CC0: Jar with Four Auspicious Characters in Relief, 1800s glazed porcelain；朝鲜半岛陶瓷器物，同文化圈背景参照；图片池内无 1950 年代离散家属影像。",
+    "Cleveland Museum of Art, CC0: Winter Landscape, 1500s hanging scroll；朝鲜山水绘画，冬日乡路与离乡氛围参照。",
+    "Cleveland Museum of Art, CC0: Pitcher, 1100s celadon with inlaid slip；高丽青瓷器物，同文化圈日用器物参照，与本篇人物无关。"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《三八线的信》把1950–1953的韩国·首尔放在战争阴影下，死亡与流离只作为背景带过。",
   "content_note_en": "\"Letters across the 38th Parallel\" is set against war and displacement; death and violence are kept in the background and summarized.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

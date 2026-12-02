@@ -15,53 +15,48 @@
     "siege",
     "hunger",
     "diary",
-    "survival"
+    "survival",
+    "ration queue",
+    "evacuation"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Lena Mukhina, The Diary of a Leningrad Girl",
-      "url": "https://openlibrary.org/search?q=Lena%20Mukhina%2C%20The%20Diary%20of%20a%20Leningrad%20Girl",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Lena Mukhina, Siege Diary entries, My Regiment UK transcript",
+      "url": "https://moypolk.uk/diaries",
+      "note": "日记条目一手转录；1941-11-20 起 125 克口粮、阿卡 1942-01-01 亡、母亲 1942-02-08 亡等日期与条目以该转录为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Leningrad Diary",
-      "url": "https://www.britannica.com/search?query=The%20Leningrad%20Diary",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Anna Reid, review of The Diary of Lena Mukhina (Kovalchuk, Rupasov, Chistikov eds.; trans. Amanda Love Darragh), Literary Review",
+      "url": "https://literaryreview.co.uk/ration-book",
+      "note": "已出版日记的书评研究，核对 smertnik 配给卡、木工胶冻、拉多加湖撤离等背景与条目解读。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: siege",
-      "url": "https://www.metmuseum.org/art/collection/search?q=siege",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Encyclopaedia Britannica: Siege of Leningrad",
+      "url": "https://www.britannica.com/event/Siege-of-Leningrad",
+      "note": "工具书条目，核对围困起止时间、拉多加湖补给通道与平民饥荒规模等背景史实。"
     }
   ],
   "image_ids": [
-    "cma-127250-lena-mukhina-diary",
-    "cma-127571-lena-mukhina-diary",
+    "cma-150463-lock-of-hair",
+    "cma-160063-house-by-sea",
     "met-342621-orpheus-engraving"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: View of Venice",
-    "Cleveland Museum of Art, CC0: Portrait of a Man, Possibly Girolamo Rosati",
-    "The Metropolitan Museum of Art, CC0: Orpheus and Eurydice"
+    "Cleveland Museum of Art, CC0: A Portrait of Welby Sherman Asleep in a Chair, 1828 graphite sketch；室内静坐人物素描，围困公寓内的安静日常参照，非本篇人物。",
+    "Cleveland Museum of Art, CC0: Figures Seated by a Lake in a Wooded Landscape, 1820 wash drawing；湖畔林野素描，撤离途中户外场景氛围参照。",
+    "The Metropolitan Museum of Art, CC0: Orpheus and Eurydice engraving；身后哀悼与别离题材版画，丧亲隐喻参照，与本篇人物无关。"
   ],
   "sensitivity": "content_note",
   "content_note_zh": "故事涉及饥荒、围困与平民苦难，以概述处理，不描写饥饿或死亡细节。",
   "content_note_en": "The story involves famine, siege, and civilian suffering, summarized without graphic detail.",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

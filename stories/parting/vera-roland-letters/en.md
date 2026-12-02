@@ -1,45 +1,23 @@
 # Letters from the Front
 
-## I
+Carbolic acid hung in the corridor of the 1st General Hospital in London. Vera carried a roll of freshly laundered bandages on her arm and pushed open the ward door. The December sky was overcast, a thin fog filmed the windows, and the sheets rustled as men turned in their beds. She served with the Voluntary Aid Detachment; six months earlier she had left her Oxford college, laid aside her long dresses, put on the blue uniform of a hospital nurse, and rolled her sleeves to the forearm, the smell of disinfectant working into the cracks of her fingernails.
 
-In 1915, in Europe, Letters from the Front begins without ceremony: In a London hospital, Vera Brittain receives a letter from Roland Leighton; he is at the front, and the paper has mud on it. Ivy turns its leaves on the stone wall; church bells carry across the river. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+Roland's letters came from the front, taking four or five days to reach her. The corners of the envelopes were worn thin, and the paper had been warmed against a coat pocket, the writing sometimes blurred where sweat had soaked through. She kept the letters in order in the drawer by her bed, one pressed against the next, the dates on the envelopes running from August into December. At the back of the drawer lay a short note he had left after their railway station farewell during his leave, its edge folded into a deep crease.
 
-## II
+They had become engaged in August. He was a friend of her brother Edward from school; before the war the two had met a few times in the countryside, walked together, and talked through sentences from books. Once the war began sending young men off in batches, he enlisted first, and spoke the word before he marched away. Edward was in the same cohort, and after that the three people's letters circled one another around addresses at the front.
 
-To understand Letters from the Front, begin with the rules of Europe: Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The letters described the mud of the trenches, the marches between positions, the gunfire heard at night. When he wrote of home, he asked whether London was cold and whether her college books had been packed away. Whole passages had been crossed out in ink; beneath the blacked-out block the words could not be made out, and she held the paper to the light for a moment before giving up the guess. The army postmark on the envelope was stamped crookedly, and his address had changed twice; she wrote back to the latest one.
 
-## III
+In the London hospital she nursed the wounded, changing dressings, carrying water, marking the cards at the foot of each bed. When a stretcher came in, she and the other nurses took the man down onto a cot, cut away the bloodied sleeve, and carried off the washed bandages. After the night shift, she went back to her lodging, opened whatever letter had arrived that day, read it, and sat down to write one back. Her own reply also took four or five days on the road; by the time he read it, the situation at the front had shifted another turn.
 
-They become engaged, quarrel, and he comes home on leave; they part at the station. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Letters from the Front, that is where the ordinary and the irreversible meet.
+After the twenty-third of December, no new letter arrived. She told herself the mail was held up at a transfer station, or that he had moved to another position and communications had cut out for a while. The twenty-fourth and the twenty-fifth passed, and the last letter in the drawer still carried that single date. She went to the ward as usual and did not stop working with her hands; her dressing gestures slowed by half a beat, and the matron glanced at her once but said nothing.
 
-## IV
+The twenty-sixth was Boxing Day. In the afternoon someone called her down the lodging corridor to the telephone. She thought Roland had reached a leave station and at last got through, and she walked quickly down the corridor with the receiver to her ear. The voice on the line was not his. It was someone from his family, telling her he had died of wounds at a casualty clearing station on the twenty-third.
 
-Tellers of Letters from the Front often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+In her memoir she wrote down that telephone call. When she heard the voice she was still standing in the corridor, the receiver in her hand; after the sentence was finished, only the crackle of the line remained. He had gone out in the moonlight to inspect the wire and been shot; the bullet had passed through his abdomen, and he was carried overnight to the clearing station at Louvencourt but did not last the following evening. He was twenty years old.
 
-## V
+The clock in the ward kept moving. She set the receiver down and sat on her own bed for a while; outside the window a cart passed along the street, hooves striking the cobbles. She did not break into tears at once. She had to repeat the date and place she had been told, to make sure she had not misheard.
 
-The turn in Letters from the Front is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+After that she kept on with hospital work. First in London, then posted to Malta, and later to a casualty station on the French coast, nursing the wounded brought back from the front, some with leg wounds, others burning with fever. Her brother Edward was killed in the war as well. Most of that cohort of young men who had come out of schools and colleges did not return.
 
-## VI
-
-He dies in France; she later writes Testament of Youth and copies the letters into it. Afterward, the world of Letters from the Front goes on. Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Letters from the Front, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell Letters from the Front are rarely the people who lived it. They shape it into a letter and choose details according to their own time; a line in a parish register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read Letters from the Front to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-Letters from the Front survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Letters from the Front have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Letters from the Front alive.
-
-## XI
-
-What stays from Letters from the Front is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Letters from the Front is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Years later she gathered her wartime diaries and letters into Testament of Youth, and later scholars compiled the correspondence among herself, Roland, Edward, and the others into a published collection. The stack of old letters in the drawer stopped at a date before December 1915. The sentences she had read between hospital shifts stayed on the page, line after line.

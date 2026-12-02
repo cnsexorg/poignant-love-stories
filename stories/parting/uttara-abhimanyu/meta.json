@@ -15,53 +15,48 @@
     "war",
     "youth",
     "chariot",
-    "death"
+    "death",
+    "messenger",
+    "posthumous heir"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "The Mahabharata, Drona Parva",
-      "url": "https://archive.org/search?query=The%20Mahabharata%2C%20Drona%20Parva",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "The Mahabharata, Drona Parva (Abhimanyu-vadha), trans. Kisari Mohan Ganguli",
+      "url": "https://archive.org/details/mahabharataofkri04calcuoft",
+      "note": "史诗口传传统的一手文本记录；阿比曼尤入阵、阵中战死、乌塔拉怀孕与帕里克希特生还等情节以该译本为准。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "The Mahabharata, Book 7: Drona Parva, Ganguli translation, public-domain mirror",
+      "url": "https://druvx13.github.io/Hinduism/m07/m07000.htm",
+      "note": "同一英译全本的可在线核对章节目录，用于核对 Drona Parva 篇章结构与人名。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Boy in the Chariot",
-      "url": "https://www.britannica.com/search?query=The%20Boy%20in%20the%20Chariot",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: war",
-      "url": "https://www.metmuseum.org/art/collection/search?q=war",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Oxford Reference, A Dictionary of Hinduism: Abhimanyu",
+      "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803095343976",
+      "note": "工具书条目，交叉核对阿比曼尤十六岁战死、遗孀乌塔拉怀有帕里克希特等关系与年龄。"
     }
   ],
   "image_ids": [
     "cma-314221-uttara-abhimanyu",
-    "cma-111811-uttara-abhimanyu",
+    "cma-314378-savitri-satyavan",
     "met-37955-rama-hermitage"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Kamakandala dies on hearing the news of Madhava’s death, folio 19 from a Madhavanala-Kamakandala of Alam",
-    "Cleveland Museum of Art, CC0: Nataraja, Shiva as the Lord of Dance",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Kamakandala dies on hearing the news of Madhava’s death, folio 19 from a Madhavanala-Kamakandala of Alam；印度细密画中闻死讯而恸的场景参照，非阿比曼尤与乌塔拉的叙事现场。",
+    "Cleveland Museum of Art, CC0: Rama’s brothers set out from Ayodhya to inform their mother of the death of King Dasharatha；史诗报丧路途氛围参照，非本篇人物。",
+    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja；康格拉派史诗人物细密画，印度绘画传统与营居场景参照。"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《战车上的少年》以印度·俱卢之野的战乱与离散为背景，相关段落只作概述，不描写战斗与死亡细节。",
   "content_note_en": "In \"The Boy in the Chariot\", conflict and migration frame the story. The narrative does not dwell on battle or death.",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

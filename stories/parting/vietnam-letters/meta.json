@@ -15,46 +15,48 @@
     "war",
     "jungle",
     "tape",
-    "waiting"
+    "waiting",
+    "last letter",
+    "effects"
   ],
   "source_type": "memoir",
   "sources": [
     {
       "type": "memoir",
       "primary": true,
-      "citation": "Vietnam War letters and oral histories",
-      "url": "https://openlibrary.org/search?q=Vietnam%20War%20letters%20and%20oral%20histories",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "National Archives press release: “Dear America: Letters Home from Vietnam” documentary, HBO 1987, letters by serving men and women",
+      "url": "https://www.archives.gov/press/press-releases/2018/nr18-19",
+      "note": "国家档案馆公告，记录 Bernard Edelman 为纽约越战纪念碑委员会编选的士兵真实家书合集；家书致家人与恋人、末章“最后家书”的体例以该记录为参照。"
+    },
+    {
+      "type": "memoir",
+      "primary": false,
+      "citation": "Larry R. Johannessen, Illumination Rounds: Teaching the Literature of the Vietnam War, ERIC ED363883",
+      "url": "https://files.eric.ed.gov/fulltext/ED363883.pdf",
+      "note": "教学文献，核对 Edelman 家书合集的收录范围（士兵至红十字工作人员）与“Last Letters”章节结构。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Letters from the Jungle",
-      "url": "https://www.britannica.com/search?query=Letters%20from%20the%20Jungle",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Encyclopaedia Britannica: Vietnam War",
+      "url": "https://www.britannica.com/event/Vietnam-War",
+      "note": "工具书条目，核对 1968 年前后美军驻越规模、战争年代与后方伤亡名录等背景史实。"
     }
   ],
   "image_ids": [
-    "cma-169187-vietnam-letters",
-    "cma-102578-vietnam-letters",
-    "cma-162746-vietnam-letters"
+    "cma-156000-widower-letters",
+    "cma-141641-widower-letters",
+    "cma-121461-titanic-keepsakes"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Indian Combat",
-    "Cleveland Museum of Art, CC0: Portrait of Dora Wheeler",
-    "Cleveland Museum of Art, CC0: Walking Stick of Moses Seymour"
+    "Cleveland Museum of Art, CC0: Military Bridge, Across the Chickahominy, Virginia, 1862 albumen print；美国内战战地桥梁照片，北美战争家书题材参照，非越南战争现场。",
+    "Cleveland Museum of Art, CC0: Memento Mori, “To This Favour”, 1879 oil canvas；死亡纪念题材绘画，遗物与哀悼氛围参照。",
+    "Cleveland Museum of Art, CC0: Ship-Building, Gloucester Harbor, 1873 wood engraving；北美港口造船版画，家乡等待与远行题材参照，与本篇人物无关。"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《丛林里的信》写越南·丛林在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",
   "content_note_en": "In \"Letters from the Jungle\", war, death, and displacement form the background. The narrative summarizes these passages and does not describe combat in detail.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }

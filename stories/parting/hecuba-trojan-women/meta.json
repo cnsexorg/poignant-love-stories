@@ -15,53 +15,48 @@
     "war",
     "captivity",
     "queen",
-    "grief"
+    "grief",
+    "herald",
+    "shield"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "Euripides, Hecuba; The Trojan Women",
-      "url": "https://openlibrary.org/search?q=Euripides%2C%20Hecuba%3B%20The%20Trojan%20Women",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Euripides, Trojan Women, Loeb Classical Library reader",
+      "url": "https://www.loebclassics.com/view/euripides-trojan_women/1999/pb_LCL010.9.xml?readMode=reader",
+      "note": "悲剧原作的英希对照读本；赫卡柏、卡珊德拉、安朵洛玛刻、阿斯堤阿那克的分配与结局以该文本为准。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Euripides, Trojan Women, character and scene outline, California State University, Northridge",
+      "url": "https://www.csun.edu/~hcfll004/Euripides-TrojanWomen.html",
+      "note": "剧本人物表与分场梗概，用于核对传令官点名、献祭与遗体归还等场次顺序。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Women of Troy",
-      "url": "https://www.britannica.com/search?query=The%20Women%20of%20Troy",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: war",
-      "url": "https://www.metmuseum.org/art/collection/search?q=war",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "UCL Department of Classics, Euripides' Trojan Women (2013 production notes)",
+      "url": "https://www.ucl.ac.uk/classics/about-us/classical-play/past-productions/euripides-trojan-women-2013/euripides-trojan-women",
+      "note": "大学古典学系的剧目导览，交叉核对赫卡柏作为全剧中心人物与女性群像的处境。"
     }
   ],
   "image_ids": [
     "cma-139817-hecuba-trojan-women",
-    "cma-536591-hecuba-trojan-women",
-    "met-435713-medea-disillusioned"
+    "met-435713-medea-disillusioned",
+    "cma-117499-lovers-of-teruel"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Model for a Fallen Warrior",
-    "Cleveland Museum of Art, CC0: The Manner of Transporting Wares on Barges Drawn by a Bellows",
-    "The Metropolitan Museum of Art, CC0: The Disillusioned Medea"
+    "Cleveland Museum of Art, CC0: Model for a Fallen Warrior；阵亡战士造型习作，战后废墟与遗体氛围参照，非特洛伊叙事现场。",
+    "The Metropolitan Museum of Art, CC0: The Disillusioned Medea；希腊悲剧中女性独自失神的油画，悲剧女性形象参照。",
+    "Cleveland Museum of Art, CC0: Columbarium Tomb Plaque with the Monogram of Christ；地中海古丧葬器物，安葬场景参照，与本篇人物无关。"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《特洛伊的女人》以特洛伊·废墟的战乱与离散为背景，相关段落只作概述，不描写战斗与死亡细节。",
   "content_note_en": "In \"The Women of Troy\", conflict and migration frame the story. The narrative does not dwell on battle or death.",
   "status": "published",
-  "score": 90,
+  "score": 88,
   "published_at": "2026-12-02"
 }

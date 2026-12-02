@@ -1,51 +1,25 @@
 # The Farewell on the Wall
 
-## I
+The dust outside the Scaean Gate had not settled when Hector stopped, leaning on his spear, the baldric of his shield leaving a red mark on his shoulder. He had ridden back from the forward line; the clay of the riverbank still clung to his armor, and sweat ran down inside the collar where the metal had grown warm. The bronze plates clinked as he walked, a low clatter, and wounded men pressed against the wall to let him pass. On the inner steps of the gate women were dressing the wounded, bandages spread across their knees, and the air carried the sharp sour smell of iodine mixed with sweat. Farther down by the wall, a man groaned under his bandage.
 
-Hector comes back into Troy still covered in the dust of battle.
+Andromache had come down from the battlements. She did not carry the child herself; the nurse walked behind her, holding the boy Astyanax, not yet a year old. She stopped in front of her husband, her dress brushing the loose gravel on the steps, and kept her voice low so the sentries on the wall would not hear.
 
-In Book Six of the Iliad he does not go first to the palace. He goes looking for his wife, Andromache. She is not at home. A serving woman tells him that she has heard the Achaeans are pressing the Trojans hard, and has run to the wall with her child. Hector turns back through the streets and comes to the Scaean Gate—the gate he must pass through to reach the plain, and the place where he will see his wife for the last time.
+"Do not go out of the gate again," she said. "You have staked your own life out there, and you have no time left to glance back at us."
 
-Andromache runs to meet him. Behind her comes the nurse, carrying their son. Hector calls the boy Scamandrius; the Trojans call him Astyanax, “lord of the city,” because Hector alone guards Ilios. The child is small, bright as a star. Hector looks at him and smiles without speaking.
+Hector did not answer at once. He turned to look beyond the rampart. The Trojans had fallen back to the riverbank; the Greek ships lay across the shoreline, masts pricking one after another into the pale light. The wind came off the sea, carrying the dry smell of sunbaked reeds and the resinous tang of ship timbers. He knew he could not stay on the wall. He was the foremost champion of Troy, and every man below watched to see where he would stand, and which stretch of wall he would hold.
 
-Andromache takes his hand and begins to weep.
+They had married in the years before the war. Andromache was the daughter of Eëtion, king of Thebe; when that city fell, she had been brought to Troy as a captive bride. Hector was the eldest son of King Priam, her husband, and the last barrier his family kept between the walls and the plain. By the time the boy was born, Greek scouts could already be seen beyond the Trojan fields, and the harvests had grown shorter year by year.
 
-## II
+She reached to take the shield from his arm. Her fingers met the bronze rim, cold, and felt the dents where spears had struck the face. She told him that the fighting outside would end one day, but if he died in front of the lines, what would become of her and the child. Some Achaean would carry her off to weave and draw water in another woman's house, or hand her to a stranger's household where her own name would not outlast her. While she spoke, the nurse lifted the boy a little higher, and he stared at his father with dark eyes, one small hand opening and closing in the air.
 
-Her first sentence is not “do not go.” It is “your courage will destroy you.”
+Hector bent down to hold his son. The boy shrank back into the nurse's cloth and buried his face there. The tall horsehair crest stood upright on his father's helmet, swaying as Hector moved, and its shadow swept across the child's face; the boy's mouth puckered and he began to cry.
 
-Then she counts what she has lost. She has no father, no mother, no brothers. Achilles killed her father, Eëtion, when he sacked Thebe, and killed her seven brothers on the same day. Her mother was taken captive and later died. Now only Hector is left. To him she is a wife; to her he is father, mother, brother, and husband at once.
+Hector smiled, lifted the helmet from his head, and laid it flat on the stone steps. The bronze rang once against the rock, and the horsehair plume still trembled. He opened his arms, drew the boy to his chest, and the armor plates pressed against the child's legs until the crying slowed. He looked up and prayed to Zeus, asking that this boy grow up in Troy a fighter stronger than his father, that he come home from the field with an enemy's armor to hang in the temple colonnade.
 
-She begs him to stay on the wall, not to take the Trojan army into the plain to die. She even gives him a tactic: station the troops by the wild fig tree, where the wall is weakest and most exposed. She is not a woman who only weeps. She has read the defenses. She knows where the enemy has attacked three times.
+Andromache stood beside him listening. Tears ran down her cheeks, though the corners of her mouth had lifted. She reached up to tighten the loose strap across his shoulder, then took the boy back into the nurse's arms. She knew he would not stay. Inside and outside the walls, there was no place set aside for a fighting captain to die in his own house.
 
-Hector does not answer at once.
+"I will wait for you at home for supper," she said.
 
-## III
+Hector took the helmet back and set it on his head again, and the crest stood upright once more. He patted the nurse's hand and turned toward the gate, spear planted on the ground, step by step down the stone steps. Andromache followed a few paces, then stopped at the wall and held the parapet, watching him pass through the gate and into the dust rising over the plain, until the glint of his armor was hidden by the flat land.
 
-He says he cannot hide.
-
-If he shrinks behind the wall like a coward, the men and women of Troy will despise him. He knows only one thing: to stand in the front rank and win honor for his father and himself. He also knows that Troy will fall one day, that Priam and Hecuba and his brothers may die. But what grieves him most is not that. He thinks of Andromache: one day an Achaean will take her away, make her weave in Argos and carry water, and someone who sees her weeping will say, “This was the wife of Hector, the bravest of the Trojans.”
-
-When he finishes, he reaches for his son. The child shrinks back, frightened by the bronze helmet and the horsehair crest. Hector laughs, takes off the helmet, lifts the boy above his head, and prays to Zeus and the gods: let this child be better than his father, let him come home from war with the armor of an enemy, and let his mother rejoice when she sees him.
-
-Andromache stands beside him, still crying. She knows what the prayer means. He is still going.
-
-## IV
-
-Hector gives the child back to her and says one short thing: go home, do your work, weave, cook, manage the household; war is for men.
-
-The line sounds harsh now. In the epic it is not contempt but the last protection he can offer: to shrink her world to the loom and the hearth, so that she does not have to see the blood outside the wall. Andromache does not argue. She turns homeward, weeping as she walks. The serving women follow, and the whole house mourns a man who is still alive.
-
-Later, Hector is killed beneath the wall. Achilles drags his body behind a chariot around the city three times. Priam enters the enemy camp at night, kneels before Achilles, kisses the hands that killed his son, and asks for the body. The Trojans bury Hector. Andromache’s lament rises again in the last book of the Iliad.
-
-## V
-
-What makes this farewell endure is not that it contains the word “love.”
-
-It shows a man pulled by two claims at once: the city asks him to be a hero, his wife asks him to be a husband and father. He chooses the city, but he does not treat her as a fool. He listens to her tactical advice. He admits she is right. He says aloud the thing he fears most—that she will be taken captive. And then he goes. Heroism here is not glory without cost. It is a choice made with full knowledge of the cost, and the empty place it leaves behind.
-
-Andromache is not “the woman behind the hero.” She remembers how war destroyed her family. She knows the weak point in the wall. She dares to tell her husband that he will die. Her judgment is not followed, but her voice remains in the epic. Three thousand years later, we remember Hector’s courage, and we also remember him taking off his helmet at the gate to hold a child who was frightened by his armor.
-
-## A Note on Sources
-
-This retelling follows Book Six of the Iliad, with reference to Britannica’s entries on Hector and Andromache and to related images in the Metropolitan Museum of Art. The Iliad is a literary work, not an eyewitness record of the Trojan War; the characters and speeches here follow the epic and are not presented as historical fact. The site of Troy is generally identified with Hisarlık in modern Turkey, but the historical details of the Trojan War remain disputed.
+The fighting outside did not end as she had hoped. Hector was run down by Achilles at the Scaean Gate, and his body was dragged behind a chariot around the city three times. King Priam slipped into the enemy camp at night, kissed the hands that had killed his son, and ransomed the body back. The Trojans raised a funeral pyre for him, and the women wept beside the fire until dawn. When Troy fell, Andromache was allotted to a Greek commander's tent; the boy Astyanax was thrown from the battlements, an episode later tragic poets placed in the sack of the city. In the tradition, the bronze helmet Hector had taken off to hold his son, along with his shield and spear, was laid on the funeral pyre as grave gear and burned to ash with the rest of his armor.

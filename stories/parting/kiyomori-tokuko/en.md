@@ -1,45 +1,21 @@
 # The Ships of the Heike
 
-## I
+The sea at Dannoura looked blue-green in the late May wind. Tokuko stood on the ship in the robes of an imperial consort, the wind pressing her sleeves against her arms. The deck rolled hard underfoot, its planks grooved thin by many soles; all around lay the Taira fleet, men running between vessels, their shouts carried over the water. Her son, the Emperor Antoku, sat beside his grandmother, Nii no Ama, eight years old, his court cap straight, still holding a small ceremonial object in his hand.
 
-In East Asia beyond China, in 1185—this is the setting of The Ships of the Heike, not a date in an archive. The narrative begins with a small moment: On the sea at Dan-no-ura, the Heike ships are retreating; Taira no Tokuko holds the young emperor. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+She was the daughter of Taira no Kiyomori and Nii no Ama, married to Emperor Takakura, and mother of the boy emperor. The clan's power had risen from her father's hands and fallen again in her own generation; Kiyomori himself had died several years earlier and did not live to see this day.
 
-## II
+The years she spent in court had moved to another rhythm. Seasonal ceremonies were held according to the calendar, robes changed with the weather, and ladies-in-waiting passed words along the verandas. When Antoku was born the Taira fortunes were at their height, and the infant was named heir to the throne; she listened in the palace to talk of the enmity between the Taira and the Minamoto and did not meddle. The reverses came first from elsewhere: word of lost strongholds and exiled clansmen reached the palace one dispatch after another, and then the whole clan left the capital. The Taira had carried the boy emperor south out of the capital, retreating step by step onto the sea; vessel after vessel, provisions and clothing stacked on the decks, the wind swelling the sails.
 
-The Ships of the Heike is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+In the days hemmed in on the water, messages were passed from one neighboring ship to the next. Soldiers ran back and forth reporting: which vessel had been cut off, which band of warriors had leaped into the sea. The women in the cabins packed what they could carry, folding the clothes they might take; the children were fed a little dry bread when hungry, and the sea wind drew tight on everyone's face. Nii no Ama listened to the reports without changing her expression. She was a woman raised in upheaval, and now she called the ladies-in-waiting and the women of the clan together and spoke her last words.
 
-## III
+In the tradition she charged them: scarcely any male of the house would survive, and even if some distant relative were left, no one could be expected to hold memorial services for them; women had always been spared, so they must do their best to come through alive, and pray for His Majesty and for the rest of them to be saved. She said it in a low voice, and the women in the cabin remembered it one by one.
 
-She hangs the sacred jewel on the child and says: there is a capital beneath the waves, too. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Ships of the Heike, that is where the ordinary and the irreversible meet.
+When the line broke, Nii no Ama lifted the boy emperor in her arms. She told the child that he would go with his grandmother to the palace beneath the sea. In the tradition she fastened the ceremonial objects to the child and sank with him into the water. Tokuko watched this beside her, then threw herself into the sea after him. Minamoto soldiers saw a woman in ceremonial robes floating on the water, pulled her aboard, recognized the Taira consort, and took her back to the capital.
 
-## IV
+After she was rescued, she stayed in the city for a time. Old acquaintances came to visit, bringing objects from the old court; she put them away one by one and spoke little. Later she took Buddhist vows, taking the name Kenreimon-in, and left the mansion in Kyoto for the hermitage of Jakkō-in in the mountains of Ohara, northeast of the capital.
 
-Tellers of The Ships of the Heike often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The mountain road took a full day to walk; pine needles lay on the ground, and only a few grass huts stood in the courtyard. There she chanted the sutras and did rough work, gathering flowers to offer the Buddhas, carrying water from the spring, mending her own robes. The brocades the court had once sent her stayed behind in the old mansion; she wore a patched nun's robe.
 
-## V
+Years later, the retired emperor Go-Shirakawa visited the mountain. He followed the road to the hermitage and saw a woman in patched robes coming down the slope, almost unrecognizable. They sat facing each other in the hut, and she told him, passage by passage, of the days in the old court, of that day at Dannoura, of what had happened on the deck. When she reached the part where the child was carried down into the sea, she paused for a while and then went on. The retired emperor saw how bare the hut was; the offering flowers had been picked on the slope outside, and none of the screens and instruments from the old mansion had been brought along. As he left, the retired emperor stood at the mountain gate and looked back; the grass huts were hidden in the pine wood, and none of the old ceremonial train was to be seen.
 
-Nothing breaks all at once. In The Ships of the Heike, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-She jumps with him; the waves close, and the ships keep burning. Then the narrative closes the door quietly: an entry in a temple death register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The Ships of the Heike was later told as an epic, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What an entry in a temple death register preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read The Ships of the Heike to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Ships of the Heike today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Ships of the Heike have gone elsewhere? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Ships of the Heike alive.
-
-## XI
-
-What stays from The Ships of the Heike is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Ships of the Heike is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+She lived out her years in Ohara, chanting day after day for the clan sunk beneath the water at Dannoura. At night the mountain wind passed along the veranda, and the lamp wick was trimmed again and again. She kept her mother's words before her boarding the ship: the one who survived would chant for those who had gone. The ships at sea had long rotted to splinters, and the Kyoto mansion had changed masters; in the courtyard of Jakkō-in, the offering flowers were brought and replaced by her, crop after crop.

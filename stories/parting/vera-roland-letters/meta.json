@@ -15,6 +15,7 @@
     "war",
     "letters",
     "nurse",
+    "telephone",
     "death"
   ],
   "source_type": "memoir",
@@ -22,45 +23,38 @@
     {
       "type": "memoir",
       "primary": true,
-      "citation": "Vera Brittain, Testament of Youth",
-      "url": "https://openlibrary.org/search?q=Vera%20Brittain%2C%20Testament%20of%20Youth",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Vera Brittain, Testament of Youth: An Autobiographical Study of the Years 1900–1925 (1933), OpenLibrary work record",
+      "url": "https://openlibrary.org/works/OL18390429W/Testament-of-youth",
+      "note": "回忆录与战时日记为正文骨架；订婚经过、志愿救护队服役、罗兰死讯的电话经过，均以该回忆录及其后续书信整理本为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Letters from the Front",
-      "url": "https://www.britannica.com/search?query=Letters%20from%20the%20Front",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Western Front Association, “23 December 1915: Roland A Leighton”",
+      "url": "https://www.westernfrontassociation.com/on-this-day/23-december-1915-roland-a-leighton/",
+      "note": "核对罗兰·莱顿中弹地点（埃布泰尔纳铁丝网前）、救护站（卢万库尔）、死亡日期 1915 年 12 月 23 日，以及节礼日由家中电话转告死讯的经过。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: war",
-      "url": "https://www.metmuseum.org/art/collection/search?q=war",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Oxford War Collections, “Intro to WW1 Poetry: Vera Brittain”",
+      "url": "https://war.web.ox.ac.uk/intro-to-ww1-poetry-vera-brittain",
+      "note": "核对薇拉·布里顿的生平年份、VAD 护士服役路线（巴克斯顿、伦敦、马耳他、法国海岸救护站）与战后转向和平运动的背景。"
     }
   ],
   "image_ids": [
-    "cma-168886-vera-roland-letters",
-    "cma-131338-vera-roland-letters",
-    "met-340717-hector-farewell"
+    "cma-107063-manon-lescaut",
+    "cma-121119-lancelot-guinevere",
+    "cma-168886-vera-roland-letters"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The Great War:  Britain's Efforts and Ideals; Building Ships:  A Shipyard Seen from a Big Crane",
-    "Cleveland Museum of Art, CC0: Flüelen, from the Lake of Lucerne",
-    "The Metropolitan Museum of Art, CC0: Hector taking leave of Andromache: the Fright of Astyanax"
+    "Cleveland Museum of Art, CC0: Prisoner of War Writing a Letter, 1910s lithograph",
+    "Cleveland Museum of Art, CC0: Walking Wounded on a Hospital Ship, print",
+    "Cleveland Museum of Art, CC0: The Great War: Britain's Efforts and Ideals; Building Ships: A Shipyard Seen from a Big Crane"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《战地来信》把1915 年的英国·伦敦放在战争阴影下，死亡与流离只作为背景带过。",
-  "content_note_en": "\"Letters from the Front\" is set against war and displacement; death and violence are kept in the background and summarized.",
+  "content_note_zh": "《战地来信》把 1915 年的伦敦放在一战阴影下，战伤与阵亡只作为书信与电话消息的背景带过，不展开战场场面。",
+  "content_note_en": "\"Letters from the Front\" is set against the First World War; wounds and death enter through letters and a telephone call, and the combat itself is not described.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

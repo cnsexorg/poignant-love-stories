@@ -15,30 +15,32 @@
     "war",
     "trench",
     "letters",
-    "martyr"
+    "martyr",
+    "parcel",
+    "last letter"
   ],
   "source_type": "memoir",
   "sources": [
     {
       "type": "memoir",
       "primary": true,
-      "citation": "Iran-Iraq War oral histories; letters",
-      "url": "https://openlibrary.org/search?q=Iran-Iraq%20War%20oral%20histories%3B%20letters",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Tehran Peace Museum, Iran-Iraq War Oral History Project: Brief Overview",
+      "url": "https://www.tehranpeacemuseum.org/index.php?option=com_content&view=article&id=1298:brief-overview-of-the-iran-iraq-war-oral-history&catid=194&Itemid=490&lang=en",
+      "note": "德黑兰和平博物馆口述史项目记录；前线士兵与家属的处境、八年战争对后方家庭的影响以该口述记录为参照。"
+    },
+    {
+      "type": "memoir",
+      "primary": false,
+      "citation": "Dust That Never Settles, Introduction Excerpt, Stanford University Press",
+      "url": "https://www.sup.org/books/middle-east-studies/dust-never-settles/excerpt/introduction-excerpt",
+      "note": "战争回忆录与战争文学研究导言，核对阵亡者遗物送回家中、家属与牺牲叙事等家庭侧记载。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Letters from the Trench",
-      "url": "https://www.britannica.com/search?query=Letters%20from%20the%20Trench",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Encyclopaedia Britannica: Iran-Iraq War",
+      "url": "https://www.britannica.com/event/Iran-Iraq-War",
+      "note": "工具书条目，核对战争起止日期（1980-09-22 至 1988-08-20）、霍拉姆沙赫尔被占与阿巴丹被围等史实。"
     }
   ],
   "image_ids": [
@@ -47,14 +49,14 @@
     "cma-95046-iran-iraq-letters"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Lining from Silk Textile with Goatherds in a Landscape",
-    "Cleveland Museum of Art, CC0: Fragment of a Wall Decoration from the Palace of Xerxes: \"Guardsman\" in Procession",
-    "Cleveland Museum of Art, CC0: Bowl with Flying Birds"
+    "Cleveland Museum of Art, CC0: Lining from Silk Textile with Goatherds in a Landscape, 1900s；波斯丝织物，同文化圈织物参照；图片池内无 1980 年代战争影像。",
+    "Cleveland Museum of Art, CC0: Fragment of a Wall Decoration from the Palace of Xerxes: Guardsman in Procession, 486–465 BCE；波斯王宫浮雕，同文化圈器物参照，与本篇人物无关。",
+    "Cleveland Museum of Art, CC0: Bowl with Flying Birds, Sultanabad ware 1280–1400；波斯釉陶碗，同文化圈日用器物参照。"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《战壕里的信》写伊朗·霍拉姆沙赫尔在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",
   "content_note_en": "In \"Letters from the Trench\", war, death, and displacement form the background. The narrative summarizes these passages and does not describe combat in detail.",
   "status": "published",
-  "score": 90,
+  "score": 87,
   "published_at": "2026-12-02"
 }
