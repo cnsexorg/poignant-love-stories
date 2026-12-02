@@ -1,66 +1,59 @@
 {
   "id": "memory-homeland-house-by-sea",
-  "title_zh": "海边的房子",
-  "title_en": "The House by the Sea",
+  "title_zh": "塔兰德屋",
+  "title_en": "Talland House",
   "door": "memory",
   "collection": "homeland",
   "collection_order": 9,
   "culture": "europe",
-  "place": "英国·康沃尔",
+  "place": "英国·康沃尔·圣艾夫斯",
   "era": "modern",
-  "year_label": "约 1900 年",
-  "bond": "homeland",
-  "form": "novel",
+  "year_label": "1936 年 5 月",
+  "bond": "family",
+  "form": "history",
   "motifs": [
     "house",
     "sea",
     "lighthouse",
-    "memory"
+    "garden"
   ],
-  "source_type": "literature",
+  "source_type": "history",
   "sources": [
     {
-      "type": "literature",
+      "type": "history",
       "primary": true,
-      "citation": "Virginia Woolf, To the Lighthouse; Cornish local records",
-      "url": "https://openlibrary.org/search?q=Virginia%20Woolf%2C%20To%20the%20Lighthouse%3B%20Cornish%20local%20records",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Stephen, Duncan. “The Stephens in St Ives,” Virginia Woolf Bulletin 59 (2018), SAS-Space open-access PDF",
+      "url": "https://sas-space.sas.ac.uk/9267/1/The%20Stephens%20in%20St%20Ives_Virginia%20Woolf%20Bulletin%2C%2059%20%282018%29.pdf",
+      "note": "Stephen 一家 1881 年租下 Talland House、1882–1894 年每年夏天租住、子女出生年份与 1936 年 5 月 Virginia 与 Leonard Woolf 重返花园的记述，均据该公报所引书信与回忆录记录。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The House by the Sea",
-      "url": "https://www.britannica.com/search?query=The%20House%20by%20the%20Sea",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Virginia Woolf Society of Great Britain, Virginia Woolf's Holiday Homes in the Country",
+      "url": "http://virginiawoolfsociety.org.uk/resources/virginia-woolfs-holiday-homes-in-the-country/",
+      "note": "交叉核对 Talland House 的租住年份、位置（Talland Road, St Ives）与海湾、灯塔眺望关系。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: house",
-      "url": "https://www.metmuseum.org/art/collection/search?q=house",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "“Virginia Woolf and the Artistic Heritage of St Ives,” Cambridge Core chapter",
+      "url": "https://www.cambridge.org/core/books/abs/virginia-woolf-and-heritage/virginia-woolf-and-the-artistic-heritage-of-st-ives/B7A95DCC4E09A7822B0361DD1B011167",
+      "note": "交叉核对圣艾夫斯海岸景观、Stephen 家暑期居所与 Woolf 后期写作之间的对应。"
     }
   ],
   "image_ids": [
-    "cma-98908-house-by-sea",
+    "cma-132114-selkie",
     "cma-160063-house-by-sea",
-    "met-360210-pyramus-thisbe"
+    "cma-107269-european-emigrant"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: South Sea House, Dividend Hall",
+    "Cleveland Museum of Art, CC0: Landscape with Tower at Seashore",
     "Cleveland Museum of Art, CC0: Figures Seated by a Lake in a Wooded Landscape",
-    "The Metropolitan Museum of Art, CC0: Pyramus and Thisbe"
+    "Cleveland Museum of Art, CC0: Views: Three Columns and a Statue on the Sea Coast"
   ],
   "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "content_note_zh": "个案锚定真实居所：Talland House, Talland Road, St Ives, Cornwall；主角为 Virginia Woolf，同行者为其夫 Leonard Woolf，童年住户为 Leslie 与 Julia Stephen 一家。1936 年 5 月重返花园一事据 Leonard Woolf 记述；正文不虚构屋内陈设细节。",
+  "content_note_en": "Anchored to the real Talland House on Talland Road, St Ives; protagonist Virginia Woolf, accompanied by her husband Leonard Woolf; the childhood household was Leslie and Julia Stephen's family. The May 1936 return to the garden follows Leonard Woolf's account; interior details are not invented.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

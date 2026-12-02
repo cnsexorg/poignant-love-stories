@@ -6,54 +6,61 @@
   "collection": "homeland",
   "collection_order": 7,
   "culture": "africa",
-  "place": "非洲·乡下",
+  "place": "塞内加尔·高原村落 Taabe（邻近马里武罗）",
   "era": "contemporary",
-  "year_label": "约 20 世纪",
-  "bond": "homeland",
-  "form": "folktale",
+  "year_label": "2010 年代民族志记录",
+  "bond": "family",
+  "form": "history",
   "motifs": [
     "village",
-    "city",
-    "return",
-    "earth"
+    "kinship",
+    "shade",
+    "return"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "African oral tradition, migration and return",
-      "url": "https://archive.org/search?query=African%20oral%20tradition%2C%20migration%20and%20return",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "The Verbal Art of Mobility in West Africa, Ch.3 “Usu Returns to Taabe: Articulating Mobility, Articulating Relationships,” Indiana University Press",
+      "url": "https://publish.iupress.indiana.edu/read/the-verbal-art-of-mobility-in-west-africa/section/7bc0e093-72bf-4ac8-8ea5-dd59229773ee",
+      "note": "民族志记录的具名返乡个案：Usu，邻村出身，娶 Taabe 头人家系女子；在西班牙南部生活五年后回塞内加尔，为出生于 Mariwuro 的女儿行洗礼；在 Taabe 树荫棚下与 Rune 等青年饮茶；对话“Hombre”与“C'est bon, c'est bon”出自该章记录的现场交流。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "Journal of Rural and Community Development, aged return migrants in rural Nigeria, SAGE",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/25166026221086367",
+      "note": "交叉核对城市/海外务工者返乡、村落接纳与亲属分工的访谈背景；本篇具体人物与村落以前述民族志章节为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Village of the Ancestors",
-      "url": "https://www.britannica.com/search?query=The%20Village%20of%20the%20Ancestors",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Figure Representing a Shrine Spirit, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/144256",
+      "note": "西非造像，作同文化圈图像参照；与本篇人物无直接对应。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Hobbyhorse Head, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/115160",
+      "note": "西非仪式面具类器物，村落仪式气氛参照。"
     }
   ],
   "image_ids": [
-    "cma-115160-village-of-ancestors",
     "cma-144256-village-of-ancestors",
+    "cma-115160-village-of-ancestors",
     "cma-163080-village-of-ancestors"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Head of a Hobbyhorse (korèdugaso)",
-    "Cleveland Museum of Art, CC0: Shrine Figure (misi or mishi)",
+    "Cleveland Museum of Art, CC0: Figure Representing a Shrine Spirit",
+    "Cleveland Museum of Art, CC0: Hobbyhorse Head",
     "Cleveland Museum of Art, CC0: Man's Garment"
   ],
   "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "content_note_zh": "本篇锚定民族志章节中记录的具名返乡者 Usu 及其姻亲村落 Taabe；地名 Mariwuro、对话与人物关系均出自该章节。记述对象为高原村落中的返乡拜望，不涉及奴隶贸易或离散创伤情节。",
+  "content_note_en": "Anchored to Usu, the recorded returning migrant and his affinal village Taabe, in the ethnographic chapter; Mariwuro, dialogue, and kinship relations follow that chapter. The piece describes a homecoming visit on the plateau and does not cover slave-trade or displacement-trauma material.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

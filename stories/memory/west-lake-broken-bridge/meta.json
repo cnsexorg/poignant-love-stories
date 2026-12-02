@@ -15,48 +15,48 @@
     "bridge",
     "snow",
     "umbrella",
-    "snake"
+    "lake"
   ],
   "source_type": "oral",
   "sources": [
     {
       "type": "oral",
       "primary": true,
-      "citation": "《白蛇传》民间传说；杭州地方志",
-      "url": "https://archive.org/search?query=%E3%80%8A%E7%99%BD%E8%9B%87%E4%BC%A0%E3%80%8B%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4%EF%BC%9B%E6%9D%AD%E5%B7%9E%E5%9C%B0%E6%96%B9%E5%BF%97",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "国家级非物质文化遗产“白蛇传传说”条目，杭州市文化广电旅游局",
+      "url": "https://wgly.hangzhou.gov.cn/art/2022/11/18/art_1229733138_58948191.html",
+      "note": "核对传说在杭州的流传脉络，以及它与断桥、雷峰塔、西湖的地理绑定；本篇只写桥与湖，不复述斗法与镇压情节。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "国家级非物质文化遗产“西湖传说”条目，杭州市文化广电旅游局",
+      "url": "https://wgly.hangzhou.gov.cn/art/2022/11/18/art_1229733138_58948194.html",
+      "note": "西湖周边地名传说的层积与流传方式；雪后桥名的解释按本地口头说法处理，不写作确定史实。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Broken Bridge",
-      "url": "https://www.britannica.com/search?query=The%20Broken%20Bridge",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Landscape Album in Various Styles: Landscape with Artist on a Bridge, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/132929",
+      "note": "中国文人桥景册页，作同文化圈图像参照；画中人物与本篇叙事无关。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: bridge",
-      "url": "https://www.metmuseum.org/art/collection/search?q=bridge",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Boats at Anchor on West Lake at the City Gate, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/149415",
+      "note": "西湖船景册页，湖上岸线与舟楫气氛参照。"
     }
   ],
   "image_ids": [
     "cma-132929-west-lake-broken-bridge",
-    "cma-679268-west-lake-broken-bridge",
-    "met-51081-plowing-weaving"
+    "cma-149415-yuerenge",
+    "cma-679268-west-lake-broken-bridge"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Landscape Album in Various Styles: Landscape with Artist on a Bridge",
-    "Cleveland Museum of Art, CC0: Fang Qing Collapses on the Snow and Encounters Bi Yunxian",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Boats at Anchor on West Lake at the City Gate",
+    "Cleveland Museum of Art, CC0: Fang Qing Collapses on the Snow and Encounters Bi Yunxian"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

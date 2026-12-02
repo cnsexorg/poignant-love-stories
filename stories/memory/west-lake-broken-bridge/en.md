@@ -1,45 +1,25 @@
 # The Broken Bridge
 
-## I
+The lake wind was already there when the pleasure boat cast off from the Hubin landing. The old boatman pushed with his pole; the hull slid along the water and left a fine wake behind. The city houses dropped away behind the shore trees, and before the eye there was only the lake and the pale blue ridge of hills across it.
 
-The Broken Bridge is a folktale, set in China around the 12th century. It begins with an ordinary moment: At the Broken Bridge in Hangzhou, the snow stops; the bridge is not broken, only the snow melts early in the middle. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+A passenger asked about the bridge ahead. The old man laid his pole across his knees. "That's the Broken Bridge," he said, "the stone arch at the end of the White Causeway." Locals said that after snow, when the sun came out, the sunny face of the bridge thawed first while the shaded face kept its snow; from a distance the arch looked broken, and the name had stayed. This account had passed along the lake from one generation to the next, and in winters with little snow people still stood on the causeway and pointed it out to visitors from elsewhere.
 
-## II
+The boat circled half the lake past a small lotus bed. The leaves had not opened yet; stalks stood in the water, broken duckweed floating on the surface. The boatwoman said that when lotuses bloomed in summer the causeway looked onto a stretch of pink and white; this early in spring only water birds flew low over the leaves. The oars dipped and drew ring after ring of ripple until the boat touched the stone steps of the White Causeway.
 
-The Broken Bridge is a folktale, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+The boat tied up at the White Causeway. Peach and willow trees alternated along the bank, their branches trailing on the water. Walking the causeway, the flagstones were blackened by damp and slippery underfoot. The nearer the bridge, the wider the lake opened, and the harder the wind, tightening the skin on one's cheeks. At the bridgehead stood a stone balustrade; its panels carried old carved characters, most worn away by wind and rain.
 
-## III
+The Broken Bridge was not large. Its deck curved, high in the middle and low at both ends. Holding the rail, one saw the inner lake to the left and the outer lake to the right, the two waters parted only by the causeway. Boats moved back and forth on the lake, skylight resting on their canopies. In the distance the shadow of Leifeng Pagoda stood at the foot of the southern hill, its tiers of eaves clear in outline.
 
-Bai Suzhen meets Xu Xian here; she borrows his umbrella, and he turns back. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Broken Bridge, that is where the ordinary and the irreversible meet.
+In the legend, on a rainy day, a traveler and a woman sheltered from the same rain by the lake, and the umbrella was lent to her. In the spoken accounts of the lakeside this episode is tied to this bridge: the bridge edge is where the umbrella was borrowed. What came afterward, locals told only in tea houses, not on the bridge. The umbrella was the bamboo-frame oil-paper kind, its edge frayed, rain drumming on the paper in a fine hiss. In the legend that umbrella was carried back into the town and brought to the lakeside again, going and returning, tying person to water.
 
-## IV
+This account stays with the bridge. When it was first built, local records note several rounds of repair; the present deck and balustrade are later cut stone, but the alignment follows the old one. Standing at the center and looking both ways, the causeway joins a road, the road joins a street; the shops keep their old positions, and the signs for lotus-root starch, Longjing tea, and silk have changed crops over the years.
 
-Tellers of The Broken Bridge often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+On the balustrade posts were small regular characters carved in old times, the grooves filled with dust; a finger wiped once before the strokes could be made out. The stone had been polished by countless hands into a soft sheen. The water below joined the water outside the causeway, separated only by the long bank; now and then a pleasure barge rounded beyond the bridge arch, its bow splitting the mirror surface.
 
-## V
+A girl with an umbrella came from the far end of the bridge, the canopy lowered over half her face. She paused at the center, looked at the lake, then walked on. Later the old boatman spoke with the flower seller by the causeway; she said that every plum-rain season the bridge was crowded with people carrying umbrellas, and no one could say which crossing was the one in the legend.
 
-Nothing breaks all at once. In The Broken Bridge, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+A snowfall came in the depth of winter. On the sunny day after, people walked the causeway in the snow to see the bridge. Snow in the stone gaps thawed first; a white line still lay on the balustrade. The sunny stone faces were damp, while snow pressed into the grooves on the shaded side, not yet melted. Wind came off the lake and bit into the sleeves; people stood a while with their necks tucked in, took a few photographs, then wrapped their clothes tight and walked back.
 
-## VI
+The water below the bridge was not hurried; wavelets rubbed against the bridge footing. Boats had passed beneath it once, pole calls and oar sounds mixing in the wind; now most boats kept to the causeway side. The bridge body had never broken, yet its name carried the word broken. Locals said the name with a level tone, no stress on that character; strangers hearing it for the first time always asked where the break lay.
 
-The bridge remains, but the people are gone; tourists take photographs on it. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Broken Bridge are rarely the people who lived it. They shape it into a folktale and choose details according to their own time; a line in a local gazetteer keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Reread The Broken Bridge, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Memory here is not looking back but labor: the living must finish the sentence the dead could not. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read The Broken Bridge today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Broken Bridge end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Broken Bridge alive.
-
-## XI
-
-The Broken Bridge leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Memory here is not looking back but labor: the living must finish the sentence the dead could not. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Broken Bridge is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Walking the White Causeway again today, all the way from the lakefront, the peach trees have been replaced several times, and the willows remain where they were. The Broken Bridge stands at the causeway's end, its rails polished bright by generations of hands. On clear days after snow, people wait on the bridge specifically to watch the sunny face thaw first and the shaded face keep its snow; the umbrella is folded on the arm, and the person stands in the wind until the bridge's shadow draws out long.

@@ -1,47 +1,31 @@
 # The Thatched Cottage
 
-## I
+The Huanhua Stream wound past the thatched hut. He took the boat at the ferry and looked along the bank: bamboo grove after bamboo grove, the hut's grass roof hidden in the shade. The boatwoman pushed with her pole and tied up at the stream landing; he lifted his sleeve, stepped ashore, crossed a stretch of mud road, and reached the bamboo fence gate.
 
-The Thatched Cottage is a poem, set in China in 760. It begins with an ordinary moment: By the Huanhua Stream in Chengdu, Du Fu builds a thatched cottage; the wind tears off the roof. The image stops there; the background is deliberately blurred. No historian is present, only later tellers; each retelling polishes the moment until it shines.
+Willows lined the stream bank, branches trailing on the water, small fish swimming in schools below. A few tiled cottages stood along the shore, cooking smoke just rising; women washing clothes squatted on the stone steps, mallet strokes one after another. The ferryman knew him and said the master was back early today; he nodded with a smile.
 
-## II
+The gate was woven of bamboo strips, half old, weeds growing through the seams. Pushing it open, the courtyard was small: vegetable beds in furrows, gourd vines climbing a frame. The house was thatched, eaves low over the lintel; cut bamboo branches stacked by the wall corner, still carrying the green smell of leaves. This lodging he had raised on rented land in his second year at Chengdu, by Huanhua Stream, near enough to the city to hear the village roosters and dogs.
 
-The world inside The Thatched Cottage has rules, but they are the rules of a a poem, not of a law code: who enters first, who is given a voice, who falls silent at the decisive moment. homeland is shaped by that arrangement.
+The vegetable beds were divided into leek, onion, and a few rows of greens; the furrows had been watered, soil dark and damp. A hoe and bamboo basket leaned by the wall corner, the basket rim polished bright. A few chickens scratched in the yard corner, lifted their heads at the sound of voices, then looked down again. New beans and a bundle of herbs hung under the eaves.
 
-## III
+Those years he lived by the stream. In the morning he went down to the field, watered vegetables, straighten the beds; in the afternoon he sat under the eaves reading, watching bamboo tips stir in the wind. His neighbors were farming households, field ridges touching, hedge walls between. When a guest came, he called over the fence; the old neighbor brought a wine jar and sat across for a few cups. Words were few: the harvest, how early or late the rains came, then they parted.
 
-He writes, “how can I get a great house of ten thousand rooms,” and writes that he is cold in the rain. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Thatched Cottage, that is where the ordinary and the irreversible meet.
+The food was plain: brown rice porridge with vegetables picked from the beds. The children chased chickens in the yard, running past the bamboo fence, laughter dropping into the stream sounds. An old friend came now and then, announced through the fence gate; a stool was added to the room, water topped up in the pot. They talked until dusk, and the guest went back along the stream path with a lantern.
 
-## IV
+In the eighth month a great wind rose. Autumn wind lifted the thatch from the roof; the thatch flew across the stream and scattered in high trees and low hollows. Children from the southern village carried the thatch into the bamboo grove; he called after them and could not stop them, leaning on his staff at the gate with a sigh. Rain fell again in the night; the bedside leaked, the cotton quilt cold as iron, water dripping from the room's corner onto the bed. He kept the leaking hut until dawn, listening to the rain rise and fall.
 
-What keeps The Thatched Cottage alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+He did not sleep that night. Rain dripping through had pooled in a small hollow before the bed; he shifted the bedding, giving the dry place to the children. Wind poured in through the broken eaves, the lamp blown out and relit, relit and blown out. Outside, bamboo branches rattled in the wind, like someone walking past the hedge.
 
-## V
+After the rain, several clear days. The stream rose and fell, the bamboo grove washed through, leaves a deeper green. He mended the roof, pressing new thatch onto the eaves; the vegetable beds were reset, gourd vines climbing the frame. Spring night rain came without a sound, drifting with the wind onto the field path and the river boat, one light alone on the stream. In the morning he looked at the flowers; branches heavy with wet, the whole city a soaked, blooming color.
 
-Nothing breaks all at once. In The Thatched Cottage, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
+In the morning he walked the stream once to see whether the field water was even. Mist had not lifted from the water; the boatman's pole calls came through the fog. Flowers by the hedge were bent by rain, petals scattered on the ground; he picked one and slipped it into a book. A neighbor called over the hedge: "Master Du, want a jar of the newly pickled vegetables?" He answered he would fetch it toward evening.
 
-## VI
+The bamboo in the courtyard he had planted himself, a few groves. It grew fast, higher year by year; when the wind passed, leaves rustled onto the window paper. The thatch roof was renewed when old, the fence mended when broken; life by the stream was plain, rice and vegetables and water, and he wrote these scenes into poems, line after line left on paper.
 
-After he leaves, the cottage is repaired again and again; now it is a park. Then the narrative closes the door quietly: a line in a local gazetteer keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
+After winter set in, the mountain cold came quickly. At night by the fire he read a few old scrolls, sticks crackling, firelight moving across the earthen wall. The children slept curled against their mother, breathing even. The farm tools were brought in at the corner; a thin frost had settled outside the bamboo fence, and a white mist rose over the stream each morning.
 
-## VII
+The seasons passed this way: spring planting, summer watering, autumn harvest, winter storing; the vegetable beds changed crops several times, the bamboo grove added a few stems. He met guests and saw off travelers by the stream, listened to neighbors speak of the fields, and wrote the leaking hut, the autumn wind, the night rain, and a tree of flowers into poems. Brush and paper stayed on the desk, ink ground thin, lines written then revised, revised then copied fair.
 
-The people who tell The Thatched Cottage are rarely the people who lived it. They shape it into a poem and choose details according to their own time; a line in a local gazetteer keeps only the chosen part. The completeness we read today is an edge someone else repaired.
+Life by the stream was not generous; the rice jar often ran low, and when guests came he borrowed grain from the neighbor. He thought little of this; in spare time he walked the stream, watched the field water and the rape flowers, came back and wrote down a few lines at the desk. The bamboo curtain under the eaves was half rolled; wind passed through the house, pages turning lightly.
 
-## VIII
-
-Read The Thatched Cottage again, and the ending matters less than the reason they found in 760, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read The Thatched Cottage today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Thatched Cottage have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Thatched Cottage alive.
-
-## XI
-
-What stays from The Thatched Cottage is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Thatched Cottage is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
-
-The thatched roof was repaired three times. The last repair used old reeds gathered by the river, darker than the rest. On windy nights Du Fu would move the children toward the inside of the bed and get up to hold down the lifted corner. Once he heard someone in the distance singing a poem he had written years before; the tune had already changed.
+After he left Chengdu, the cottage passed through several households. The thatch decayed and was repaired, repaired and decayed; later people rebuilt the houses on the original site and opened the grounds as a garden. Bamboo was still planted along the stream, the water still wound past the wall. Walking in today from the Huanhua ferry, along the bamboo fence to the cottage gate, the eaves are low, the beds neat, stone tablets carved with those poems of the year; someone who has read the poems stands under the eaves and can still hear the sound of wind through bamboo.

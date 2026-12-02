@@ -6,54 +6,61 @@
   "collection": "homeland",
   "collection_order": 8,
   "culture": "americas",
-  "place": "美国·中西部",
+  "place": "美国·俄克拉荷马·费尔特（锡马龙县）",
   "era": "modern",
-  "year_label": "约 1930 年",
+  "year_label": "1936 年 4 月",
   "bond": "homeland",
   "form": "history",
   "motifs": [
     "farm",
-    "drought",
+    "windmill",
     "dust",
-    "door"
+    "fence"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Dust Bowl oral histories; Farm Security Administration photographs",
-      "url": "https://openlibrary.org/search?q=Dust%20Bowl%20oral%20histories%3B%20Farm%20Security%20Administration%20photographs",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "National Archives, Atlanta Region, Depression Curriculum: Section 2 (FSA/Resettlement Administration)",
+      "url": "http://www.archives.gov/atlanta/education/depression-curriculum/section-2.pdf",
+      "note": "联邦档案对尘暴时期干旱、表土吹失、农户留守与 FSA/RA 拍摄处境的记录；本篇年代、地域与农场处境依此档案层级。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Old Homestead",
-      "url": "https://www.britannica.com/search?query=The%20Old%20Homestead",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "USDA Agricultural Research Service, Dust Bowl Photographs",
+      "url": "https://infosys.ars.usda.gov/WindErosion/multimedia/dustbowl/dustbowlpics.html",
+      "note": "美国农业部页面著录“Fleeing a dust storm”：农夫 Arthur Coble 与两个儿子，俄克拉荷马州锡马龙县，Arthur Rothstein 摄，1936 年 4 月。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Library of Congress, FSA/OWI Black-and-White Negatives: Farmer and sons walking in the face of a dust storm, Cimarron County, Oklahoma, April 1936, item 2017760335",
+      "url": "https://www.loc.gov/pictures/item/2017760335/",
+      "note": "档案照片记录：摄影师 Arthur Rothstein、拍摄时间与地点；图像作处境参照。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Spearman Reporter (1988-12-29), Southwest Collections, Texas Tech University: Rothstein's famous picture of Arthur Coble and sons Milton and Darrel",
+      "url": "https://newspapers.swco.ttu.edu/bitstream/handle/20.500.12255/123693/Spearman_1988_12_29.pdf?sequence=1&isAllowed=y",
+      "note": "交叉核对家庭成员姓名（Arthur Coble、Milton、Darrel）与 Rothstein 现场回忆；旧报馆藏 PDF。"
     }
   ],
   "image_ids": [
     "cma-141994-old-homestead",
     "cma-144968-old-homestead",
-    "cma-105614-old-homestead"
+    "cma-162312-janie-crawford"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: American Farm Scenes, Winter",
-    "Cleveland Museum of Art, CC0: A Home in the Wilderness",
-    "Cleveland Museum of Art, CC0: Turtle Baby"
+    "Cleveland Museum of Art, CC0: American Farm in Winter",
+    "Cleveland Museum of Art, CC0: Home in the Wilderness",
+    "Cleveland Museum of Art, CC0: Sand Dunes, Carson Desert, Nevada"
   ],
   "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "content_note_zh": "个案锚定真实农户：Arthur Coble 一家农场，靠近 Felt, Cimarron County, Oklahoma；两个儿子 Milton Garth Coble 与 Darrel Arthur Coble。影像由 RA 摄影师 Arthur Rothstein 于 1936 年 4 月拍摄（LOC 2017760335）。现场引语为 Rothstein 晚年回忆中的反应，不另拟人物对白。",
+  "content_note_en": "Anchored to the real farm family of Arthur Coble near Felt, Cimarron County, Oklahoma; sons Milton Garth Coble and Darrel Arthur Coble. The photograph was taken in April 1936 by RA photographer Arthur Rothstein (LOC 2017760335). The quoted reaction is Rothstein's later recalled response; no further dialogue is invented.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

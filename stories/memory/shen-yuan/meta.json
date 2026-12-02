@@ -14,7 +14,7 @@
   "motifs": [
     "garden",
     "wall",
-    "poem",
+    "well",
     "old age"
   ],
   "source_type": "literature",
@@ -22,41 +22,41 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "陆游《沈园二首》",
-      "url": "https://openlibrary.org/search?q=%E9%99%86%E6%B8%B8%E3%80%8A%E6%B2%88%E5%9B%AD%E4%BA%8C%E9%A6%96%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "陆游《沈园二首》，古诗文网录文",
+      "url": "https://m.gushiwen.cn/shiwenv_c69e5720e858.aspx",
+      "note": "组诗文本与园址（绍兴禹迹寺南）、七十五岁重游及旧池台、春波、柳老不吹绵等意象依此核对；本篇只写园址与器物，不复述两人经过，不重写题壁词句。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Shen Garden",
-      "url": "https://www.britannica.com/search?query=Shen%20Garden",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "《名篇探妙录·陆游：沈园二首》，光明日报 1999-12-30",
+      "url": "http://www.gmw.cn/01gmrb/1999-12/30/GB/GM%5E18286%5E7%5EGM7-3004.HTM",
+      "note": "交叉核对沈园位置、晚年屡游与题壁层积；悼亡背景仅作背景，不入正文情节。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: garden",
-      "url": "https://www.metmuseum.org/art/collection/search?q=garden",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
+      "citation": "Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman's Buff in a Garden, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/151036",
+      "note": "中国园林题材册页，作同文化圈图像参照；画中儿童戏耍并非沈园现场。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Happy Birds in a Spring Garden, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/679040",
+      "note": "春园花鸟版画，园林气氛参照；与本篇叙事无直接对应。"
     }
   ],
   "image_ids": [
     "cma-151036-shen-yuan",
     "cma-679040-shen-yuan",
-    "met-51081-plowing-weaving"
+    "cma-122431-yuan-zhen-qianbei"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman's Buff in a Garden",
     "Cleveland Museum of Art, CC0: Happy Birds in a Spring Garden",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Garden Seat (Fahua ware)"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

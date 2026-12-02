@@ -1,45 +1,21 @@
 # Shen Garden
 
-## I
+In the spring of his seventy-fifth year, Lu You walked from the lane south of the Yuji Temple into Shen Garden, leaning on his staff. Mud from the southern road clung to his boots. The garden gate was the same old wooden door; its iron ring, touched by generations of hands, had worn a dull shine. The keeper, who knew him, came forward half a step, then stopped and stood aside.
 
-In China, in 1155—this is the setting of Shen Garden, not a date in an archive. The narrative begins with a small moment: In Shen Garden at Shaoxing, Lu You is old; he walks in alone, and the poems are still on the wall. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+"Master Lu, the pools and terraces have been changed several times over," the keeper said, in words that meant roughly this. Lu You nodded without answering, crossed the threshold on the tip of his staff, and went in.
 
-## II
+The garden lay south of Shaoxing, once a private garden belonging to the Shen family. He had come here in his youth, when the pond bank wound in curves and the pavilions stood over the water, willow strands trailing on the surface. Walking the small path inward now, he could no longer make out the old arrangement: the bank stones had been moved, the waterside pavilion had its beams replaced, and only one old pool still held its spring water, dark green. Wind rose off the water, carrying the smell of moss and damp earth onto his sleeve.
 
-Shen Garden is a poem, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+By the wall stood a well. The coping was blue stone, its corners rounded; the well rope hung on the windlass, its frayed end loose. He leaned down and looked in. The water was clear, and reflected a shrunken face. A thin layer of moss grew on the inner wall, out of reach below the surface. The keeper said the well had stood in its original place all along and had never run dry, even in drought years.
 
-## III
+The oldest thing in the garden was the wall. Its plaster had blistered and peeled, exposing the brick beneath. Someone had once inscribed characters on the plaster; with the years, rain stains had blurred the strokes, and some were no longer legible. Later people took old rubbings that had survived, cut the letters into stone after them, and set the stones into the newly built wall. The stone faces were fresh, the incisions deep, and did not belong to the same age as the weathered old plaster beside them. Several rubbings had left the garden; the paper had yellowed, the ink faded, but the words remained.
 
-He sees his own young handwriting and Tang Wan’s answer; half the plaster has fallen. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For Shen Garden, that is where the ordinary and the irreversible meet.
+He stood a long while before the wall. The spring slant of sunlight laid the wall's shadow on the ground. From the city wall in the distance came the note of a painted horn, drawn out and muffled. He reached out and touched the stone; the carved edges pressed against his fingertips. Whose inscription it was, and who had come here with him that year, the wall did not say, and the local record kept only the place name. On this visit he did not try to identify old footprints; he checked only whether the wall still stood, whether the well still held water, whether the water under the bridge was still green.
 
-## IV
+Past the wall, deep in the garden, a small bridge crossed a channel. Its body was low; the stone flags were polished bright by footsteps. The spring water below was green as before. He stopped at the rail for a while, watching the sky move on the surface; nothing else was reflected there. By the bridge grew an old willow, trunk thick and bark cracked. That year the willow put out leaves late, and its branches bore little catkin down. The keeper said the willow was older than the garden itself; it budded every year, more sparsely each time.
 
-What keeps Shen Garden alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+He walked the garden until the sun slanted west. A few local scholars entered during the afternoon, bowed when they saw him, and did not ask more. A peddler set down his load outside the gate to rest, glanced in, and shouldered it on again. There were not many sounds inside: water, wind through willow strands, soles of shoes on stone. He walked slowly, stopping at each old trace as if checking an item carried away decades ago.
 
-## V
+At the gate the keeper pulled the door open for him. He looked back once: wall, well, bridge, old willow all stood in the slant of sun, in positions that matched his memory, though every object had aged another round. Year by year, the keeper said, people came looking for this wall and asked about the characters on it; most who asked were not people who had known the place in its own time.
 
-In Shen Garden, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-He writes that even beauties turn to dust, and dreams end too soon. The story does not follow everyone afterward; it leaves the camera in that place. What a line in a local gazetteer preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Shen Garden was later told as a poem, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line in a local gazetteer preserves is usually that version, not the days they actually lived.
-
-## VIII
-
-Read Shen Garden again, and the ending matters less than the reason they found in 1155, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read Shen Garden today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would Shen Garden have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Shen Garden alive.
-
-## XI
-
-So what Shen Garden leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Shen Garden is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+He came again a few years later. Spring had returned to the southern lane; plum blossoms were open in the garden, but the person who had come with him was no longer alive. Ink marks on the wall were locked in dust, and the well rope still hung on the windlass. Long afterward, the garden was repaired again and again: the old wall was taken down and rebuilt, the ancient well stayed where it was, the bridge stayed over the pool, the willow still put out branches. Visitors today follow the path to the wall first, read the carved characters on stone, then go around to the well and lean down; the coping has been rounded by generations of hands, the water remains clear, reflecting the new face bent to look.

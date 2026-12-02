@@ -14,53 +14,53 @@
   "motifs": [
     "cottage",
     "bamboo",
-    "river",
-    "exile"
+    "rain",
+    "river"
   ],
   "source_type": "literature",
   "sources": [
     {
       "type": "literature",
       "primary": true,
-      "citation": "杜甫《茅屋为秋风所破歌》",
-      "url": "https://openlibrary.org/search?q=%E6%9D%9C%E7%94%AB%E3%80%8A%E8%8C%85%E5%B1%8B%E4%B8%BA%E7%A7%8B%E9%A3%8E%E6%89%80%E7%A0%B4%E6%AD%8C%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "杜甫《茅屋为秋风所破歌》，古诗文网录文",
+      "url": "https://www.gushiwen.cn/GuShiWen.aspx?id=ede7cd7260",
+      "note": "核对草堂秋风卷茅、南村群童抱茅入竹、布衾冷铁、床头屋漏等场景；本篇写浣花溪边那几年的生活，落到竹、茅、雨、邻人。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "杜甫《春夜喜雨》，古诗文网录文",
+      "url": "https://m.gushiwen.cn/gushiwen_64ad247806.aspx",
+      "note": "核对上元二年春在成都浣花溪草堂所作的夜雨、江船灯火与花色；耕作、邻人往来的日常以此类草堂诗篇为据。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Thatched Cottage",
-      "url": "https://www.britannica.com/search?query=The%20Thatched%20Cottage",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Spring Rain: Thatched Hut in the Style of Ni Zan, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/165736",
+      "note": "中国草堂雨景水墨，作同文化圈图像参照；画中屋宇与本篇草堂无直接对应。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: cottage",
-      "url": "https://www.metmuseum.org/art/collection/search?q=cottage",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Cottages in the Misty Grove in Autumn, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/139830",
+      "note": "溪林茅舍山水册页，村居溪树气氛参照。"
     }
   ],
   "image_ids": [
     "cma-165736-du-fu-caotang",
     "cma-139830-du-fu-caotang",
-    "met-51081-plowing-weaving"
+    "cma-145426-liangzhu-tomb"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Spring Rain Thatched Hut",
-    "Cleveland Museum of Art, CC0: Cottages in a Misty Grove in Autumn",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Spring Rain: Thatched Hut in the Style of Ni Zan",
+    "Cleveland Museum of Art, CC0: Cottages in the Misty Grove in Autumn",
+    "Cleveland Museum of Art, CC0: River Village in a Rainstorm"
   ],
-  "sensitivity": "mention",
-  "content_note_zh": "《草堂》的背景是中国·成都的冲突与迁徙，涉及死亡的部分以概述处理。",
-  "content_note_en": "\"The Thatched Cottage\" takes place amid war and loss; the violent passages are summarized rather than depicted.",
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

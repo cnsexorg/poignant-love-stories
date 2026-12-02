@@ -6,14 +6,14 @@
   "collection": "homeland",
   "collection_order": 6,
   "culture": "middle-east-persia",
-  "place": "巴勒斯坦·加利利",
-  "era": "contemporary",
-  "year_label": "1948 年",
+  "place": "巴勒斯坦·加利利·Iqrit（邻 Mi'ilya、Rama）",
+  "era": "modern",
+  "year_label": "2010 年代返乡记述（1948 年离散）",
   "bond": "homeland",
   "form": "history",
   "motifs": [
     "village",
-    "keys",
+    "cemetery",
     "ruins",
     "return"
   ],
@@ -22,38 +22,45 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "Palestinian oral histories, 1948",
-      "url": "https://openlibrary.org/search?q=Palestinian%20oral%20histories%2C%201948",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Jiryis, Fida, “Non voglio riaprire le mie ferite…,” testimonianza di Maher Daoud di Iqrit, Amicizia Italo-Palestinese dossier",
+      "url": "https://amiciziaitalo-palestinese.org/dossier-articoli-42/3518-ritorneremo-la-storia-di-iqrit",
+      "note": "具名后裔口述记录：Maher Daoud，43 岁，居 Mi'ilya，妻 Njoud；祖父为 Iqrit 穆克塔尔，经营店铺、橄榄榨坊与烟草生意；父亲 1948 年时 12 岁；母亲葬于 Iqrit 墓园；受难周五驱车祭扫；碑上姓名与村诗人 Aouni Sbeit 引语均出自该文。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Deserted Village",
-      "url": "https://www.britannica.com/search?query=The%20Deserted%20Village",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Iqrit Village Association, A Historical Overview of Iqrit",
+      "url": "https://iqrit.org/en/a-historical-overview/",
+      "note": "交叉核对 Iqrit 村址、希腊礼天主教堂与钟楼遗存、1948 年撤离、1950 年村屋拆除、1951 年法院判决等经过。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Palestine Chronicle, “We Shall Return: The Story of Iqrit”",
+      "url": "https://www.palestinechronicle.com/we-shall-return-the-story-of-iqrit/",
+      "note": "核对后裔重返山村、教堂值守与墓园安葬的往返模式；村名、年代与地形依此交叉印证。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Overview of Palestinian Oral Testimonies and Archives, International University College, Israel",
+      "url": "https://cris.iucc.ac.il/portal/files/2031268/8/Overview_of_Palestinian_Oral_Testimonies_and_Archives.pdf",
+      "note": "口述记录与档案互证的方法层级；本篇人物、姓名与引语以第一篇具名口述记录为准。"
     }
   ],
   "image_ids": [
-    "cma-127924-deserted-village",
     "cma-117487-deserted-village",
-    "cma-95126-deserted-village"
+    "cma-127924-deserted-village",
+    "cma-128073-rudabeh-elegy"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Fragment with gold leaf lions",
-    "Cleveland Museum of Art, CC0: Balustrade Fragment with Animals from the residence of Hajji Hasan ibn Ibrahim ibn Muhammad",
-    "Cleveland Museum of Art, CC0: Wall Tile with a Man Carrying a Wine Bottle"
+    "Cleveland Museum of Art, CC0: Balustrade Fragment from a Residence",
+    "Cleveland Museum of Art, CC0: Textile Fragment with Lions",
+    "Cleveland Museum of Art, CC0: Inscribed Tombstone"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
+  "sensitivity": "mention",
+  "content_note_zh": "本篇锚定具名后裔 Maher Daoud 一家（妻 Njoud；祖父为 Iqrit 穆克塔尔；母葬 Iqrit）。背景涉及 1948 年村庄撤离与被毁，正文只写返乡行走、遗存物与家族记忆，不展开暴力场面。",
+  "content_note_en": "Anchored to the named descendant Maher Daoud and his family (wife Njoud; grandfather the Iqrit mukhtar; mother buried at Iqrit). The background concerns the 1948 evacuation and destruction of the village; the narrative stays with the return walk, surviving objects, and family memory, without depicting violence.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

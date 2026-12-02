@@ -1,45 +1,25 @@
 # The Earth of Troy
 
-## I
+The water was gray as the ferry crossed the Dardanelles, and the wind pressed the flag flat against its pole. At Çanakkale we changed to a car heading north; the plain opened outside the window: short grass, dry soil, a few tough shrubs, and in the distance a low mound floating in the light. The driver said that was Hisarlik, and the old cities were pressed in layers inside the hill.
 
-In Europe in a period the sources leave deliberately vague, The Earth of Troy begins to be told. It does not pretend to be a document: On the hill of Hisarlik, an archaeologist uncovers a layer of burned earth; he says this is Troy. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+The car drove across the plain for a while. On either side lay plowed dry fields, their furrows straight to the horizon; now and then poplars stood in rows along the land, their leaves turned up gray-white by the wind. No one was working the fields; one old tractor stood at the field head, dried mud caked on its tires. The driver said this land had once been grassland, then was broken for wheat, and when the wind rose hard, dust still lifted off the turned soil.
 
-## II
+The car stopped at the mound's foot. The first smell was dust in the hot wind; underfoot were crushed limestone and ochre-red earth. The hill was not high, rising some thirty meters above the surrounding plain. Paths worn by feet ran down its slopes, and a wooden walkway switched back up the face. The plain was open on every side, and in the distance one could make out the pale outline toward Mount Ida.
 
-The Earth of Troy is an epic, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+Climbing the walkway, broken walls showed through the slope, their stones of uneven size, old seams stuffed with earth. Potsherds lay at the wall bases, red and gray, their edges worn blunt; now and then a whitened shell. The site keeper said the strata pressed one over another, the earliest at the bottom, and each later age built its city on the old footprint; the ninth phase reached down to Roman times. Dates were settled by comparing finds, and which layer corresponded to which episode in the poems remained debated.
 
-## III
+Halfway up, a long trench split the mound from top to bottom; its wall showed horizontal bands of soil: pale brown, dark gray, charcoal black. This deep cut was dug in the 1870s. The men who dug it were looking for the city of the poems, and their spades cut through the earlier walls as well. The trench face had crumbled loose in the wind; standing at its edge, one could see gravel and lumps of ash mixed into the soil.
 
-He stands in the trench and sees walls, arrowheads, and charred bones; he thinks of Homer. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Earth of Troy, that is where the ordinary and the irreversible meet.
+Halfway up, the alignment of another broken wall showed through; its stones were laid more neatly than the layer below, with a bed of gravel at the wall base. The site keeper said that an English consul who had lived locally once dug trial trenches on the hill and identified a Roman-period settlement; later the German businessman took over the excavation, and a deep trench cut straight through to the bottom, turning up the successive cities pressed beneath. The two campaigns were separated by a few years, and later excavators changed their minds several times about which layer was the city of the poems.
 
-## IV
+The platform at the top was small. Surviving stone bases stood in rows, their surfaces rounded by sun and rain; a stretch of massive wall lay slanted on the ground, the mortar between its stones already scattered. Looking out from the summit, the plain ran all the way to the strait, fields and roads distinct. Behind trees nearby showed the roofs of the village of Tevfikiye; villagers kept the paths, ran stalls, and pointed out the trenches for visitors.
 
-If one object is to be found in The Earth of Troy, later tellers often add a small, unnamed thing. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+A shepherd passed below the mound with a few sheep, bells coming in waves. He stopped at the foot, looked up at the people on the walkway, and drove his flock aside. A guide told the visitors: "Herding families have lived on this plain for generations; before the site was remembered, sheep grazed here too."
 
-## V
+The wind turned at the summit and lifted fine dust against the trouser legs. Someone squatted to pick up a potsherd; a fingertip brushed the break, rough, with the texture of something fired. The shard showed no decoration, and no one could say which phase's bowl it had belonged to. The keeper asked visitors not to carry fragments away; they stayed where they were, so the next excavators could read them by layer.
 
-In The Earth of Troy, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+Out of the wind on the platform, a few tourists squatted to drink from their water bottles. Someone photographed the layer table on the information sign and pointed out each ruined stretch to a companion; others merely walked the platform once, resting a hand on a stone base, the wind lifting their coats. The place name on the sign was written in several scripts, the oldest drawn from poems composed more than two thousand years ago.
 
-## VI
+There were no whole houses on the mound, no residents, only broken walls, stone bases, and packed dirt tracks. The people who had lit fires inside those walls, drawn water, and passed through the gates left no names; what could be pointed out on the slope were the house foundations, lanes, and defensive wall bases marked by later excavation teams. Tourists walked the walkway in a loop, took photographs, read the signs, and came back down the same way; someone bought a copied clay figurine at the foot, wrapped it in paper, and put it in a bag.
 
-Tourists come and stand on wooden walkways, looking at a grassy field. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Earth of Troy into an epic. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Earth of Troy again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read The Earth of Troy today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Earth of Troy be different? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Earth of Troy alive.
-
-## XI
-
-What stays from The Earth of Troy is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Earth of Troy is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+In the evening the flock went back to the village, the bell sounds fading. Shadows stretched across the plain, and the mound turned ochre in the sunset. Every dawn the shepherd drove the sheep up to the grassy slope by the hill and led them back at dusk; above the site people came looking for old traces, and below, the grass was nibbled round again as before.
