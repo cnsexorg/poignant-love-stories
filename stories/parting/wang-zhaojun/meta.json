@@ -22,41 +22,34 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "《汉书·匈奴传》；《后汉书·南匈奴传》",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%B1%89%E4%B9%A6%C2%B7%E5%8C%88%E5%A5%B4%E4%BC%A0%E3%80%8B%EF%BC%9B%E3%80%8A%E5%90%8E%E6%B1%89%E4%B9%A6%C2%B7%E5%8D%97%E5%8C%88%E5%A5%B4%E4%BC%A0%E3%80%8B",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "《汉书》卷九十四下·匈奴传第六十四下",
+      "url": "https://www.shidianguji.com/zh/book/HY2099/chapter/1knyt68tan0gb",
+      "note": "竟宁元年呼韩邪单于入朝、元帝以后宫良家子王嫱字昭君赐单于，及单于请保塞、郎中侯应议边备一段，依此传；昭君号宁胡阏氏、子伊屠智牙师亦见此传。"
+    },
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "《后汉书》卷八十九·南匈奴列传第七十九",
+      "url": "http://www.guoxue123.com/shibu/0101/00hhsf/111.htm",
+      "note": "昭君字嫱、南郡人，入宫数岁不得见御、请掖庭令求行，临辞大会光明汉宫、帝意欲留之而难于失信，及死后从胡俗复为后单于阏氏一段，依此列传。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Beyond the Frontier",
-      "url": "https://www.britannica.com/search?query=Beyond%20the%20Frontier",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: frontier",
-      "url": "https://www.metmuseum.org/art/collection/search?q=frontier",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "A Vignette of Life on the Frontier, c. 1717–22, Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/149590",
+      "note": "清代折扇上的边地生活小景，用于出塞段落的北方地貌与行旅氛围；不充当人物肖像依据。"
     }
   ],
   "image_ids": [
-    "cma-145964-wang-zhaojun",
-    "cma-132819-wang-zhaojun",
-    "met-51081-plowing-weaving"
+    "cma-149590-shenfu-yunniang",
+    "cma-84457-hongfu-lijing",
+    "cma-396870-zijin"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Portrait of An Qi",
-    "Cleveland Museum of Art, CC0: Horse",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: A Vignette of Life on the Frontier",
+    "Cleveland Museum of Art, CC0: A Large Painted Striding Horse",
+    "Cleveland Museum of Art, CC0: View of Changmen Gate in Suzhou"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

@@ -22,34 +22,34 @@
     {
       "type": "history",
       "primary": true,
-      "citation": "John Ehle, Trail of Tears; Cherokee oral history",
-      "url": "https://openlibrary.org/search?q=John%20Ehle%2C%20Trail%20of%20Tears%3B%20Cherokee%20oral%20history",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "National Archives, Records Pertaining to Cherokee Removal, 1836–1839",
+      "url": "https://www.archives.gov/research/native-americans/cherokee-removal",
+      "note": "新埃可塔条约、1838 年斯科特将军强制迁移、营地与队伍编组等档案记录；本文时间、路线与死亡人数以此类官方记录为准。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Trail of Tears",
-      "url": "https://www.britannica.com/search?query=The%20Trail%20of%20Tears",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "National Park Service, “The Trail of Tears and the Forced Relocation of the Cherokee Nation” (Teaching with Historic Places)",
+      "url": "https://home.nps.gov/articles/the-trail-of-tears-and-the-forced-relocation-of-the-cherokee-nation-teaching-with-historic-places.htm",
+      "note": "核对水路与陆路队伍、约翰·罗兹组织 detachments、八百英里行程与沿途疫病等背景；引述 Ehle 等研究处不当作原始档案。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "American Farm Scenes, Winter, 1853, Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/141994",
+      "note": "十九世纪北美冬季乡景石版画；用于寒冬行军的环境氛围，不充当切罗基人物写真。"
     }
   ],
   "image_ids": [
-    "cma-93014-trail-of-tears",
+    "cma-141994-old-homestead",
     "cma-109239-trail-of-tears",
-    "cma-136837-trail-of-tears"
+    "cma-93014-trail-of-tears"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: View of Schroon Mountain, Essex County, New York, After a Storm",
+    "Cleveland Museum of Art, CC0: American Farm Scenes, Winter",
     "Cleveland Museum of Art, CC0: A Winter Sky",
-    "Cleveland Museum of Art, CC0: Eye"
+    "Cleveland Museum of Art, CC0: View of Schroon Mountain, Essex County, New York, After a Storm"
   ],
   "sensitivity": "content_note",
   "content_note_zh": "故事涉及强制迁移、殖民扩张与族群苦难，以概述处理，不描写暴力细节。",

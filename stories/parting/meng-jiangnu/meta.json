@@ -22,41 +22,34 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "《孟姜女哭长城》民间传说",
-      "url": "https://archive.org/search?query=%E3%80%8A%E5%AD%9F%E5%A7%9C%E5%A5%B3%E5%93%AD%E9%95%BF%E5%9F%8E%E3%80%8B%E6%B0%91%E9%97%B4%E4%BC%A0%E8%AF%B4",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "西府曲子《孟姜女》（孟姜女哭长城）演唱记录，陕西师范大学历史文化名城栏目",
+      "url": "http://lishiwenhua.snnu.edu.cn/info/1604/18589.htm",
+      "note": "记录了地方曲子戏中《孟姜女》的唱词、工尺谱与演唱音频；本文千里送寒衣、月令唱词等口传细节依此记录，唱本中人名称呼各本不一。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Wall Came Down",
-      "url": "https://www.britannica.com/search?query=The%20Wall%20Came%20Down",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "肖波《科学与传说的争辩及孟姜女故事演进》，武汉大学传统文化研究中心",
+      "url": "https://ric.whu.edu.cn/info/1006/4098.htm",
+      "note": "梳理杞梁妻故事从《礼记·檀弓》《孟子》到《说苑》《列女传》崩城情节的流变，及后世附会为秦筑城民夫的过程；用于区分早期记载与后世口传层。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: wall",
-      "url": "https://www.metmuseum.org/art/collection/search?q=wall",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Camel with Rider (Tomb Figure), Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/145339",
+      "note": "陶骆驼与骑俑，表现北行长途行旅；用于千里寻夫一段的路途氛围，不充当故事人物形象。"
     }
   ],
   "image_ids": [
-    "cma-679377-meng-jiangnu",
     "cma-145339-meng-jiangnu",
-    "met-51081-plowing-weaving"
+    "cma-161427-liangzhu-tomb",
+    "cma-679377-meng-jiangnu"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Plum and Camellia in a Bronze Vase",
     "Cleveland Museum of Art, CC0: Camel with Rider (Tomb Figure)",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Tomb Guardian with Animal Head",
+    "Cleveland Museum of Art, CC0: Plum and Camellia in a Bronze Vase"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《哭长城》写的是中国·长城的一段关系，丧亲与哀悼在其中若隐若现；叙述只保留情感轮廓，不描写死亡细节。",

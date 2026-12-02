@@ -1,45 +1,19 @@
 # The Night Without a Flute
 
-## I
+There was no flute on the banks of Brindaban that night. Radha sat on the grassy slope, hands on her knees, listening to the river strike the stones along the shore. Wind came out of the grove carrying the sweet scent of jasmine and slipped her shoulder shawl down at one corner. The moon had not climbed to the treetop; the water lay a deep gray. Cattle on the far bank were already folded in their pens, and only cicadas kept up their pulses near at hand, falling silent so the river sound came through clearer.
 
-In South Asia, in a period the sources leave deliberately vague—this is the setting of The Night Without a Flute, not a date in an archive. The narrative begins with a small moment: By the river at Brindavan, Radha waits until dark; Krishna does not come. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+The cowherd youth Krishna lived in this grove, tending the herds with the other cowboys. He played a bamboo flute, and when the sound passed, the women stopped whatever they held: the pestle paused in the mortar, the hands making garlands stilled, women standing at doorways looking toward the trees. Radha was among them. In the old days, when he played under the banyan at the river bend, she slipped away from the others and joined him by the fence, standing awhile while cowbells swayed far off. His footprints stayed on the mud path, and she recognized them looking down; a garland he dropped she kept in her garment and brought home to the windowsill, leaving it there even when the petals dried.
 
-## II
+That bamboo flute bore shallow marks worn where his fingers rested. When it sounded, the birds in the grove went quiet for a moment, and the cattle lifted their heads toward the noise. Radha knew every tune he played: some light, when the herds were moved from one pasture to another; some long-drawn, while the cowherd women sat on the grass and listened. She kept the one he played most often in her mind, mouthing the tune alone without making a sound.
 
-To understand The Night Without a Flute, do not ask which dynasty it belongs to. Ask how it arranges love: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+These days he stayed elsewhere, sporting with the other cowherd women in the grove. Each evening Radha walked to the riverbank and waited for the flute, and got only the water. The road home ran past the mango grove; the buds on the branches had not opened, and when night wind passed, the leaves turned their backs with a rustle. She reached her own gate and looked once more toward the bend. The banyan stood empty, the cowbells sparse. By day she still pounded rice, spun thread, strung garlands for others, but when her companions joked she could not answer; the thread ball rolled to the ground, and she bent to pick it up and did not straighten for a long while.
 
-## III
+The friend came under cover of night, her shawl wrapped around her head, shoes carried in her hand, stepping through dew-wet grass. She sat down beside Radha and said Krishna had sent word through her: he remembered the slope by the river bend, remembered how she had stood by the fence. Radha asked, "Where is he tonight?" The friend paused: "On the grass in the wood, with the rest of the company." Radha looked down and smoothed her shawl and did not ask again. The river kept striking the shore; the two sat a while, listening to a night bird flutter once its wings in the trees. The friend rose and walked the field path in the dark, her footsteps buried under insect song.
 
-She hears a flute, runs out, and finds it is only wind through bamboo; she sits under the tree until dawn. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Night Without a Flute, that is where the ordinary and the irreversible meet.
+After the friend left, Radha sat on the slope a while longer. Back in the house she lit the lamp; the wick had flowered, and she trimmed it, the flame swaying on the wall. The spread bedding held no warmth; she lay down dressed and listened to the crickets outside, dense then sparse. Waking in the middle of the night, river light came through the window paper, a pale white sheet, and she thought dawn was near. She rose and pushed the door; outside was still night, the outline of the cattle pen crouched by the grove.
 
-## IV
+She thought of that afternoon by the river. The sun had slipped past the bamboo, and light broke on the water into a gold scatter. He left the herd and came to the banyan where she stood. Insect trails marked the grass blades; he held out a freshly picked garland, its petals still damp. The flute was playing nearby; the cattle grazed with lowered heads, and no one hurried them away. He said the flowers had opened in the wood and he would take her to see them tomorrow; she agreed, and then the flowering passed and no appointment was made. Such afternoons grew fewer, and at night she turned over the details: the color of the garland, the tassel on his belt, the broken light on the water, the way his eyes narrowed when he smiled.
 
-What keeps The Night Without a Flute alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The pain of separation was written into song, stanza by stanza, by the poets. The *Gita Govinda* sets down Radha's jealousy, her waiting, her refusal to move, and the friend carrying words between the two; later poets in the Surdas tradition went on to lay out this grief of sitting alone in the wood, hearing no flute. In the songs, Radha waits for no one to console her. She simply sits on the riverbank and takes every wind for the flute, listens, and is let down again. Others urge her indoors; she agrees with her mouth, but her body does not move until dew has wetted a patch of her skirt.
 
-## V
-
-In The Night Without a Flute, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-He has gone to Mathura and never returns to the cowherd forest. The story does not explain everything. a sung episode at a temple fair preserves a selected version; the days left out are the days the characters actually lived. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Night Without a Flute are rarely the people who lived it. They shape it into a poem and choose details according to their own time; a sung episode at a temple fair keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Night Without a Flute again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-The Night Without a Flute survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Night Without a Flute end another way? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Night Without a Flute alive.
-
-## XI
-
-So what The Night Without a Flute leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Night Without a Flute is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Deep in the night the jasmine scent thickened, and dew settled on the grass, bending one blade after another under its bead. Radha rose to go home, tucking her shawl in, her steps along the mango path. The road by day looked different at night; tree shadows crouched at the roadside like people, and she kept to the other side. The cattle pen stood by the grove edge. The bamboo flute hung on a peg in the post, its mouth turned inward, untouched all night. Wind passed through the pen cracks and stirred the cord that held it; the cord end tapped the post twice, softly. Not a single note came out of the instrument.

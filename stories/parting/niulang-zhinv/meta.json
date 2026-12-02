@@ -25,28 +25,28 @@
       "primary": true,
       "citation": "《诗经·小雅·大东》，《毛诗正义》本（《武英殿十三经注疏》）",
       "url": "https://ctext.org/book-of-poetry/da-dong/zh",
-      "note": "最早同时出现织女、牵牛与天汉的文本；诗中二星尚未成为恋人，织女“不成报章”、牵牛“不以服箱”。"
+      "note": "最早同时出现织女、牵牛与天汉的文本；诗中二星尚未成为恋人，织女“不成报章”、牵牛“不以服箱”，本文开篇隔河相望一段依此。"
     },
     {
       "type": "literature",
       "primary": true,
       "citation": "《古诗十九首·迢迢牵牛星》，《文选》卷二九",
       "url": "https://humanum.arts.cuhk.edu.hk/humftp/Faculty/kwan_tw/E-text/Chinese/gushi19",
-      "note": "东汉末文本，将二星写成隔河相望的恋人；“河汉清且浅”为标题所本。"
+      "note": "东汉末文本，将二星写成隔河相望的恋人；“河汉清且浅”为标题所本，机杼、素手、泣涕如雨等细节出自此诗。"
     },
     {
       "type": "history",
       "primary": true,
       "citation": "宗懔《荆楚岁时记》“七月七日”条",
       "url": "https://www.shidianguji.com/book/SK1068/chapter/1m1dyq425hnvf",
-      "note": "记录七月七日为牵牛织女聚会之夜及穿针乞巧风俗；织女婚姻与废织情节见后世注引及《述异记》一类文本，不当作《荆楚岁时记》原文。"
+      "note": "记录七月七日为牵牛织女聚会之夜及穿针乞巧、瓜盘蛛网等风俗；织女婚姻与废织情节见后世注引及《述异记》一类文本，不当作《荆楚岁时记》原文。"
     },
     {
       "type": "myth",
       "primary": false,
       "citation": "徐传武《试论牛女神话起源于母系氏族时期》，山东大学儒学高等研究院网站",
       "url": "https://www.rxgdyjy.sdu.edu.cn/info/1053/4128.htm",
-      "note": "讨论《大东》与牛女神话起源、鹊桥与七夕记载的流变；用于版本背景，不用于具体情节。"
+      "note": "讨论《大东》与牛女神话起源、鹊桥与七夕记载的流变；用于故事背景梳理，不用于具体情节。"
     }
   ],
   "image_ids": [
@@ -54,15 +54,15 @@
     "met-51392-moonlit-terrace",
     "met-51038-porcelain-lantern"
   ],
-  "sensitivity": "none",
-  "content_note_zh": "",
-  "content_note_en": "",
-  "status": "published",
-  "score": 91,
-  "published_at": "2026-12-02",
   "image_plan": [
     "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving",
     "The Metropolitan Museum of Art, CC0: Moonlit terrace",
     "The Metropolitan Museum of Art, CC0: Lantern with flowers and birds (one of a pair)"
-  ]
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-02"
 }

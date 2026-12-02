@@ -1,45 +1,19 @@
 # The Last Rites
 
-## I
+The chanting had run without a break since dawn. Lady Murasaki lay behind the curtains, the hooks of the bed canopy still, a thin thread of smoke rising from the incense burner at her pillow. Priests sat along the veranda; the wooden fish struck at intervals, its tone crossing the paper door to reach her bedside. Fallen leaves lay in a layer on the courtyard outside; as the sun moved over the eave, the light shifted slowly west. A lady-in-waiting knelt beyond the curtain, and at a cough from within, moved the medicine bowl a little closer.
 
-In East Asia beyond China, around the 11th century—this is the setting of The Last Rites, not a date in an archive. The narrative begins with a small moment: In a Kyoto room, Murasaki is gravely ill; Genji sits by her bed, holding her hand. The narrative light falls only on this small patch of the world. The weather, the clothes, who arrived first are details the teller supplies; the story does not promise they happened, only that they are remembered.
+She had been brought into Genji's household as a small girl and raised at his side; when she grew, she became his closest companion. He watched her turn from a reserved child into a steady woman, taught her writing and music, and settled her in the spring quarter of his estate. She had no children of her own, and no powerful maternal clan to fall back on; in the household she could rely only on her own discretion. Genji's affections lingered elsewhere often enough, and the people around him changed again and again. Later he took the higher-ranked Third Princess into his house, and her position in the mansion carried an unease she could not name. She did not contest these things with anyone. At night she pressed her thoughts down before the lamp, and the next morning met him at the veranda as before.
 
-## II
+On ordinary days she managed the household affairs, saw to the young princess's reading and calligraphy, and arranged screens, cushions, and sweetmeats for the flower-viewing. Her waka were neatly made, her playing on the koto fine; when Genji came to sit awhile, they exchanged a few verses across a low table, bamboo shadow moving over the paper door outside. Such hours were few, and she kept them in mind. On nights he did not come, she stored the instrument in its bag and turned the wick down to its smallest.
 
-The Last Rites is a chapter of a novel, and it offers no recoverable legal system. Its world is built from scene, object, and repeated gesture; the characters are bound not by statute but by narrative placement: who is seen, and who is only spoken of.
+The illness dragged on year after year. There were several crises when she nearly died, then slowly rallied on the medicine poured down, but she grew weaker with every turn, and the time she could spend on her feet shortened. She had long wished to leave the world and take the tonsure and precepts; Genji had been reluctant and would not grant it. Only after the possession crisis of her illness passed did he cut a lock of her hair and allow her to receive the Five Precepts. The concession changed nothing. She still lived in her old rooms, still rose to greet him when he came, yet her attachments faded little by little. The priests on the veranda changed shifts; she had grown used to the chanting, and in the half-sleep of afternoons could not tell whether the sound came from the courtyard or from somewhere in her own mind.
 
-## III
+By the days the "Minori" chapter describes, she asked nothing more of this life. She understood clearly that to become a nun on her own, without his permission, would be unkind and contrary toward the bond between them; and she feared the weight of her own sins. She would not act on her own, nor did she wish to stay for anyone. Thinking of Genji, she still felt a pull of affection, but that pull could no longer hold her. The recorder notes that she had no remaining ties and did not particularly wish to stay in the world.
 
-She asks him not to look, saying she is no longer beautiful; he stays until her hand grows cold. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Last Rites, that is where the ordinary and the irreversible meet.
+In her final days she lay behind the curtains and listened to the chanting on the veranda. One incense cake was replaced in the burner; the smoke stayed just as thin. Genji kept watch nearby, watching her face pale day by day. She spoke no heavy words. Once in a while she opened her eyes, saw him beyond the curtain, and looked away again. The porridge brought by the attendants cooled and was changed; she ate very little. Wind passed through the bamboo outside, the leaves rubbing in a fine rustle. He had stood long outside the curtain when she sent word: "I am well; please rest in your own rooms." The message was carried lightly, the chanting dense; he did not catch the words, only saw the woman within turn slightly away.
 
-## IV
+The rites were held according to Buddhist rule. The priests chanted, incense was renewed in the burner, and the household filed in to pay respects. Genji stood beside the curtain and looked at the bed hangings, the pillow burner, the dressing table she had always used. The chanting rose and fell; incense wound around the pillars and thinned into mist at the top of the room. He did not leave at once. He stayed until the shadow passed across the courtyard and the priests on the veranda packed their implements, the wooden fish stopping at its last strike.
 
-What keeps The Last Rites alive is often not the grand scene but a small thing later tellers add. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+The rooms she had lived in were kept as they were afterward. The curtains were not taken down; the small boxes on the dressing table stood as before, and the pillow burner rested in its old place, its ash cold through, no one adding incense again. Attendants came in to sweep now and then; when a window opened, wind lifted a corner of the curtain and let it fall. The drafts of waka she had left lay beside the inkstone, their edges softened by damp, the handwriting still legible. Her attendants folded her garments into the chest, coiled the belts together, closed the jewel case; none of these things was given away to anyone else.
 
-## V
-
-The turn in The Last Rites is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
-
-## VI
-
-After her death he smells the incense on her clothes and thinks she is still in the next room. The story does not follow everyone afterward; it leaves the camera in that place. What an entry in a temple death register preserves is the part the teller chose to keep. How the others went on is not recorded, and the narrative does not invent it. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-The people who tell The Last Rites are rarely the people who lived it. They shape it into a chapter of a novel and choose details according to their own time; an entry in a temple death register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Last Rites to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Last Rites survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Last Rites have gone elsewhere? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Last Rites alive.
-
-## XI
-
-So what The Last Rites leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Last Rites is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The burner was not buried with her and was not moved elsewhere. It stayed on the desk in her old rooms, its wall stained dark with years of incense, layer after layer of ash gathered inside. When Genji later walked into this room, this cold burner was what he saw. The plants in the courtyard outside changed crop after crop, but the fire in the burner was never lit again.

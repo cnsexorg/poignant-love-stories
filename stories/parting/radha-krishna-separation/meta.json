@@ -22,41 +22,34 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "Jayadeva, Gita Govinda; Surdas, padavali",
-      "url": "https://openlibrary.org/search?q=Jayadeva%2C%20Gita%20Govinda%3B%20Surdas%2C%20padavali",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Jayadeva, Gita Govinda (Song of the Cowherd), English translation exhibit, textetc",
+      "url": "https://www.textetc.ocasopress.com/exhibits/et-jayadeva-1c.html",
+      "note": "《牧童歌》中罗陀与克里希纳分离、女友往返传语、林中独坐等段落为本文骨架；妒忌、等候与闻笛的意象依原诗。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Night Without a Flute",
-      "url": "https://www.britannica.com/search?query=The%20Night%20Without%20a%20Flute",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Sakhi persuades Radha to meet Krishna, from a Gita Govinda of Jayadeva, c. 1820–25, Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/154754",
+      "note": "《牧童歌》题材细密画，表现女友在罗陀与克里希纳之间撮合传语；用于两人关系的图像传统。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: flute",
-      "url": "https://www.metmuseum.org/art/collection/search?q=flute",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Radha and Krishna meet in the forest during a storm, c. 1770, Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/170893",
+      "note": "孟加拉莫卧儿风格细密画，林中相会场景；用于布林达河畔林野氛围，不充当具体情节写真。"
     }
   ],
   "image_ids": [
-    "cma-137420-radha-krishna-separation",
-    "cma-123021-radha-krishna-separation",
-    "met-37955-rama-hermitage"
+    "cma-170893-shakuntala-recognition",
+    "cma-154754-mirabai-samadhi",
+    "cma-162469-village-by-river"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The young man, who has magically taken on the appearance of Mansur the merchant, arrives at his home, from a Tuti-nama (Tales of a Parrot): Seventeenth Night",
-    "Cleveland Museum of Art, CC0: Standing Buddha",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Radha and Krishna meet in the forest during a storm",
+    "Cleveland Museum of Art, CC0: Sakhi persuades Radha to meet Krishna, from a Gita Govinda",
+    "Cleveland Museum of Art, CC0: Krishna Ferrying Radha Across the Yamuna River"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

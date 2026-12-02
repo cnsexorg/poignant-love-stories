@@ -1,45 +1,17 @@
 # The Poet by the Black Sea
 
-## I
+The night before he left Rome, Ovid tied several scrolls of verse into his baggage, his fingers pausing on the knot. The rest of the books still stood on the shelf in the room, the candlestick on the desk, the folded robes, a servant waiting by the door to carry the last things. Outside the window was Roman night; footsteps and tavern noise came up the street. He blew out the candle, the room going dark, the bundle leaning in the corner; the gate had to be passed at first light. His wife stayed in Rome and could not travel with him. The furnishings in the house stood as before, but the writing desk was about to stand empty.
 
-In Europe in a period the sources leave deliberately vague, The Poet by the Black Sea begins to be told. It does not pretend to be a document: At Tomis on the Black Sea, Ovid stands on the wall; he cannot speak the local language. The teller moves the camera close, leaving only gesture and the objects at hand. The story does not ask whether the day happened exactly so; it asks us to admit that once told, the day can never be ordinary again.
+He was born at Sulmo and came to Rome as a young man to study, making his name in the city with elegiac verse and love poems. At banquets people recited his lines, and young men passed his scrolls from hand to hand; stories he wrote were staged on the stage. In the year 8 AD an order came down: he was exiled to Tomis on the Black Sea, no trial, no delay. In his own poems he called the cause "a poem and a mistake," but what the mistake was he never set down, and later annotators could only guess between the lines. The sentence did not condemn him to death, yet it wore on him more harshly: the city he could not return to, friends he could not see, held far off at the empire's edge.
 
-## II
+Few came to see him off the day he left. Friends kept away on pretext, and the old places at the banquet tables went to others. He traveled south toward Brundisium, his baggage holding the books he carried and a few changes of clothing. Through the towns along the road, some recognized his name and greeted him; others pretended not to know. While waiting for a ship in the port, he wrote to pass the time, setting down the feelings of the leave-taking line by line. Once the sea craft stood out, storm followed storm, and men on deck were sick past standing; the ship passed the Hellespont and cleared reefs near the island of Imbros. After many days of sailing, the walls of Tomis rose out of the sea mist, gray stone along the slope, the wind snapping the corner of the flag.
 
-To understand The Poet by the Black Sea, do not ask which dynasty it belongs to. Ask how it arranges homeland: who has a name, who has only a role; who may act, who may only wait. The setting is a stage, not an archive.
+Tomis was a border town on the west shore of the Black Sea. Beyond its walls lay the pastures of nomadic peoples, Getae and Sarmatians. The local tongue meant nothing to a Roman; no bookshop was to be found, and there were few people he could talk to. Winter came early, wind off the water, snow lingering long on the walls; he wrote in his letters how severe the cold was, how storms sealed the gates, and that even sending a letter had to wait for milder days. The house was plain. He set the books he had brought from Rome on a wooden shelf, and read and reread the same few scrolls. Neighbors passing the door saw this foreign Roman sitting inside writing, and took him for another outsider the border town had taken in.
 
-## III
+In the days of exile he turned his thoughts into verse and sent group after group back to Rome. The five books of the *Tristia* were written on the journey and at Tomis; the *Epistulae ex Ponto* went on laying his situation before friends and his wife. In the poems he asked whether anyone at home still remembered his name, whether his scrolls were gathering dust in some study. He wrote to his wife, "Keep the manuscripts I left behind; don't let them be scattered." The letters complained of the frontier's bleakness, the barrier of language, and the recall that never came. Some were addressed to old friends, asking them to say a good word before the powerful; others to his wife, asking after the house, the bookcase, and the manuscripts left behind.
 
-He writes letter after letter to Rome; no one comes for him. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Poet by the Black Sea, that is where the ordinary and the irreversible meet.
+In his room at Tomis he still sat down to write each day. Parchment was smoothed flat, the trimmed stylus set aside, spoiled drafts pressed into the desk corner. The sea outside changed color several times a day; when wind rose, the wave sound covered whatever moved indoors. He sealed the letters bound for Rome, pressed his seal into the wax, and waited for a caravan to pass before handing them over. On the long days waiting for an answer he would reread his old poems, change a word or two, and make a fair copy again.
 
-## IV
+Scroll after scroll traveled south by caravan and post road. Some were held up at ports; some were read through along the way; the copies that reached Rome were transcribed and passed to people he knew. He waited in Tomis for word, the answers arriving slower and slower, the order of recall never coming. Another winter passed on the frontier; his hair turned white, the books at his hand dog-eared at the edges. He still wrote, and when a scroll was finished he tied it up and gave it to a passing caravan to carry south.
 
-Tellers of The Poet by the Black Sea often add one small, unnamed object at the edge of the plot. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
-
-## V
-
-In The Poet by the Black Sea, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
-
-## VI
-
-He dies in a foreign land, buried by the Black Sea; his poems return to Rome. Then the narrative closes the door quietly: a line in a parish register keeps only a version repeated until it sounds settled. The story does not account for every person’s later life; its task is not a census but an ending that stays with the reader. The story does not supply what they never said aloud; it keeps only the part that was spoken. If readers want more, they must return to the version that survived. What cannot be recovered is not a failure of the record but the condition of every story told after the fact. That is not a deficiency but the honesty of a form that knows its limits, and it is enough. The story ends where the record ends.
-
-## VII
-
-Later tellers turn The Poet by the Black Sea into a poem. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read The Poet by the Black Sea again, and the ending matters less than the reason they found in a period the sources leave deliberately vague, in that particular place. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
-
-## IX
-
-To read The Poet by the Black Sea today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Poet by the Black Sea have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Poet by the Black Sea alive.
-
-## XI
-
-So what The Poet by the Black Sea leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Poet by the Black Sea is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The scrolls sent back to Rome remained. His complaints and letters written by the Black Sea were gathered into collections and read in Roman studies, schools, and the mouths of later poets. Copies passed hand to hand in the city, and some quoted his lines into their own notes. He never left the border town of Tomis; those volumes written out of his baggage stayed in the southern city, their pages yellowed, the words still legible.

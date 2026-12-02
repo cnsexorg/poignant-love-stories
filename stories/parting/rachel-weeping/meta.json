@@ -6,15 +6,15 @@
   "collection": "separation",
   "collection_order": 9,
   "culture": "middle-east-persia",
-  "place": "迦南·拉玛",
+  "place": "巴勒斯坦·伯利恒",
   "era": "ancient",
-  "year_label": "圣经时代",
+  "year_label": "传说时代",
   "bond": "family",
   "form": "myth",
   "motifs": [
-    "mother",
-    "tomb",
+    "grief",
     "exile",
+    "tomb",
     "children"
   ],
   "source_type": "myth",
@@ -22,38 +22,38 @@
     {
       "type": "myth",
       "primary": true,
-      "citation": "Jeremiah 31:15; Genesis 35:19",
-      "url": "https://archive.org/search?query=Jeremiah%2031%3A15%3B%20Genesis%2035%3A19",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Genesis 35:16–20, King James Version, Wikisource",
+      "url": "https://en.wikisource.org/wiki/Bible_(KJV)/Genesis#35",
+      "note": "拉结在以法他路旁生产、难产而死、葬于伯利恒路旁并立柱一节，依《创世记》；便俄尼/便雅悯命名亦见此章。"
     },
     {
-      "type": "history",
-      "primary": false,
-      "citation": "Encyclopaedia Britannica search: Rachel Weeps",
-      "url": "https://www.britannica.com/search?query=Rachel%20Weeps",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "type": "myth",
+      "primary": true,
+      "citation": "Jeremiah 31:15, King James Version, Wikisource",
+      "url": "https://en.wikisource.org/wiki/Bible_(KJV)/Jeremiah#31",
+      "note": "拉玛哭声、拉结为儿女痛哭不肯受安慰一节，依《耶利米书》三十一章；本文将其读作被掳流亡语境下的哀歌。"
     },
     {
-      "type": "history",
+      "type": "myth",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Fragment of Tomb Cover, 1100s–1200s, Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/132296",
+      "note": "中东地区墓盖残片，石刻纹样；用于路旁坟冢的物质传统，不充当拉结墓实物。"
     }
   ],
   "image_ids": [
     "cma-132296-rachel-weeping",
-    "cma-145396-rachel-weeping",
+    "cma-127915-jacob-rachel",
     "cma-123982-rachel-weeping"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Tomb Cover",
-    "Cleveland Museum of Art, CC0: Bull Calf Polemount",
+    "Cleveland Museum of Art, CC0: Fragment of Tomb Cover",
+    "Cleveland Museum of Art, CC0: Fragment with tripartite band",
     "Cleveland Museum of Art, CC0: Luxury Inlaid Container"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《拉结在哭》把迦南·拉玛的丧亲之痛放在故事背后，相关段落以克制笔触带过，不展开死亡场景。",
-  "content_note_en": "\"Rachel Weeps\" treats the loss of family and friends as background; the narrative stays restrained and does not describe death in detail.",
+  "content_note_zh": "《拉结在哭》涉及难产丧亲与流亡中的母子分离；正文只作概述，不描写死亡与暴力细节。",
+  "content_note_en": "Rachel Weeps involves death in childbirth and the separation of mothers and children in exile; the account stays at an outline level without graphic detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

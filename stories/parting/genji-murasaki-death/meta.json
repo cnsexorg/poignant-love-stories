@@ -22,34 +22,34 @@
     {
       "type": "literature",
       "primary": true,
-      "citation": "《源氏物语》御法卷",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AF%AD%E3%80%8B%E5%BE%A1%E6%B3%95%E5%8D%B7",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Murasaki Shikibu, The Tale of Genji, chapter 40 “Minori” (御法), trans. Suematsu Kenchō, Sacred Texts archive",
+      "url": "https://www.sacred-texts.com/asia/genji/index.htm",
+      "note": "《源氏物语》御法卷为本文叙事骨架：紫夫人久病、求受戒、临终与法事一段依小说情节；Suematsu 译本为节译本，卷名与人物关系以原著五十卷为准。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Last Rites",
-      "url": "https://www.britannica.com/search?query=The%20Last%20Rites",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "ANU Press, chapter “Murasaki’s death” (on the Minori chapter)",
+      "url": "https://press.anu.edu.au/downloads/press/p109191/mobile/ch01s17.html",
+      "note": "梳理紫夫人多年病危与缓复、剪发受五戒、临终不再留恋尘世等细节，用于核对人物心境与章节层次。"
     },
     {
-      "type": "history",
+      "type": "literature",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Album of Illustrations for the Tale of Genji, 1600s, Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/136664",
+      "note": "《源氏物语》绘本帖，17 页双面折页；用于平安物语的绘画传统，不充当具体场景写真。"
     }
   ],
   "image_ids": [
-    "cma-134430-genji-murasaki-death",
+    "cma-136664-genji-murasaki-first-meeting",
     "cma-519602-genji-murasaki-death",
-    "cma-152412-genji-murasaki-death"
+    "cma-114211-genji-utsusemi"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: The Illustrated Miraculous Origins of the Yūzū Nenbutsu School",
+    "Cleveland Museum of Art, CC0: Album of Illustrations for the Tale of Genji",
     "Cleveland Museum of Art, CC0: Lid for an Incense Burner with Flowers and Dots",
-    "Cleveland Museum of Art, CC0: Mountain View and Blue Water"
+    "Cleveland Museum of Art, CC0: Portion of Text from the “Wisps of Cloud” Chapter of The Tale of Genji"
   ],
   "sensitivity": "mention",
   "content_note_zh": "《御法》发生在约 11 世纪的日本·京都，失去亲友是情节的底色；正文只作概述，不描写具体死亡。",

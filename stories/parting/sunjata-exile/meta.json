@@ -22,34 +22,34 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "Sunjata: A West African Epic",
-      "url": "https://archive.org/search?query=Sunjata%3A%20A%20West%20African%20Epic",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Internet Archive 检索入口，便于核对记录、版本与相关研究。"
+      "citation": "Sunjata, Gambian version, trans. Gordon Innes, Bamba Suso and Banna Kanute, NOVA Open Publishing course text",
+      "url": "https://pressbooks.nvcc.edu/eng2552026/chapter/sunjata/",
+      "note": "曼德史诗口传记录本：松迪亚塔出生、幼年不能行走、铁杖站立、母亲索戈隆携子流亡至梅马一段依此译本；史诗中预言与归来情节属口传传统。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Exile of the Lion",
-      "url": "https://www.britannica.com/search?query=The%20Exile%20of%20the%20Lion",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Columbia World Epics, “Epic of Sun-Jata”: authentic transcribed performances and editions",
+      "url": "https://edblogs.columbia.edu/worldepics/project/epic-of-sundiata/",
+      "note": "核对 Sunjata 史诗的口传记录传统、主要译本（Conrad/Innes/Diabaté 等）与曼丁哥族群背景；不用于具体情节改写。"
     },
     {
-      "type": "history",
+      "type": "oral",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Kora, before 1918, Cleveland Museum of Art",
+      "url": "https://clevelandart.org/art/98653",
+      "note": "格利伴奏用的科拉琴；用于史诗口头传唱的乐器传统，不充当人物形象。"
     }
   ],
   "image_ids": [
-    "cma-115163-sunjata-exile",
+    "cma-136656-sunjata-sogolon",
     "cma-159837-sunjata-exile",
-    "cma-150874-sunjata-exile"
+    "cma-98653-sunjata-balla"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Disk Pendant (akrafokɔnmu)",
+    "Cleveland Museum of Art, CC0: Nursing Woman with Child",
     "Cleveland Museum of Art, CC0: Mother and Child Figure",
-    "Cleveland Museum of Art, CC0: Fragment of Round Segmentum"
+    "Cleveland Museum of Art, CC0: Kora"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

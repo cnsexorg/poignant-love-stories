@@ -1,58 +1,17 @@
-## 1
+# The River Is Clear and Shallow
 
-On the seventh night of the seventh lunar month, the Milky Way rises late. In Chinese it is called the Heavenly River—*tianhe*—and for most of the year it is only a band of light. On that night, people look at two stars on opposite banks and call them the Weaver Girl and the Herd Boy.
+The shuttle passed through the warp with a ratchet sound that lasted all night. The weaver's hand stopped in mid-air. Outside the window, a pale white river lay stretched behind the roof ridge: one star on this bank, one star on the other. She set the shuttle on the loom. The cloth was still short of finished, and a loose thread hung down, brushing her sleeve. The lamp wick popped; she bent to straighten the thread, her fingertip stiff with a thin film of starch.
 
-The earliest text that names them is not a love story.
+The earliest poem that names these two stars does not pair them as lovers. In the "Da Dong" section of the *Book of Songs*, a traveler from the east walks the royal road, his cart worn thin, frost on the roadside grass. He looks up at the Silver River and at the two stars. He writes that the heavenly river shines, yet the weaving star moves all day and cannot finish a piece of cloth; the oxherd star gleams, yet cannot draw a cart. The poem complains of an uneven world: those in the east labor, those in the west feast. Even the stars above carry names without doing the work their names imply. In that poem the weaving woman is only a star at a loom, the oxherd only an ox that cannot pull a cart; the two lie across the Milky Way with no traffic between them.
 
-In “The Great East,” a poem in the *Classic of Poetry*, a traveler from the east looks up at the river and sees the two stars. He complains that the Weaver Girl moves all day but never finishes a piece of cloth, and that the Herd Boy shines but cannot pull a cart. The poem is about labor and injustice: the people of the east work, the people of the west enjoy; even the stars have fine names and do nothing useful.
+By the late Han, an anonymous poet in the Nineteen Old Poems wrote another piece, "Far Away, the Oxherd Star." The river was the same river, but the person watching it carried a different grief. The poem describes slender pale hands moving over the loom, the shuttle clicking, a whole day spent without finishing a length of cloth, tears falling like rain. Her fingers pause among the threads, and the loom's rhythm breaks and resumes. The Milky Way looks clear and shallow; between the two people there is truly only this stretch of water. Yet this one water keeps them apart, looking across, unable to speak. The poem does not say who forbids the meeting, or why the separation came about. It gives only one action: she watches from this side, he watches from that; the water is shallow, the words will not cross.
 
-So the Weaver Girl begins as a weaver, not a lover. The Herd Boy begins as an ox, or a man with an ox, not a husband. They share a river, but they do not yet share a story.
+In the sixth century, Zong Lin recorded a fuller day in his *Jing Chu Sui Shi Ji*: the seventh night of the seventh month was the night when the oxherd and the weaver met. The human actions of that night were recorded too. Women tied colored threads and threaded seven-hole needles, set melons and fruit out in the courtyard, and asked the weaving star for skill with the needle. If a small spider spun a web on the melon, that was an answer. The fruit lay on bamboo plates, dew wetting the skins; the needle eyes caught the lamp one by one. The five-colored threads ran from the lamp to the middle of the yard, their ends swaying in the wind.
 
-## 2
+In the folk layer of the tale, the weaver is the heavenly daughter who sits at her loom year after year weaving cloud brocade for the sky, too busy to smooth her own hair. The Lord of Heaven, pitying her loneliness, marries her to the oxherd on the west bank. After the wedding she leaves the loom idle. He grows angry and orders her back to the east bank, allowing only one meeting a year. These details vary between sources; they rest on later commentaries and texts such as the *Shuyi Ji*, and should not be read as words from the *Jing Chu Sui Shi Ji* itself.
 
-By the late Eastern Han, an anonymous poet had changed the way the stars were seen. In the *Nineteen Old Poems*, the Weaver Girl sits at her loom:
+The parting, in that folk telling, went like this. That night the cloth on the loom was unfinished. Two children slept in the next room when footsteps arrived at the gate bearing an order from heaven. She left the half-woven cloth on the loom, the thread uncut, and followed the messenger out, calling back at the door, "Wait for me, little ones." Her water bowl from the day before still stood in the room, a damp cloth laid across its rim. The oxherd put on the old ox's hide and set out after her, two carrying poles, a child in each basket. The Queen Mother of Heaven drew a gold hairpin across behind her, and a white wave lay down between them; the river was made. He reached the bank; water was under his feet. She withdrew to the far bank; water was under hers. Wind off the river thinned whatever words were called across, and neither could make them out. The children cried in the baskets, the sound rolling over the water and dissolving into the swells.
 
-> Far, far away the Herd Boy Star,
-> bright, bright the woman of the River.
-> Slender, she lifts her white hand;
-> click, click, she works the shuttle.
-> All day she weaves no pattern;
-> her tears fall like rain.
-> The River is clear and shallow—
-> how far apart can they be?
-> Across one brimming stretch of water,
-> they look at each other and cannot speak.
+Earlier commentaries bring the magpies into the story. On the seventh night the weaver crosses the river, and magpies fly in to fill its course and form a bridge. The magpies' heads look trampled bald every seventh month, because they link themselves one by one across the water. The bridge was not there in the sky to begin with; the birds assembled it. In the telling, the two star banks are divided by water clear and shallow. The bridge is narrow and short, and it scatters at dawn; once the birds fly off, the river remains the same river. On the one meeting night, grass on the banks holds dew, starlight rests on the planks. Before the rooster crows, the birds are already up, and the two sides turn back to stand across the water until morning.
 
-The poem does not explain why they are apart. It gives no heavenly decree, no angry father, no bridge. It gives a woman at a loom, a man on the other bank, and a river that is described as shallow. The distance is not measured in water. It is measured in the fact that words do not cross.
-
-That line—“they look at each other and cannot speak”—is the seed of every later version.
-
-## 3
-
-The sixth-century *Record of the Seasons of Jing and Chu* gives the story a calendar. On the seventh night, it says, the Herd Boy and the Weaver Girl meet. Women in the household twist colored threads, thread seven-eyed needles, and set out melons and fruit in the courtyard to ask the Weaver Girl for skill. If a small spider spins a web on the melon, the request has been answered.
-
-The same tradition explains who the Weaver Girl is: a daughter or granddaughter of the Heavenly Emperor—the sources differ. She sits at her loom year after year, weaving cloud brocade and heavenly garments, too busy to tidy her hair. The Emperor pities her solitude and marries her to the Herd Boy on the western bank. After the marriage she stops weaving. The Emperor is angry and orders her back to the eastern bank, allowing one meeting a year.
-
-This is the skeleton of the story: she is not a woman who refuses to weave; she is a woman who once stopped. He is not a man without a wife; he is a husband on the other bank. The punishment is not absolute separation but annual reunion. One meeting a year is harder than none, because it asks them to learn waiting again every year.
-
-The magpies enter through older citations. In fragments attributed to the *Huainanzi* and to Ying Shao’s *Comprehensive Meaning of Customs*, the Weaver Girl crosses the river on the seventh night and magpies fill the river to make a bridge. The birds’ heads are said to be bare in the seventh month because they have been trodden on. The bridge is not a permanent architecture. It is made of birds, one by one, and it lasts one night.
-
-## 4
-
-A later folk version is more theatrical. The Herd Boy, following an old ox’s advice, hides the robe of the Weaver Girl while she bathes. Unable to fly away, she stays on earth, marries him, and bears two children. The Heavenly Emperor sends soldiers to take her back. The Herd Boy puts on the old ox’s hide and flies after her. The Queen Mother of the West draws a golden hairpin across the sky, and the Milky Way separates them forever—except for one night a year.
-
-This version is powerful, but it moves the center of the story from the river to the theft. I do not use it as the main line here, not because it is ugly, but because it is late. In the earlier texts the Weaver Girl is not kept on earth by a hidden robe. She is already a heavenly weaver with her own loom, her own labor, and her own place. She is not a garment to be taken.
-
-## 5
-
-Today, Qixi is often marketed as “Chinese Valentine’s Day.” In the *Record of the Seasons*, it is first a women’s festival. Women thread needles, arrange fruit, and watch for spiders. They ask the Weaver Girl for skill, not only for love. She is prayed to because she can weave.
-
-That may be the most overlooked part of the story: the Weaver Girl’s value is not that someone loves her. It is in her hands. She weaves cloud brocade and heavenly clothes; she works until she has no time for her own face. Later versions stop her loom, move her to a husband’s house, and make her cross a river once a year. The story is rewritten many times, but the loom remains.
-
-## 6
-
-Late at night, the river climbs overhead. It is still clear and shallow. Two stars cross it once a year; two people on earth may be separated by other things—a family, a border, a war, a train ticket, a job that cannot be left. None of these looks as high as the Heavenly River. Yet standing on the bank, one cannot cross.
-
-The story does not solve the river. It sends magpies, once a year, to make a bridge. The bridge is narrow and brief; it disappears at dawn. But every seventh month, someone looks up and counts the days for them.
-
-“The River is clear and shallow—how far apart can they be?” The water is not deep. The road is not long. What is hard is whether the person on the other bank can hear you.
+There is only this one night a year. Women on earth do not drive the birds across; they do their own work in the courtyard: colored threads through seven-hole needles, fruit plates in the dew, eyes raised to find the star on the east bank. The shuttle's ratchet sound stays with the loom. The missing length of cloth has gone unfinished, year after year.
