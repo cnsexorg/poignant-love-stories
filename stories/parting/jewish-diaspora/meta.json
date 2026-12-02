@@ -13,47 +13,48 @@
   "form": "history",
   "motifs": [
     "expulsion",
-    "book",
+    "prayer book",
     "diaspora",
-    "memory"
+    "carrying records",
+    "successive settlements"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Jewish expulsion records; Diaspora memoirs",
-      "url": "https://openlibrary.org/search?q=Jewish%20expulsion%20records%3B%20Diaspora%20memoirs",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "The Alhambra Decree of 1492, English translation, Florida Atlantic University, 'Historical Hindsights: The Alhambra Decree'",
+      "url": "https://www.fau.edu/artsandletters/pjhr/chhre/pdf/hh-alhambra-1492-english.pdf",
+      "note": "核对 1492 年敕令的发布时间、限期改宗或离境、产业变卖与汇票处置等条款；本篇家庭为综合形象，未采用可具名个人。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Book in Exile",
-      "url": "https://www.britannica.com/search?query=The%20Book%20in%20Exile",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Revista Vegueta, Universidad de Las Palmas de Gran Canaria, study on the 1492 expulsion and Sephardic dispersion",
+      "url": "https://revistavegueta.ulpgc.es/ojs/index.php/revistavegueta/article/download/384/613/1046",
+      "note": "核对塞法迪家庭离境后向葡萄牙、意大利、巴尔干、北非及奥斯曼疆域分散的大致流向。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Persian Verses from a Shahnama of Firdausi, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/135806",
+      "note": "波斯抄本书页；非本篇叙事现场，仅取同文化圈的手抄本流传语境。"
     }
   ],
   "image_ids": [
-    "cma-123432-jewish-diaspora",
-    "cma-120400-jewish-diaspora",
+    "cma-135806-khusrow-shirin",
+    "cma-114269-jacob-rachel",
     "cma-127145-jewish-diaspora"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Bahram Gur Arrives at the House of a Merchant, text page (recto); Bahram Gur Slays a Dragon (verso), from a Shahnama (Book of Kings) of Firdausi (940–1019 or 1025), known as the Great Mongol Shahnama",
-    "Cleveland Museum of Art, CC0: Ibex Eating",
+    "Cleveland Museum of Art, CC0: Persian Verses from a Shahnama (Book of Kings) of Firdausi",
+    "Cleveland Museum of Art, CC0: Qur'an Manuscript Folio (verso)",
     "Cleveland Museum of Art, CC0: Section of Silk Fabric with Falconers Amid Rose Bushes"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "故事涉及宗教或政治迫害，以概述处理。",
-  "content_note_en": "The story involves religious or political persecution, handled in summary.",
+  "content_note_zh": "故事涉及宗教与政治迫害，以概述处理，不展开迫害细节。",
+  "content_note_en": "The story involves religious and political persecution, handled in summary without dwelling on details.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

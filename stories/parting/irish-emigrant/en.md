@@ -1,45 +1,23 @@
 # The Famine Ship
 
-## I
+Morning fog lay over the water at the Cork quay, the dock stones still damp with the night. The eldest son of the Mac family slung his bundle onto his shoulder: a heavy tweed jacket, a pair of shoes worn flat at the heel, and a few oatcakes his mother had baked. His wife held the youngest child outside the rail; the wind pressed her apron against her legs. Porters carried sacks up the gangway, the planks rising and falling, and nobody spoke in long sentences at a time like this.
 
-In 1847, in Europe, The Famine Ship begins without ceremony: At the Cork quay, a family boards an emigrant ship with two boxes; the tickets cost their rent. Ivy turns its leaves on the stone wall; church bells carry across the river. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+The potato failure had begun the year before. The tubers lifted from the fields came up black and rotting. By the cottage hearth, the old mother divided the last bag of potatoes, setting aside the younger children's portion first. Every adult kept at home was one less earner; across the ocean there was work to be had in North America. The plan was to get a footing first, then send money back. The fare had been scraped together among several families, enough for one person to go, not enough for the whole household. The simple arrangement before leaving was this: once the man reached shore, the letter would follow.
 
-## II
+The night before departure, the fire was turned low. His mother folded an old wool shawl at the foot of the bed and pushed the last half-sack of peat against the door. His wife sewed the fallen button back onto his jacket, the stitches close in the lamplight. "Write once you arrive," she said. He nodded. "Eat sparingly on board, don't push yourself." In the cabinet lay a half-spun skein of wool, left at the bottom of the basket, untouched.
 
-The world around The Famine Ship was not neutral. Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. In such a world, kinship was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Famine Ship begins there, not in feeling but in permission.
+The sailing took six weeks. Steerage lay below the deck, berths stacked one above the other, the boards strewn with straw, a man turning sideways to lie down. The air smelled of wet wool, mildewed straw, and sweat, heavy on the chest and slow to clear. Rations were issued in portions; the biscuits were hard, broken against water. The fresh-water bucket stood at the corner of the hold, and no one lingered in the queue for a dipper. At night a man shifted and the whole board creaked; a cough carried from one end to the other.
 
-## III
+Partway across, fever began to run through the hold. At first it was only a hot face and silence; later some could not leave their berths and were carried up on deck for air. There was no ship's doctor; a woman who knew a little herbal care took turns watching over them. Food was still issued by portion, and the sick person's share often went untouched in the bowl. He lay awake at night listening, hearing footsteps stop beside a berth, then move away. Those matters he spoke of little after reaching shore.
 
-The crossing takes six weeks; seven people die, and they wrap the children in blankets. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Famine Ship is not whether they dared, but whether there was anywhere left to stand after daring. For The Famine Ship, that is where the ordinary and the irreversible meet.
+When the ship reached the mouth of the St. Lawrence, thin ice still lay along the banks. Before landing, the vessel anchored off the Grosse Île quarantine station to wait for orders. The river wind came off the ice and cut to the bone; the quarantine sheds stood in rows on the slope, earlier arrivals waiting in them, those behind waiting on board. In that season nearly a hundred thousand immigrants reached the Port of Québec; the port records count more than five thousand who did not finish the sea crossing, and several thousand more who died during the days of quarantine. When the names went up on the wall, the living looked for their own first.
 
-## IV
+Those who stayed in Cork kept the cottage. The mother went out to the plot each day to turn the soil and see whether any tuber was still usable; the wife sliced the potatoes they saved, dried them thin, and stored them in a clay jar. Some families left entirely, their doors and windows boarded, the weeds at the wall left uncut. On market days the women went to the quay to ask about sailings and wages in the north, and brought the word back to the households that had not yet gone.
 
-Tellers of The Famine Ship often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+He came through quarantine and followed the crowd into Québec City. The streets were paved with stone, steep, the carriage wheels leaving ruts one after another. He rented a bunk in an attic near the docks; the ceiling was low, one had to duck at the door, and the bedding was an old blanket the landlady had turned once. The first few nights he could not settle. Footsteps came through the cracks in the floorboards, and it took him a while to tell whether it was a walker or the wind.
 
-## V
+The first job was carrying goods in a warehouse by the docks, working from sunrise until dark. Wages were paid weekly; he kept out food and rent and folded the rest into a small parcel to send home with the letter. The other roomers were men from all over Ireland, talking at night in their local accents of home fields and village churches. He followed half of it; the other half he could not answer. On pay day he went to the post office and sat by the counter to write home.
 
-In The Famine Ship, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+The letter told of the landing day, the rented attic, the warehouse work, and that the weather was cold and windy. When he came to the people who had traveled with him, his pen stopped. One name never reached the paper: the person had left Cork on the same ship but had not reached the quarantine station. The pen hung over the page for a moment, then he turned that sheet over and went on to write that there was a bakery next to the attic, its bread coarser than home but filling.
 
-## VI
-
-In New York they live in a basement; the first letter home says “it is very good here.” Later, people found their own ways to put The Famine Ship away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Famine Ship, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell The Famine Ship are rarely the people who lived it. They shape it into a letter and choose details according to their own time; a line in a parish register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Famine Ship to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The Famine Ship survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-If the hour were different, if the messenger were different, would The Famine Ship have gone elsewhere? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Famine Ship alive.
-
-## XI
-
-So what The Famine Ship leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Famine Ship is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The envelope was addressed to the village, then the parish, then the neighboring district as a landmark. The sea passage was slow; by the time the letter arrived, the situation at home might have changed. He washed the tin eating pot clean and set it on the attic shelf, to take along when he moved on. Before he dropped the letter in the box, he ran a finger over the cover once more to make sure the name and address were right. That name left out of the letter, along with the words never spoken in the hold, stayed with him in the silence he carried.

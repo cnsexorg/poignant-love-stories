@@ -13,54 +13,48 @@
   "form": "history",
   "motifs": [
     "partition",
-    "train",
+    "refugee train",
     "border",
-    "violence"
+    "camp shelter",
+    "separated family"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Urvashi Butalia, The Other Side of Silence",
-      "url": "https://openlibrary.org/search?q=Urvashi%20Butalia%2C%20The%20Other%20Side%20of%20Silence",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Urvashi Butalia, The Other Side of Silence: Voices from the Partition of India, Penguin Books India, 1998 (full text PDF)",
+      "url": "https://apnaorg.com/books/english/the-other-side-of-silence-voices-from-the-partition-of-india/the-other-side-of-silence-voices-from-the-partition-of-india.pdf",
+      "note": "以口述访谈、书信与档案构成的分治亲历记录，作为本篇家庭处境与迁徙细节的依据；人物为综合形象，未采用可具名个人。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Station at Partition",
-      "url": "https://www.britannica.com/search?query=The%20Station%20at%20Partition",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "University of Toronto Press bibliography, 'Unsettling Partition' (Butalia, The Other Side of Silence)",
+      "url": "https://utppublishing.com/doi/abs/10.3138/9781442615052.bm2",
+      "note": "交叉核对分治研究的基本框架、十余年访谈方法与旁遮普人口迁移的规模背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: partition",
-      "url": "https://www.metmuseum.org/art/collection/search?q=partition",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "A woman with two children, having abandoned her home, from a Tuti-nama (Tales of a Parrot), Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/137577",
+      "note": "印度细密画，妇人携两子离乡入林；非本篇叙事现场，取作同文化圈离乡处境的图像参照。"
     }
   ],
   "image_ids": [
-    "cma-170880-partition-india",
+    "cma-137577-radha-krishna-first-dance",
     "cma-107873-partition-india",
-    "met-37955-rama-hermitage"
+    "cma-162469-village-by-river"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Court Lady Pouring Wine (recto); Calligraphy of Lyrical Quatrains (verso)",
+    "Cleveland Museum of Art, CC0: A woman with two children, having abandoned her home, from a Tuti-nama (Tales of a Parrot)",
     "Cleveland Museum of Art, CC0: Border of a Shawl",
-    "The Metropolitan Museum of Art, CC0: Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja"
+    "Cleveland Museum of Art, CC0: Krishna Ferrying Radha Across the Yamuna River"
   ],
   "sensitivity": "content_note",
-  "content_note_zh": "故事涉及分治、强制迁移与族群暴力，以概述处理，不描写暴力细节。",
-  "content_note_en": "The story involves partition, forced displacement, and communal violence, summarized without graphic detail.",
+  "content_note_zh": "故事涉及分治、强制迁移与族群紧张，以克制笔触概述处境，不描写暴力细节，不站队任何一方。",
+  "content_note_en": "The story involves partition, forced displacement, and communal tension, handled with restraint as situation rather than graphic detail, without taking sides.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

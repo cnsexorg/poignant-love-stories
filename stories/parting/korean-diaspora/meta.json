@@ -13,32 +13,33 @@
   "form": "history",
   "motifs": [
     "border",
-    "reunion",
-    "television",
-    "age"
+    "family reunion",
+    "television broadcast",
+    "old photograph",
+    "separated relatives"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Korean Red Cross reunion records; oral histories",
-      "url": "https://openlibrary.org/search?q=Korean%20Red%20Cross%20reunion%20records%3B%20oral%20histories",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Korean Unification Ministry, Inter-Korean Red Cross Talks records: 8th Red Cross plenary meeting and 1985 separated-family homecoming agreement",
+      "url": "https://dialogue.unikorea.go.kr/ukd/a/ad/usrtaltotal/View.do?id=19",
+      "note": "核对 1985 年首次南北离散家属故乡访问的达成时间、路线（板门店—首尔/平壤）与双方户数；本篇人物为综合形象。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Divided Family",
-      "url": "https://www.britannica.com/search?query=The%20Divided%20Family",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "e-영상역사관 (National History Museum, Korea), documentary record of the September 1985 hometown visiting groups",
+      "url": "https://www.ehistory.go.kr/page/view/movie.jsp?gbn=DH&mediadtl=23498&mediaid=10871&srcgbn=KV",
+      "note": "交叉核对 1985 年 9 月 20—23 日访问团四天行程、南方 35 户与北方 30 户会面的现场记录。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Seven Jeweled Mountain, ten-panel screen, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/155043",
+      "note": "朝鲜王朝屏风画；非本篇叙事现场，取作同文化圈的图像语境。"
     }
   ],
   "image_ids": [

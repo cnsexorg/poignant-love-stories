@@ -1,45 +1,23 @@
 # The Station at Partition
 
-## I
+The platform was so crowded the original edge of it could no longer be made out. In August 1947, every station in Punjab held people with their families: bundles at their feet, children held close, luggage carts lined out past the station building. Khurshid kept her two children beside her; at her feet a cloth bundle held a thin blanket, a small copper pot, and a sack of flour. A train packed with people stood on the track, half a body leaning out of each window, and the next arrival was impossible to say when.
 
-In 1947, in South Asia, The Station at Partition begins without ceremony: At a Punjab station, a train comes from the other side; the people on it no longer speak. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+That year British rule ended on the subcontinent and two states were formed, with Punjab lying across the dividing line. Neighbors who had lived side by side for generations found themselves on opposite sides of it. The lanes walked for decades had to be read anew against the new national border. Over two months, more than twelve million people left their homes, filling the roads, the trains, and the temporary camps. Each side of the division held its own account; those most caught in it were these ordinary people with children to carry.
 
-## II
+The household talked it over several times before leaving. The man stayed to mind the shop and would follow once the business was wound up; the mother would take the two children on the first train to relatives in the city on this side. No one could settle on a date for the reunion; letters would go first to the relatives' address. The house keys hung behind the door; half-finished needlework lay in the cabinet. The family photograph on the wall could not be taken down and was left where it was.
 
-To understand The Station at Partition, begin with the rules of South Asia: Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In that arrangement, kinship was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
+The night before departure, the lamp burned late. The mother divided the dry rations into small packets; the children's clothes were folded on top of the bundle. The younger daughter held a cloth doll and asked before sleep, "When is Father coming?" The mother stroked her head. "Once we reach the city, we write." The relatives' street name was chalked onto the bundle cloth; in case the crowd split them up, a copy of the address was tucked into the child's pocket.
 
-## III
+Village life had once moved with the seasons. Sowing and harvest, neighbors helping one another in the fields, weddings and funerals held together; children grew up in the same lane, old people sat in the doorways and knew each family's elders. Once news of the division reached the village, dealings continued, but conversation carried a new wariness: who meant to leave, and to which side, was weighed in private by everyone. On the morning of departure, no one saw them off in the lane; the gate was drawn to, and the footsteps were soon covered by the voices in the street.
 
-A Muslim family puts their daughter on a train to Pakistan; her Hindu friend stands on the platform. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Station at Partition is not whether they dared, but whether there was anywhere left to stand after daring. For The Station at Partition, that is where the ordinary and the irreversible meet.
+They waited at the platform the whole day. The sun crossed over the station roof; the crowd's shadows lengthened and shortened. A vendor pushed a water cart through; someone bought cool water for the children. Travelers on the train came from villages all around, their accents close, yet sizing one another up before speaking. A woman holding an infant sat down nearby and asked, "Which way does the next train go?" Khurshid shook her head; she knew only the direction of the city. The platform announcements broke up, and the train numbers were hard to follow.
 
-## IV
+As the train moved off, the fields outside the window receded section by section. Along the roadbed and the main roads walked streams of people, bundles on their backs, livestock led along, heading the same direction as the train. People outside waved, and those inside waved back. The carriage was close and warm; the children dozed against their mother's knee, the copper pot knocking softly in the bundle as the car swayed. No one spoke loudly; in the aisle, seated and standing, voices were kept low.
 
-Tellers of The Station at Partition often add one small object: a bracelet worn on the wrist. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+In the camp at the city, they were first sheltered in rows of sheds on open ground, mats and old blankets spread on the floor, nothing like a bed at home. Volunteers distributed porridge and dry food; newcomers registered their names, their home villages, and the relatives they sought. At night the wind came through the shed cracks; the thin blanket did not cover the legs. The children turned on the mat, listening to the next berth's sighs and turns.
 
-## V
+Camp life moved to the meal times. In the morning the queue for porridge; dry rations at noon; in the evening small stoves were lit by the sheds, several households sharing one pot. Newcomers asked after one another's villages and recognized fellow countryfolk by accent. The old people sat on mats and spoke of former courtyards and fields; the children ran in the gaps between the crowd. Ropes strung between sheds held drying clothes; in the wind, wet cloth and old blankets lined up in rows. After the evening meal the camp grew quiet; now and then someone spoke in a low voice, then fell silent again for a long time.
 
-The turn in The Station at Partition is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+Letters were hard to send afterward. Postal service across the border opened and closed by turns; news of the man on the shop side arrived first through word passed among fellow townsmen. Every few days the mother went to the camp inquiry office to ask whether any message had come. The relatives' address changed once, and letters home had to be forwarded twice before they arrived. Some in the camp rented rooms over time; others stayed through the winter. The children ran between the sheds and made friends with others who had arrived the same way.
 
-## VI
-
-They promise to write; after Partition, the address no longer exists. The place around The Station at Partition does not pause: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Station at Partition, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell The Station at Partition are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a sung episode at a temple fair keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Station at Partition to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Station at Partition today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Station at Partition be different? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Station at Partition alive.
-
-## XI
-
-What stays from The Station at Partition is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Station at Partition is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Years passed, and new housing went up beyond the camp. The mother put down roots on this side; the children went to school and worked in the new place. The younger generation born on this side heard the elders speak of home and carried two place names: the village across the border, where the old house, the fields, and the photograph on the wall remained; and this new town by the camp, where they themselves grew up. A line lay between the two names, and no one had truly gone back.

@@ -1,45 +1,23 @@
 # Third Class
 
-## I
+On a morning in the Bay of Naples, the liner lay at its berth, third-class passengers queuing under the gangway to board. Antonio carried an old leather trunk, its corners bound in copper, the handle worn smooth. Cargo sacks and coiled ropes piled on the quay; chimney smoke drifted on the wind, mixing with the salt of the water. Around him were people from all over southern Italy, each with a bundle, wicker basket, or wooden crate, voices echoing off the stone walls.
 
-The story of Third Class starts in Europe in 1900. Nothing announces it: At the port of Naples, a young man boards third class with a suitcase; inside is a guitar. Ivy turns its leaves on the stone wall; church bells carry across the river. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+His family lived in a town outside Naples, the land thin, the work uneven. The eldest brother had gone to New York three years earlier; his letters said there was work in the city, and enough saved would bring the rest of the family over. The household scraped together the fare for one person to go first; whether he stayed long would depend on how things fared there. In the decade around the turn of the century, more and more Italians crossed the ocean to the United States each year, southern ports crowded with laborers waiting to sail. Many went home after a few years of work; others stayed and never left.
 
-## II
+Before departure he folded the clothes he could carry into the trunk, his tools wrapped in an old cloth and pressed to the bottom. The letter to the home town was posted at the dockside office, stating when the ship sailed and when it would reach New York. The New York address went first to the brother's rented apartment on the Lower East Side, the door number copied onto the envelope front. His mother tucked dry rations into his coat pocket and told him to settle first, not to rush into finding work. He nodded and carried the trunk up the gangway.
 
-Church, court, and family each keep their own rules, and title and land decide whether a marriage can even be discussed. That is the narrow door through which Third Class must pass. Kinship was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+Life in the town had moved with the seasons. The olive groves gave one harvest, the sea one season of fishing, and in the slack months he took day labor for whoever hired it. Neighbors had sent people out over the years, some to Argentina, some north to France; those who came back wore clothes from elsewhere and spoke of wages abroad. The elders and women left behind kept the houses, waiting for money and letters to return. In this household the parents were still able to manage, the younger siblings small, so the eldest went out to open the way first.
 
-## III
+Third class lay in the belly of the ship, berths stacked one above the other, the aisle narrow enough to turn sideways through. The bunks were strewn with straw, bedding issued by the ship, the air mixed with sweat, rope oil, and stew carried from the galley. The other berths held southern Italians bound for America; at night they talked of their home towns and the trades they sought, passing water and bread by gesture. The crossing was long. By day he stood on deck watching the sea and sky join into one color; at night he listened to the ship's creaking and slept lightly.
 
-He is seasick for seven days; when the Statue of Liberty appears, everyone runs to the deck. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Third Class is not whether they dared, but whether there was anywhere left to stand after daring. For Third Class, that is where the ordinary and the irreversible meet.
+The ship reached New York Harbor at dawn. People gathered on deck, someone pointing ahead. Through the fog the outline of the Statue of Liberty appeared first, the torch raised against the water; as the ship drew near, the pedestal and folds of the robe came into view. Antonio held the railing and looked, remembering the line in his brother's letter: see her first coming into port, and you have reached America. The liner moved through the harbor, warehouses, cranes, and chimneys along the shore receding section by section.
 
-## IV
+After docking came inspection at Ellis Island. Long tables after long tables, officials asking questions, interpreters passing them on; luggage weighed and tagged, names spelled into the register. He followed the crowd through the process, received his entry papers, and took the ferry to Manhattan. The city streets were far wider than the narrow lanes at home; carriages, trolleys, and pedestrians pressed together, cries, hoofbeats, and whistles mixing into one noise. He followed his brother to the apartment, where the attic room held several households, beds in two rows.
 
-Tellers of Third Class often add one small object: a ring cut with a family crest. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
+The first months he took odd jobs near the docks, unloading and carrying goods, running errands for shops. Wages were paid by the day; he kept out food and rent and saved the rest. The room held people from every country; English he learned only the few phrases for buying and asking directions. In the baker's or the street he had to repeat himself. Letters home described the ship's berths, the statue in the harbor, the attic bunks, the hard work and the city's pace. Replies from home reached New York slowly, addressed first to the apartment door number, then the Lower East Side, then New York.
 
-## V
+Letters were written every so often. He waited in the post office queue and set down the city's news; replies from home took a month or more on the road, and by the time they arrived his work had changed again. The people in the apartment each had relatives in Europe; when letters came, they gathered to read them aloud, then fell silent for a while afterward. He kept his brother's earliest letter pressed inside the trunk lid, the paper edges frayed, the words still legible.
 
-The turn in Third Class is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+After a while he knew the nearby streets: which baker was cheapest, which dock had the most work, where to buy home-style noodles on weekends. At gatherings of fellow countrymen they spoke of going back; some booked passage south once they had saved enough, others sent for their families and stayed. He himself swung between the two thoughts: work a few more years and see, or go home before long. The trunk had stood in the room corner since landing; clothes wore out one after another, the tools at the bottom still in their place.
 
-## VI
-
-He later builds railways in New York and writes home that the sky is as blue as at home. Later, people found their own ways to put Third Class away: Someone lights a candle for them in a side chapel; someone crosses a name out of the family book. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember Third Class, the street keeps its name but not its meaning.
-
-## VII
-
-Later tellers turn Third Class into a letter. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a parish register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
-
-## VIII
-
-Read Third Class to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-Third Class survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would Third Class be different? if the letter had arrived a day earlier, if the family had not gone bankrupt, if they had met in another city. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps Third Class alive.
-
-## XI
-
-Third Class leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Third Class is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+For many years after, whenever a ship entered New York Harbor, he looked for the statue in the harbor first. In heavy fog only an outline showed on the water; in clear weather the torch and robe folds were sharp in the sunlight. The ship docked, the crowd went down the gangway, and he stood on the pier watching once, then turned to the day's work. The habit dated from the first year ashore; later, when he had changed lodgings and foremen, he still looked up for her first, right before the moment.

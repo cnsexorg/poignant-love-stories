@@ -1,45 +1,23 @@
 # The Divided Family
 
-## I
+In late September 1985 the television was on in the Seoul apartment living room. The footage showed the reunion of the inter-Korean separated-family visiting groups: people moving through the hall, recognizing someone across the room, rushing together to hold one another, the crying carried through the screen. The old man Park Byung-soo sat on the edge of the sofa, an old envelope in his hand, the screen's light brightening and dimming on his face. This was the first time since division that families from both sides had visited each other through Panmunjom; over four days, thirty-five households from the South and thirty from the North met their relatives.
 
-In East Asia beyond China, in 1985, the story of The Divided Family begins with a small, ordinary moment. In a Seoul television studio, an old man sits before the camera; he is to meet his sister in the North. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
+He and his sister had been separated during the war. In the winter of 1950, as the column withdrew north, he was in his early twenties and she was still in primary school. In the confusion the family was split; he reached the South with the flow of people, and she remained in the North. After the armistice, mail could not cross from the South to the North; a letter written with an address could not be delivered. Thirty-five years passed. He went from young man to old, his hair white, his back bent; his sister, by age, would be a grandmother herself.
 
-## II
+He registered for the family search when the Red Cross began taking applications. The form asked for his own name, his relation to the missing person, the last known address, and how old each had been at separation. He wrote line by line: his sister's name, the village name, the jujube tree by the door. After handing it in, he waited. One year passed, then another. Some of the people around him in the same situation died; the forms stayed in the bureau's cabinet, and no notice came of any result.
 
-House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. That is the narrow door through which The Divided Family must pass. Kinship was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+In the spring of 1985, after the eighth inter-Korean Red Cross talks, an agreement was reached to organize the first homecoming visits. The news ran in the papers and passed between neighbors: this time the meeting might really happen. Park Byung-soo went to the bureau once more to ask; the roster was being drawn up, and who could go was not yet decided. At home he took the old family photograph out of the drawer and wiped it: the pre-war portrait, parents seated in the middle, he and his sister standing on either side, the corners yellowed by then.
 
-## III
+The people waiting at the bureau were all elderly. Some came on crutches, hard of hearing, asking the clerk to repeat twice; others brought early photographs, their corners folded and refolded. The register grew thicker each year, and only a small number of households were chosen each time. The queue thinned as the years went by; those who registered early did not live to the reunion, and a relative came to withdraw their form. Each time Park went, he looked first to see whether acquaintances were there, then asked whether his own name had entered a new batch.
 
-They wave through the screen; the signal is poor; he calls her childhood name, and she hears him. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Divided Family, that is where the ordinary and the irreversible meet.
+On September 20, the visiting groups met their relatives in Seoul and Pyongyang. On television, elders were helped into the hall; some held the other's hand and would not let go. In interviews, arrivals spoke of old family matters and broke off mid-sentence. Park kept the television on all day, the tea going cold without his going to refill it. His name was not among the thirty-five Southern households on the roster.
 
-## IV
+A distant nephew of a neighbor had gone to Pyongyang with the group and came back describing the meeting: the hall was set up in a hotel lobby, people from both sides filed in, and recognition ended in embraces, some elders unable to stand. The neighbor came to see him and asked, "Did you meet yours?" He shook his head. "I wasn't chosen." The neighbor was quiet for a moment, then spoke of someone in the group who had wept with his sister from the North, and stopped himself for fear of wounding him.
 
-What keeps The Divided Family alive is often not the grand scene but a small thing later tellers add: a folding fan. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+He had pictured the meeting room in his mind: like the one on television, long chairs, people seated in rows, standing forward when recognized. He had rehearsed what he would say first: his sister's childhood name, or what he had done in the South over the years. He rehearsed it many times; in front of the real thing he might not get a word out. What the room looked like, whether tea was set on the table, he could not know, and there was no second chance to think it through.
 
-## V
+The days kept their old shape. Early down for spring water, porridge on the stove, an hour sitting in the compound after noon. The copy of the registration form still lay in the drawer, the handwriting as it had been. Now and then he took the family photograph out: his sister in braids, reserved in the pose. The last time he had seen her, she stood at the road junction and turned back to call to him; the shout was covered by the footsteps of the crowd, and he did not catch the second half.
 
-In The Divided Family, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
+Postal service between the two sides never opened. He repeated his sister's address to himself—the village, the door number, the neighbor's jujube tree—but no postman could deliver to it. A telephone call was out of the question; there was no number on the North he could dial. At neighborhood gatherings, when people spoke of relatives in the North, he listened and could not join in. Asked who remained in his family, he said no one, then lifted his cup and did not go on.
 
-## VI
-
-The program ends, the screen goes dark, and they return to their countries. The place around The Divided Family does not pause: Someone sets a small stone in a temple; someone copies the story into a miscellany. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Divided Family, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell The Divided Family are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; an entry in a temple death register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Read The Divided Family to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. This is not an excuse, only a map of the boundary they stood inside.
-
-## IX
-
-To read The Divided Family today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Divided Family end another way? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Divided Family alive.
-
-## XI
-
-What stays from The Divided Family is not whether the ending was sad or happy, but how they lived their way to that step. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Divided Family is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Some questions he had prepared for many years, waiting for the chance to ask: where you have lived all these years, whether you married, whether you still remember the jujube tree at the village entrance. After the visiting group ended, these questions still hung there, not landing in any letter or any call. Her name he said once under his breath now and then, then stopped himself and did not go further. The photograph went back to the innermost drawer; the envelope still lay in that old envelope, unopened and unsent.

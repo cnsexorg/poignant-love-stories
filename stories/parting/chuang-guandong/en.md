@@ -1,45 +1,23 @@
 # Into the Northeast
 
-## I
+The dry spell in northern Shandong had run into its second year; the crops lay wilted in the fields, cracks in the soil wide enough to slip a finger into. Wang the tenant farmer tied his household belongings onto a wooden-wheeled cart, the iron pot roped to the side, its bottom still dusted with hearth ash. His wife held the youngest child in the doorway; the elder daughter carried a packet of dry rations. Half the leaves had fallen from the old scholar tree at the village entrance, and the wind sent scraps spinning in the cart ruts.
 
-The story of Into the Northeast starts in China around the 19th century. Nothing announces it: At a Shandong village gate, a family pushes a wheelbarrow; the old and the young ride on it. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
+The North China Plain held little land, and a bad year left the whole household short of grain. Fellow villagers who had already gone to the Northeast sent word that wasteland there could be cleared, and the forests held work in logging and ginseng digging. The Qing court had once sealed the land east of Shanhai Pass, forbidding Han Chinese entry; after the partial opening of land for reclamation in 1860, and the full opening in the 1890s, going beyond the pass to make a living was no longer an offense. The Wangs decided the man would go first to find a footing, rent land and raise a dwelling, then send for the family.
 
-## II
+The night before departure, the stove cooked the last meal of mixed-grain flatbread. His mother packed the dry rations into a cloth bag and set an old quilt on the cart. "Send word once you arrive," his wife said, tucking the quilt around him. He patted the iron pot on the cart side. "Take the pot; wherever we land, we can light a fire." A few winter coats at the bottom of the cabinet could not be gathered in time and were left for the elders; the sickle on the wall, sharpened once, was tied to the cart shaft.
 
-Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which Into the Northeast must pass. Kinship was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
+Over the years many people had left the village. Young men went beyond the pass in parties, coming back for a busy season in the fields, then going again; the women kept the land and the elders, waiting for the men to settle out. Empty houses left behind had half-collapsed walls, the jujube trees in the yards unpruned. At market, people asked after news from the Northeast; when a family heard from theirs, with wages and acreage reported, the neighbors gathered to ask it through. In this household the elders were too frail for the road and had to stay, looked in on by relatives.
 
-## III
+Out of Shandong, the first stretch was by land. The cart traveled days, past Cangzhou, toward the Tianjin area, then east toward the coast. Others heading beyond the pass went the same way, cart-pushers and pole-carriers keeping company, lodging overnight in caravan inns, the common rooms and common bunks full of travelers. The autumn wind in the north was hard, tight against the face; at night the animals outside made noises, and every turn creaked the boards. At the inn he asked after the road ahead and where the ferries lay, fellow travelers passing the word down.
 
-They have heard there is land in the Northeast and walk for months; when they arrive, they dig a pit house. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For Into the Northeast, that is where the ordinary and the irreversible meet.
+At the Bohai shore, some changed to ferries across the water; others kept to the land route through Shanhai Pass. He followed a group by sea, a small boat carrying passengers and goods together, the sea wind making people queasy. Landing on the Liaodong peninsula, they went inland; newly opened fields stretched section after section, stumps still in the ground just cleared. Fellow Shandong people who had arrived earlier had built rough shelters in the hollow and made room for him in a corner.
 
-## IV
+The first months in the Northeast were land clearing. Grass was burned off, roots dug out, stones picked out of the soil; in spring the ground was turned and seed dropped in. Pine stands lined the forest edge, the air smelling of resin and rotting leaves, nothing like the loess smell of northern Shandong. Winter came early; by October the ground froze, breath hanging white in the air. An earthen kang was built inside the shelter, fired for warmth, its surface hard, the smell of loess rising when you lay down. The first few nights he listened to the north wind scrape over the roof and could not settle.
 
-What keeps Into the Northeast alive is often not the grand scene but a small thing later tellers add: a locked wooden box. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
+In letters home he wrote of the village where he had settled, the acreage rented, the cold of winter and the labor of clearing. The letter reached Shandong through the county town to the village, taking a month or more on the road. The address was rough: beyond the pass, such-and-such prefecture and county, east end of Hollow Village. The settlement was new; street names and door numbers did not yet exist. His wife's replies told of the elders' cough and the children's shoes, ending with a warning not to push through before harvest. Several thousand li of land and sea lay between them; by the time one letter arrived, another season had turned at home.
 
-## V
+After spring, the seed came up in the fields, and the forest hired men for logging. He worked in partnership with fellow villagers, squatting at the field edge at rest to eat dry rations and talk of the seasons back in Shandong. Those who had arrived earlier brought their families out one after another; the shelters were replaced by mud-brick houses, firewood stacked in the yard corner. Some families settled permanently in the Northeast, still making Shandong dumplings at festivals, still speaking the northern Shandong accent.
 
-The turn in Into the Northeast is quiet enough that no one recognizes it at the time: a letter that arrives late, a sentence misheard, a place one could have avoided. When they look back, the door is shut and the key is in someone else’s hand.
+Two more years passed, and he rebuilt the mud-brick house in the Northeast before sending word through a fellow traveler for his wife and children to come. The family's journey was another long haul, cart drivers changed twice, the children seasick on the crossing. On arrival the iron pot was unloaded from the cart and set back on the stove; the bedding was spread, the kang heated, and the household lived together at last. After that, harvest, logging, and New Year were kept in the Northeast yard; the fields in the pass were left to cousins to tend.
 
-## VI
-
-The first harvest is poor; the second brings enough food; they never return to Shandong. Afterward, the world of Into the Northeast goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Into the Northeast, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell Into the Northeast are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a line in a local gazetteer keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Reread Into the Northeast, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-Into the Northeast survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would Into the Northeast end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps Into the Northeast alive.
-
-## XI
-
-So what Into the Northeast leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Into the Northeast is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+Over the years, the wasteland cleared in those hollows joined into one stretch. Across the Northeast, villages, rail lines, and forestry tracts spread out; where stumps had covered the ground, there are now fields of crops. The Shandong descendants who settled there came over by land or by sea, the iron pot, bedding, and seeds crossing the pass with the people. The old houses and elders left behind stayed in the villages within the pass, covered over by one farming season after another.

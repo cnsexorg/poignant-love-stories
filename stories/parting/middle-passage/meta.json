@@ -15,30 +15,31 @@
     "ship",
     "captivity",
     "ocean",
-    "memory"
+    "memory",
+    "manumission paper"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "Olaudah Equiano, The Interesting Narrative; slave ship records",
-      "url": "https://openlibrary.org/search?q=Olaudah%20Equiano%2C%20The%20Interesting%20Narrative%3B%20slave%20ship%20records",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Olaudah Equiano, The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African, Project Gutenberg #15399",
+      "url": "https://www.gutenberg.org/ebooks/15399",
+      "note": "本篇海路转运、港口辗转、赎身与自述成书的主要依据；出生地等学界尚有争议的细节未作断言，叙述按其自述口径处理。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Beneath the Atlantic",
-      "url": "https://www.britannica.com/search?query=Beneath%20the%20Atlantic",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Oxford African American Studies Center, 'Personal Narratives as Advocacy Tools'",
+      "url": "https://oxfordaasc.com/page/personal-narratives-as-advocacy-tools",
+      "note": "核对十八世纪黑奴自述在史料与公共记忆中的位置，以及此类文本的写作背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "The Slavery in the North, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/107006",
+      "note": "非洲题材版画；非本篇叙事现场，仅取同文化圈的历史语境。"
     }
   ],
   "image_ids": [
@@ -52,8 +53,8 @@
     "Cleveland Museum of Art, CC0: Royal Belt (yet)"
   ],
   "sensitivity": "content_note",
-  "content_note_zh": "故事涉及大西洋奴隶贸易与人口贩卖的历史，以概述和纪念性笔触处理，不描写暴力细节。",
-  "content_note_en": "The story engages the history of the Atlantic slave trade and trafficking, handled in summary and commemorative terms without graphic detail.",
+  "content_note_zh": "故事涉及大西洋奴隶贸易与人口贩卖的历史，只写人的处境与记忆，不描写暴力细节。",
+  "content_note_en": "The story engages the history of the Atlantic slave trade and trafficking, written through human condition and memory without graphic detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

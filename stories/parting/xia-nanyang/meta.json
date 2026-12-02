@@ -13,50 +13,44 @@
   "form": "letter",
   "motifs": [
     "ship",
-    "rubber",
-    "remittance",
-    "home"
+    "rubber estate",
+    "remittance letter",
+    "family home",
+    "sending money home"
   ],
   "source_type": "memoir",
   "sources": [
     {
       "type": "memoir",
       "primary": true,
-      "citation": "《下南洋》家书；华侨史资料",
-      "url": "https://openlibrary.org/search?q=%E3%80%8A%E4%B8%8B%E5%8D%97%E6%B4%8B%E3%80%8B%E5%AE%B6%E4%B9%A6%EF%BC%9B%E5%8D%8E%E4%BE%A8%E5%8F%B2%E8%B5%84%E6%96%99",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Qiaopi and Yinxin Correspondence and Remittance Documents from Overseas Chinese, UNESCO Memory of the World Register, 2013",
+      "url": "https://www.unesco.org/en/memory-of-the-world-register",
+      "note": "侨批（家书与汇款回执合封）档案的通用形制、寄送路线与家庭往来方式作为本篇叙述依据；人物为综合档案中常见处境写成，未采用可具名的个人家书。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Letters from the South Seas",
-      "url": "https://www.britannica.com/search?query=Letters%20from%20the%20South%20Seas",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "State Council Information Office of China, 'Hit film brings overseas Chinese remittance letters back into spotlight'",
+      "url": "http://english.scio.gov.cn/m/chinavoices/2026-05/22/content_118508322.html",
+      "note": "核对 19—20 世纪闽南、粤东华侨寄信与汇款的网络，以及批信在家庭赡养、子女婚嫁中的作用。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: ship",
-      "url": "https://www.metmuseum.org/art/collection/search?q=ship",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Saying Farewell at Xunyang (Song of the Pipa), 16th century, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/132014",
+      "note": "中国绢本手卷，水滨送别题材；非本篇叙事现场，仅取同文化圈的送别语境。"
     }
   ],
   "image_ids": [
-    "cma-154086-xia-nanyang",
-    "cma-679266-xia-nanyang",
-    "met-51081-plowing-weaving"
+    "cma-132014-liangzhu",
+    "met-51081-plowing-weaving",
+    "cma-149415-yuerenge"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: Landscape with Woodcutters Returning Home",
-    "Cleveland Museum of Art, CC0: Fierce Battle at the Red Cliff",
-    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving"
+    "Cleveland Museum of Art, CC0: Saying Farewell at Xunyang (Song of the Pipa)",
+    "The Metropolitan Museum of Art, CC0: Book of Plowing and Weaving",
+    "Cleveland Museum of Art, CC0: Boats at Anchor on West Lake at the City Gate"
   ],
   "sensitivity": "none",
   "content_note_zh": "",

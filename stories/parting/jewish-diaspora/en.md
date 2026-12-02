@@ -1,45 +1,21 @@
 # The Book in Exile
 
-## I
+By May the sun had bleached the flagstones of the small Castilian town. In the Exhemera courtyard two leather trunks stood open; the mother folded linen shirts into them while the father stood by the door counting what could be carried away. The decree posted at the town gate set out in Spanish: the Jewish households of the realm must convert or leave before the end of July. Property sold off could not be taken as gold, only exchanged for bills of draft to be cashed at the ports. The olive tree by the wall had been planted generations earlier, its trunk curved by then.
 
-In 1492, in the Middle East and Persia, The Book in Exile begins without ceremony: At a Spanish port in 1492, a Jewish family packs its books; the king has ordered them to leave. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
+The family had lived in the town for several generations. The house's floor tiles were worn into hollows; the kitchen chimney carried soot year-round; the neighbor next door was a Christian leather worker. Once the decree arrived, the town divided into those who stayed and converted, and those who packed and left. Furniture fetched little: tables and chairs were valued by the pile, and the bills of exchange were rolled small and sewn into the bands of clothing. Objects worth keeping but hard to carry — silver candlesticks, copper jugs, the tapestries on the wall — were either sold or left with acquaintances to hold.
 
-## II
+The last night, after the final prayer, the family sat late. A half candle left from the Sabbath burned on the table, wax running down the holder and setting. The father took the family prayer book from the shelf and wrapped it in an old piece of wool. "Take the book," he said. "Leave the keys." The mother strung the house key and the cellar key together and set them on the windowsill where the neighbor would see them on entering. A pair of barely worn shoes lay at the bottom of the cabinet, left for whoever came to live in the house afterward.
 
-The world around The Book in Exile was not neutral. Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In such a world, homeland was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in The Book in Exile begins there, not in feeling but in permission.
+What could be carried on the road was scant: one prayer book, a few rolled bills of draft, a change of clothes, and a cloth bag for dry food. The family register was written on the inside back cover of the prayer book, names of ancestors listed one under another, two generations up from the grandfather. Before leaving, the mother went through the book once more to make sure no name of a household member was missing. The door could not be locked — the keys had already been given away — so they drew the shutter to and hung the latch ring on the door knocker.
 
-## III
+Those going left in a party, some pushing carts, some walking, heading first to the coastal ports before dispersing to Portugal, Italy, the Balkans, and North Africa. The road dust was heavy; the sun peeled the back of the neck. The first nights were spent in an inn in a border town, the common bunks strewn with hay, strangers' animals chewing in the shed through the night. He lay on the straw listening to the neighboring bunks talk in their own local accents. The words of the prayer were still in him, but when he spoke them aloud, the cadence did not match the people around him.
 
-They carry keys and family scrolls to Salonica, Istanbul, and Amsterdam. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in The Book in Exile is not whether they dared, but whether there was anywhere left to stand after daring. For The Book in Exile, that is where the ordinary and the irreversible meet.
+In the new city, they sought out the street where the community had settled. Some neighbors had arrived years earlier and made an empty room available for the newcomers. The bed was built of boards, a coarse wool blanket on top; its height was different from the bed at home, the ceiling pressing close when you lay down. The landlord pointed out the nearby well, the baker, and the place for worship, and he noted each one down. When the register was called, the name was spelled in the local way; the clerk changed a few letters of the original surname's sound, and looking at the entry, he did not argue.
 
-## IV
+The first months, the household cooked according to old habits, but the flour at the local market was coarser and the wine tasted different. Neighbors taught them the local dried goods and spices, which could be bought and which did not fit the rules, to be confirmed with the elders at the prayer gathering. The children played in the lane with local children; their accent slowly changed, and when they came home speaking of school, new words mixed in, and the adults asked them to repeat. Short letters to acquaintances in other lands were addressed first to the community street, then to the city; the post took a month or two, and had often gone to a wrong lodging by the time it arrived.
 
-If one object is to be found in The Book in Exile, later tellers often add a small brass box for spice. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
+The prayer book corners had turned soft on the road. On the blank margins, the father wrote one line in each new town he reached: the month and year of arrival, the town's name, and how many household members had settled there. The first line recorded the Spanish town they had left; the second, the small city where the border inn stood; after that, the place names turned one after another into foreign spellings. The ink was bought in different towns, its shade varying; some lines had been rubbed pale by fingers.
 
-## V
+In later generations the family moved again more than once. Conditions shifted between city-states; some communities held, some did not, and the book traveled with the household. Trunks were replaced, the binding mended twice. New names were added to the register on the back cover, and the place names on the margins stacked up, from Western Europe to Southern Europe and on to the eastern Mediterranean. Descendants no longer all spoke the old homeland language, yet the sentences of the prayer were recited as before; at certain words, a person still needed to look at the page to pick up the next line.
 
-Nothing breaks all at once. In The Book in Exile, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
-
-## VI
-
-In every new city they build a synagogue first, then a printing press. Later, people found their own ways to put The Book in Exile away: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Book in Exile, the street keeps its name but not its meaning.
-
-## VII
-
-The people who tell The Book in Exile are rarely the people who lived it. They shape it into a historical account and choose details according to their own time; a line of poetry keeps only the chosen part. The completeness we read today is an edge someone else repaired.
-
-## VIII
-
-Reread The Book in Exile, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
-
-## IX
-
-To read The Book in Exile today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
-
-## X
-
-One question remains: if the year were different, if the street were different, if the person speaking were different, would The Book in Exile end another way? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Book in Exile alive.
-
-## XI
-
-So what The Book in Exile leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Book in Exile is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
+The book was later inventoried and catalogued as an old manuscript and placed in a collection. The handwriting on its pages belonged to different eras and different hands: the scriptural text in the copyist's old hand, the marginal place names written by one family at each stop along the way. Opened to the margins, a string of town names ran in chronological order; some towns have since changed their names, and some survive on the map only as old sites. The book records none of the details of the forced departure. It leaves behind only the place names, line by line, marking where this family came ashore and where it settled on a street in each new city.

@@ -12,33 +12,34 @@
   "bond": "family",
   "form": "history",
   "motifs": [
-    "sea",
+    "Aegean crossing",
     "refugee",
-    "jacket",
-    "child"
+    "life jacket",
+    "lost luggage",
+    "camp registration"
   ],
   "source_type": "history",
   "sources": [
     {
       "type": "history",
       "primary": true,
-      "citation": "UNHCR reports; refugee oral histories",
-      "url": "https://openlibrary.org/search?q=UNHCR%20reports%3B%20refugee%20oral%20histories",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "UNHCR, Refugees/Migrants Emergency Response – Mediterranean, Europe's Refugee Emergency Response Update #7, October 2015",
+      "url": "https://data.unhcr.org/en/documents/download/46401",
+      "note": "核对 2015 年莱斯博斯岛登陆规模、船型超载情况与登岛人员来源构成；本篇家庭为综合形象，未采用可具名个人。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Life Jacket on the Shore",
-      "url": "https://www.britannica.com/search?query=The%20Life%20Jacket%20on%20the%20Shore",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "UNHCR, 'Over one million sea arrivals reach Europe in 2015'",
+      "url": "https://www.unhcr.org/news/stories/over-one-million-sea-arrivals-reach-europe-2015",
+      "note": "交叉核对经爱琴海进入希腊的总人数、叙利亚/阿富汗/伊拉克人员比例与莱斯博斯作为主要登陆点的背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Seated Figure holding a Vase or Flask, Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/151940",
+      "note": "中东题材铅浮雕人物；非本篇叙事现场，取作同文化圈的图像语境。"
     }
   ],
   "image_ids": [
@@ -52,8 +53,8 @@
     "Cleveland Museum of Art, CC0: Dish"
   ],
   "sensitivity": "mention",
-  "content_note_zh": "《海边的救生衣》写希腊·莱斯博斯岛在战火中的相遇与分离；正文不展开暴力场面，只保留情感线索。",
-  "content_note_en": "In \"The Life Jacket on the Shore\", war, death, and displacement form the background. The narrative summarizes these passages and does not describe combat in detail.",
+  "content_note_zh": "故事以战火后的迁徙为背景，正文不展开暴力场面，只写人的处境、物品与等待。",
+  "content_note_en": "The story is set against displacement after war; the narrative does not depict combat and focuses on situation, belongings, and waiting.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

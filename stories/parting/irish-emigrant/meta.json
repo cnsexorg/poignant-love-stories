@@ -13,54 +13,48 @@
   "form": "letter",
   "motifs": [
     "famine",
-    "ship",
     "coffin ship",
-    "America"
+    "quarantine station",
+    "letter home",
+    "crossing the Atlantic"
   ],
-  "source_type": "memoir",
+  "source_type": "history",
   "sources": [
     {
-      "type": "memoir",
+      "type": "history",
       "primary": true,
-      "citation": "Irish emigrant letters; Great Famine archives",
-      "url": "https://openlibrary.org/search?q=Irish%20emigrant%20letters%3B%20Great%20Famine%20archives",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Parks Canada, '1847: A tragic year at Grosse Île', Grosse Île and the Irish Memorial National Historic Site",
+      "url": "https://www.pc.gc.ca/lhn-nhs/qc/grosseile/culture/histoire-history/1847?wbdisable=true",
+      "note": "核对 1847 年饥荒移民抵达魁北克港、格罗斯岛检疫站与海路、检疫期间死亡人数的官方记录；本篇人物处境据此写成综合形象，未采用可具名个人。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: The Famine Ship",
-      "url": "https://www.britannica.com/search?query=The%20Famine%20Ship",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "Parks Canada, 'Grosse Île and the Irish Memorial: Frequently Asked Questions'",
+      "url": "https://www.pc.gc.ca/lhn-nhs/qc/grosseile/visit/info/faq.aspx",
+      "note": "交叉核对 1847 航季进港人数、海路死亡与登陆人数，以及科克—魁北克航线的移民背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: famine",
-      "url": "https://www.metmuseum.org/art/collection/search?q=famine",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Navicella (recto); Two Drawings of Ships (verso), Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/136898",
+      "note": "欧洲船舰素描；非本篇叙事现场，仅取同文化圈的海路语境。"
     }
   ],
   "image_ids": [
-    "cma-523238-irish-emigrant",
-    "cma-124875-irish-emigrant",
-    "met-340717-hector-farewell"
+    "cma-136898-european-emigrant",
+    "met-335932-dido-farewell",
+    "cma-107063-manon-lescaut"
   ],
   "image_plan": [
-    "Cleveland Museum of Art, CC0: George Clavering Cowper, 3rd Earl Cowper",
-    "Cleveland Museum of Art, CC0: Diana",
-    "The Metropolitan Museum of Art, CC0: Hector taking leave of Andromache: the Fright of Astyanax"
+    "Cleveland Museum of Art, CC0: Navicella (recto); Two Drawings of Ships (verso)",
+    "The Metropolitan Museum of Art, CC0: Aeneas's Farewell to Dido",
+    "Cleveland Museum of Art, CC0: Prisoner of War Writing a Letter"
   ],
   "sensitivity": "content_note",
-  "content_note_zh": "故事涉及饥荒、围困与平民苦难，以概述处理，不描写饥饿或死亡细节。",
-  "content_note_en": "The story involves famine, siege, and civilian suffering, summarized without graphic detail.",
+  "content_note_zh": "故事涉及饥荒、海路疫病与平民苦难，以处境与记忆概述处理，不描写饥饿或死亡细节。",
+  "content_note_en": "The story involves famine, disease at sea, and civilian suffering, handled through situation and memory without graphic detail.",
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02"

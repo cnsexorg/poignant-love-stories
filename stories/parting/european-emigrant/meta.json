@@ -12,51 +12,45 @@
   "bond": "family",
   "form": "letter",
   "motifs": [
-    "ship",
-    "third class",
-    "statue",
-    "hope"
+    "steerage crossing",
+    "third-class berth",
+    "Statue of Liberty",
+    "leather trunk",
+    "letters home"
   ],
-  "source_type": "memoir",
+  "source_type": "history",
   "sources": [
     {
-      "type": "memoir",
+      "type": "history",
       "primary": true,
-      "citation": "Italian emigrant letters; Ellis Island records",
-      "url": "https://openlibrary.org/search?q=Italian%20emigrant%20letters%3B%20Ellis%20Island%20records",
-      "note": "故事的主要文本依据；人名、地点与情节以该文本为准。 链接为 Open Library 书目检索入口，便于核对版本、译本与馆藏记录。"
+      "citation": "Douglas S. North, 'Italian Migration Movements, 1876 to 1926', NBER Chapters",
+      "url": "https://www.nber.org/system/files/chapters/c5116/c5116.pdf",
+      "note": "核对 1876—1926 年意大利向外迁移的规模、阶段与 1900 年后赴美高峰；本篇人物为综合形象，未采用可具名个人。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "Encyclopaedia Britannica search: Third Class",
-      "url": "https://www.britannica.com/search?query=Third%20Class",
-      "note": "工具书检索入口，用于交叉核对故事类型、人物关系与文化背景；不把后世改编当作原始文本。"
+      "citation": "CORE, 'Italian Immigration in the United States' (academic survey)",
+      "url": "https://core.ac.uk/download/234048238.pdf",
+      "note": "交叉核对 1880—1920 年意大利赴美军民规模、那不勒斯作为南方主要出发港的地位与往返迁移背景。"
     },
     {
       "type": "history",
       "primary": false,
-      "citation": "The Metropolitan Museum of Art collection search: ship",
-      "url": "https://www.metmuseum.org/art/collection/search?q=ship",
-      "note": "早期组图来源；新增配图见克利夫兰艺术博物馆条目。"
-    },
-    {
-      "type": "history",
-      "primary": false,
-      "citation": "Cleveland Museum of Art, Open Access",
-      "url": "https://clevelandart.org/",
-      "note": "新增配图的来源与授权信息；CC0 开放获取，具体藏品见图片记录。"
+      "citation": "Navicella (recto); Two Drawings of Ships (verso), Cleveland Museum of Art",
+      "url": "https://www.clevelandart.org/art/136898",
+      "note": "欧洲船舰素描；非本篇叙事现场，取作同文化圈海路语境的图像参照。"
     }
   ],
   "image_ids": [
     "cma-136898-european-emigrant",
     "cma-107269-european-emigrant",
-    "met-435713-medea-disillusioned"
+    "cma-167673-othello-desdemona"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Navicella (recto); Two Drawings of Ships (verso)",
-    "Cleveland Museum of Art, CC0: Views:  Three Columns and a Statue on the Sea Coast",
-    "The Metropolitan Museum of Art, CC0: The Disillusioned Medea"
+    "Cleveland Museum of Art, CC0: Views: Three Columns and a Statue on the Sea Coast",
+    "Cleveland Museum of Art, CC0: Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight"
   ],
   "sensitivity": "none",
   "content_note_zh": "",
