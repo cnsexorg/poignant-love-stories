@@ -2,52 +2,44 @@
 
 ## I
 
-In the Himalayas, Parvati performs austerities to win Shiva; he sits motionless like a stone.
-
-It is a story from South Asia.
-
-A promise is not a sentence spoken at a wedding. It is a choice that has to be made again every day. Two people stand together, and behind them stand two families, two situations, two sets of rules; the wedding only arranges them for a moment.
-
-The room holds too many things: wedding curtains, a gift list, an account book, unwashed bowls. Two people sit among these things and talk not of love but of rice, cloth, relatives, and tomorrow. A marriage is made of such sentences.
+In a period the sources leave deliberately vague, in South Asia, The Wedding on the Mountain begins without ceremony: In the Himalayas, Parvati performs austerities to win Shiva; he sits motionless like a stone. The stone steps by the Ganges are under water; a mango tree throws its shadow on a mud wall. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
 
 ## II
 
-Kama shoots an arrow, and Shiva opens his third eye and burns him to ash; Parvati keeps practicing.
-
-Marriage puts two people in one room, and also puts in the table, the account book, the old parents, the children, and the question of who yields first. Love finds space among these things, sometimes a space, sometimes none.
-
-A wedding dress, a bracelet, a marriage contract with the wrong name on it—these explain more than “forever.” They are put into a box and into memory; each time the box opens, it brings back the weather of that day.
-
-Behind a marriage there are usually two account books: one records who paid what, the other who owes whom. They are not always written down, but everyone remembers. Love, to survive between them, must learn not to look at the books, or pretend not to see. The one who pretends is often the most tired.
+To understand The Wedding on the Mountain, begin with the rules of South Asia: Caste, family, and village elders watch the young, while dowry and wedding torches bind two households together. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
 
 ## III
 
-What changes a marriage is often not a great event but a silence, a sum of money, a sentence not spoken on the other’s behalf. By the time someone speaks, the places in the room have shifted; sitting down again is not the same.
-
-Staying together is not loving all the time; it is not leaving during the many times when love is absent.
-
-The difficulty of a promise is not in making it but in the small betrayals afterward: a lie, a silence, an accusation one did not block for the other. Those who keep the promise keep it there.
-
-The easiest way to read such a story is as a simple lesson: be faithful, be brave, keep the rites, accept fate. Read closely, and each person is choosing, inside a double bind, the version they can bear. The faithful are not necessarily without pain, the brave not without fear, the dutiful not without resentment, the resigned not truly resigned. The story neither defends nor convicts them; it only puts the weight of choice back where it was, on someone else’s shoulders, and asks the reader to feel how heavy it is.
+Kama shoots an arrow, and Shiva opens his third eye and burns him to ash; Parvati keeps practicing. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Wedding on the Mountain, that is where the ordinary and the irreversible meet.
 
 ## IV
 
-At last he wakes and marries her; their wedding is held on the snow.
-
-Later, some vows hold and some break; those who keep them are not always happy, and those who break them are not always light. What remains is that two people once promised this seriously.
-
-Later tellers turn the marriage into a good story or a joke; the good story usually deletes the account book, the joke usually deletes the bowl of rice left for the other.
-
-We read them with words like “love,” “self,” “boundaries,” but they did not have those words. They had “duty,” “face,” “getting through the days.” This does not mean they did not love; it means their love had to squeeze between other words before it could be spoken.
+Tellers of The Wedding on the Mountain often add one small object: a bracelet worn on the wrist. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
-Read now, the weight of a promise is not in the ceremony but in the unseen days after it: who fetches water, who lies for whom, who waits at the door until dark.
+In The Wedding on the Mountain, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
 
-Read again, the wedding is only a door. Behind it is not an ending but the daily work of changing “I” into “we,” and sometimes failing to change back.
+## VI
 
-The details of a wedding expose the order of an age: who sits on the left, who toasts first, whether the bride price is displayed in the courtyard or carried inside, when the veil is lifted. These details look like custom now; then they were a contract.
+At last he wakes and marries her; their wedding is held on the snow. Later, people found their own ways to put The Wedding on the Mountain away: Someone sings the episode at a temple fair; someone writes a name in the margin of a family record. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Wedding on the Mountain, the street keeps its name but not its meaning.
 
-Two people are placed inside that contract and only slowly learn what they have signed. Some sign for safety, some for a prison; someone writes a sentence of their own on the back, and only the other sees it.
+## VII
 
-We retell it not to grade the past but to see our own situation through theirs. We have more choices and more words, but the double bind has not disappeared: work and family, freedom and security, honesty and kindness, staying and leaving. Every choice has a bill; only the date of payment differs. The story cannot pay it for us, but it can make the paying less lonely. And when the bill finally arrives, we may find that the person we are paying is not the one we thought. That is perhaps why we keep telling it: not because the past is wiser, but because someone else once stood at the same counter and counted the same coins. The counter is old, the coins are new, and the counting is the same.
+The Wedding on the Mountain was later told as a myth, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a sung episode at a temple fair preserves is usually that version, not the days they actually lived.
+
+## VIII
+
+Read The Wedding on the Mountain to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. This is not an excuse, only a map of the boundary they stood inside.
+
+## IX
+
+The Wedding on the Mountain survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
+
+## X
+
+One question remains: if the year were different, if the street were different, if the person speaking were different, would The Wedding on the Mountain end another way? if the monsoon had come early, if the father had refused the match, if the ticket had been bought. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Wedding on the Mountain alive.
+
+## XI
+
+What stays from The Wedding on the Mountain is not whether the ending was sad or happy, but how they lived their way to that step. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Wedding on the Mountain is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.

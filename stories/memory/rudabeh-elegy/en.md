@@ -2,52 +2,44 @@
 
 ## I
 
-In Sistan, Zal sits before Rudabeh’s bier; her hair has turned white too.
-
-It is a story from the Middle East and Persia.
-
-Death is not the end of the story; it only changes the speaker to the one who is still alive. The room remains, the cup remains, the clothes still hang behind the door; only the one who called the name is gone.
-
-The room stays as it was: the bed, the cup, the medicine bottle, the unread book. The living dare not move anything, as if movement would make the absence final. Dust falls; the days go on.
+Around the 10th century, in the Middle East and Persia, Zal’s Elegy begins without ceremony: In Sistan, Zal sits before Rudabeh’s bier; her hair has turned white too. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
 
 ## II
 
-He remembers the rope she let down from the tower to pull him up; now he cannot hold her hand.
-
-The living sort belongings, write letters, sweep graves, and name children; each small act answers the same question: do you remember me. The one who is asked cannot hear, but the one who asks needs an answer.
-
-Relics are liars: a coat still holds his shape, a pen still holds his grip. One picks it up and puts it down; what is put down is not the thing but the hand.
-
-After a death, the living must handle concrete things: the coffin, the grave, the belongings, the debts, the child’s surname. Grief does not happen outside these tasks; it happens inside them. One counts money and cries, then goes on counting. This is how most people mourn.
+The world around Zal’s Elegy was not neutral. Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In such a world, love was never a private matter; it had to pass through elders, neighbors, money, and reputation. Two people may be certain of each other and still have no language in which that certainty can be spoken aloud. The difficulty in Zal’s Elegy begins there, not in feeling but in permission.
 
 ## III
 
-Memory is not faithful. It deletes the voice and keeps the smell; deletes the quarrel and keeps a dress. The harder one grasps, the more it behaves like water; open the hand and only a little wetness remains.
-
-Mourning is the slow work of turning a person’s death into a part of one’s own life.
-
-There are many ways to remember: writing letters, sweeping a grave, keeping a phone number, giving a child the same name. Each says: I will not let you disappear completely.
-
-The easiest way to read such a story is as a simple lesson: be faithful, be brave, keep the rites, accept fate. Read closely, and each person is choosing, inside a double bind, the version they can bear. The faithful are not necessarily without pain, the brave not without fear, the dutiful not without resentment, the resigned not truly resigned. The story neither defends nor convicts them; it only puts the weight of choice back where it was, on someone else’s shoulders, and asks the reader to feel how heavy it is.
+He remembers the rope she let down from the tower to pull him up; now he cannot hold her hand. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Zal’s Elegy is not whether they dared, but whether there was anywhere left to stand after daring. For Zal’s Elegy, that is where the ordinary and the irreversible meet.
 
 ## IV
 
-He has her jewelry melted down and given to the poor.
-
-Later, the grass on the grave grows tall, the letter paper yellows, the name is remembered by a child. Love becomes a daily labor: go once a year, think once a day, pause when something reminds you.
-
-Later the story is told to people who never met him; a child learns a name, and the name passes to the next generation. Memory turns from one person’s death into a family habit.
-
-We say “remembrance” and think of monuments. For most people it is a cup that cannot be thrown away, a date repeated every year, a phrase in a dialect that suddenly comes out of the mouth. It is not grand, but it lasts longer than stone.
+If one object is to be found in Zal’s Elegy, later tellers often add a small brass box for spice. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
-Read now, remembrance is not keeping the dead in the past but letting the living carry them forward. At some crossing, one suddenly remembers: that sentence, he used to say it.
+Nothing breaks all at once. In Zal’s Elegy, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
 
-Read again, love does not stop after death; it changes into a kind of labor: sorting, repeating, stopping on a certain day, and then living on.
+## VI
 
-Belongings are eventually divided: one to the eldest son, one to the daughter, photographs cut apart, letters burned. No one can keep everything. Memory is divided the same way, each person holding a part; only together are they the person.
+He has her jewelry melted down and given to the poor. Afterward, the world of Zal’s Elegy goes on. Someone leaves them a garden in a poem; someone tells the story to a passing caravan. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Zal’s Elegy, the street keeps its name but not its meaning.
 
-Even together is hard. One remembers his laugh, one his cough; one his last sentence, one what he wore the last time he went out. No one possesses the whole of him; all of them together only come close.
+## VII
 
-We retell it not to grade the past but to see our own situation through theirs. We have more choices and more words, but the double bind has not disappeared: work and family, freedom and security, honesty and kindness, staying and leaving. Every choice has a bill; only the date of payment differs. The story cannot pay it for us, but it can make the paying less lonely. And when the bill finally arrives, we may find that the person we are paying is not the one we thought. That is perhaps why we keep telling it: not because the past is wiser, but because someone else once stood at the same counter and counted the same coins. The counter is old, the coins are new, and the counting is the same.
+Zal’s Elegy was later told as an epic, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a line of poetry preserves is usually that version, not the days they actually lived.
+
+## VIII
+
+Read Zal’s Elegy again, and the ending matters less than the reason they found around the 10th century, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
+
+## IX
+
+Zal’s Elegy survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
+
+## X
+
+If the hour were different, if the messenger were different, would Zal’s Elegy have gone elsewhere? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Zal’s Elegy alive.
+
+## XI
+
+What stays from Zal’s Elegy is not whether the ending was sad or happy, but how they lived their way to that step. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Zal’s Elegy is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.

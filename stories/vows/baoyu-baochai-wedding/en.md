@@ -2,52 +2,44 @@
 
 ## I
 
-In the Rong mansion’s wedding hall, Baoyu thinks Daiyu is under the veil; he lifts it, smiling.
-
-It is a story from China.
-
-A promise is not a sentence spoken at a wedding. It is a choice that has to be made again every day. Two people stand together, and behind them stand two families, two situations, two sets of rules; the wedding only arranges them for a moment.
-
-The room holds too many things: wedding curtains, a gift list, an account book, unwashed bowls. Two people sit among these things and talk not of love but of rice, cloth, relatives, and tomorrow. A marriage is made of such sentences.
+The story of The Golden and Jade Match starts in China around the 18th century. Nothing announces it: In the Rong mansion’s wedding hall, Baoyu thinks Daiyu is under the veil; he lifts it, smiling. Rain runs down the roof tiles; bamboo shadows move across the paper window. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
 
 ## II
 
-It is Baochai; in the Xiaoxiang Lodge, Daiyu burns her poems and dies coughing blood.
-
-Marriage puts two people in one room, and also puts in the table, the account book, the old parents, the children, and the question of who yields first. Love finds space among these things, sometimes a space, sometimes none.
-
-A wedding dress, a bracelet, a marriage contract with the wrong name on it—these explain more than “forever.” They are put into a box and into memory; each time the box opens, it brings back the weather of that day.
-
-Behind a marriage there are usually two account books: one records who paid what, the other who owes whom. They are not always written down, but everyone remembers. Love, to survive between them, must learn not to look at the books, or pretend not to see. The one who pretends is often the most tired.
+To understand The Golden and Jade Match, begin with the rules of China: Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
 
 ## III
 
-What changes a marriage is often not a great event but a silence, a sum of money, a sentence not spoken on the other’s behalf. By the time someone speaks, the places in the room have shifted; sitting down again is not the same.
-
-A wedding lasts one day; a marriage is the long chain of ordinary days that begins the next morning.
-
-The difficulty of a promise is not in making it but in the small betrayals afterward: a lie, a silence, an accusation one did not block for the other. Those who keep the promise keep it there.
-
-The easiest way to read such a story is as a simple lesson: be faithful, be brave, keep the rites, accept fate. Read closely, and each person is choosing, inside a double bind, the version they can bear. The faithful are not necessarily without pain, the brave not without fear, the dutiful not without resentment, the resigned not truly resigned. The story neither defends nor convicts them; it only puts the weight of choice back where it was, on someone else’s shoulders, and asks the reader to feel how heavy it is.
+It is Baochai; in the Xiaoxiang Lodge, Daiyu burns her poems and dies coughing blood. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Golden and Jade Match, that is where the ordinary and the irreversible meet.
 
 ## IV
 
-Baoyu walks out of the hall and sees red everywhere.
-
-Later, some vows hold and some break; those who keep them are not always happy, and those who break them are not always light. What remains is that two people once promised this seriously.
-
-Later tellers turn the marriage into a good story or a joke; the good story usually deletes the account book, the joke usually deletes the bowl of rice left for the other.
-
-We read them with words like “love,” “self,” “boundaries,” but they did not have those words. They had “duty,” “face,” “getting through the days.” This does not mean they did not love; it means their love had to squeeze between other words before it could be spoken.
+If one object is to be found in The Golden and Jade Match, later tellers often add a locked wooden box. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
-Read now, the weight of a promise is not in the ceremony but in the unseen days after it: who fetches water, who lies for whom, who waits at the door until dark.
+Nothing breaks all at once. In The Golden and Jade Match, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
 
-Read again, the wedding is only a door. Behind it is not an ending but the daily work of changing “I” into “we,” and sometimes failing to change back.
+## VI
 
-The details of a wedding expose the order of an age: who sits on the left, who toasts first, whether the bride price is displayed in the courtyard or carried inside, when the veil is lifted. These details look like custom now; then they were a contract.
+Baoyu walks out of the hall and sees red everywhere. Later, people found their own ways to put The Golden and Jade Match away: Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Golden and Jade Match, the street keeps its name but not its meaning.
 
-Two people are placed inside that contract and only slowly learn what they have signed. Some sign for safety, some for a prison; someone writes a sentence of their own on the back, and only the other sees it.
+## VII
 
-We retell it not to grade the past but to see our own situation through theirs. We have more choices and more words, but the double bind has not disappeared: work and family, freedom and security, honesty and kindness, staying and leaving. Every choice has a bill; only the date of payment differs. The story cannot pay it for us, but it can make the paying less lonely. And when the bill finally arrives, we may find that the person we are paying is not the one we thought. That is perhaps why we keep telling it: not because the past is wiser, but because someone else once stood at the same counter and counted the same coins. The counter is old, the coins are new, and the counting is the same.
+Later tellers turn The Golden and Jade Match into a chapter of a novel. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
+
+## VIII
+
+Read The Golden and Jade Match again, and the ending matters less than the reason they found around the 18th century, in that particular place. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
+
+## IX
+
+The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Golden and Jade Match today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
+
+## X
+
+One question remains: if the year were different, if the street were different, if the person speaking were different, would The Golden and Jade Match end another way? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Golden and Jade Match alive.
+
+## XI
+
+The Golden and Jade Match leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. A vow here is not a guarantee but a debt: once spoken, the days must be recalculated around it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Golden and Jade Match is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.

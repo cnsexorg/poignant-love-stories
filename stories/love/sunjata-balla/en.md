@@ -2,52 +2,44 @@
 
 ## I
 
-In a Malian courtyard, Sundiata cannot stand; Balla Fasseke is his griot.
-
-It is a story from Africa.
-
-Love does not begin with a sentence. It begins with a small movement: one person turns, and the other does not look away. Place, period, and custom are all present, but what happens first is a pause between two people.
-
-The scene is usually small: a window, a corridor, a table with a cup of tea. What is remembered is where the light fell, who lowered their eyes first, who swallowed a sentence. Love leaves its evidence in these details, not in vows.
+In 1235, in Africa, The Griot’s Kora begins without ceremony: In a Malian courtyard, Sundiata cannot stand; Balla Fasseke is his griot. Dust rises from the red-earth road; the shadow of a baobab stretches long. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
 
 ## II
 
-Balla sings for him and teaches him to walk; Sundiata rises and takes back his kingdom.
-
-To read it only as a love story is to miss its weight. Neither person was without other roads; each closed another road at a particular moment. The door shut quietly, so quietly that only they heard it.
-
-There is always an object that speaks for them: a fan, a piece of jade, an unsigned letter. The object does not explain; it is simply left behind. Years later, someone sees it and understands what the sentence did not finish.
-
-Put the story back in its period, and the two are not choosing between “like” and “dislike.” Families need face, ritual needs order, money must be on the table, a woman needs someone to support her, a man needs someone to marry. Love is not absent; it simply has no right to speak first. Every later quarrel is these conditions speaking through their mouths.
+To understand The Griot’s Kora, begin with the rules of Africa: Family, clan, and elders decide the boundaries of marriage, while bridewealth in cattle and cloth ties two households together. In that arrangement, friendship was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
 
 ## III
 
-The turn often comes earlier than the vow. One thinks there is still time; the other has already spoken. By the time they understand, things can no longer continue as they were. Every step after that falls on the echo of that sentence.
-
-A kindred spirit is not without desire; it sets desire aside long enough to see the whole soul in front of it.
-
-The choice is made without music. One person steps forward, and the other does not step back; or both stand still, waiting for the other to move. Everything afterward can be counted from that step.
-
-The easiest way to read such a story is as a simple lesson: be faithful, be brave, keep the rites, accept fate. Read closely, and each person is choosing, inside a double bind, the version they can bear. The faithful are not necessarily without pain, the brave not without fear, the dutiful not without resentment, the resigned not truly resigned. The story neither defends nor convicts them; it only puts the weight of choice back where it was, on someone else’s shoulders, and asks the reader to feel how heavy it is.
+Balla sings for him and teaches him to walk; Sundiata rises and takes back his kingdom. One gesture, and both of them are standing somewhere they cannot step back from. The people nearby say nothing; silence is its own verdict. Whoever moves first will have to explain everything that follows. Read only the outline, and it looks like a story about courage or weakness; read closely, and both are true at once. For The Griot’s Kora, that is where the ordinary and the irreversible meet.
 
 ## IV
 
-Balla’s son keeps singing his story, and the singing lasts seven hundred years.
-
-Later, people remember not the ending but an object, a sentence, someone who did not come. The story stays where it was; the listeners change, generation after generation.
-
-The story is told many times, and each teller adds an ending: reunion, butterflies, rebirth. The more endings are added, the more the original one refuses to be accepted.
-
-It is easy to choose for them: if it were me, would I go. But the real problem is that they did not have our words. They had only “fate,” “ritual,” “affinity”—old words asked to hold a new, unclear feeling. When words run out, people do the wrong thing.
+Tellers of The Griot’s Kora often add one small object: a calabash. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
-We read it now not to grieve for them, but to see that inside law, distance, rank, and time, people still reach for one another. Whether the hand arrives is another question.
+Nothing breaks all at once. In The Griot’s Kora, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
 
-What remains is not a moral but an image: someone waiting, someone on the road, someone who has already closed the door. Which one a reader remembers depends on where that reader once stood.
+## VI
 
-The story changes names, cities, and endings in different versions. The oldest text is not necessarily the closest to the truth; it is only the first to be written down. Every later rewrite carries its own era: someone wants to prove that love defeats death, someone wants to prove that those who break ritual come to no good.
+Balla’s son keeps singing his story, and the singing lasts seven hundred years. The place around The Griot’s Kora does not pause: Someone sings his name at the funeral; someone works the story into a drum pattern. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Griot’s Kora, the street keeps its name but not its meaning.
 
-What we read is usually many eras speaking at once, not one person’s original words. That is also why the story survives: each generation finds a sentence of its own inside it and carries it on.
+## VII
 
-We retell it not to grade the past but to see our own situation through theirs. We have more choices and more words, but the double bind has not disappeared: work and family, freedom and security, honesty and kindness, staying and leaving. Every choice has a bill; only the date of payment differs. The story cannot pay it for us, but it can make the paying less lonely. And when the bill finally arrives, we may find that the person we are paying is not the one we thought. That is perhaps why we keep telling it: not because the past is wiser, but because someone else once stood at the same counter and counted the same coins. The counter is old, the coins are new, and the counting is the same.
+The Griot’s Kora was later told as an epic, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What a name inside a drum pattern preserves is usually that version, not the days they actually lived.
+
+## VIII
+
+Read The Griot’s Kora to the end, and the question is not “why did they choose that” but “what else could they have chosen.” In that place, at that time, the available words, roads, and people were few; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. This is not an excuse, only a map of the boundary they stood inside.
+
+## IX
+
+To read The Griot’s Kora today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
+
+## X
+
+If the hour were different, if the messenger were different, would The Griot’s Kora have gone elsewhere? if the dry season had been shorter, if the caravan had come earlier, if the border had not been drawn here. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Griot’s Kora alive.
+
+## XI
+
+What stays from The Griot’s Kora is not whether the ending was sad or happy, but how they lived their way to that step. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Griot’s Kora is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.

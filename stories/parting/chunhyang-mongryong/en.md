@@ -2,52 +2,44 @@
 
 ## I
 
-At the Gwanghallu Pavilion in Namwon, Chunhyang sees Yi Mongryong; he is the magistrate’s son.
-
-It is a story from East Asia beyond China.
-
-Parting does not begin when the ship leaves or the door closes. It begins earlier, when one person starts practicing a life without the other. While practicing, they still think it is only a thought.
-
-The day of leaving usually has wind: flags at the dock, paper at the station, ash on the city wall. The two say little, because what needed saying has been said; what remains is to see who turns first.
+The story of The Tale of Chunhyang starts in East Asia beyond China around the 18th century. Nothing announces it: At the Gwanghallu Pavilion in Namwon, Chunhyang sees Yi Mongryong; he is the magistrate’s son. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
 
 ## II
 
-They pledge themselves; he goes to the capital with his father, and the new magistrate demands Chunhyang’s company; she refuses and is jailed.
-
-They once believed that one more road, one more sentence, would take them back. But roads, wars, families, and time moved the place they called “back,” one thing at a time; when they turned, someone else was standing there.
-
-A suitcase, a ticket, an unfinished sweater remembers the last day for them. Whether the object is carried away or left behind becomes an answer: I will come back, or I will not.
-
-Parting is never only two people’s business. A ticket costs money, a gate needs a pass, a family needs an explanation, a war needs a list. When one leaves, the other must explain to everyone: why he went, when he will return, whether he will return. After enough explaining, one begins to believe another version.
+House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. That is the narrow door through which The Tale of Chunhyang must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
 
 ## III
 
-The one who leaves has a reason, and the one who stays has a reason too. The hardest thing is not who is right but that neither will admit first: we cannot go back. After the admission, life still has to be lived.
-
-An elopement bets everything on one morning; winning means freedom, losing means a deeper prison.
-
-The decision is often made in an ordinary moment: standing in line, eating, watching the other sleep. There is no thunder, only a line breaking inside; the one who hears it knows, the other does not yet.
-
-The easiest way to read such a story is as a simple lesson: be faithful, be brave, keep the rites, accept fate. Read closely, and each person is choosing, inside a double bind, the version they can bear. The faithful are not necessarily without pain, the brave not without fear, the dutiful not without resentment, the resigned not truly resigned. The story neither defends nor convicts them; it only puts the weight of choice back where it was, on someone else’s shoulders, and asks the reader to feel how heavy it is.
+They pledge themselves; he goes to the capital with his father, and the new magistrate demands Chunhyang’s company; she refuses and is jailed. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Tale of Chunhyang, that is where the ordinary and the irreversible meet.
 
 ## IV
 
-Mongryong returns as a royal inspector, disguised as a beggar, and reveals himself in her cell.
-
-Later, the ship does not return, the letter does not arrive, the gate does not open. The one who stays lives on and hides the name in a drawer; sometimes opens it, then closes it.
-
-Later people ask “what if,” as if changing one gesture would change the ending. But the road was only that wide, and the two could only walk one behind the other.
-
-We say “let go” as if it were a single act. For them, letting go was a decision remade every morning: not to go to the dock, not to write the letter, not to look for his face in the child. Deciding once is not hard; deciding for a lifetime is.
+If one object is to be found in The Tale of Chunhyang, later tellers often add a folding fan. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
-We read it now not to ask who failed whom, but to see how, at a moment when both things cannot be kept, a person makes a decision and then lives with it.
+Nothing breaks all at once. In The Tale of Chunhyang, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
 
-What remains is not “who was wrong” but a direction: one goes north, one goes south; sometimes they meet again on the same platform in a dream, and wake in separate carriages.
+## VI
 
-After someone leaves, information does not stop at once. A message is relayed, a letter passed on, someone says he was seen in another city. Each version carries the need of the teller: to comfort, to claim credit, to make her give up.
+Mongryong returns as a royal inspector, disguised as a beggar, and reveals himself in her cell. Later, people found their own ways to put The Tale of Chunhyang away: Someone sets a small stone in a temple; someone copies the story into a miscellany. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Tale of Chunhyang, the street keeps its name but not its meaning.
 
-What she hears is not fact but layer upon layer of voices. In the end she becomes a teller herself: to the child, the neighbor, the stranger. The more she tells, the blurrier his face becomes, until only an outline is left.
+## VII
 
-We retell it not to grade the past but to see our own situation through theirs. We have more choices and more words, but the double bind has not disappeared: work and family, freedom and security, honesty and kindness, staying and leaving. Every choice has a bill; only the date of payment differs. The story cannot pay it for us, but it can make the paying less lonely. And when the bill finally arrives, we may find that the person we are paying is not the one we thought. That is perhaps why we keep telling it: not because the past is wiser, but because someone else once stood at the same counter and counted the same coins. The counter is old, the coins are new, and the counting is the same.
+The people who tell The Tale of Chunhyang are rarely the people who lived it. They shape it into a folktale and choose details according to their own time; an entry in a temple death register keeps only the chosen part. The completeness we read today is an edge someone else repaired.
+
+## VIII
+
+Reread The Tale of Chunhyang, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. Later readers laugh at them because later readers stand in a wider room.
+
+## IX
+
+The Tale of Chunhyang survives because of the text that carries it, and that text is a choice, not a container: copyists, editors, and translators each removed something and added something. What we read is the version they nodded at. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
+
+## X
+
+One question remains: if the year were different, if the street were different, if the person speaking were different, would The Tale of Chunhyang end another way? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. History does not answer. The reader does. Perhaps not; perhaps only the pain would change its name and address. A story that survives is not the same story that was first told. The answer changes with the teller, and that instability is part of what keeps The Tale of Chunhyang alive.
+
+## XI
+
+The Tale of Chunhyang leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Parting here is not failure but a choice: when two people cannot keep the same thing, one of them lets go first. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Tale of Chunhyang is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.

@@ -2,52 +2,44 @@
 
 ## I
 
-In the streets of Kyoto, Chieko sees a girl who looks exactly like her; it is her twin sister.
-
-It is a story from East Asia beyond China.
-
-Death is not the end of the story; it only changes the speaker to the one who is still alive. The room remains, the cup remains, the clothes still hang behind the door; only the one who called the name is gone.
-
-The room stays as it was: the bed, the cup, the medicine bottle, the unread book. The living dare not move anything, as if movement would make the absence final. Dust falls; the days go on.
+In 1950, in East Asia beyond China, The Old Capital begins without ceremony: In the streets of Kyoto, Chieko sees a girl who looks exactly like her; it is her twin sister. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
 
 ## II
 
-One was abandoned, one adopted; they see each other from a distance at a festival.
-
-The living sort belongings, write letters, sweep graves, and name children; each small act answers the same question: do you remember me. The one who is asked cannot hear, but the one who asks needs an answer.
-
-Relics are liars: a coat still holds his shape, a pen still holds his grip. One picks it up and puts it down; what is put down is not the thing but the hand.
-
-After a death, the living must handle concrete things: the coffin, the grave, the belongings, the debts, the child’s surname. Grief does not happen outside these tasks; it happens inside them. One counts money and cries, then goes on counting. This is how most people mourn.
+House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. That is the narrow door through which The Old Capital must pass. Kinship was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
 
 ## III
 
-Memory is not faithful. It deletes the voice and keeps the smell; deletes the quarrel and keeps a dress. The harder one grasps, the more it behaves like water; open the hand and only a little wetness remains.
-
-Home is not a point on a map; it is the place you return to and find already gone.
-
-There are many ways to remember: writing letters, sweeping a grave, keeping a phone number, giving a child the same name. Each says: I will not let you disappear completely.
-
-The easiest way to read such a story is as a simple lesson: be faithful, be brave, keep the rites, accept fate. Read closely, and each person is choosing, inside a double bind, the version they can bear. The faithful are not necessarily without pain, the brave not without fear, the dutiful not without resentment, the resigned not truly resigned. The story neither defends nor convicts them; it only puts the weight of choice back where it was, on someone else’s shoulders, and asks the reader to feel how heavy it is.
+One was abandoned, one adopted; they see each other from a distance at a festival. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Old Capital, that is where the ordinary and the irreversible meet.
 
 ## IV
 
-The city changes, but they still live on opposite banks of the same river.
-
-Later, the grass on the grave grows tall, the letter paper yellows, the name is remembered by a child. Love becomes a daily labor: go once a year, think once a day, pause when something reminds you.
-
-Later the story is told to people who never met him; a child learns a name, and the name passes to the next generation. Memory turns from one person’s death into a family habit.
-
-We say “remembrance” and think of monuments. For most people it is a cup that cannot be thrown away, a date repeated every year, a phrase in a dialect that suddenly comes out of the mouth. It is not grand, but it lasts longer than stone.
+What keeps The Old Capital alive is often not the grand scene but a small thing later tellers add: a folding fan. It is put away, hidden, passed to people who never knew them. Years later, whoever sees it remembers the smell of that place before remembering the moral.
 
 ## V
 
-Read now, remembrance is not keeping the dead in the past but letting the living carry them forward. At some crossing, one suddenly remembers: that sentence, he used to say it.
+Nothing breaks all at once. In The Old Capital, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
 
-Read again, love does not stop after death; it changes into a kind of labor: sorting, repeating, stopping on a certain day, and then living on.
+## VI
 
-Belongings are eventually divided: one to the eldest son, one to the daughter, photographs cut apart, letters burned. No one can keep everything. Memory is divided the same way, each person holding a part; only together are they the person.
+The city changes, but they still live on opposite banks of the same river. Later, people found their own ways to put The Old Capital away: Someone sets a small stone in a temple; someone copies the story into a miscellany. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Old Capital, the street keeps its name but not its meaning.
 
-Even together is hard. One remembers his laugh, one his cough; one his last sentence, one what he wore the last time he went out. No one possesses the whole of him; all of them together only come close.
+## VII
 
-We retell it not to grade the past but to see our own situation through theirs. We have more choices and more words, but the double bind has not disappeared: work and family, freedom and security, honesty and kindness, staying and leaving. Every choice has a bill; only the date of payment differs. The story cannot pay it for us, but it can make the paying less lonely. And when the bill finally arrives, we may find that the person we are paying is not the one we thought. That is perhaps why we keep telling it: not because the past is wiser, but because someone else once stood at the same counter and counted the same coins. The counter is old, the coins are new, and the counting is the same.
+Later tellers turn The Old Capital into a chapter of a novel. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in an entry in a temple death register is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
+
+## VIII
+
+Read The Old Capital again, and the ending matters less than the reason they found in 1950, in that particular place. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
+
+## IX
+
+The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Old Capital today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
+
+## X
+
+If the hour were different, if the messenger were different, would The Old Capital have gone elsewhere? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps The Old Capital alive.
+
+## XI
+
+So what The Old Capital leaves behind is not a lesson to copy but a way of looking at people: first see what trapped them, then see what they did inside the trap. Memory here is not looking back but labor: the living must finish the sentence the dead could not. The story neither defends nor convicts them; it only puts the weight of choice back where it was. That is all any story can honestly offer. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Old Capital is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.

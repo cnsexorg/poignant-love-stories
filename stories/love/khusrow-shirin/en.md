@@ -2,52 +2,44 @@
 
 ## I
 
-Khusrow sees a portrait of Shirin and sends for her; she arrives first, but he has been deposed.
-
-It is a story from the Middle East and Persia.
-
-Love does not begin with a sentence. It begins with a small movement: one person turns, and the other does not look away. Place, period, and custom are all present, but what happens first is a pause between two people.
-
-The scene is usually small: a window, a corridor, a table with a cup of tea. What is remembered is where the light fell, who lowered their eyes first, who swallowed a sentence. Love leaves its evidence in these details, not in vows.
+The story of The Portrait in the Persian Court starts in the Middle East and Persia around the 12th century. Nothing announces it: Khusrow sees a portrait of Shirin and sends for her; she arrives first, but he has been deposed. The water channel in the courtyard cuts the moonlight into pieces; after the market closes, only the smell of spice remains. Years afterward, people would lift that ordinary day out of the calendar and set it at the front of the tale, as if it had always been marked.
 
 ## II
 
-Farhad also loves her and cuts a channel through the mountain; Khusrow kills him with a false letter.
-
-To read it only as a love story is to miss its weight. Neither person was without other roads; each closed another road at a particular moment. The door shut quietly, so quietly that only they heard it.
-
-There is always an object that speaks for them: a fan, a piece of jade, an unsigned letter. The object does not explain; it is simply left behind. Years later, someone sees it and understands what the sentence did not finish.
-
-Put the story back in its period, and the two are not choosing between “like” and “dislike.” Families need face, ritual needs order, money must be on the table, a woman needs someone to support her, a man needs someone to marry. Love is not absent; it simply has no right to speak first. Every later quarrel is these conditions speaking through their mouths.
+To understand The Portrait in the Persian Court, begin with the rules of the Middle East and Persia: Tribe, caravan, and religious law decide who may marry whom, while the poet speaks at court and the woman listens behind a curtain. In that arrangement, love was a public transaction before it was a private feeling. Two people might be certain of each other and still lack a vocabulary in which that certainty could be spoken.
 
 ## III
 
-The turn often comes earlier than the vow. One thinks there is still time; the other has already spoken. By the time they understand, things can no longer continue as they were. Every step after that falls on the echo of that sentence.
-
-Courtship is giving your time to another person: waiting for a reply, for the next meeting, for a perhaps.
-
-The choice is made without music. One person steps forward, and the other does not step back; or both stand still, waiting for the other to move. Everything afterward can be counted from that step.
-
-The easiest way to read such a story is as a simple lesson: be faithful, be brave, keep the rites, accept fate. Read closely, and each person is choosing, inside a double bind, the version they can bear. The faithful are not necessarily without pain, the brave not without fear, the dutiful not without resentment, the resigned not truly resigned. The story neither defends nor convicts them; it only puts the weight of choice back where it was, on someone else’s shoulders, and asks the reader to feel how heavy it is.
+Farhad also loves her and cuts a channel through the mountain; Khusrow kills him with a false letter. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Portrait in the Persian Court, that is where the ordinary and the irreversible meet.
 
 ## IV
 
-Shirin marries Khusrow at last, and loses him to his son.
-
-Later, people remember not the ending but an object, a sentence, someone who did not come. The story stays where it was; the listeners change, generation after generation.
-
-The story is told many times, and each teller adds an ending: reunion, butterflies, rebirth. The more endings are added, the more the original one refuses to be accepted.
-
-It is easy to choose for them: if it were me, would I go. But the real problem is that they did not have our words. They had only “fate,” “ritual,” “affinity”—old words asked to hold a new, unclear feeling. When words run out, people do the wrong thing.
+Tellers of The Portrait in the Persian Court often add one small object: a small brass box for spice. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
-We read it now not to grieve for them, but to see that inside law, distance, rank, and time, people still reach for one another. Whether the hand arrives is another question.
+Nothing breaks all at once. In The Portrait in the Persian Court, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
 
-What remains is not a moral but an image: someone waiting, someone on the road, someone who has already closed the door. Which one a reader remembers depends on where that reader once stood.
+## VI
 
-The story changes names, cities, and endings in different versions. The oldest text is not necessarily the closest to the truth; it is only the first to be written down. Every later rewrite carries its own era: someone wants to prove that love defeats death, someone wants to prove that those who break ritual come to no good.
+Shirin marries Khusrow at last, and loses him to his son. Later, people found their own ways to put The Portrait in the Persian Court away: Someone leaves them a garden in a poem; someone tells the story to a passing caravan. No one announced an ending, but the seating at dinner, the lock on a door, the speed at which people crossed a certain street—all of it quietly changed. To those who remember The Portrait in the Persian Court, the street keeps its name but not its meaning.
 
-What we read is usually many eras speaking at once, not one person’s original words. That is also why the story survives: each generation finds a sentence of its own inside it and carries it on.
+## VII
 
-We retell it not to grade the past but to see our own situation through theirs. We have more choices and more words, but the double bind has not disappeared: work and family, freedom and security, honesty and kindness, staying and leaving. Every choice has a bill; only the date of payment differs. The story cannot pay it for us, but it can make the paying less lonely. And when the bill finally arrives, we may find that the person we are paying is not the one we thought. That is perhaps why we keep telling it: not because the past is wiser, but because someone else once stood at the same counter and counted the same coins. The counter is old, the coins are new, and the counting is the same.
+The people who tell The Portrait in the Persian Court are rarely the people who lived it. They shape it into a poem and choose details according to their own time; a line of poetry keeps only the chosen part. The completeness we read today is an edge someone else repaired.
+
+## VIII
+
+Reread The Portrait in the Persian Court, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
+
+## IX
+
+To read The Portrait in the Persian Court today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
+
+## X
+
+Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Portrait in the Persian Court be different? if the caravan had left a day earlier, if the father had no debt, if the poet had not entered the court. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Portrait in the Persian Court alive.
+
+## XI
+
+What stays from The Portrait in the Persian Court is not whether the ending was sad or happy, but how they lived their way to that step. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The story should stop here; the rest belongs to the reader. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Portrait in the Persian Court is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.

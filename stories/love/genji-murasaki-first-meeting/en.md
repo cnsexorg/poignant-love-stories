@@ -2,52 +2,44 @@
 
 ## I
 
-Genji takes shelter at a mountain temple and sees a sickly little girl who resembles the woman he cannot love.
-
-It is a story from East Asia beyond China.
-
-Love does not begin with a sentence. It begins with a small movement: one person turns, and the other does not look away. Place, period, and custom are all present, but what happens first is a pause between two people.
-
-The scene is usually small: a window, a corridor, a table with a cup of tea. What is remembered is where the light fell, who lowered their eyes first, who swallowed a sentence. Love leaves its evidence in these details, not in vows.
+In East Asia beyond China, around the 11th century, the story of The Purple Herb at the Mountain Temple begins with a small, ordinary moment. Genji takes shelter at a mountain temple and sees a sickly little girl who resembles the woman he cannot love. Snow bends the bamboo beyond the paper door; the wooden corridor is polished by footsteps. The weather, the clothes, who arrived first—these are the details later tellers keep revising. Nothing about that moment looks historic, and that is exactly why it lasts: it could have happened to anyone standing where they stood.
 
 ## II
 
-He watches her through the paper door and asks her name; she answers “Murasaki.” He decides to take her back to the capital.
-
-To read it only as a love story is to miss its weight. Neither person was without other roads; each closed another road at a particular moment. The door shut quietly, so quietly that only they heard it.
-
-There is always an object that speaks for them: a fan, a piece of jade, an unsigned letter. The object does not explain; it is simply left behind. Years later, someone sees it and understands what the sentence did not finish.
-
-Put the story back in its period, and the two are not choosing between “like” and “dislike.” Families need face, ritual needs order, money must be on the table, a woman needs someone to support her, a man needs someone to marry. Love is not absent; it simply has no right to speak first. Every later quarrel is these conditions speaking through their mouths.
+House, domain, and village office fix each person’s place, while Confucian ritual and local custom together govern marriage. That is the narrow door through which The Purple Herb at the Mountain Temple must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
 
 ## III
 
-The turn often comes earlier than the vow. One thinks there is still time; the other has already spoken. By the time they understand, things can no longer continue as they were. Every step after that falls on the echo of that sentence.
-
-The first look settles nothing. It only pulls one person out of the crowd, and every other face steps back.
-
-The choice is made without music. One person steps forward, and the other does not step back; or both stand still, waiting for the other to move. Everything afterward can be counted from that step.
-
-The easiest way to read such a story is as a simple lesson: be faithful, be brave, keep the rites, accept fate. Read closely, and each person is choosing, inside a double bind, the version they can bear. The faithful are not necessarily without pain, the brave not without fear, the dutiful not without resentment, the resigned not truly resigned. The story neither defends nor convicts them; it only puts the weight of choice back where it was, on someone else’s shoulders, and asks the reader to feel how heavy it is.
+He watches her through the paper door and asks her name; she answers “Murasaki.” He decides to take her back to the capital. After that gesture, neither of them can simply go back. The people nearby do not shout; their silence does the judging. Whoever spoke first will be asked to explain everything that followed. In outline this looks like courage or weakness; inside the day itself, it was the only move available. For The Purple Herb at the Mountain Temple, that is where the ordinary and the irreversible meet.
 
 ## IV
 
-Years later she becomes the most constant woman in his life, and the last one he loses.
-
-Later, people remember not the ending but an object, a sentence, someone who did not come. The story stays where it was; the listeners change, generation after generation.
-
-The story is told many times, and each teller adds an ending: reunion, butterflies, rebirth. The more endings are added, the more the original one refuses to be accepted.
-
-It is easy to choose for them: if it were me, would I go. But the real problem is that they did not have our words. They had only “fate,” “ritual,” “affinity”—old words asked to hold a new, unclear feeling. When words run out, people do the wrong thing.
+If one object is to be found in The Purple Herb at the Mountain Temple, later tellers often add a folding fan. It is not worth much, but it keeps the days they cannot speak about. Years later, someone opens it, and the room fills again with the weather of that place, and with the memory of whose hand was trembling. Objects survive where people cannot; that is their only power and their only cruelty.
 
 ## V
 
-We read it now not to grieve for them, but to see that inside law, distance, rank, and time, people still reach for one another. Whether the hand arrives is another question.
+Nothing breaks all at once. In The Purple Herb at the Mountain Temple, there is a small concession, then a small misunderstanding; each one seems repairable, until the repairable part is used up.
 
-What remains is not a moral but an image: someone waiting, someone on the road, someone who has already closed the door. Which one a reader remembers depends on where that reader once stood.
+## VI
 
-The story changes names, cities, and endings in different versions. The oldest text is not necessarily the closest to the truth; it is only the first to be written down. Every later rewrite carries its own era: someone wants to prove that love defeats death, someone wants to prove that those who break ritual come to no good.
+Years later she becomes the most constant woman in his life, and the last one he loses. The place around The Purple Herb at the Mountain Temple does not pause: Someone sets a small stone in a temple; someone copies the story into a miscellany. Markets open, rivers run, and only those who knew them take a different turning at a familiar corner. The day looks whole; run a hand over it, and there is a seam. To those who remember The Purple Herb at the Mountain Temple, the street keeps its name but not its meaning.
 
-What we read is usually many eras speaking at once, not one person’s original words. That is also why the story survives: each generation finds a sentence of its own inside it and carries it on.
+## VII
 
-We retell it not to grade the past but to see our own situation through theirs. We have more choices and more words, but the double bind has not disappeared: work and family, freedom and security, honesty and kindness, staying and leaving. Every choice has a bill; only the date of payment differs. The story cannot pay it for us, but it can make the paying less lonely. And when the bill finally arrives, we may find that the person we are paying is not the one we thought. That is perhaps why we keep telling it: not because the past is wiser, but because someone else once stood at the same counter and counted the same coins. The counter is old, the coins are new, and the counting is the same.
+The Purple Herb at the Mountain Temple was later told as a chapter of a novel, and every telling edits: what is inconvenient is skipped, what is pleasing is enlarged, until a version easy to repeat remains. What an entry in a temple death register preserves is usually that version, not the days they actually lived.
+
+## VIII
+
+Reread The Purple Herb at the Mountain Temple, and they are not people who failed to see consequences; they saw them and still had to walk forward. The room allowed them was narrow; Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. Later readers laugh at them because later readers stand in a wider room.
+
+## IX
+
+The story has come down through the text that carries it, and that text is not a transcript; it is already an interpretation. To read The Purple Herb at the Mountain Temple today is to read several generations of editing, and to notice what each editor chose to keep. Every detail has passed through someone’s hand, and every hand had a reason. The copyists were not neutral either; they kept what flattered their own time. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
+
+## X
+
+Stories have no “if,” but readers keep one: if the letter had arrived, if the carriage had not left, would The Purple Herb at the Mountain Temple be different? if the boat had sailed a day later, if the lord had not died, if she had not been sent away. The point is not to change the ending but to see which step was narrowest. The answer changes with the teller, and that instability is part of what keeps The Purple Herb at the Mountain Temple alive.
+
+## XI
+
+The Purple Herb at the Mountain Temple leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, The Purple Herb at the Mountain Temple is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.

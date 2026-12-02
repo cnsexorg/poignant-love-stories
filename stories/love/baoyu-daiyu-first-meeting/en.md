@@ -2,52 +2,44 @@
 
 ## I
 
-In the flower hall of the Rong mansion, Baoyu lifts the curtain and sees a cousin he has never met.
-
-It is a story from China.
-
-Love does not begin with a sentence. It begins with a small movement: one person turns, and the other does not look away. Place, period, and custom are all present, but what happens first is a pause between two people.
-
-The scene is usually small: a window, a corridor, a table with a cup of tea. What is remembered is where the light fell, who lowered their eyes first, who swallowed a sentence. Love leaves its evidence in these details, not in vows.
+Around the 18th century, in China, Baoyu and Daiyu Meet begins without ceremony: In the flower hall of the Rong mansion, Baoyu lifts the curtain and sees a cousin he has never met. Rain runs down the roof tiles; bamboo shadows move across the paper window. No one present thought the day would be remembered. Only later did it become the first sentence of a story, polished by repetition until it shone.
 
 ## II
 
-He says he has met her before, asks whether she has a jade, and when she says no, throws his own jade to the floor.
-
-To read it only as a love story is to miss its weight. Neither person was without other roads; each closed another road at a particular moment. The door shut quietly, so quietly that only they heard it.
-
-There is always an object that speaks for them: a fan, a piece of jade, an unsigned letter. The object does not explain; it is simply left behind. Years later, someone sees it and understands what the sentence did not finish.
-
-Put the story back in its period, and the two are not choosing between “like” and “dislike.” Families need face, ritual needs order, money must be on the table, a woman needs someone to support her, a man needs someone to marry. Love is not absent; it simply has no right to speak first. Every later quarrel is these conditions speaking through their mouths.
+Lineage, ancestral halls, and the examination system assign everyone a place, while matchmakers translate feeling into a negotiable sum. That is the narrow door through which Baoyu and Daiyu Meet must pass. Love was never private: it required elders, money, neighbors, and a reputation that could be spent. The problem was not that they felt too little, but that their feeling had no legal place to stand.
 
 ## III
 
-The turn often comes earlier than the vow. One thinks there is still time; the other has already spoken. By the time they understand, things can no longer continue as they were. Every step after that falls on the echo of that sentence.
-
-The first look settles nothing. It only pulls one person out of the crowd, and every other face steps back.
-
-The choice is made without music. One person steps forward, and the other does not step back; or both stand still, waiting for the other to move. Everything afterward can be counted from that step.
-
-The easiest way to read such a story is as a simple lesson: be faithful, be brave, keep the rites, accept fate. Read closely, and each person is choosing, inside a double bind, the version they can bear. The faithful are not necessarily without pain, the brave not without fear, the dutiful not without resentment, the resigned not truly resigned. The story neither defends nor convicts them; it only puts the weight of choice back where it was, on someone else’s shoulders, and asks the reader to feel how heavy it is.
+He says he has met her before, asks whether she has a jade, and when she says no, throws his own jade to the floor. With that step, the matter stops belonging to the two of them. Neighbors have seen, elders have heard, and the machinery of custom begins to turn. The difficulty in Baoyu and Daiyu Meet is not whether they dared, but whether there was anywhere left to stand after daring. For Baoyu and Daiyu Meet, that is where the ordinary and the irreversible meet.
 
 ## IV
 
-That piece of jade becomes the beginning of a lifetime of quarrels, tests, and attachment.
-
-Later, people remember not the ending but an object, a sentence, someone who did not come. The story stays where it was; the listeners change, generation after generation.
-
-The story is told many times, and each teller adds an ending: reunion, butterflies, rebirth. The more endings are added, the more the original one refuses to be accepted.
-
-It is easy to choose for them: if it were me, would I go. But the real problem is that they did not have our words. They had only “fate,” “ritual,” “affinity”—old words asked to hold a new, unclear feeling. When words run out, people do the wrong thing.
+Tellers of Baoyu and Daiyu Meet often add one small object: a locked wooden box. It is worth little, but it holds the temperature of those days. Each time someone takes it out, what returns first is not a lesson but the light of that place and the memory of a hand trembling.
 
 ## V
 
-We read it now not to grieve for them, but to see that inside law, distance, rank, and time, people still reach for one another. Whether the hand arrives is another question.
+In Baoyu and Daiyu Meet, the turn is not a thunderclap. It is a small misalignment, a sentence swallowed, a decision made in an ordinary hour. No one rings a bell; by the time they understand, the road has narrowed to one person’s width. What looks like a single moment is usually a long accumulation of smaller permissions.
 
-What remains is not a moral but an image: someone waiting, someone on the road, someone who has already closed the door. Which one a reader remembers depends on where that reader once stood.
+## VI
 
-The story changes names, cities, and endings in different versions. The oldest text is not necessarily the closest to the truth; it is only the first to be written down. Every later rewrite carries its own era: someone wants to prove that love defeats death, someone wants to prove that those who break ritual come to no good.
+That piece of jade becomes the beginning of a lifetime of quarrels, tests, and attachment. Afterward, the world of Baoyu and Daiyu Meet goes on. Someone turns the story into a ballad at the temple fair; someone adds a line in the margin of the genealogy. Neighbors still borrow salt, children still go to school; only the rhythm of a certain door has changed. Only the two of them know that some days broke in the middle. From the outside nothing shows, but their steps learn to avoid a particular street. To those who remember Baoyu and Daiyu Meet, the street keeps its name but not its meaning.
 
-What we read is usually many eras speaking at once, not one person’s original words. That is also why the story survives: each generation finds a sentence of its own inside it and carries it on.
+## VII
 
-We retell it not to grade the past but to see our own situation through theirs. We have more choices and more words, but the double bind has not disappeared: work and family, freedom and security, honesty and kindness, staying and leaving. Every choice has a bill; only the date of payment differs. The story cannot pay it for us, but it can make the paying less lonely. And when the bill finally arrives, we may find that the person we are paying is not the one we thought. That is perhaps why we keep telling it: not because the past is wiser, but because someone else once stood at the same counter and counted the same coins. The counter is old, the coins are new, and the counting is the same.
+Later tellers turn Baoyu and Daiyu Meet into a chapter of a novel. Each telling removes what is inconvenient and adds a cause that is easier to understand. What remains in a line in a local gazetteer is rarely the whole truth, only a sentence repeated until it sounds like one. The shorter the verdict, the longer it survives; the longer the truth, the more easily it is dropped.
+
+## VIII
+
+Read Baoyu and Daiyu Meet again, and the ending matters less than the reason they found around the 18th century, in that particular place. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. The reason may be wrong, but it was all they had. They did not possess our words; they had to fit a new feeling into old ones. That is why the story still hurts: the vocabulary failed before the people did.
+
+## IX
+
+To read Baoyu and Daiyu Meet today is to read an old place reordered by old rules. Someone decided what to keep and what to leave out; the story came down not only because of feeling, but because of those decisions. The text was written for a room and then copied for strangers, which is why it feels both intimate and public.
+
+## X
+
+If the hour were different, if the messenger were different, would Baoyu and Daiyu Meet have gone elsewhere? if it had not rained that day, if the sedan chair had arrived a moment later, if the letter had not been opened. The question has no answer, but it shows that they were not a fixed tragedy; they chose, again and again, among limited options. The answer changes with the teller, and that instability is part of what keeps Baoyu and Daiyu Meet alive.
+
+## XI
+
+Baoyu and Daiyu Meet leaves no answer to copy, only a way of looking: first see where people were trapped, then see what they did there. Love here is not an answer but a stubbornness: to admit what one wants even when the conditions forbid it. They do not need our verdict; they need us to see the whole. What remains is not a verdict but a room still open to anyone who has stood in a similar doorway. Seen from a distance, Baoyu and Daiyu Meet is a small case inside a large custom; seen from inside, it is the whole world. The story keeps that double scale because it refuses to choose between explanation and experience. It asks to be read, not solved, and that is why it can be told again without becoming a lesson. No one is excused; no one is reduced to a lesson.
