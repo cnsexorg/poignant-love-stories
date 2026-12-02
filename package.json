@@ -1,0 +1,9 @@
+{
+  "name": "@shan-you-mu/content",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./package.json": "./package.json"
+  }
+}
