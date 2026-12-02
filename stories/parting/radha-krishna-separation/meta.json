@@ -28,6 +28,13 @@
     },
     {
       "type": "literature",
+      "primary": true,
+      "citation": "Jayadeva, Gītagovinda（《牧童歌》）梵语原典，GRETIL 印度古典文献语料库整理本",
+      "url": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_jayadeva-gItagovinda-alt.htm",
+      "note": "十二章全本梵语原文，含罗陀与克里希纳分离、女友往返传语、林中独坐等章节；与 textetc 英译文展览本互校。"
+    },
+    {
+      "type": "literature",
       "primary": false,
       "citation": "Sakhi persuades Radha to meet Krishna, from a Gita Govinda of Jayadeva, c. 1820–25, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/154754",

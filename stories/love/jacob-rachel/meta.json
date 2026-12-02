@@ -39,6 +39,13 @@
       "citation": "Qur'an Manuscript Folio (recto); Fragment of Qur'an Manuscript (verso), Cleveland Museum of Art (114269)",
       "url": "https://www.clevelandart.org/art/114269",
       "note": "亚伯拉罕传统抄本残页，作为近东经文抄写传统的文化背景参照；与本篇故事无直接图像对应。"
+    },
+    {
+      "type": "myth",
+      "primary": false,
+      "citation": "Genesis 29, Hebrew text with English translation, Sefaria",
+      "url": "https://www.sefaria.org/Genesis.29",
+      "note": "希伯来原文与英译并陈，核对井边搬石、与拉结亲嘴痛哭、七年劳役换娶拉结、利亚替嫁与再服七年等经文细节；与 Biblehub 钦定本互参。"
     }
   ],
   "image_ids": [

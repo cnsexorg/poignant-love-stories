@@ -39,6 +39,13 @@
       "citation": "Benjamin Fillon, Man of Letters, Cleveland Museum of Art (132487)",
       "url": "https://www.clevelandart.org/art/132487",
       "note": "蚀刻版画家文人肖像，对应剧中诗人与代写书信者的身份；画像并非西拉诺本人。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Edmond Rostand, Cyrano de Bergerac, Act I (English translation, Brian Hooker), Monadnock Valley Press",
+      "url": "https://monadnock.net/rostand/cyrano2-act1.html",
+      "note": "Hooker 译本第一幕，核对剧院场景开场、人物登场与西拉诺形象；与既有 Thomas/Guillemard 译本第三幕（阳台夜话）互参。"
     }
   ],
   "image_ids": [

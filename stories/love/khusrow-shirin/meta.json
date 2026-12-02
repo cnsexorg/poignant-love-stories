@@ -22,6 +22,13 @@
     {
       "type": "literature",
       "primary": true,
+      "citation": "Nizami Ganjavi, Khosrow and Shirin, trans. Dick Davis, Penguin Classics (Penguin Random House edition record)",
+      "url": "https://penguinrandomhouselibrary.com/book/?isbn=9780143138631",
+      "note": "尼扎米《五诗集》第二部的现代英译本出版记录；画像起意、泉边洗浴、石匠法拉德凿山、婚约与结局以尼扎米原诗传统为准，后世演绎不并入正文。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
       "citation": "Nizami Ganjavi, Khusraw va Shirin, folio from the Khamsa (recto: Persian nasta'liq text; verso: Khusraw sees Shirin bathing), Smithsonian's National Museum of Asian Art, F1908.262",
       "url": "https://asia-archive.si.edu/object/F1908.262/",
       "note": "写本正面为《五诗集》中霍斯陆与席琳一节的波斯文诗文，背面为泉边相会插图；画像起意、泉边洗浴、石匠法拉德凿山、婚约与结局以尼扎米原诗传统为据，后世演绎不并入正文。"
@@ -39,6 +46,13 @@
       "citation": "Velvet Fragment: Khusrau Sees Shirin Bathing, Cleveland Museum of Art (124013)",
       "url": "https://www.clevelandart.org/art/124013",
       "note": "丝绒织片织入泉边相会母题，作为场景母题的织物参照；年代晚于史诗成书。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "A. V. Williams Jackson, 'Nizami' chapter on Khusrau and Shirin and Farhad (public-domain anthology scan)",
+      "url": "https://nomorelearning.com/gem/220019",
+      "note": "旧籍中对尼扎米《霍斯陆与席琳》情节的英文概述：萨珊国王霍斯陆恋亚美尼亚公主席琳、石匠法拉德凿山、为情敌王上效命而死；人物关系与结局以既有 Davis Penguin 译本记录为准。"
     }
   ],
   "image_ids": [

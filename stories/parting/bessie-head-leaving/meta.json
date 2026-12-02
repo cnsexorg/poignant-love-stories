@@ -29,6 +29,13 @@
     },
     {
       "type": "history",
+      "primary": true,
+      "citation": "South African History Online, \"Bessie Amelia Head\" 传主生平条目",
+      "url": "https://sahistory.org.za/people/bessie-amelia-head",
+      "note": "核对 1937 年生于彼得马里茨堡、德班教会学校受训、开普敦与约翰内斯堡报人生涯、1964 年凭离境许可赴博茨瓦纳塞罗韦任教、1979 年入籍、1986 年卒于塞罗韦；与博茨瓦纳作家协会条目互证。"
+    },
+    {
+      "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Pot, 1900s",
       "url": "https://www.clevelandart.org/art/160912",

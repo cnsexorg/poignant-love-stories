@@ -28,6 +28,13 @@
     },
     {
       "type": "history",
+      "primary": true,
+      "citation": "李昉等编《太平广记》卷一百九十三·豪侠一《虬髯客》，国学导航全文",
+      "url": "http://www.guoxue123.com/zhibu/0401/01tpgj/195.htm",
+      "note": "收录杜光庭《虬髯客传》传文：李靖布衣谒杨素、红拂夜奔旅舍自荐、「丝萝非独生，愿托乔木」之语、灵石旅舍遇虬髯客；与识典古籍本互校。"
+    },
+    {
+      "type": "history",
       "primary": false,
       "citation": "A Large Painted Striding Horse, 700–800s, pottery with white slip and mineral colors, Cleveland Museum of Art (84457)",
       "url": "https://www.clevelandart.org/art/84457",

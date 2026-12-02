@@ -39,6 +39,13 @@
       "citation": "View of the Doge's Palace, Venice, Cleveland Museum of Art (152765)",
       "url": "https://www.clevelandart.org/art/152765",
       "note": "威尼斯总督宫景观版画，作为城邦议事与权力空间的背景参照；年代晚于剧情年代。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "William Shakespeare, Othello, MIT Classics (The Internet Classics Archive) scene index and full play",
+      "url": "https://shakespeare.mit.edu/othello/index.html",
+      "note": "与 Project Gutenberg 全文互参，核对议事厅对质、手帕落于卡西奥之手、疑心成祸与结局等场次。"
     }
   ],
   "image_ids": [

@@ -28,6 +28,13 @@
     },
     {
       "type": "literature",
+      "primary": true,
+      "citation": "Folger Shakespeare Library, The Merchant of Venice（在线权威校本，杰西卡与洛伦佐情节）",
+      "url": "https://www.folger.edu/shakespeares-works/the-merchant-of-venice/",
+      "note": "收录第二、三幕杰西卡男装携珠宝随洛伦佐夜出威尼斯、赴贝尔蒙特成婚一节；与 Project Gutenberg #1515 全文本互校。"
+    },
+    {
+      "type": "literature",
       "primary": false,
       "citation": "Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight, c. 1870, albumen print, Cleveland Museum of Art (167673)",
       "url": "https://www.clevelandart.org/art/167673",

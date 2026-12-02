@@ -28,6 +28,13 @@
     },
     {
       "type": "oral",
+      "primary": true,
+      "citation": "Lafcadio Hearn 译，Japanese Lyrics（1900）七夕（Tanabata）织女传说段，Distant Reader 公开全文文本",
+      "url": "https://distantreader.org/stacks/trust/mdp/mdp_39015030694502.txt",
+      "note": "收录日本七夕织女—牵牛隔天河、七夕借鹊桥相会的早期英文译写；与 MUA 藏《万叶集》七夕和歌条目互证，不混入中国牛郎织女羽衣情节。"
+    },
+    {
+      "type": "oral",
       "primary": false,
       "citation": "Tsukudajima from Eitai Bridge, 1858, color woodblock print, Cleveland Museum of Art (156858)",
       "url": "https://www.clevelandart.org/art/156858",

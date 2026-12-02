@@ -28,6 +28,13 @@
     },
     {
       "type": "oral",
+      "primary": true,
+      "citation": "韩国学中央研究院《韩国民族文化大百科事典》条目「춘향전（春香传）」（EncyKorea E0058064）",
+      "url": "https://encykorea.aks.ac.kr/Article/E0058064",
+      "note": "著录此篇为朝鲜时代盘索里系小说，现存完版《烈女春香守节歌》、手写本《南原古事》等三百余种版本；梗概含广寒楼初见、订盟别离、拒侍受刑、御史归来团圆，与 DBpedia《春香歌》条目互证。"
+    },
+    {
+      "type": "oral",
       "primary": false,
       "citation": "Gathering among the Members of Office Censor-General, 1700s, hanging scroll with calligraphy, Cleveland Museum of Art (159835)",
       "url": "https://www.clevelandart.org/art/159835",

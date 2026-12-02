@@ -30,6 +30,20 @@
     {
       "type": "history",
       "primary": true,
+      "citation": "W. C. Monkhouse, “West, Benjamin (1738–1820)”, Oxford Dictionary of National Biography（条目含 Raphael Lamar West 子条）",
+      "url": "https://www.oxforddnb.com/display/10.1093/odnb/9780192683120.001.0001/odnb-9780192683120-e-29076",
+      "note": "画家传记条目：长子 Raphael Lamar West（1769–1850）随父学画，为 Boydell 莎士比亚画廊绘《Orlando and Oliver》，为 Leigh Hunt《Juvenilia》设计卷首插图，1850 年 5 月 22 日卒于 Bushey Heath；正文长子履历一段依此条目核对。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Pennsylvania Center for the Book, “Benjamin West”（宾州州立大学图书馆传记条目）",
+      "url": "https://pabook.libraries.psu.edu/west__benjamin",
+      "note": "传记旁证：West 1763 年定居伦敦，娶费城商人之女 Elizabeth Shewell，育有 Raphael Lamar West 与 Benjamin West Jr.；婚姻与子女名录用于核对画中长幼次序。"
+    },
+    {
+      "type": "history",
+      "primary": false,
       "citation": "Benjamin West, Elizabeth Shewell West and Her Son, Raphael, c.1770, oil on canvas, Cleveland Museum of Art (1927.393)",
       "url": "https://www.clevelandart.org/print/art/1927.393",
       "note": "藏品记录：画家、年代、材质与画中母子题名；本文画作形制与入藏编号的依据。"

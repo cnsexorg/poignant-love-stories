@@ -28,6 +28,13 @@
     },
     {
       "type": "history",
+      "primary": true,
+      "citation": "李清照《金石錄後序》全文，中國詩詞網（gushicionline 條目頁）",
+      "url": "https://www.gushicionline.com/tw/poems/149391",
+      "note": "《金石录后序》全文錄文（繁體），與古文島頁互校：右金石錄三十卷、建中辛巳始歸趙氏、朔望質衣步入相國寺、屏居青州十年、徐熙牡丹圖留信宿、十五車南渡、建炎己酉卒於建康、越州盜竊、手澤如新而墓木已拱等段落均見此篇。"
+    },
+    {
+      "type": "history",
       "primary": false,
       "citation": "Zhao Mengfu Writing the Heart Sutra in Exchange for Tea, 1542–43, Cleveland Museum of Art (138688)",
       "url": "https://www.clevelandart.org/art/138688",
