@@ -66,5 +66,8 @@
   "content_note_en": "Includes the threat of execution and tyrannical rule; the account does not describe the execution itself.",
   "status": "published",
   "score": 86,
-  "published_at": "2026-12-03"
+  "published_at": "2026-12-03",
+  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
+  "textual_witness": "以 primary 来源为主要文本锚点：Cicero, De Officiis III.45, Perseus Digital Library。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
 }

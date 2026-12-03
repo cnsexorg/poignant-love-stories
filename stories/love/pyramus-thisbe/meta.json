@@ -72,5 +72,8 @@
   "content_note_en": "The story includes a mistaken death and a double suicide.",
   "status": "published",
   "score": 94,
-  "published_at": "2026-12-02"
+  "published_at": "2026-12-02",
+  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
+  "textual_witness": "以 primary 来源为主要文本锚点：Ovid, Metamorphoses, Book IV, 'Pyramus and Thisbe', translated by Sir Samuel Garth et al., Internet Classics Archive。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
 }
