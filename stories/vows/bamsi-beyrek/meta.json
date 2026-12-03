@@ -11,7 +11,13 @@
   "year_label": "口传传统，16 世纪抄本",
   "bond": "romantic",
   "form": "epic",
-  "motifs": ["oath", "captivity", "recognition", "music", "return"],
+  "motifs": [
+    "oath",
+    "captivity",
+    "recognition",
+    "music",
+    "return"
+  ],
   "source_type": "oral",
   "sources": [
     {
@@ -36,7 +42,10 @@
       "note": "工具书条目，用于核对抄本、故事数目、乌古斯突厥历史背景与文学史位置。"
     }
   ],
-  "image_ids": ["cma-97084-bamsi-beyrek", "cma-154908-bamsi-beyrek"],
+  "image_ids": [
+    "cma-97084-bamsi-beyrek",
+    "cma-154908-bamsi-beyrek"
+  ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Dagger (Khanjali) with Scabbard, Transcaucasian, Georgian, 1700s–1800s",
     "Cleveland Museum of Art, CC0: Carpet, the Caucasus, Kazakh region, 1800–1850"
@@ -50,5 +59,6 @@
   "content_note_en": "The story involves war, raid, long captivity, forced marriage, and violence; these are summarised rather than depicted in physical detail.",
   "status": "published",
   "score": 90,
-  "published_at": "2026-12-03"
+  "published_at": "2026-12-03",
+  "image_note_en": "The images are a Caucasian short sword and a carpet, providing context for weapons, textiles, and material culture; they are not illustrations of Bamsi Beyrek or photographs of its scenes."
 }
