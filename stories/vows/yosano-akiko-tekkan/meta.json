@@ -1,0 +1,68 @@
+{
+  "id": "vows-companionship-yosano-akiko-tekkan",
+  "title_zh": "与谢野晶子与铁干",
+  "title_en": "Yosano Akiko and Tekkan",
+  "door": "vows",
+  "collection": "companionship",
+  "collection_order": 21,
+  "culture": "east-asia",
+  "country": "日本",
+  "place": "东京",
+  "place_en": "Tokyo",
+  "era": "modern",
+  "year_label": "1900–1935",
+  "year_start": 1900,
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": [
+    "tanka",
+    "letters",
+    "scandal",
+    "midwifery"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Yosano Akiko, Midaregami (Tangled Hair), 1901, and letters to Yosano Tekkan",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Jan Bardsley, The Bluestockings of Japan: New Woman Essays and Fiction from Seitō, University of Michigan Press, 2007",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Donald Keene, Dawn to the West: Japanese Literature of the Modern Era, Henry Holt, 1984",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-95389-genji-aoi-wedding",
+    "cma-150171-genji-utsusemi"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "日语",
+  "original_language_en": "Japanese",
+  "textual_witness": "晶子与铁干的通信、日记与《乱发》是主要依据；铁干当时的婚姻状况与两人的私奔细节有不同记载。",
+  "textual_witness_en": "Akiko and Tekkan’s letters, diaries, and Midaregami are the main sources; accounts of Tekkan’s marriage and their elopement differ.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "大阪商人之女与谢野晶子爱上已婚诗人铁干，写信、私奔、结婚；她一边生孩子、开助产院，一边写短歌，成了日本现代诗歌的代表。",
+  "summary_en": "The Osaka merchant’s daughter Yosano Akiko loves the married poet Tekkan, writes to him, elopes, and marries him; she bears children, runs a midwifery clinic, and writes tanka that make her a voice of modern Japanese poetry."
+}

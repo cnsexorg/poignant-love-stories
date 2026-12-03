@@ -1,0 +1,68 @@
+{
+  "id": "love-pursuit-ara-semiramis",
+  "title_zh": "阿拉与塞米拉米斯",
+  "title_en": "Ara the Beautiful and Semiramis",
+  "door": "love",
+  "collection": "pursuit",
+  "collection_order": 20,
+  "culture": "caucasus-central-asia",
+  "country": "Armenia",
+  "place": "亚拉拉特平原",
+  "place_en": "Ararat plain",
+  "era": "ancient",
+  "year_label": "传说背景公元前 8 世纪",
+  "year_start": -800,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "queen",
+    "war",
+    "body",
+    "resurrection"
+  ],
+  "source_type": "myth",
+  "sources": [
+    {
+      "type": "myth",
+      "primary": true,
+      "citation": "Moses of Khoren, History of Armenia, Book I, legend of Ara and Semiramis",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Donald Rayfield, The Literature of Georgia: A History, 2000",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "John Colarusso, Nart Sagas from the Caucasus, 2002",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-97084-bamsi-beyrek",
+    "cma-95058-knight-panther"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "亚美尼亚语",
+  "original_language_en": "Armenian",
+  "textual_witness": "故事见于 Moses of Khoren 的《亚美尼亚史》，是文学化的建国传说，不是同时代档案；Semiramis 的历史原型与亚述女王不同。",
+  "textual_witness_en": "The story appears in Moses of Khoren’s History of Armenia, a literary foundation legend rather than a contemporary archive; Semiramis’s historical prototype differs from the Assyrian queen.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "亚述女王塞米拉米斯听说亚美尼亚王阿拉美丽，出兵要他做情人；阿拉战死，女王试图让他复活，最后把他变成山。",
+  "summary_en": "The Assyrian queen Semiramis hears of the beautiful Armenian king Ara and goes to war to take him as a lover; Ara dies, she tries to revive him, and he becomes a mountain."
+}

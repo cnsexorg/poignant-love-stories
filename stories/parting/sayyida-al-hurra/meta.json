@@ -1,0 +1,68 @@
+{
+  "id": "parting-war-sayyida-al-hurra",
+  "title_zh": "赛义达·阿尔·胡拉",
+  "title_en": "Sayyida al-Hurra",
+  "door": "parting",
+  "collection": "war",
+  "collection_order": 19,
+  "culture": "middle-east-persia",
+  "country": "Morocco",
+  "place": "得土安",
+  "place_en": "Tétouan, Morocco",
+  "era": "early-modern",
+  "year_label": "16 世纪",
+  "year_start": 1510,
+  "bond": "homeland",
+  "form": "history",
+  "motifs": [
+    "pirate",
+    "queen",
+    "exile",
+    "alliance"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Sayyida al-Hurra, governor of Tétouan, in Moroccan chronicles and Spanish captivity records, 16th century",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Fatima Mernissi, The Forgotten Queens of Islam, University of Minnesota Press, 1993",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Nabil Matar, Europe Through Arab Eyes, 1578–1727, Columbia University Press, 2009",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-153765-widow-song",
+    "cma-168757-bayajidda-daurama"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "阿拉伯语/西班牙语",
+  "original_language_en": "Arabic and Spanish",
+  "textual_witness": "赛义达是 16 世纪得土安总督，见于摩洛哥编年史与西班牙俘虏记录；她的海盗活动与婚姻细节有传说成分。",
+  "textual_witness_en": "Sayyida was a sixteenth-century governor of Tétouan, known from Moroccan chronicles and Spanish captivity records; details of her corsair activity and marriage are partly legendary.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "摩洛哥女人赛义达在丈夫死后统治得土安，嫁给摩洛哥苏丹，同时指挥海盗船队，跟西班牙和葡萄牙打了半辈子。",
+  "summary_en": "After her husband’s death, Sayyida al-Hurra governs Tétouan, marries the Moroccan sultan, and commands a corsair fleet, fighting Spain and Portugal for decades."
+}

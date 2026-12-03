@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-yennenga-riale",
+  "title_zh": "延嫩加与里亚莱",
+  "title_en": "Yennenga and Rialé",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 32,
+  "culture": "africa",
+  "country": "Burkina Faso",
+  "place": "莫西王国",
+  "place_en": "Mossi kingdoms",
+  "era": "medieval",
+  "year_label": "12 世纪口传",
+  "year_start": 1100,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "horse",
+    "hunter",
+    "flight",
+    "founding"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Yennenga and Rialé, Mossi founding legend, in oral tradition and Burkinabè national narrative",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Michel Izard, Le Yatenga précolonial, Karthala, 1985",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Mahir Şaul and Patrick Royer, West African Challenge to Empire, Ohio University Press, 2001",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-136656-sunjata-sogolon",
+    "cma-168757-bayajidda-daurama"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "莫西语",
+  "original_language_en": "Mooré",
+  "textual_witness": "延嫩加是莫西王国的建国传说人物，故事以口传与布基纳法索国家叙事流传；她与里亚莱的相遇、儿子的名字在不同版本中有差异。",
+  "textual_witness_en": "Yennenga is a founding figure of the Mossi kingdoms, transmitted orally and in Burkinabè national narrative; her meeting with Rialé and her son’s name vary between versions.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "莫西公主延嫩加是骑马的战士，父亲不让她结婚；她逃出王宫，遇见猎人里亚莱，生下儿子乌埃德拉奥戈，成了莫西王国的祖先。",
+  "summary_en": "Princess Yennenga is a mounted warrior; her father forbids her to marry, so she flees, meets the hunter Rialé, and bears a son, Ouédraogo, ancestor of the Mossi kingdoms."
+}

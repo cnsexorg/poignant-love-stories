@@ -1,0 +1,68 @@
+{
+  "id": "parting-war-janyl-myrza",
+  "title_zh": "贾内尔·米尔扎",
+  "title_en": "Janyl Myrza",
+  "door": "parting",
+  "collection": "war",
+  "collection_order": 12,
+  "culture": "caucasus-central-asia",
+  "country": "Kyrgyzstan",
+  "place": "天山",
+  "place_en": "Tian Shan",
+  "era": "early-modern",
+  "year_label": "口传史诗",
+  "year_start": 1700,
+  "bond": "homeland",
+  "form": "epic",
+  "motifs": [
+    "woman warrior",
+    "archer",
+    "fortress",
+    "farewell"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Janyl Myrza, Kyrgyz epic, in Kyrgyz oral epic collections",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Daniel Prior, The Semetey of Kenje Kara, 2006",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Thomas G. Winner, The Oral Art and Literature of the Kazakhs, 1958",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-154908-bamsi-beyrek",
+    "cma-95058-knight-panther"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "吉尔吉斯语",
+  "original_language_en": "Kyrgyz",
+  "textual_witness": "Janyl Myrza 以吉尔吉斯口传史诗流传，篇幅与结局因歌手而异；她是女性 warrior，但故事的核心是部落战争与离别。",
+  "textual_witness_en": "Janyl Myrza circulates as a Kyrgyz oral epic, with length and ending varying by singer; she is a woman warrior, but the story centres on tribal war and farewell.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "贾内尔·米尔扎女扮男装，带领部落抵抗入侵；她赢得战争，却失去丈夫和兄弟，最后把弓箭挂在墙上。",
+  "summary_en": "Janyl Myrza dresses as a man and leads her tribe against invaders; she wins the war but loses her husband and brothers, and finally hangs up her bow."
+}

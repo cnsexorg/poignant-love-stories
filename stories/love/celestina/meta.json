@@ -1,0 +1,76 @@
+{
+  "id": "love-forbidden-celestina",
+  "title_zh": "塞莱斯蒂娜",
+  "title_en": "Celestina",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 13,
+  "culture": "europe",
+  "country": "Spain",
+  "place": "萨拉曼卡",
+  "place_en": "Salamanca, Spain",
+  "era": "early-modern",
+  "year_label": "1499 / 1502",
+  "year_start": 1499,
+  "bond": "romantic",
+  "form": "drama",
+  "motifs": [
+    "go-between",
+    "garden",
+    "magic",
+    "tower"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Fernando de Rojas, Comedia de Calisto y Melibea, 1499; Tragicomedia de Calisto y Melibea, 1502, ed. Peter E. Russell, Clásicos Castalia, 1991",
+      "note": "本文以 1499 年十六幕本与 1502 年二十一幕本为骨架，情节细节依 Russell 校勘本。",
+      "note_en": "The 1499 sixteen-act version and the 1502 twenty-one-act version provide the structure; details follow Russell’s edition."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Stephen Gilman, The Spain of Fernando de Rojas: The Intellectual and Social Landscape of La Celestina, Princeton University Press, 1972",
+      "note": "用于分析 Rojas 的 converso 背景、萨拉曼卡的社会环境与文本的宗教压力。",
+      "note_en": "Used for Rojas’s converso background, the Salamanca setting, and the religious pressures in the text."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Dorothy S. Severin, Tragicomedy and Novelistic Discourse in Celestina, Cambridge University Press, 1989",
+      "note": "用于讨论体裁混合、对话体叙事与人物声音的独立性。",
+      "note_en": "Used for genre mixing, dialogic narrative, and the independence of character voices."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Biblioteca Virtual Miguel de Cervantes, Comedia de Calisto y Melibea, digital edition",
+      "url": "https://www.cervantesvirtual.com/obra/comedia-de-calisto-y-melibea-llamada-celestina/",
+      "note": "可对照的早期版本数字影像与书目信息。",
+      "note_en": "Digital images and bibliographical information for early editions."
+    }
+  ],
+  "image_ids": [
+    "cma-118253-paolo-francesca",
+    "cma-167673-othello-desdemona"
+  ],
+  "sensitivity": "content_note",
+  "content_note_zh": "作品包含情欲、欺骗、暴力与自杀，以概述处理，不引用露骨段落。",
+  "content_note_en": "The work includes desire, deception, violence, and suicide, summarized without explicit passages.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "西班牙语",
+  "original_language_en": "Spanish",
+  "textual_witness": "1499 年《Comedia》为十六幕，1502 年《Tragicomedia》扩为二十一幕；早期版本众多，本文以 Russell 校勘本为准。",
+  "textual_witness_en": "The 1499 Comedia has sixteen acts; the 1502 Tragicomedia expands to twenty-one. Early editions vary, and this retelling follows Russell’s edition.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "卡利斯托爱上梅利贝娅，老鸨塞莱斯蒂娜替他们牵线；金钱、欲望和阶级把一场私情推成三具尸体。",
+  "summary_en": "Calisto loves Melibea; the old go-between Celestina arranges the affair, and money, desire, and class turn a private passion into three corpses."
+}

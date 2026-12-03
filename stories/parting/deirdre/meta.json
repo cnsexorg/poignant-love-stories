@@ -1,0 +1,77 @@
+{
+  "id": "parting-elopement-deirdre",
+  "title_zh": "黛尔德丽的哀歌",
+  "title_en": "Deirdre of the Sorrows",
+  "door": "parting",
+  "collection": "elopement",
+  "collection_order": 12,
+  "culture": "europe",
+  "country": "Ireland",
+  "place": "爱尔兰·阿尔斯特",
+  "place_en": "Ulster, Ireland",
+  "era": "medieval",
+  "year_label": "约 9 世纪文本",
+  "year_start": 800,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "prophecy",
+    "exile",
+    "raven",
+    "chariot"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Longes mac nUislenn (The Exile of the Sons of Uisliu), tr. Vernam Hull, Modern Language Association, 1949; Irish text in CELT, University College Cork, T301012",
+      "url": "https://celt.ucc.ie/published/T301012/",
+      "note": "本文情节骨架、人物名与关键意象依此版本核对；CELT 提供爱尔兰语原文与校勘信息。",
+      "note_en": "Primary edition and translation used for plot, names, and key images; CELT supplies the Irish text and manuscript details."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Jeffrey Gantz (tr.), Early Irish Myths and Sagas, Penguin Classics, 1981",
+      "note": "用于核对阿尔斯特 cycle 的叙事顺序、geis（禁忌）与荣誉制度。",
+      "note_en": "Used for the Ulster Cycle sequence, the operation of geis, and the honour system."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "James MacKillop, A Dictionary of Celtic Mythology, Oxford University Press, 2004, s.v. “Deirdre”, “Longes mac nUislenn”",
+      "note": "用于确认文本留存、后世改编与 Deirdre 形象的变化。",
+      "note_en": "Used for textual transmission and later adaptations of Deirdre."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The Book of Leinster, Trinity College Dublin, MS 1339 (c. 1160), digitised by ISOS",
+      "url": "https://iso.ucc.ie/",
+      "note": "《伦斯特之书》是文本的重要中古写本见证；不对具体页面作直接引文。",
+      "note_en": "The Book of Leinster is a principal medieval witness; no direct quotation is made from a specific folio."
+    }
+  ],
+  "image_ids": [
+    "cma-132114-selkie",
+    "cma-160881-swan-maiden"
+  ],
+  "sensitivity": "content_note",
+  "content_note_zh": "故事包含预言、绑架、战争与自杀，以概述处理，不描写身体细节。",
+  "content_note_en": "The story includes prophecy, abduction, warfare, and suicide, summarized without physical detail.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "中古爱尔兰语",
+  "original_language_en": "Middle Irish",
+  "textual_witness": "首要文本为《Longes mac nUislenn》，现存于《伦斯特之书》等中古写本；本文以 Vernam Hull 校译本与 CELT 原文对照。",
+  "textual_witness_en": "The primary text is Longes mac nUislenn, preserved in the Book of Leinster and other medieval manuscripts; this retelling follows Vernam Hull’s edition and the CELT text.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "阿尔斯特王 Conchobar 把预言中“将带来灾祸”的女孩 Deirdre 养在身边，她却与 Naoise 私奔；王的承诺与报复把这段关系变成一场流亡。",
+  "summary_en": "Conchobar raises the prophesied Deirdre for himself, but she elopes with Naoise; the king’s promise and revenge turn their love into an exile."
+}

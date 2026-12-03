@@ -1,0 +1,68 @@
+{
+  "id": "parting-separation-phadaeng-nang-ai",
+  "title_zh": "帕登与娘艾",
+  "title_en": "Phadaeng and Nang Ai",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 17,
+  "culture": "southeast-asia",
+  "country": "Thailand",
+  "place": "依善·湄公河",
+  "place_en": "Isan, Mekong region",
+  "era": "medieval",
+  "year_label": "口传史诗，文本年代不详",
+  "year_start": 1500,
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "naga",
+    "rocket",
+    "war",
+    "ghost"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Phadaeng Nang Ai, Isan oral epic, performed in mo lam; summary and verse excerpts in Thai Literature: An Introduction, ed. Klaus Wenk, 1965",
+      "note": "本文以依善/老挝口传版本为骨架；不同歌手的唱本在人物动机与结尾上有差异。",
+      "note_en": "The Isan/Lao oral versions provide the structure; singers differ on motive and ending."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Charles F. Keyes, Finding Their Voice: Northeastern Villagers and the Thai State, Silkworm Books, 2014",
+      "note": "用于核对 mo lam 表演、依善地方身份与湄公河两岸的叙事流通。",
+      "note_en": "Used for mo lam performance, Isan local identity, and narrative circulation across the Mekong."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Srisakara Vallibhotama, Isan: History and Culture, Muang Boran, 1990 (in Thai)",
+      "note": "用于地方史与湄公河—依善文化地理；不把口头史诗当作单一“史实”。",
+      "note_en": "Used for local history and Mekong-Isan cultural geography; the oral epic is not treated as a single historical record."
+    }
+  ],
+  "image_ids": [
+    "cma-144893-khun-chang",
+    "cma-154789-khun-chang"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "故事包含战争、死亡与鬼魂，以史诗概述处理。",
+  "content_note_en": "The story includes war, death, and ghosts, summarized as epic.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "泰语/老挝语",
+  "original_language_en": "Thai and Lao",
+  "textual_witness": "故事以依善与老挝的 mo lam 唱本流传，20 世纪起被整理为泰文与英文摘要；不存在单一“定本”。",
+  "textual_witness_en": "The story circulated in mo lam performance texts in Isan and Laos and was collected into Thai and English summaries in the twentieth century; there is no single authorised text.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "人类王子帕登与娜迦王子同时爱上娘艾；一次狩猎、一场战争和一条湄公河，把三个人都变成了地方记忆里的鬼。",
+  "summary_en": "The human prince Phadaeng and a naga prince both love Nang Ai; a hunt, a war, and the Mekong turn all three into ghosts in local memory."
+}

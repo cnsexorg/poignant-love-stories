@@ -1,0 +1,68 @@
+{
+  "id": "love-first-sight-camaralzaman-badoura",
+  "title_zh": "卡马拉尔扎曼与巴杜拉",
+  "title_en": "Camaralzaman and Badoura",
+  "door": "love",
+  "collection": "first-sight",
+  "collection_order": 11,
+  "culture": "middle-east-persia",
+  "country": "Iraq/Iran",
+  "place": "《一千零一夜》的世界",
+  "place_en": "The world of the Arabian Nights",
+  "era": "medieval",
+  "year_label": "《一千零一夜》",
+  "year_start": 1200,
+  "bond": "romantic",
+  "form": "folktale",
+  "motifs": [
+    "dream",
+    "djinn",
+    "talisman",
+    "reunion"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "“Camaralzaman and Badoura”, The Arabian Nights, tr. Husain Haddawy, W. W. Norton, 1990",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Robert Irwin, The Arabian Nights: A Companion, Penguin, 1994",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Muhsin J. al-Musawi, The Islamic Context of The Thousand and One Nights, Columbia University Press, 2009",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "met-455041-layla-school",
+    "met-843752-layla-kalighat"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "阿拉伯语",
+  "original_language_en": "Arabic",
+  "textual_witness": "故事见于《一千零一夜》的多个抄本与布拉克/加尔各答印本，篇幅与插曲不同；本文依 Haddawy 的选译本。",
+  "textual_witness_en": "The story appears in several manuscripts and Bulaq/Calcutta editions of the Nights, with different lengths and episodes; this retelling follows Haddawy’s selected translation.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "王子卡马拉尔扎曼和公主巴杜拉在各自梦里见过对方；一个精灵把他们的画像互换，他们在现实里找梦里的脸，最后在海岛上重逢。",
+  "summary_en": "Prince Camaralzaman and Princess Badoura see each other in dreams; a jinni exchanges their portraits, and they search the waking world for the face they saw, meeting at last on an island."
+}

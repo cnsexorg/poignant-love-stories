@@ -1,0 +1,68 @@
+{
+  "id": "love-pursuit-phra-aphai-mani",
+  "title_zh": "帕阿派玛尼",
+  "title_en": "Phra Aphai Mani",
+  "door": "love",
+  "collection": "pursuit",
+  "collection_order": 18,
+  "culture": "southeast-asia",
+  "country": "Thailand",
+  "place": "泰国湾与马来半岛",
+  "place_en": "Gulf of Thailand and the Malay Peninsula",
+  "era": "modern",
+  "year_label": "1820s–1840s",
+  "year_start": 1820,
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "sea",
+    "flute",
+    "ogress",
+    "mermaid"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Sunthorn Phu, Phra Aphai Mani, 1820s–1840s; selected episodes tr. Prince Prem Purachatra, Thai Literature, 1960s",
+      "note": "本文以 Sunthorn Phu 的长诗为骨架，参考 Prince Prem Purachatra 的选译；不把民间改写当作原诗。",
+      "note_en": "The structure follows Sunthorn Phu’s poem with reference to Prince Prem Purachatra’s selected translation; folk adaptations are not treated as the original."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Klaus Wenk, Thai Literature: An Introduction, Kodansha, 1995",
+      "note": "用于核对 Sunthorn Phu 的时代、宫廷背景与 Phra Aphai Mani 的接受史。",
+      "note_en": "Used for Sunthorn Phu’s period, court background, and the reception of Phra Aphai Mani."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "David K. Wyatt, Thailand: A Short History, 2nd ed., Yale University Press, 2003",
+      "note": "用于核对拉玛三世时期的海洋贸易、马来半岛政治与泰国文学环境。",
+      "note_en": "Used for maritime trade, Malay Peninsula politics, and the literary environment under Rama III."
+    }
+  ],
+  "image_ids": [
+    "cma-144893-khun-chang",
+    "cma-154789-khun-chang"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "长诗包含海上暴力、囚禁与情感纠葛，以概述处理。",
+  "content_note_en": "The poem includes maritime violence, captivity, and complicated attachments, summarized without sensational detail.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "泰语",
+  "original_language_en": "Thai",
+  "textual_witness": "Sunthorn Phu 生前未完成全本；现存约三万行，抄本与印本在章节顺序和结尾上不同。本文依常见泰文校本与英译选段。",
+  "textual_witness_en": "Sunthorn Phu did not complete the poem in his lifetime; about 30,000 lines survive, and manuscripts and printed editions differ in chapter order and ending. This retelling follows the standard Thai edition and selected English translations.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "王子帕阿派玛尼不愿当国王，只带一支笛子出海；他被海上女妖囚禁，又与美人鱼、公主相遇，最后在儿子们的战争里看见自己的选择。",
+  "summary_en": "Prince Phra Aphai Mani refuses a throne and sails with a flute; captured by a sea ogress, loved by a mermaid and a princess, he finally sees his choices in his sons’ war."
+}

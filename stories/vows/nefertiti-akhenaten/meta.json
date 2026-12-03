@@ -1,0 +1,68 @@
+{
+  "id": "vows-companionship-nefertiti-akhenaten",
+  "title_zh": "纳芙蒂蒂与阿肯那顿",
+  "title_en": "Nefertiti and Akhenaten",
+  "door": "vows",
+  "collection": "companionship",
+  "collection_order": 15,
+  "culture": "africa",
+  "country": "Egypt",
+  "place": "阿马尔那",
+  "place_en": "Amarna, Egypt",
+  "era": "ancient",
+  "year_label": "公元前 14 世纪",
+  "year_start": -1350,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "sun",
+    "city",
+    "revolution",
+    "couple"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Amarna Letters and boundary stelae of Akhenaten, 14th century BCE, in William J. Murnane, Texts from the Amarna Period in Egypt, 1995",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Joyce Tyldesley, Nefertiti: Egypt’s Sun Queen, Viking, 1998",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Barry Kemp, The City of Akhenaten and Nefertiti: Amarna and Its People, Thames & Hudson, 2012",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-148794-antony-cleopatra-wedding",
+    "cma-124945-antony-cleopatra-first-meeting"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "古埃及语",
+  "original_language_en": "Ancient Egyptian",
+  "textual_witness": "关于纳芙蒂蒂与阿肯那顿的记载主要来自阿马尔那的碑铭、浮雕与信件；她的出身、共治程度与死因仍有争议。",
+  "textual_witness_en": "Evidence for Nefertiti and Akhenaten comes mainly from Amarna stelae, reliefs, and letters; her origins, degree of co-rule, and death remain disputed.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "阿肯那顿推行太阳神改革，纳芙蒂蒂站在他身边，出现在神庙浮雕和边界碑上；他们一起建了一座新都城，也一起失去了它。",
+  "summary_en": "Akhenaten reforms Egypt around the sun disk, and Nefertiti stands beside him in temple reliefs and boundary stelae; together they build a new capital and together lose it."
+}

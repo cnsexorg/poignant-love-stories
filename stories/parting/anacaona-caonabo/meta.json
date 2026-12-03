@@ -1,0 +1,68 @@
+{
+  "id": "parting-war-anacaona-caonabo",
+  "title_zh": "阿纳卡奥娜与卡奥纳博",
+  "title_en": "Anacaona and Caonabo",
+  "door": "parting",
+  "collection": "war",
+  "collection_order": 13,
+  "culture": "caribbean",
+  "country": "Haiti/Dominican Republic",
+  "place": "伊斯帕尼奥拉岛",
+  "place_en": "Hispaniola",
+  "era": "early-modern",
+  "year_label": "15 世纪末",
+  "year_start": 1490,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "queen",
+    "gold",
+    "resistance",
+    "execution"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Anacaona and Caonabo, in Bartolomé de las Casas, Historia de las Indias, 16th century",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Ramón Pané, Relación acerca de las antigüedades de los indios, 1498",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Ida Altman, Life and Society in the Early Spanish Caribbean, University of Virginia Press, 2021",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-2019-wide-sargasso",
+    "cma-148794-antony-cleopatra-wedding"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "泰诺语/西班牙语",
+  "original_language_en": "Taíno and Spanish",
+  "textual_witness": "故事主要见于西班牙殖民者与传教士的记载，泰诺人自己的文字记录没有留存；Anacaona 的形象因此带有殖民叙述的过滤。",
+  "textual_witness_en": "The story survives mainly in Spanish colonial and missionary accounts; no Taíno written record survives, so Anacaona’s image is filtered through colonial narration.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "泰诺女王阿纳卡奥娜嫁给酋长卡奥纳博；西班牙人抓走丈夫，她在岛上继续抵抗，最后被诱骗、绞死。",
+  "summary_en": "Taíno queen Anacaona marries chief Caonabo; the Spanish seize her husband, she continues the resistance, and is finally lured into a trap and hanged."
+}

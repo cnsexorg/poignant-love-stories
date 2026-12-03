@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-bijan-manijeh",
+  "title_zh": "比詹与玛尼杰",
+  "title_en": "Bijan and Manijeh",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 25,
+  "culture": "middle-east-persia",
+  "country": "Iran",
+  "place": "波斯",
+  "place_en": "Persia",
+  "era": "medieval",
+  "year_label": "《列王纪》，约 1010",
+  "year_start": 1010,
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "princess",
+    "well",
+    "boar",
+    "rescue"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Abolqasem Ferdowsi, Shahnameh, tr. Dick Davis, Penguin Classics, 2006",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Olga M. Davidson, Poet and Hero in the Persian Book of Kings, Cornell University Press, 1994",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Ehsan Yarshater, “Bijan and Manijeh”, Encyclopaedia Iranica",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "met-455041-layla-school",
+    "cma-135708-antar-abla"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "波斯语",
+  "original_language_en": "Persian",
+  "textual_witness": "故事见于菲尔多西《列王纪》，属于伊朗民族史诗中的爱情插曲；不同抄本在细节上有差异。",
+  "textual_witness_en": "The story appears in Ferdowsi’s Shahnameh as a love episode within the national epic; manuscripts differ in detail.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "波斯英雄比詹误入敌国花园，爱上公主玛尼杰；他被扔进井里，公主每天给他送饭，直到伊朗军队来救。",
+  "summary_en": "The Persian hero Bijan enters an enemy garden, loves Princess Manijeh, is thrown into a well, and she feeds him daily until the Iranian army comes."
+}

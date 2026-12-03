@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-oya-shango",
+  "title_zh": "奥雅与尚戈",
+  "title_en": "Oya and Shango",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 24,
+  "culture": "africa",
+  "country": "Nigeria",
+  "place": "约鲁巴兰",
+  "place_en": "Yorubaland",
+  "era": "medieval",
+  "year_label": "口传 orisa 故事",
+  "year_start": 1300,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "storm",
+    "lightning",
+    "river",
+    "fire"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Oya and Shango, Yoruba orisa tradition, in John S. Mbiti, African Religions and Philosophy, 1969",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Jacob Olupona, City of 201 Gods: Ilé-Ifè in Time, Space, and the Imagination, University of California Press, 2011",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Oyekan Owomoyela, Yoruba Proverbs, University of Nebraska Press, 2005",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-168757-bayajidda-daurama",
+    "cma-153765-widow-song"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "约鲁巴语",
+  "original_language_en": "Yoruba",
+  "textual_witness": "故事以约鲁巴口传、 praise poetry 与 19–20 世纪记录流传；Oya 与 Shango 的关系在不同城邦中有不同版本。",
+  "textual_witness_en": "The story circulated in Yoruba oral tradition, praise poetry, and nineteenth–twentieth-century records; Oya and Shango’s relationship differs between city-states.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "风暴女神奥雅爱上雷神尚戈；一个管闪电，一个管旋风，他们的婚姻像暴风雨，猛烈、短暂、无法分开。",
+  "summary_en": "Oya, orisa of the storm, loves Shango, orisa of thunder; one rules lightning, the other the whirlwind, and their marriage is like a storm: violent, brief, inseparable."
+}

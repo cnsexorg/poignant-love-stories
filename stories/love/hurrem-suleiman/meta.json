@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-hurrem-suleiman",
+  "title_zh": "许蕾姆与苏莱曼",
+  "title_en": "Hurrem and Suleiman",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 35,
+  "culture": "middle-east-persia",
+  "country": "Turkey/Ukraine",
+  "place": "伊斯坦布尔",
+  "place_en": "Istanbul",
+  "era": "early-modern",
+  "year_label": "1520–1558",
+  "year_start": 1520,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "harem",
+    "letters",
+    "marriage",
+    "power"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Ottoman court chronicles and the letters of Hurrem Sultan, 16th century",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Leslie P. Peirce, The Imperial Harem, Oxford University Press, 1993",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Galina Yermolenko, Roxolana in European Literature, History and Culture, Ashgate, 2010",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-135708-antar-abla",
+    "met-455041-layla-school"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "奥斯曼土耳其语/鲁塞尼亚语",
+  "original_language_en": "Ottoman Turkish and Ruthenian",
+  "textual_witness": "许蕾姆是乌克兰裔，被鞑靼人掳卖入奥斯曼后宫；她与苏莱曼的婚姻、书信与慈善事业有史料依据，但“女巫”“干政”等说法多来自欧洲传闻。",
+  "textual_witness_en": "Hurrem was Ukrainian-born, captured by Tatars and sold into the Ottoman harem; her marriage to Suleiman, letters, and charities are documented, but “witch” and “meddling” claims come largely from European rumour.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "乌克兰女孩被卖进奥斯曼后宫，成为苏莱曼的宠妃，后来正式结婚；她不再只是“妃子”，而是苏丹的政治伙伴。",
+  "summary_en": "A Ukrainian girl sold into the Ottoman harem becomes Suleiman’s favourite and later his legal wife; she is no longer only a concubine but a political partner."
+}

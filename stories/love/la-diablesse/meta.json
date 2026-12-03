@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-la-diablesse",
+  "title_zh": "拉·迪亚布莱斯",
+  "title_en": "La Diablesse",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 23,
+  "culture": "caribbean",
+  "country": "Trinidad and Tobago",
+  "place": "特立尼达",
+  "place_en": "Trinidad",
+  "era": "early-modern",
+  "year_label": "口传民间故事",
+  "year_start": 1800,
+  "bond": "romantic",
+  "form": "folktale",
+  "motifs": [
+    "hoof",
+    "hat",
+    "forest",
+    "warning"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "La Diablesse, Trinidadian folk tale, in collected Caribbean folklore",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "J. D. Elder, The Folklore of Trinidad and Tobago, 1960s",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Kenneth Ramchand, The West Indian Novel and Its Background, 1970",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-2019-wide-sargasso",
+    "cma-168759-bayajidda-daurama"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "英语/法语克里奥尔语",
+  "original_language_en": "English and French Creole",
+  "textual_witness": "故事以特立尼达和多巴哥口传流传，没有单一写本；La Diablesse 的形象在不同社区中有不同细节。",
+  "textual_witness_en": "The story circulated orally in Trinidad and Tobago with no single manuscript; La Diablesse’s image differs in detail between communities.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "一个穿长裙、戴大帽子的美女在夜里引诱男人走进森林；她的裙下只有一只脚，另一只是牛蹄。",
+  "summary_en": "A beautiful woman in a long dress and wide hat lures men into the forest at night; under the dress she has one human foot and one cow hoof."
+}

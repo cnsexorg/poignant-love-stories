@@ -1,0 +1,68 @@
+{
+  "id": "parting-war-trong-thuy-my-chau",
+  "title_zh": "仲始与媚珠",
+  "title_en": "Trọng Thủy and Mỵ Châu",
+  "door": "parting",
+  "collection": "war",
+  "collection_order": 11,
+  "culture": "southeast-asia",
+  "country": "Vietnam",
+  "place": "古螺城",
+  "place_en": "Cổ Loa, Vietnam",
+  "era": "ancient",
+  "year_label": "传说背景公元前 3 世纪",
+  "year_start": -300,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "crossbow",
+    "citadel",
+    "feathers",
+    "well"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Đại Việt sử ký toàn thư (Complete Annals of Đại Việt), 15th century, Đại Việt section on An Dương Vương",
+      "note": "本文以 15 世纪官修史书的叙述为骨架；更早的《Lĩnh Nam chích quái》保存了神话细节。",
+      "note_en": "The fifteenth-century official annals provide the structure; the earlier Lĩnh Nam chích quái preserves the mythic details."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Lĩnh Nam chích quái (Selected Tales of Lĩnh Nam), 14th–15th century, tale of An Dương Vương",
+      "note": "用于核对神弩、龟神与媚珠传说的神话层。",
+      "note_en": "Used for the mythic layer of the magic crossbow, the turtle god, and Mỵ Châu."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Keith Weller Taylor, The Birth of Vietnam, University of California Press, 1983",
+      "note": "用于核对 Âu Lạc、Cổ Loa 与赵佗南越国的历史背景；传说与史实须分开。",
+      "note_en": "Used for the historical setting of Âu Lạc, Cổ Loa, and Zhao Tuo’s Nanyue; legend and history are kept distinct."
+    }
+  ],
+  "image_ids": [
+    "cma-160456-tale-of-kieu",
+    "cma-155586-tale-of-kieu"
+  ],
+  "sensitivity": "content_note",
+  "content_note_zh": "故事包含战争、背叛与处决，以概述处理。",
+  "content_note_en": "The story includes war, betrayal, and execution, summarized without graphic detail.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "越南语/汉文",
+  "original_language_en": "Vietnamese and Classical Chinese",
+  "textual_witness": "故事见于《Lĩnh Nam chích quái》与《Đại Việt sử ký toàn thư》；本文区分 14–15 世纪文本的神话叙述与 archaeology 可见的 Cổ Loa 城址。",
+  "textual_witness_en": "The story appears in the Lĩnh Nam chích quái and the Đại Việt sử ký toàn thư; this retelling distinguishes the fourteenth–fifteenth-century mythic narrative from the archaeology of Cổ Loa.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "安阳王有神弩，赵佗派儿子仲始来求婚；仲始偷换神弩，战争爆发，媚珠在逃亡路上撒下羽毛，父亲杀了她，仲始跳井。",
+  "summary_en": "King An Dương has a magic crossbow; Zhao Tuo sends his son Trọng Thủy to marry Mỵ Châu; the crossbow is swapped, war breaks out, Mỵ Châu leaves a feather trail, her father kills her, and Trọng Thủy drowns himself."
+}

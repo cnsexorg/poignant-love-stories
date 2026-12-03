@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-xquic",
+  "title_zh": "血姑娘与英雄双生子",
+  "title_en": "Lady Blood and the Hero Twins",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 14,
+  "culture": "americas",
+  "country": "Guatemala",
+  "place": "基切高地",
+  "place_en": "K’iche’ highlands, Guatemala",
+  "era": "medieval",
+  "year_label": "16 世纪文字记录",
+  "year_start": 1550,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "skull",
+    "tree",
+    "underworld",
+    "birth"
+  ],
+  "source_type": "myth",
+  "sources": [
+    {
+      "type": "myth",
+      "primary": true,
+      "citation": "Popol Vuh, tr. Dennis Tedlock, Simon & Schuster, 1985; revised ed. 1996",
+      "note": "本文的主要英文译本；Xquic 的故事依 Tedlock 的分节与对话。",
+      "note_en": "The main English translation; the Xquic episode follows Tedlock’s sections and dialogue."
+    },
+    {
+      "type": "myth",
+      "primary": false,
+      "citation": "Allen J. Christenson (tr.), Popol Vuh: The Sacred Book of the Maya, University of Oklahoma Press, 2003",
+      "note": "用于对照基切语原文、殖民时期抄本与 Ximénez 的转录。",
+      "note_en": "Used to compare the K’iche’ text, the colonial manuscript, and Ximénez’s transcription."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Robert M. Carmack, The Quiché Mayas of Utatlán: The Evolution of a Highland Guatemala Kingdom, University of Oklahoma Press, 1981",
+      "note": "用于核对基切政治结构、高地主城与文本的历史背景。",
+      "note_en": "Used for K’iche’ political structure, the highland capital, and the historical setting of the text."
+    }
+  ],
+  "image_ids": [
+    "cma-168750-moon-rabbit",
+    "cma-168752-sunjata-balla"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "故事涉及死亡、斩首与代孕式受孕，以神话概述处理。",
+  "content_note_en": "The story involves death, decapitation, and a miraculous conception, summarized as myth.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "基切语",
+  "original_language_en": "K’iche’ Maya",
+  "textual_witness": "《Popol Vuh》原以基切语字母文本记录于 16 世纪，18 世纪初被 Ximénez 抄录；原始插图本已失传。",
+  "textual_witness_en": "The Popol Vuh was written in alphabetic K’iche’ in the sixteenth century and copied by Ximénez in the early eighteenth; the original illustrated book is lost.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "冥界领主的女儿血姑娘在葫芦树下遇见一颗头骨，因此怀孕，被父亲判处献祭；她靠说话活下来，生下后来打败冥界的双生子。",
+  "summary_en": "Lady Blood, daughter of a lord of the underworld, meets a skull under a calabash tree and conceives; sentenced to sacrifice, she talks her way out and gives birth to the twins who defeat the underworld."
+}

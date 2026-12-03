@@ -1,0 +1,68 @@
+{
+  "id": "parting-separation-florante-laura",
+  "title_zh": "弗洛兰特与劳拉",
+  "title_en": "Florante and Laura",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 19,
+  "culture": "southeast-asia",
+  "country": "Philippines",
+  "place": "阿尔巴尼亚（文学设定）",
+  "place_en": "Albania (literary setting)",
+  "era": "modern",
+  "year_label": "1838",
+  "year_start": 1838,
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": [
+    "prison",
+    "lyre",
+    "usurper",
+    "war"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Francisco Balagtas, Florante at Laura, 1838; critical ed. Bienvenido Lumbera, Ateneo de Manila University Press, 1973",
+      "note": "本文以 Lumbera 校勘本为文本依据；情节细节依 1838 年初版。",
+      "note_en": "The main text is Lumbera’s critical edition; plot details follow the 1838 first edition."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Bienvenido Lumbera, Tagalog Poetry 1570–1898: Tradition and Influences in Its Development, Ateneo de Manila University Press, 1986",
+      "note": "用于核对 awit 格律、Tagalog 诗歌传统与 Balagtas 的时代。",
+      "note_en": "Used for awit metre, Tagalog poetic tradition, and Balagtas’s period."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Soledad S. Reyes, “Florante at Laura: The Text and Its Contexts”, Philippine Studies, 1988",
+      "note": "用于讨论作品的寓言读法、殖民审查与“Kay Selya”献词。",
+      "note_en": "Used for allegorical readings, colonial censorship, and the “Kay Selya” dedication."
+    }
+  ],
+  "image_ids": [
+    "lumad-kulintang-darangen",
+    "cma-1916-darangen"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "作品包含战争、囚禁、篡位与处决威胁，以情节概述处理。",
+  "content_note_en": "The work includes war, imprisonment, usurpation, and threats of execution, summarized as plot.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "他加禄语",
+  "original_language_en": "Tagalog",
+  "textual_witness": "1838 年初版以 awit 体印行；后世版本众多，部分段落被殖民审查删改。本文依 Lumbera 校勘本。",
+  "textual_witness_en": "The 1838 first edition was printed in awit form; later editions vary, and some passages were altered by colonial censorship. This retelling follows Lumbera’s edition.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "阿尔巴尼亚公爵之子弗洛兰特被篡位者投入牢狱，在森林里遇见穆斯林王子阿拉丁；两个“敌人”交换故事，最后一起回去救出劳拉。",
+  "summary_en": "Florante, son of the Duke of Albania, is imprisoned by a usurper and meets the Muslim prince Aladin in the forest; the two “enemies” exchange stories and return to save Laura."
+}

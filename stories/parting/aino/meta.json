@@ -1,0 +1,70 @@
+{
+  "id": "parting-separation-aino",
+  "title_zh": "艾诺沉入水底",
+  "title_en": "Aino beneath the Water",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 14,
+  "culture": "europe",
+  "country": "Finland",
+  "place": "芬兰·卡累利阿",
+  "place_en": "Karelia, Finland",
+  "era": "medieval",
+  "year_label": "口传诗歌，1835/1849 编成",
+  "year_start": 1835,
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": [
+    "water",
+    "arranged marriage",
+    "fish",
+    "lament"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Elias Lönnrot, The Kalevala, tr. John Martin Crawford, Rune III–V, Standard Ebooks",
+      "url": "https://standardebooks.org/ebooks/elias-lonnrot/the-kalevala/john-martin-crawford/text/chapter-4",
+      "note": "Aino 故事的主要英文文本；本文依 Rune III–V 的情节顺序，不用后世改写补足空白。",
+      "note_en": "The main English text for the Aino episode; the retelling follows Runes III–V and does not fill gaps from later adaptations."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Keith Bosley (tr.), The Kalevala, Oxford World’s Classics, 1989",
+      "note": "现代英译本与导言；用于核对 Lönnrot 编纂过程与不同 rune 版本的差异。",
+      "note_en": "Modern translation and introduction used for Lönnrot’s compilation and variants between runes."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Finnish Literature Society (SKS), Kalevala and the oral poetry archive",
+      "url": "https://www.finlit.fi/en/kalevala",
+      "note": "芬兰文学协会的史诗与口传档案说明；用于确认材料来自卡累利阿与芬兰东部口传。",
+      "note_en": "The Finnish Literature Society’s account of the epic and its oral archives; used for the Karelian and eastern Finnish provenance."
+    }
+  ],
+  "image_ids": [
+    "cma-129875-selkie",
+    "cma-132114-selkie"
+  ],
+  "sensitivity": "content_note",
+  "content_note_zh": "故事包含被迫婚约与溺水，以概述处理。",
+  "content_note_en": "The story includes forced betrothal and drowning, summarized without physical detail.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "芬兰语/卡累利阿语",
+  "original_language_en": "Finnish and Karelian",
+  "textual_witness": "Aino 的故事见于《卡勒瓦拉》第 3–5 章；Lönnrot 依据多首口传 rune 编纂，不同地区版本在细节上并不一致。",
+  "textual_witness_en": "The Aino episode appears in Runes III–V of the Kalevala; Lönnrot compiled it from multiple oral runes, and regional versions differ in detail.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "约卡海宁在歌唱比赛中输给 Väinämöinen，把妹妹 Aino 许给他；Aino 拒绝这桩交易，走向水边，最后沉入湖底。",
+  "summary_en": "Joukahainen loses a singing contest to Väinämöinen and promises his sister Aino in marriage; Aino refuses the bargain, walks to the water, and disappears."
+}

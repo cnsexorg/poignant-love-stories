@@ -1,0 +1,69 @@
+{
+  "id": "love-pursuit-roro-jonggrang",
+  "title_zh": "罗罗·琼格朗与一千座神庙",
+  "title_en": "Roro Jonggrang and the Thousand Temples",
+  "door": "love",
+  "collection": "pursuit",
+  "collection_order": 17,
+  "culture": "southeast-asia",
+  "country": "Indonesia",
+  "place": "中爪哇·普兰巴南",
+  "place_en": "Prambanan, Central Java",
+  "era": "medieval",
+  "year_label": "口传传说，神庙约 9 世纪",
+  "year_start": 850,
+  "bond": "romantic",
+  "form": "folktale",
+  "motifs": [
+    "temple",
+    "night",
+    "rooster",
+    "statue"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Roro Jonggrang, Javanese oral legend, in Folk Tales from Indonesia, ed. Jan Knappert, 1980",
+      "note": "本文依中爪哇最流行的口传版本；不同版本对 Bandung Bondowoso 的出身与结局有差异。",
+      "note_en": "This retelling follows the most widespread Central Javanese oral version; versions differ on Bandung Bondowoso’s origins and ending."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "UNESCO World Heritage Centre, Prambanan Temple Compounds, no. 642",
+      "url": "https://whc.unesco.org/en/list/642/",
+      "note": "用于核对普兰巴南的建筑年代、湿婆神庙群与考古背景；传说数字与遗址实际数量并不一致。",
+      "note_en": "Used for Prambanan’s date, Shiva temple complex, and archaeology; the legendary number does not match the actual count of structures."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Roy E. Jordaan, “The Prambanan Temple Complex: A Reappraisal”, Bijdragen tot de Taal-, Land- en Volkenkunde, 1993",
+      "note": "用于讨论神庙群的建造、修复与 9 世纪爪哇政治。",
+      "note_en": "Used for the construction, restoration, and ninth-century Javanese politics of the temple complex."
+    }
+  ],
+  "image_ids": [
+    "rietberg-204-panji",
+    "cma-1917-panji"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "爪哇语",
+  "original_language_en": "Javanese",
+  "textual_witness": "故事以爪哇口传与后世儿童读物、旅游叙事流传；普兰巴南的碑铭与考古材料不含“罗罗·琼格朗”完整故事。",
+  "textual_witness_en": "The story circulated in Javanese oral tradition and later children’s and tourism literature; Prambanan’s inscriptions and archaeology do not contain the full Roro Jonggrang narrative.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "Bandung Bondowoso 一夜建成千座神庙，罗罗·琼格朗让全村的鸡提前打鸣；天亮时，他把她变成了第一千座雕像。",
+  "summary_en": "Bandung Bondowoso builds a thousand temples in one night; Roro Jonggrang makes every rooster crow early, and at dawn he turns her into the thousandth statue."
+}

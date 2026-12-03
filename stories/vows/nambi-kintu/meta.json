@@ -1,0 +1,68 @@
+{
+  "id": "vows-wedding-nambi-kintu",
+  "title_zh": "南比与金图",
+  "title_en": "Nambi and Kintu",
+  "door": "vows",
+  "collection": "wedding",
+  "collection_order": 13,
+  "culture": "africa",
+  "country": "Uganda",
+  "place": "布干达",
+  "place_en": "Buganda",
+  "era": "medieval",
+  "year_label": "口传创世故事",
+  "year_start": 1300,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "sky",
+    "cow",
+    "test",
+    "return"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Nambi and Kintu, Buganda creation story, in John S. Mbiti, African Religions and Philosophy, 1969",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Jan Vansina, Oral Tradition as History, University of Wisconsin Press, 1985",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Godfrey Mwakikagile, Uganda: A Nation in Transition, 2010",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-168757-bayajidda-daurama",
+    "cma-168759-bayajidda-daurama"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "卢干达语",
+  "original_language_en": "Luganda",
+  "textual_witness": "故事以布干达口传与 19–20 世纪记录流传；Nambi 的父亲 Ggulu 在不同版本中是天空之神或国王。",
+  "textual_witness_en": "The story circulated in Buganda oral tradition and nineteenth–twentieth-century records; Nambi’s father Ggulu is variously the sky god or a king.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "天空之女南比爱上地上男人金图，带他回天上见父亲；父亲用一系列测试证明他配得上她，最后放他们带着一头牛回到人间。",
+  "summary_en": "Nambi, daughter of the sky, loves the earth man Kintu and takes him to meet her father; a series of tests proves his worth, and they return to earth with a cow."
+}

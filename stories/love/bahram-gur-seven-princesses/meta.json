@@ -1,0 +1,68 @@
+{
+  "id": "love-secret-love-bahram-gur-seven-princesses",
+  "title_zh": "巴赫拉姆·古尔与七位公主",
+  "title_en": "Bahram Gur and the Seven Princesses",
+  "door": "love",
+  "collection": "secret-love",
+  "collection_order": 16,
+  "culture": "middle-east-persia",
+  "country": "Iran",
+  "place": "波斯",
+  "place_en": "Persia",
+  "era": "medieval",
+  "year_label": "《七美人》，12 世纪",
+  "year_start": 1197,
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": [
+    "seven domes",
+    "colours",
+    "stories",
+    "king"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Nizami Ganjavi, Haft Paykar (Seven Beauties), 1197",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Julie Scott Meisami, Medieval Persian Court Poetry, Princeton University Press, 1987",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Dick Davis, Panthea’s Children: Hellenism in Byzantium, 1992",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "met-843752-layla-kalighat",
+    "cma-135708-antar-abla"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "波斯语",
+  "original_language_en": "Persian",
+  "textual_witness": "故事见于尼扎米《七美人》；七位公主来自不同地区，七个穹顶对应七种颜色与七星，是文学构造，不是历史记录。",
+  "textual_witness_en": "The story appears in Nizami’s Haft Paykar; the seven princesses from different regions and the seven domes with seven colours and planets are literary constructions, not historical record.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "萨珊国王巴赫拉姆建了七座彩色的穹顶，每个穹顶住一位来自不同地方的公主；他每晚去一座，听一个故事，七天一轮。",
+  "summary_en": "The Sasanian king Bahram builds seven coloured domes, each housing a princess from a different land; he visits one each night, hears a story, and the week begins again."
+}

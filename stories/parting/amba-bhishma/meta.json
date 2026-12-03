@@ -1,0 +1,68 @@
+{
+  "id": "parting-war-amba-bhishma",
+  "title_zh": "安巴与毗湿摩",
+  "title_en": "Amba and Bhishma",
+  "door": "parting",
+  "collection": "war",
+  "collection_order": 15,
+  "culture": "south-asia",
+  "country": "India",
+  "place": "俱卢族",
+  "place_en": "Kuru kingdom",
+  "era": "ancient",
+  "year_label": "《摩诃婆罗多》",
+  "year_start": -400,
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "abduction",
+    "refusal",
+    "revenge",
+    "rebirth"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "The Mahabharata, Book 1 and Book 5, Amba and Bhishma episodes",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "J. A. B. van Buitenen, The Mahabharata, 1973",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Wendy Doniger, The Hindus, 2009",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "met-72821-rama-rumal",
+    "met-37955-rama-hermitage"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "梵语",
+  "original_language_en": "Sanskrit",
+  "textual_witness": "故事横跨《摩诃婆罗多》初篇与战争篇；Amba 的复仇、转世与最终导致 Bhishma 之死的细节在不同文本中有差异。",
+  "textual_witness_en": "The story spans the Adi and Udyoga/ Bhishma Parvas of the Mahabharata; Amba’s revenge, rebirth, and role in Bhishma’s death vary between texts.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "毗湿摩为弟弟抢亲，抢来的安巴已经爱上别人；她被退婚后无处可去，发誓要杀死毗湿摩，最后转世为战士，在战场上站在他对面。",
+  "summary_en": "Bhishma abducts brides for his brother; one of them, Amba, already loves another man. Rejected by both, she vows to kill Bhishma and returns as a warrior on the opposite side of the war."
+}

@@ -1,0 +1,68 @@
+{
+  "id": "vows-companionship-ixchel-itzamna",
+  "title_zh": "伊希切尔与伊察姆纳",
+  "title_en": "Ixchel and Itzamna",
+  "door": "vows",
+  "collection": "companionship",
+  "collection_order": 17,
+  "culture": "americas",
+  "country": "Mexico/Guatemala",
+  "place": "玛雅世界",
+  "place_en": "Maya world",
+  "era": "medieval",
+  "year_label": "玛雅口传与抄本",
+  "year_start": 1000,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "moon",
+    "medicine",
+    "weaving",
+    "rain"
+  ],
+  "source_type": "myth",
+  "sources": [
+    {
+      "type": "myth",
+      "primary": true,
+      "citation": "Ixchel and Itzamna, Maya tradition, in the Dresden Codex and colonial Yucatec sources",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Michael D. Coe, The Maya, Thames & Hudson, 2011",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Merideth Paxton, The Cosmos of the Yucatec Maya, University of Oklahoma Press, 2001",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-168750-moon-rabbit",
+    "cma-117338-pink-dolphin"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "玛雅语",
+  "original_language_en": "Maya",
+  "textual_witness": "Ixchel 与 Itzamna 的形象见于玛雅抄本、殖民时期尤卡坦文献与口传；两人的关系在不同城邦传统中不完全一致。",
+  "textual_witness_en": "Ixchel and Itzamna appear in Maya codices, colonial Yucatec sources, and oral tradition; their relationship differs between city-state traditions.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "月亮女神伊希切尔与太阳神伊察姆纳是夫妻，也是同事；她管医药、织布和生育，他管文字、时间和雨，两个人在天上各忙各的。",
+  "summary_en": "The moon goddess Ixchel and the sun god Itzamna are spouses and colleagues; she rules medicine, weaving, and childbirth, he writing, time, and rain, and each is busy in the sky."
+}

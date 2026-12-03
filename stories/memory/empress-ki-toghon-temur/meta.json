@@ -1,0 +1,68 @@
+{
+  "id": "memory-legend-empress-ki-toghon-temur",
+  "title_zh": "奇皇后与元顺帝",
+  "title_en": "Empress Ki and Toghon Temur",
+  "door": "memory",
+  "collection": "legend",
+  "collection_order": 17,
+  "culture": "east-asia",
+  "country": "Korea/China",
+  "place": "大都",
+  "place_en": "Dadu (Beijing)",
+  "era": "medieval",
+  "year_label": "14 世纪",
+  "year_start": 1330,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "tribute",
+    "palace",
+    "empire",
+    "exile"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "History of Yuan (Yuanshi), “Biography of Empress Ki”, 14th century",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "David M. Robinson, Empire’s Twilight: Northeast Asia under the Mongols, Harvard University Press, 2009",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Morris Rossabi, Khubilai Khan: His Life and Times, University of California Press, 1988",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-155586-tale-of-kieu",
+    "cma-160456-tale-of-kieu"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "汉语/蒙古语/朝鲜语",
+  "original_language_en": "Chinese, Mongolian, Korean",
+  "textual_witness": "奇氏的生平见于《元史》与高丽史料；她从贡女到皇后的经历有明确记载，但与顺帝的感情细节多来自后世叙述。",
+  "textual_witness_en": "Empress Ki’s life appears in the Yuanshi and Korean sources; her rise from tribute woman to empress is documented, but emotional details with Toghon Temur come largely from later narratives.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "高丽贡女奇氏被送入元朝宫廷，从宫女做到皇后；元朝灭亡时，她跟着顺帝逃到草原，死在路上。",
+  "summary_en": "Ki, a tribute woman from Goryeo, enters the Yuan palace, rises from maid to empress, and when the dynasty falls flees with Toghon Temur to the steppe, dying on the way."
+}

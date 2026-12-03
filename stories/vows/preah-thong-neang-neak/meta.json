@@ -1,0 +1,68 @@
+{
+  "id": "vows-wedding-preah-thong-neang-neak",
+  "title_zh": "混填与柳叶",
+  "title_en": "Preah Thong and Neang Neak",
+  "door": "vows",
+  "collection": "wedding",
+  "collection_order": 12,
+  "culture": "southeast-asia",
+  "country": "Cambodia",
+  "place": "湄公河三角洲",
+  "place_en": "Mekong Delta",
+  "era": "ancient",
+  "year_label": "扶南建国传说，1 世纪",
+  "year_start": 50,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "naga",
+    "sea",
+    "marriage",
+    "land"
+  ],
+  "source_type": "myth",
+  "sources": [
+    {
+      "type": "myth",
+      "primary": true,
+      "citation": "Cambodian founding legend of Preah Thong and Neang Neak, as summarized in David Chandler, A History of Cambodia, 4th ed., Westview Press, 2008",
+      "note": "本文依柬埔寨口传与史书转述的建国故事；中国史籍中的“混填—柳叶”是另一条平行记载。",
+      "note_en": "This retelling follows the Cambodian oral and chronicle version of the founding story; the Chinese “Huntian–Liuye” account is a parallel record."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Zhou Daguan, The Customs of Cambodia (1296–1297), tr. Michael Smithies, Siam Society, 2001",
+      "note": "用于核对吴哥时期的柬埔寨社会与“naga 公主”王室起源观念；周达观未直接讲述该传说。",
+      "note_en": "Used for Angkorian society and the royal origin myth of the naga princess; Zhou Daguan does not narrate the legend directly."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Michael Vickery, Society, Economics, and Politics in Pre-Angkor Cambodia: The 7th–8th Centuries, Centre for East Asian Cultural Studies, 1998",
+      "note": "用于核对扶南、真腊与湄公河三角洲的早期历史背景。",
+      "note_en": "Used for the early history of Funan, Chenla, and the Mekong Delta."
+    }
+  ],
+  "image_ids": [
+    "cma-151003-tum-teav",
+    "cma-143463-tum-teav"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "高棉语",
+  "original_language_en": "Khmer",
+  "textual_witness": "故事以柬埔寨口传、宫廷谱系与碑铭记忆流传；中国《梁书》等记载的“混填—柳叶”版本与之相似但不完全相同。",
+  "textual_witness_en": "The story circulated in Cambodian oral tradition, court genealogy, and inscriptions; the Chinese “Huntian–Liuye” version in the Liang shu is similar but not identical.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "被放逐的印度王子漂到湄公河三角洲，遇见蛇王之女柳叶；蛇王喝干海水，让出土地，两人成婚，建立了扶南的第一个王朝。",
+  "summary_en": "An exiled Indian prince drifts to the Mekong Delta, meets the naga king’s daughter Neang Neak; the naga king drinks the sea, gives up land, and their marriage founds the first kingdom of Funan."
+}

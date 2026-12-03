@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-esther-ahasuerus",
+  "title_zh": "以斯帖与亚哈随鲁",
+  "title_en": "Esther and Ahasuerus",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 37,
+  "culture": "middle-east-persia",
+  "country": "Persia",
+  "place": "苏萨",
+  "place_en": "Susa, Persia",
+  "era": "ancient",
+  "year_label": "《以斯帖记》",
+  "year_start": -450,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "queen",
+    "secret",
+    "decree",
+    "feast"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "The Book of Esther, Hebrew Bible, c. 4th–3rd century BCE",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Adele Berlin, Esther: The JPS Bible Commentary, Jewish Publication Society, 2001",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Jon D. Levenson, Esther: A Commentary, Westminster John Knox Press, 1997",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "met-455041-layla-school",
+    "met-843752-layla-kalighat"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "希伯来语",
+  "original_language_en": "Hebrew",
+  "textual_witness": "《以斯帖记》有希伯来文本与希腊文本两个传统，希腊文本更长，增加了祈祷与神的名字；本文依希伯来文本。",
+  "textual_witness_en": "The Book of Esther has Hebrew and Greek textual traditions; the Greek is longer and adds prayers and God’s name, and this retelling follows the Hebrew.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "犹太孤女以斯帖被选入波斯王宫，成为王后；她隐藏身份，在宰相哈曼要灭绝犹太人时站出来，救了族人。",
+  "summary_en": "The Jewish orphan Esther is chosen for the Persian palace and becomes queen; she hides her identity and, when the vizier Haman plots to destroy the Jews, speaks out and saves her people."
+}

@@ -1,0 +1,68 @@
+{
+  "id": "parting-elopement-naipi-taroba",
+  "title_zh": "奈皮与塔罗巴",
+  "title_en": "Naipi and Tarobá",
+  "door": "parting",
+  "collection": "elopement",
+  "collection_order": 13,
+  "culture": "americas",
+  "country": "Brazil/Argentina",
+  "place": "伊瓜苏瀑布",
+  "place_en": "Iguazu Falls",
+  "era": "medieval",
+  "year_label": "瓜拉尼口传",
+  "year_start": 1200,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "waterfall",
+    "serpent",
+    "canoe",
+    "rainbow"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Naipi and Tarobá, Guarani legend of Iguazu Falls, in oral tradition and Brazilian/Argentine collections",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Egon Schaden, Aspects fundamentais da cultura guarani, 1962",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Pierre Clastres, Society Against the State, 1974",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-117338-pink-dolphin",
+    "cma-144221-two-volcanoes"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "瓜拉尼语",
+  "original_language_en": "Guarani",
+  "textual_witness": "故事以瓜拉尼口传与 20 世纪旅游文学流传；Naipi 与 Tarobá 的名字和细节在不同版本中有差异。",
+  "textual_witness_en": "The story circulated in Guarani oral tradition and twentieth-century tourism literature; names and details of Naipi and Tarobá vary between versions.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "瓜拉尼女孩奈皮被许配给蛇神，她和恋人塔罗巴划独木舟逃走；蛇神把河床撕开，瀑布出现，两人被分开，一个在崖上，一个在崖下。",
+  "summary_en": "The Guarani girl Naipi is promised to the serpent god; she and her lover Tarobá flee by canoe, the serpent tears the riverbed, the falls appear, and the two are separated above and below the cliff."
+}

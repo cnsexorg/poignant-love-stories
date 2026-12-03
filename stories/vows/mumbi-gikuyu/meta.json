@@ -1,0 +1,68 @@
+{
+  "id": "vows-wedding-mumbi-gikuyu",
+  "title_zh": "穆姆比与吉库尤",
+  "title_en": "Mumbi and Gikuyu",
+  "door": "vows",
+  "collection": "wedding",
+  "collection_order": 14,
+  "culture": "africa",
+  "country": "Kenya",
+  "place": "肯尼亚高地",
+  "place_en": "Kenyan highlands",
+  "era": "medieval",
+  "year_label": "口传创世故事",
+  "year_start": 1300,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "creation",
+    "fig tree",
+    "garden",
+    "ancestors"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Mumbi and Gikuyu, Kikuyu creation story, in Jomo Kenyatta, Facing Mount Kenya, 1938",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "John S. Mbiti, African Religions and Philosophy, 1969",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Jan Vansina, Oral Tradition as History, 1985",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-168759-bayajidda-daurama",
+    "cma-115160-village-of-ancestors"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "基库尤语",
+  "original_language_en": "Kikuyu",
+  "textual_witness": "故事以基库尤口传与 20 世纪民族志记录流传；Ngai、Gikuyu 与 Mumbi 的关系在不同版本中有差异。",
+  "textual_witness_en": "The story circulated in Kikuyu oral tradition and twentieth-century ethnography; the relations among Ngai, Gikuyu, and Mumbi vary between versions.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "神 Ngai 把吉库尤带到肯尼亚高地的花园，给他一个妻子穆姆比；他们生了九个女儿，女儿们的后代成了基库尤的九个氏族。",
+  "summary_en": "The god Ngai places Gikuyu in a highland garden and gives him Mumbi; their nine daughters become the nine clans of the Kikuyu."
+}

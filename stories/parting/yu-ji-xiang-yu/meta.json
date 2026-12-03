@@ -1,0 +1,68 @@
+{
+  "id": "parting-war-yu-ji-xiang-yu",
+  "title_zh": "虞姬与项羽",
+  "title_en": "Yu Ji and Xiang Yu",
+  "door": "parting",
+  "collection": "war",
+  "collection_order": 16,
+  "culture": "china",
+  "country": "中国",
+  "place": "垓下",
+  "place_en": "Gaixia, China",
+  "era": "ancient",
+  "year_label": "公元前 202 年",
+  "year_start": -202,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "sword",
+    "song",
+    "camp",
+    "last night"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Sima Qian, Shiji, “Basic Annals of Xiang Yu”, c. 94 BCE",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Burton Watson, Records of the Grand Historian: Han Dynasty I, Columbia University Press, 1993",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Wai-yee Li, The Readability of the Past in Early Chinese Historiography, Harvard University Press, 2007",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-124945-antony-cleopatra-first-meeting",
+    "cma-118253-paolo-francesca"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "汉语",
+  "original_language_en": "Chinese",
+  "textual_witness": "故事见于《史记·项羽本纪》；虞姬在正史中没有独立传记，她的名字与《垓下歌》的对应是后世戏曲、诗歌补充的。",
+  "textual_witness_en": "The story appears in the Shiji’s “Basic Annals of Xiang Yu”; Yu Ji has no independent biography in the official history, and her name and link to the “Gaixia Song” were elaborated in later drama and poetry.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "项羽被汉军围在垓下，夜里听见四面楚歌；他知道大势已去，唱了一首歌，虞姬和了一首，然后拔剑自刎，让他走。",
+  "summary_en": "Xiang Yu is surrounded at Gaixia and hears Chu songs from every side; knowing the war is lost, he sings a song, Yu Ji answers, and she kills herself with his sword so he can flee."
+}

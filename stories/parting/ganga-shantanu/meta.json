@@ -1,0 +1,68 @@
+{
+  "id": "parting-separation-ganga-shantanu",
+  "title_zh": "恒河与山塔努",
+  "title_en": "Ganga and Shantanu",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 24,
+  "culture": "south-asia",
+  "country": "India",
+  "place": "恒河",
+  "place_en": "The Ganges",
+  "era": "ancient",
+  "year_label": "《摩诃婆罗多》",
+  "year_start": -400,
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "river",
+    "promise",
+    "sons",
+    "departure"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "The Mahabharata, Book 1, Adi Parva, Ganga and Shantanu episode",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "J. A. B. van Buitenen, The Mahabharata, University of Chicago Press, 1973",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Wendy Doniger, The Hindus: An Alternative History, 2009",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "met-37955-rama-hermitage",
+    "met-72821-rama-rumal"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "梵语",
+  "original_language_en": "Sanskrit",
+  "textual_witness": "故事见于《摩诃婆罗多》初篇；恒河女神的条件、儿子数量与最后留下的孩子在不同抄本中略有差异。",
+  "textual_witness_en": "The story appears in the Adi Parva of the Mahabharata; the goddess’s condition, the number of sons, and the child who survives vary slightly between manuscripts.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "恒河女神答应嫁给山塔努，条件是他永远不能问她为什么把孩子扔进河里；他问了，她走了，留下一个儿子和一条河。",
+  "summary_en": "The goddess Ganga agrees to marry Shantanu on condition that he never ask why she drowns their children; he asks, she leaves, and a river and one son remain."
+}

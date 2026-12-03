@@ -1,0 +1,68 @@
+{
+  "id": "vows-companionship-nzinga",
+  "title_zh": "恩津加女王",
+  "title_en": "Njinga of Angola",
+  "door": "vows",
+  "collection": "companionship",
+  "collection_order": 14,
+  "culture": "africa",
+  "country": "Angola",
+  "place": "恩东戈与马塔姆巴",
+  "place_en": "Ndongo and Matamba",
+  "era": "early-modern",
+  "year_label": "1583–1663",
+  "year_start": 1583,
+  "bond": "homeland",
+  "form": "history",
+  "motifs": [
+    "queen",
+    "diplomacy",
+    "war",
+    "alliance"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Linda Heywood, Njinga of Angola: Africa’s Warrior Queen, Harvard University Press, 2017",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "John K. Thornton, The Kingdom of Kongo: Civil War and Transition, 1648–1718, University of Wisconsin Press, 1983",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Joseph C. Miller, Kings and Kinsmen: Early Mbundu States in Angola, Clarendon Press, 1976",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-153765-widow-song",
+    "cma-124945-antony-cleopatra-first-meeting"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "基姆本杜语/葡萄牙语",
+  "original_language_en": "Kimbundu and Portuguese",
+  "textual_witness": "Njinga 的生平见于葡萄牙殖民档案、传教士记录与非洲口传；她的婚姻与联盟常被欧洲叙述性化，本文只取政治关系。",
+  "textual_witness_en": "Njinga’s life survives in Portuguese colonial archives, missionary records, and African oral tradition; European accounts often sexualise her marriages, and this retelling keeps to political relations.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "恩东戈女王恩津加与葡萄牙人谈判、打仗、结盟；她拒绝为婚姻放弃王位，把“伴侣”变成外交工具。",
+  "summary_en": "Njinga, queen of Ndongo, negotiates, fights, and allies with the Portuguese; she refuses to give up her throne for marriage and turns “companion” into a diplomatic instrument."
+}

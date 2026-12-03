@@ -1,0 +1,68 @@
+{
+  "id": "parting-war-dihya-kahina",
+  "title_zh": "卡希娜女王",
+  "title_en": "Dihya al-Kahina",
+  "door": "parting",
+  "collection": "war",
+  "collection_order": 14,
+  "culture": "africa",
+  "country": "Algeria",
+  "place": "奥雷斯山",
+  "place_en": "Aurès Mountains",
+  "era": "early-modern",
+  "year_label": "7 世纪历史人物，后世传说",
+  "year_start": 690,
+  "bond": "homeland",
+  "form": "history",
+  "motifs": [
+    "queen",
+    "war",
+    "prophecy",
+    "mountain"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Dihya al-Kahina, Berber queen, in Ibn Khaldun, Kitab al-Ibar, 14th century",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Michael Brett and Elizabeth Fentress, The Berbers, Blackwell, 1996",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Nadia Benalil, “Al-Kahina”, in Berber studies, 2010s",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-153765-widow-song",
+    "cma-168757-bayajidda-daurama"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "柏柏尔语/阿拉伯语",
+  "original_language_en": "Berber and Arabic",
+  "textual_witness": "Dihya 的形象主要见于阿拉伯编年史与柏柏尔口传，历史细节与传说成分难以分离；本文不把“烧国土”当作确定史实。",
+  "textual_witness_en": "Dihya’s image survives mainly in Arabic chronicles and Berber oral tradition; historical detail and legend cannot be fully separated, and the “scorched earth” policy is not treated as certain fact.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "柏柏尔女王卡希娜抵抗阿拉伯军队，打了多年游击；她被击败后，儿子们改宗，她的名字成了山里的回声。",
+  "summary_en": "The Berber queen al-Kahina resists the Arab armies for years; after defeat her sons convert, and her name becomes an echo in the mountains."
+}

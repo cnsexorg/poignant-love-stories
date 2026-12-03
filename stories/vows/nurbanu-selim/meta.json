@@ -1,0 +1,68 @@
+{
+  "id": "vows-companionship-nurbanu-selim",
+  "title_zh": "努尔巴努与塞利姆二世",
+  "title_en": "Nurbanu and Selim II",
+  "door": "vows",
+  "collection": "companionship",
+  "collection_order": 27,
+  "culture": "middle-east-persia",
+  "country": "Turkey/Italy",
+  "place": "伊斯坦布尔",
+  "place_en": "Istanbul",
+  "era": "early-modern",
+  "year_label": "16 世纪",
+  "year_start": 1540,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "harem",
+    "venice",
+    "regent",
+    "mosque"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Ottoman court chronicles and Venetian relazioni on Nurbanu Sultan, 16th century",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Leslie P. Peirce, The Imperial Harem, 1993",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Maria Pia Pedani, “Safiye’s Household and Venetian Diplomacy”, Turcica, 2000",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "met-843752-layla-kalighat",
+    "met-446291-layla-desert"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "奥斯曼土耳其语/意大利语",
+  "original_language_en": "Ottoman Turkish and Italian",
+  "textual_witness": "努尔巴努出身威尼斯贵族（一说希腊），被卖入后宫，成为塞利姆二世的妻子；她的摄政与威尼斯联系有史料，但“毒杀”等说法无定论。",
+  "textual_witness_en": "Nurbanu was of Venetian noble (or Greek) origin, sold into the harem, and became Selim II’s wife; her regency and Venetian ties are documented, but “poisoning” claims are unsettled.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "威尼斯贵族女孩被卖进奥斯曼后宫，成为塞利姆二世的妻子；他死后，她作为太后摄政，跟威尼斯保持联系。",
+  "summary_en": "A Venetian noble girl sold into the Ottoman harem becomes Selim II’s wife; after his death she rules as regent and keeps ties with Venice."
+}

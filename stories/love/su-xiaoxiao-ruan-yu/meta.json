@@ -1,0 +1,68 @@
+{
+  "id": "love-missed-su-xiaoxiao-ruan-yu",
+  "title_zh": "苏小小与阮郁",
+  "title_en": "Su Xiaoxiao and Ruan Yu",
+  "door": "love",
+  "collection": "missed",
+  "collection_order": 16,
+  "culture": "china",
+  "country": "中国",
+  "place": "杭州西湖",
+  "place_en": "West Lake, Hangzhou",
+  "era": "medieval",
+  "year_label": "南朝齐",
+  "year_start": 480,
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": [
+    "lake",
+    "carriage",
+    "pine",
+    "grave"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Su Xiaoxiao, legends and poems of the Southern Qi courtesan, in Yuefu poetry and later Hangzhou lore",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Xu Ling, Yutai Xinyong (New Songs from the Jade Terrace), 6th century",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Ronald Egan, The Problem of Beauty: Aesthetic Thought and Pursuit in Northern Song China, Harvard University Press, 2006",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-118253-paolo-francesca",
+    "cma-167673-othello-desdemona"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "汉语",
+  "original_language_en": "Chinese",
+  "textual_witness": "苏小小的生平不见于正史，主要见于乐府诗、笔记与杭州地方传说；她与阮郁的故事是后世层层累积的。",
+  "textual_witness_en": "Su Xiaoxiao has no biography in official history; she survives in yuefu poetry, notes, and Hangzhou local legend, and the story with Ruan Yu accumulated over later centuries.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "南齐钱塘名妓苏小小在西湖边遇见阮郁，两人相爱；阮郁被父亲叫回建康，再也没有回来，她等了一生，死后葬在西湖。",
+  "summary_en": "Su Xiaoxiao, a famous courtesan of Qiantang, meets Ruan Yu by West Lake and loves him; his father calls him back to the capital and he never returns, and she waits all her life and is buried by the lake."
+}

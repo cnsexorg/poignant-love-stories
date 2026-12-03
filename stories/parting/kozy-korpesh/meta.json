@@ -1,0 +1,68 @@
+{
+  "id": "parting-separation-kozy-korpesh",
+  "title_zh": "科济·科尔佩什与巴彦苏鲁",
+  "title_en": "Kozy Korpesh and Bayan Sulu",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 22,
+  "culture": "caucasus-central-asia",
+  "country": "Kazakhstan",
+  "place": "哈萨克草原",
+  "place_en": "Kazakh steppe",
+  "era": "medieval",
+  "year_label": "口传史诗",
+  "year_start": 1400,
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "betrothal",
+    "jealousy",
+    "horse",
+    "grave"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Kozy Korpesh and Bayan Sulu, Kazakh epic, in Thomas G. Winner, The Oral Art and Literature of the Kazakhs, 1958",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "H. B. Paksoy, Alpamysh: Central Asian Identity under Russian Rule, 1989",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Daniel Prior, The Semetey of Kenje Kara, 2006",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-154908-bamsi-beyrek",
+    "cma-95718-knight-panther"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "哈萨克语",
+  "original_language_en": "Kazakh",
+  "textual_witness": "史诗以哈萨克口传与 19 世纪记录本流传；结局在不同歌手中从殉情变成复仇。",
+  "textual_witness_en": "The epic circulated in Kazakh oral tradition and nineteenth-century recordings; the ending varies from double suicide to revenge.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "两个孩子在同一夜出生，父母为他们订下婚约；长大后科济去找巴彦苏鲁，却被她的哥哥嫉妒、杀害，巴彦苏鲁在他的墓前唱完最后一支歌。",
+  "summary_en": "Two children are born on the same night and betrothed by their parents; when Kozy comes for Bayan Sulu, her brother kills him out of jealousy, and she sings her last song at his grave."
+}

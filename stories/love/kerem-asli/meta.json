@@ -1,0 +1,68 @@
+{
+  "id": "love-pursuit-kerem-asli",
+  "title_zh": "凯雷姆与阿斯勒",
+  "title_en": "Kerem and Aslı",
+  "door": "love",
+  "collection": "pursuit",
+  "collection_order": 19,
+  "culture": "caucasus-central-asia",
+  "country": "Azerbaijan",
+  "place": "安纳托利亚与高加索",
+  "place_en": "Anatolia and the Caucasus",
+  "era": "early-modern",
+  "year_label": "口传传奇，16–19 世纪",
+  "year_start": 1600,
+  "bond": "romantic",
+  "form": "folktale",
+  "motifs": [
+    "minstrel",
+    "journey",
+    "fire",
+    "veil"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Kerem and Aslı, Anatolian-Azerbaijani folk romance, in Pertev Naili Boratav, Folk Literature of Turkey",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Ilhan Başgöz, Turkish Folklore and Oral Literature, 1998",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "E. J. W. Gibb, A History of Ottoman Poetry, 1900",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-95058-knight-panther",
+    "cma-95718-knight-panther"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "土耳其语/阿塞拜疆语",
+  "original_language_en": "Turkish and Azerbaijani",
+  "textual_witness": "故事以安纳托利亚和高加索的 ashik 唱本流传；Kerem 的名字与“火焰”母题在不同版本中解释不同。",
+  "textual_witness_en": "The story circulated in ashik songbooks in Anatolia and the Caucasus; the name Kerem and the fire motif are explained differently in different versions.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "歌手凯雷姆爱上阿斯勒，追着她从一个城市到另一个城市；每次快要成婚，障碍就重新长出来，最后他被一件燃烧的披风吞没。",
+  "summary_en": "The minstrel Kerem loves Aslı and follows her from city to city; each time marriage is near, an obstacle grows again, until a burning cloak consumes him."
+}

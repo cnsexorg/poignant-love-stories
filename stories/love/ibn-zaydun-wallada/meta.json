@@ -1,0 +1,68 @@
+{
+  "id": "love-secret-love-ibn-zaydun-wallada",
+  "title_zh": "伊本·宰敦与瓦拉达",
+  "title_en": "Ibn Zaydun and Wallada",
+  "door": "love",
+  "collection": "secret-love",
+  "collection_order": 15,
+  "culture": "middle-east-persia",
+  "country": "Spain (al-Andalus)",
+  "place": "科尔多瓦",
+  "place_en": "Córdoba",
+  "era": "medieval",
+  "year_label": "11 世纪",
+  "year_start": 1020,
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": [
+    "court",
+    "letters",
+    "satire",
+    "garden"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Ibn Zaydun and Wallada bint al-Mustakfi, poems and letters, 11th-century al-Andalus",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "María Rosa Menocal, The Ornament of the World, Little, Brown, 2002",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Salma Khadra Jayyusi, The Legacy of Muslim Spain, Brill, 1992",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "met-455041-layla-school",
+    "cma-135708-antar-abla"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "阿拉伯语",
+  "original_language_en": "Arabic",
+  "textual_witness": "两人的诗与书信存于后世阿拉伯文学汇编；他们的恋情、分手与互相讽刺的细节有文学加工成分。",
+  "textual_witness_en": "Their poems and letters survive in later Arabic literary compilations; the love affair, break-up, and mutual satire contain literary elaboration.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "科尔多瓦诗人伊本·宰敦与公主瓦拉达相爱，写诗、写信、互相赞美；分手后，两个人用诗互相攻击，成了安达卢斯最著名的文学官司。",
+  "summary_en": "The Córdoba poet Ibn Zaydun and the princess Wallada love, write poems and letters, and praise each other; after parting they attack each other in verse, in al-Andalus’s most famous literary feud."
+}

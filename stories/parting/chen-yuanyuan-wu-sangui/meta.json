@@ -1,0 +1,68 @@
+{
+  "id": "parting-war-chen-yuanyuan-wu-sangui",
+  "title_zh": "陈圆圆与吴三桂",
+  "title_en": "Chen Yuanyuan and Wu Sangui",
+  "door": "parting",
+  "collection": "war",
+  "collection_order": 17,
+  "culture": "china",
+  "country": "中国",
+  "place": "山海关/北京",
+  "place_en": "Shanhai Pass and Beijing",
+  "era": "early-modern",
+  "year_label": "1644",
+  "year_start": 1644,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "border",
+    "palace",
+    "army",
+    "rumour"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Wu Weiye, “Yuanyuan Qu” (Song of Yuanyuan), 17th century",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Frederic Wakeman Jr., The Great Enterprise: The Manchu Reconstruction of Imperial Order in Seventeenth-Century China, University of California Press, 1985",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Lynn Struve, Voices from the Ming-Qing Cataclysm, Yale University Press, 1993",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-167673-othello-desdemona",
+    "cma-148794-antony-cleopatra-wedding"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "汉语",
+  "original_language_en": "Chinese",
+  "textual_witness": "“冲冠一怒为红颜”来自吴伟业长诗，是文学化的明清易代叙事；陈圆圆与吴三桂的实际关系、她被谁掠走，史料有出入。",
+  "textual_witness_en": "The line “he rose in wrath for a beautiful face” comes from Wu Weiye’s long poem, a literary narrative of the Ming-Qing transition; the actual relationship and who abducted Chen Yuanyuan differ between sources.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "陈圆圆是苏州名妓，被送入北京，又被李自成的部下掠走；吴三桂在山海关听说后，引清兵入关，改写了中国历史。",
+  "summary_en": "Chen Yuanyuan, a Suzhou courtesan, is sent to Beijing and then seized by Li Zicheng’s men; Wu Sangui at Shanhai Pass hears of it, lets the Qing army through, and changes Chinese history."
+}

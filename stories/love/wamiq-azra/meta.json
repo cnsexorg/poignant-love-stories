@@ -1,0 +1,68 @@
+{
+  "id": "love-secret-love-wamiq-azra",
+  "title_zh": "瓦米克与阿兹拉",
+  "title_en": "Wamiq and Azra",
+  "door": "love",
+  "collection": "secret-love",
+  "collection_order": 14,
+  "culture": "middle-east-persia",
+  "country": "Iran",
+  "place": "波斯",
+  "place_en": "Persia",
+  "era": "medieval",
+  "year_label": "11 世纪波斯传奇",
+  "year_start": 1050,
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": [
+    "secret",
+    "veil",
+    "prison",
+    "lament"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Wamiq and Azra, Persian romance, in Persian narrative poetry collections, 11th century",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Dick Davis, Epic and Sedition: The Case of Ferdowsi’s Shahnameh, 1992",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Ehsan Yarshater, “Persian Literature”, Encyclopaedia Iranica",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-135708-antar-abla",
+    "met-446291-layla-desert"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "波斯语",
+  "original_language_en": "Persian",
+  "textual_witness": "故事以 11 世纪波斯叙事诗与后世改写流传；原作与改写之间的关系复杂，本文依常见波斯传奇版本。",
+  "textual_witness_en": "The story circulated in eleventh-century Persian narrative poetry and later adaptations; the relation between original and adaptations is complex, and this retelling follows the common Persian romance version.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "瓦米克爱上阿兹拉，却只能隔着帘子看她；他为了见她一面，放弃王位、经历囚禁，最后在她窗前唱完最后一支歌。",
+  "summary_en": "Wamiq loves Azra but can only see her through a curtain; to meet her once he gives up a throne, endures prison, and finally sings his last song beneath her window."
+}

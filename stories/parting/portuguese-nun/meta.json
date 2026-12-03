@@ -1,0 +1,75 @@
+{
+  "id": "parting-separation-portuguese-nun",
+  "title_zh": "葡萄牙修女书信",
+  "title_en": "The Letters of a Portuguese Nun",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 15,
+  "culture": "europe",
+  "country": "Portugal",
+  "place": "贝雅",
+  "place_en": "Beja, Portugal",
+  "era": "early-modern",
+  "year_label": "1669 年出版",
+  "year_start": 1669,
+  "bond": "romantic",
+  "form": "letter",
+  "motifs": [
+    "convent",
+    "letter",
+    "abandonment",
+    "desire"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Lettres portugaises, Paris, 1669; ed. Frédéric Deloffre and Jacques Rougeot, Geneva, 1962",
+      "note": "本文以 1669 年初版五封信为文本骨架；引文为意译，不采用后世增补的“回信”。",
+      "note_en": "The five letters of the 1669 first edition provide the structure; quotations are paraphrased, and the later invented replies are not used."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Frédéric Deloffre, “La véritable histoire des Lettres portugaises”, Revue d’Histoire Littéraire de la France, 1967",
+      "note": "用于说明作者归属之争：传统上归于 Mariana Alcoforado，现代研究多认为由 Guilleragues 创作。",
+      "note_en": "Used for the attribution debate: traditionally assigned to Mariana Alcoforado, modern scholarship usually attributes the letters to Guilleragues."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Katharine Ann Jensen, Writing Love: Letters, Women, and the Novel in France, 1605–1776, Southern Illinois University Press, 1995",
+      "note": "用于分析书信体小说中的女性声音、欲望与“被抛弃”的叙事机制。",
+      "note_en": "Used for the analysis of female voice, desire, and the narrative machinery of abandonment in the epistolary novel."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Jean Chapelain to Jean-Baptiste Colbert, 1669, correspondence on the Lettres portugaises",
+      "note": "同时代文献提到该书出版与“翻译”说法，是归属问题的重要旁证。",
+      "note_en": "A contemporary reference to the publication and its claim of translation, important circumstantial evidence in the attribution question."
+    }
+  ],
+  "image_ids": [
+    "met-335932-dido-farewell",
+    "cma-123915-petrarch-laura"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "书信涉及情欲与宗教生活的张力，以概述处理。",
+  "content_note_en": "The letters involve tension between desire and religious life, summarized without explicit detail.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "法语",
+  "original_language_en": "French",
+  "textual_witness": "1669 年巴黎首版收五封信，书名声称是葡萄牙修女写给法国军官的法文译本；原葡语手稿从未被发现，作者归属至今有争议。",
+  "textual_witness_en": "The 1669 Paris first edition contains five letters and claims to be a French translation of letters by a Portuguese nun to a French officer; no Portuguese manuscript has ever been found, and the attribution remains disputed.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "一位贝雅修女写给离开葡萄牙的法国军官的五封信，把被遗弃的爱写成了一种不肯闭嘴的控诉；但“修女”可能是文学史上最成功的虚构之一。",
+  "summary_en": "Five letters from a nun in Beja to a French officer who has left Portugal turn abandonment into an unquiet accusation; yet the “nun” may be one of literary history’s most successful fictions."
+}

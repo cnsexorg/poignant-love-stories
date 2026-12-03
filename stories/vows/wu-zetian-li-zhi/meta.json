@@ -1,0 +1,68 @@
+{
+  "id": "vows-companionship-wu-zetian-li-zhi",
+  "title_zh": "武则天与唐高宗",
+  "title_en": "Wu Zetian and Emperor Gaozong",
+  "door": "vows",
+  "collection": "companionship",
+  "collection_order": 18,
+  "culture": "china",
+  "country": "中国",
+  "place": "长安/洛阳",
+  "place_en": "Chang’an and Luoyang, China",
+  "era": "medieval",
+  "year_label": "650–683",
+  "year_start": 650,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "throne",
+    "temple",
+    "edict",
+    "co-rule"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Liu Xu et al., Jiu Tang Shu, “Biography of Empress Wu”, 945",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Denis Twitchett and John K. Fairbank, The Cambridge History of China, Vol. 3, Cambridge University Press, 1979",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "N. Harry Rothschild, Wu Zhao: China’s Only Woman Emperor, Pearson, 2008",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-148794-antony-cleopatra-wedding",
+    "cma-118253-paolo-francesca"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "汉语",
+  "original_language_en": "Chinese",
+  "textual_witness": "武则天与高宗的 relationship 见于两《唐书》《资治通鉴》；她先为太宗才人、后为高宗皇后的经历有明确记载，但“杀死亲生女儿”等细节存疑。",
+  "textual_witness_en": "Wu Zetian and Gaozong appear in the two Tang histories and the Zizhi Tongjian; her career from Taizong’s concubine to Gaozong’s empress is documented, but details such as killing her own daughter are disputed.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "武则天从太宗的才人变成高宗的皇后，再与他并称“二圣”；高宗死后，她废了自己的儿子，自己做了皇帝。",
+  "summary_en": "Wu Zetian rises from Taizong’s concubine to Gaozong’s empress and rules with him as the “Two Sages”; after his death she deposes her sons and becomes emperor herself."
+}

@@ -1,0 +1,68 @@
+{
+  "id": "parting-separation-malim-deman",
+  "title_zh": "马林·德曼",
+  "title_en": "Malim Deman",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 20,
+  "culture": "southeast-asia",
+  "country": "Indonesia",
+  "place": "米南加保",
+  "place_en": "Minangkabau, Sumatra",
+  "era": "early-modern",
+  "year_label": "口传史诗，写本 19 世纪",
+  "year_start": 1800,
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "heavenly nymph",
+    "scarf",
+    "gambling",
+    "journey"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Hikayat Malim Deman, ed. R. O. Winstedt, Journal of the Malayan Branch of the Royal Asiatic Society, 1920s; Malay text and summary",
+      "note": "本文以 Winstedt 整理的马来写本为骨架；米南加保口传版本在细节与结尾上不同。",
+      "note_en": "The structure follows Winstedt’s Malay manuscript; Minangkabau oral versions differ in detail and ending."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Vladimir Braginsky, The Heritage of Traditional Malay Literature: A Historical Survey of Genres, Writings and Literary Views, KITLV Press, 2004",
+      "note": "用于核对 hikayat 体裁、口头与写本传统的关系。",
+      "note_en": "Used for the hikayat genre and the relation between oral and manuscript traditions."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Taufik Abdullah, “Minangkabau: A Preliminary Sketch”, Indonesia, 1966",
+      "note": "用于核对米南加保的母系社会、迁徙传统与故事背景。",
+      "note_en": "Used for Minangkabau matrilineal society, migration, and the story’s setting."
+    }
+  ],
+  "image_ids": [
+    "rietberg-204-panji",
+    "cma-1917-panji"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "故事包含赌博、失去王国与夫妻分离，以概述处理。",
+  "content_note_en": "The story includes gambling, loss of a kingdom, and separation, summarized without moralising.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "马来语/米南加保语",
+  "original_language_en": "Malay and Minangkabau",
+  "textual_witness": "故事以米南加保口传与马来语写本流传；Winstedt 的 1920 年代整理本是常见文本，但不是唯一版本。",
+  "textual_witness_en": "The story circulated in Minangkabau oral tradition and Malay manuscripts; Winstedt’s 1920s edition is a common text but not the only version.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "马林·德曼偷走天女的披巾，娶了她，又因为赌博失去王国；天女回到天上，他一路追到云端，才发现自己追的不是妻子，是失去的运气。",
+  "summary_en": "Malim Deman steals a heavenly nymph’s scarf and marries her, then loses his kingdom through gambling; she returns to heaven, and he follows, discovering that what he chases is not his wife but his lost luck."
+}

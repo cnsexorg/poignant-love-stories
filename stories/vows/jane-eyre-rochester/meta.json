@@ -1,0 +1,68 @@
+{
+  "id": "vows-companionship-jane-eyre-rochester",
+  "title_zh": "简·爱与罗切斯特",
+  "title_en": "Jane Eyre and Rochester",
+  "door": "vows",
+  "collection": "companionship",
+  "collection_order": 20,
+  "culture": "europe",
+  "country": "England",
+  "place": "约克郡",
+  "place_en": "Yorkshire",
+  "era": "modern",
+  "year_label": "1847",
+  "year_start": 1847,
+  "bond": "romantic",
+  "form": "novel",
+  "motifs": [
+    "governess",
+    "attic",
+    "fire",
+    "equality"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Charlotte Brontë, Jane Eyre, 1847",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Sandra M. Gilbert and Susan Gubar, The Madwoman in the Attic, Yale University Press, 1979",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Patsy Stoneman, Brontë Transformations, 1996",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-167673-othello-desdemona",
+    "cma-123915-petrarch-laura"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "英语",
+  "original_language_en": "English",
+  "textual_witness": "小说出版于 1847 年；简·爱是虚构人物，但寄宿学校、家庭教师、殖民地财富等背景有现实依据。",
+  "textual_witness_en": "The novel was published in 1847; Jane Eyre is fictional, but the boarding school, governess work, and colonial wealth have historical bases.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "家庭教师简·爱爱上庄园主罗切斯特，婚礼上发现他有疯妻；她离开，后来庄园失火，他失明，她回来嫁给他，两个人终于平等。",
+  "summary_en": "The governess Jane Eyre loves her employer Rochester; at the wedding she learns he has a mad wife, leaves, and returns after the house burns and he is blinded, so that they can finally marry as equals."
+}

@@ -1,0 +1,68 @@
+{
+  "id": "parting-separation-carmen-don-jose",
+  "title_zh": "卡门与唐·何塞",
+  "title_en": "Carmen and Don José",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 25,
+  "culture": "europe",
+  "country": "Spain",
+  "place": "塞维利亚",
+  "place_en": "Seville, Spain",
+  "era": "modern",
+  "year_label": "1845",
+  "year_start": 1845,
+  "bond": "romantic",
+  "form": "novel",
+  "motifs": [
+    "cigarette",
+    "bullring",
+    "jealousy",
+    "knife"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Prosper Mérimée, Carmen, 1845",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Georges Bizet, Carmen, opera, 1875",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Susan McClary, Feminine Endings: Music, Gender, and Sexuality, University of Minnesota Press, 1991",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-167673-othello-desdemona",
+    "cma-118253-paolo-francesca"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "法语",
+  "original_language_en": "French",
+  "textual_witness": "故事先以梅里美小说（1845）出现，后由比才改编为歌剧（1875）；小说与歌剧的结局、人物性格有差异，本文以小说为主、歌剧为辅。",
+  "textual_witness_en": "The story first appeared as Mérimée’s novella (1845) and was later adapted by Bizet as an opera (1875); the endings and characters differ, and this retelling follows the novella mainly, with the opera secondary.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "士兵唐·何塞爱上吉普赛女郎卡门，为她放弃军队、加入走私；卡门不再爱他，他跟踪她到斗牛场外，用刀杀了她。",
+  "summary_en": "The soldier Don José loves the Roma woman Carmen and gives up the army to join smugglers; when she stops loving him, he follows her to the bullring and kills her with a knife."
+}

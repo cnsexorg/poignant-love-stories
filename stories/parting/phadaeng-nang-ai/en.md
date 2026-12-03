@@ -1,0 +1,13 @@
+# Phadaeng and Nang Ai
+
+In Isan, on both sides of the Mekong, Phadaeng Nang Ai is not a book but a group of performance texts. After weddings, temple fairs, and funerals, mo lam singers stretch their voices and tell a story set “long ago”: the king of Mueang Long has a daughter named Nang Ai. Her name means something like “clear woman” or “transparent girl.” Her beauty is described concretely: when she walks past a rice field, the stalks straighten; when she passes a well, the water pauses.
+  
+  Two men hear of her at once. One is the human prince Phadaeng of Mueang Chai; the other is a naga prince in the bed of the Mekong, Phaya Khan Khak. Phadaeng comes with retainers and gifts to ask for her. The naga cannot come ashore and waits in the water. Nang Ai’s father dares not offend the naga and dares not refuse the human prince, so he turns the problem into a contest: whoever completes his tasks first will marry her.
+  
+  The turn usually comes with a white squirrel. It leaps in a tree; Phadaeng shoots; the arrow misses the squirrel and strikes the naga prince or his messenger. The naga is wounded, the river turns red, and an army rises from the bed to attack Mueang Long. Phadaeng leads the defence; Nang Ai is caught between them. In some versions she is carried off by the naga, in others she walks into the water herself, in others her father gives her up to buy peace.
+  
+  The war has no winner. Phadaeng dies on the field; Nang Ai dies in the water or fire; the naga withdraws to the riverbed. The second half becomes a ghost story: their spirits appear in the woods by the Mekong and ask passers-by for water, rice, and a blessing. Local people build small shrines and offer rice balls and garlands. At the end of the rains, villages fire rockets (Bun Bang Fai); some say this wakes the rain, others that it sends the restless lovers away.
+  
+  To read Phadaeng Nang Ai only as a love tragedy misses its most important layer: it is a political story about a marriage across a border. Nang Ai does not freely choose a lover. Her body is a diplomatic instrument between Mueang Long and the underwater world of the Mekong. The human prince stands for land, the naga for water, the father for a small polity afraid of offending both. Her death is not “sacrifice for love” but the result of a failed diplomacy.
+  
+  In Isan and Laos today the story is still sung. Lyrics change with the singer: some sympathise with Nang Ai, some blame Phadaeng’s recklessness, some make the naga a natural force offended by humans. It has no fixed moral, only a river and people who remember. When the rockets go up, the villagers are not necessarily thinking about love. They are thinking about rain, rice, and keeping peace with the world under the water.

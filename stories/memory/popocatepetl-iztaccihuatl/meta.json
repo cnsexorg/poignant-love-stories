@@ -1,0 +1,68 @@
+{
+  "id": "memory-legend-popocatepetl-iztaccihuatl",
+  "title_zh": "波波卡特佩特与伊斯特西瓦特尔",
+  "title_en": "Popocatépetl and Iztaccíhuatl",
+  "door": "memory",
+  "collection": "legend",
+  "collection_order": 15,
+  "culture": "americas",
+  "country": "Mexico",
+  "place": "墨西哥谷",
+  "place_en": "Valley of Mexico",
+  "era": "medieval",
+  "year_label": "阿兹特克传说",
+  "year_start": 1400,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "volcano",
+    "sleep",
+    "war",
+    "mountain"
+  ],
+  "source_type": "myth",
+  "sources": [
+    {
+      "type": "myth",
+      "primary": true,
+      "citation": "Popocatépetl and Iztaccíhuatl, Nahua legend, in Mexican oral tradition and chronicles",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Miguel León-Portilla, The Broken Spears, Beacon Press, 1962",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Camilla Townsend, Fifth Sun: A New History of the Aztecs, Oxford University Press, 2019",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-144221-two-volcanoes",
+    "cma-117338-pink-dolphin"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "纳瓦特尔语",
+  "original_language_en": "Nahuatl",
+  "textual_witness": "故事以墨西哥口传与 19–20 世纪文学改写流传；阿兹特克时期的原始文本没有完整保存，火山形象后被浪漫化。",
+  "textual_witness_en": "The story circulated in Mexican oral tradition and nineteenth–twentieth-century literary versions; no complete Aztec-period text survives, and the volcano imagery was later romanticised.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "战士波波卡特佩特出征前答应回来娶伊斯特西瓦特尔；她以为他战死，绝食而死；他回来抱着她的身体走进雪山，两座火山从此相对。",
+  "summary_en": "The warrior Popocatépetl promises to return and marry Iztaccíhuatl; believing him dead, she starves herself, and he returns to carry her body into the mountains, where two volcanoes face each other."
+}

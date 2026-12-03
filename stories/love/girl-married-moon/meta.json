@@ -1,0 +1,68 @@
+{
+  "id": "love-missed-girl-married-moon",
+  "title_zh": "嫁给月亮的女孩",
+  "title_en": "The Girl Who Married the Moon",
+  "door": "love",
+  "collection": "missed",
+  "collection_order": 15,
+  "culture": "americas",
+  "country": "United States (Acoma)",
+  "place": "阿科马 Pueblo",
+  "place_en": "Acoma Pueblo",
+  "era": "medieval",
+  "year_label": "Pueblo 口传",
+  "year_start": 1200,
+  "bond": "romantic",
+  "form": "folktale",
+  "motifs": [
+    "moon",
+    "sky",
+    "homesickness",
+    "return"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "The Girl Who Married the Moon, Acoma Pueblo story, in Pueblo oral tradition collections",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Elsie Clews Parsons, Pueblo Indian Religion, University of Chicago Press, 1939",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Paula Gunn Allen, The Sacred Hoop, Beacon Press, 1986",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-117338-pink-dolphin",
+    "cma-168750-moon-rabbit"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "Keres 语",
+  "original_language_en": "Keres",
+  "textual_witness": "故事以阿科马 Pueblo 口传与 20 世纪民族志记录流传；不同 Pueblo 有不同版本，月亮常是男性神。",
+  "textual_witness_en": "The story circulated in Acoma Pueblo oral tradition and twentieth-century ethnographic records; different Pueblos have different versions, and the Moon is often male.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "阿科马女孩爱上月亮，跟他住到天上；她得到一切，却开始想家，最后回到地面，月亮每晚来看她。",
+  "summary_en": "An Acoma girl loves the Moon and goes to live with him in the sky; she has everything but begins to miss home, returns to earth, and the Moon visits her every night."
+}

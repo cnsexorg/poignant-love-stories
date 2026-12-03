@@ -1,0 +1,70 @@
+{
+  "id": "parting-separation-radin-mas",
+  "title_zh": "拉登玛斯",
+  "title_en": "Radin Mas",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 18,
+  "culture": "southeast-asia",
+  "country": "Singapore",
+  "place": "直落布兰雅",
+  "place_en": "Telok Blangah, Singapore",
+  "era": "early-modern",
+  "year_label": "口传传说，19 世纪前后",
+  "year_start": 1800,
+  "bond": "family",
+  "form": "folktale",
+  "motifs": [
+    "stepmother",
+    "kris",
+    "well",
+    "shrine"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Marsita Omar, “Keramat Radin Mas”, Singapore Infopedia, National Library Board Singapore, valid as of May 2023",
+      "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=c1515f0d-5556-4620-bcf5-09748d26fd57",
+      "note": "本文依新加坡国家图书馆 Infopedia 整理的口传版本；不同讲述对细节与人物名有差异。",
+      "note_en": "This retelling follows the oral version summarized by Singapore’s National Library Board Infopedia; tellings differ in detail and names."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Pugalenthi Sr., Myths and Legends: Singapore, VJ Times, 2002, pp. 89–100",
+      "note": "Infopedia 引用的主要民间故事整理本；用于核对继母、Tengku Bagus 与井中囚禁等情节。",
+      "note_en": "The main folktale collection cited by Infopedia; used for the stepmother, Tengku Bagus, and the well imprisonment."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "National Heritage Board, “The Legend of Radin Mas Ayu”, Roots, 2023",
+      "url": "https://www.roots.gov.sg/stories-landing/stories/the-legend-of-radin-mas-ayu/story",
+      "note": "用于对照另一版叙述与直落布兰雅、花芭山的地方记忆。",
+      "note_en": "Used for a variant narrative and the local memory of Telok Blangah and Mount Faber."
+    }
+  ],
+  "image_ids": [
+    "cma-151003-tum-teav",
+    "cma-143463-tum-teav"
+  ],
+  "sensitivity": "content_note",
+  "content_note_zh": "故事包含家庭嫉妒、囚禁、刺杀与死亡，以概述处理。",
+  "content_note_en": "The story includes family jealousy, imprisonment, stabbing, and death, summarized without graphic detail.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "马来语",
+  "original_language_en": "Malay",
+  "textual_witness": "故事以马来世界口传与新加坡地方记忆流传，没有单一的早期写本；现存版本多为 19–20 世纪采集与报刊转述。",
+  "textual_witness_en": "The story circulated in Malay oral tradition and Singapore local memory; there is no single early manuscript, and surviving versions were mostly collected or retold in the nineteenth and twentieth centuries.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "爪哇公主拉登玛斯幼年随父亲流落新加坡；继母为除掉她设下圈套，她为救父亲挡下一刀，死后葬在花芭山脚。",
+  "summary_en": "The Javanese princess Radin Mas grows up in Singapore with her exiled father; her stepmother plots against her, and she dies shielding her father from a kris, buried at the foot of Mount Faber."
+}

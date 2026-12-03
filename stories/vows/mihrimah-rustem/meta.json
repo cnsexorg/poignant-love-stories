@@ -1,0 +1,68 @@
+{
+  "id": "vows-companionship-mihrimah-rustem",
+  "title_zh": "米赫里马赫与鲁斯坦",
+  "title_en": "Mihrimah and Rüstem Pasha",
+  "door": "vows",
+  "collection": "companionship",
+  "collection_order": 26,
+  "culture": "middle-east-persia",
+  "country": "Turkey",
+  "place": "伊斯坦布尔",
+  "place_en": "Istanbul",
+  "era": "early-modern",
+  "year_label": "1539–1561",
+  "year_start": 1539,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "princess",
+    "vizier",
+    "mosque",
+    "alliance"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Ottoman court registers and the biographical tradition of Mihrimah Sultan, 16th century",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Leslie P. Peirce, The Imperial Harem: Women and Sovereignty in the Ottoman Empire, Oxford University Press, 1993",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Gülru Necipoğlu, The Age of Sinan: Architectural Culture in the Ottoman Empire, Princeton University Press, 2005",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "met-455041-layla-school",
+    "cma-135708-antar-abla"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "奥斯曼土耳其语",
+  "original_language_en": "Ottoman Turkish",
+  "textual_witness": "米赫里马赫是苏莱曼与许蕾姆的女儿，鲁斯坦是她的丈夫、帝国大维齐尔；他们的婚姻是政治联盟，感情细节多来自后世传说。",
+  "textual_witness_en": "Mihrimah was the daughter of Suleiman and Hurrem; Rüstem was her husband and grand vizier. Their marriage was a political alliance, and emotional details come largely from later legend.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "苏莱曼的女儿米赫里马赫嫁给大维齐尔鲁斯坦；他比她大很多，是政治婚姻，但她守寡后没有再嫁，用财产建了两座清真寺。",
+  "summary_en": "Suleiman’s daughter Mihrimah marries the grand vizier Rüstem, a much older man, in a political match; after his death she does not remarry and builds two mosques with her wealth."
+}

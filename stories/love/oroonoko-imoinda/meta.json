@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-oroonoko-imoinda",
+  "title_zh": "奥鲁诺科与伊莫因达",
+  "title_en": "Oroonoko and Imoinda",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 33,
+  "culture": "africa",
+  "country": "Ghana/Suriname/England",
+  "place": "科拉曼廷与苏里南",
+  "place_en": "Coramantien and Surinam",
+  "era": "early-modern",
+  "year_label": "1688",
+  "year_start": 1688,
+  "bond": "romantic",
+  "form": "novel",
+  "motifs": [
+    "prince",
+    "slavery",
+    "disguise",
+    "tragedy"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Aphra Behn, Oroonoko, or The Royal Slave, 1688",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Laura Rosenthal, “Oroonoko” and the Politics of Slavery, 1990s scholarship",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Srinivas Aravamudan, Tropopolitans, Stanford University Press, 1999",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-153765-widow-song",
+    "cma-168426-griot-memory"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "英语",
+  "original_language_en": "English",
+  "textual_witness": "故事以 1688 年小说形式出版，叙述者自称在苏里南见过 Oroonoko；历史原型与虚构成分难以分离，是早期英语小说中重要的跨大西洋叙事。",
+  "textual_witness_en": "The story was published as a novel in 1688, with a narrator claiming to have met Oroonoko in Surinam; historical prototype and fiction are hard to separate, and it is a key transatlantic narrative in early English fiction.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "科拉曼廷王子奥鲁诺科与将军之女伊莫因达相爱，被国王卖为奴隶；他们在苏里南重逢，逃跑失败，他杀死她，然后自己被处死。",
+  "summary_en": "Prince Oroonoko of Coramantien loves Imoinda, daughter of a general; the king sells them into slavery, they meet again in Surinam, a revolt fails, he kills her, and is executed."
+}

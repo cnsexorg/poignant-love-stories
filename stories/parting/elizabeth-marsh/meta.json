@@ -1,0 +1,68 @@
+{
+  "id": "parting-separation-elizabeth-marsh",
+  "title_zh": "伊丽莎白·马什与詹姆斯·克里斯普",
+  "title_en": "Elizabeth Marsh and James Crisp",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 26,
+  "culture": "europe",
+  "country": "England/Morocco",
+  "place": "萨累",
+  "place_en": "Salé, Morocco",
+  "era": "early-modern",
+  "year_label": "1756",
+  "year_start": 1756,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "captivity",
+    "sea",
+    "conversion",
+    "return"
+  ],
+  "source_type": "memoir",
+  "sources": [
+    {
+      "type": "memoir",
+      "primary": true,
+      "citation": "Elizabeth Marsh, The Female Captive: A Narrative of Facts, Which Happened in Barbary, 1769",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Linda Colley, The Ordeal of Elizabeth Marsh: A Woman in World History, Pantheon, 2007",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Nabil Matar, Britain and Barbary, 1589–1689, University Press of Florida, 2005",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-168759-bayajidda-daurama",
+    "cma-115160-village-of-ancestors"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "英语",
+  "original_language_en": "English",
+  "textual_witness": "故事主要来自马什本人的《女俘记》（1769）与琳达·科利的档案研究；她的婚姻、改宗与返回英国的细节有不同说法。",
+  "textual_witness_en": "The story comes mainly from Marsh’s own Female Captive (1769) and Linda Colley’s archival study; details of her marriage, conversion, and return to Britain differ.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "英国女人伊丽莎白·马什在海上被摩洛哥海盗俘虏，卖给萨累的官员；她嫁给一个同被俘的英国人，改宗、生子，最后回到英国。",
+  "summary_en": "The Englishwoman Elizabeth Marsh is captured at sea by Moroccan corsairs and sold in Salé; she marries a fellow English captive, converts, bears a child, and eventually returns to Britain."
+}

@@ -1,0 +1,68 @@
+{
+  "id": "vows-betrayal-inkle-yarico",
+  "title_zh": "英克尔与亚里科",
+  "title_en": "Inkle and Yarico",
+  "door": "vows",
+  "collection": "betrayal",
+  "collection_order": 15,
+  "culture": "caribbean",
+  "country": "Barbados",
+  "place": "加勒比",
+  "place_en": "Caribbean",
+  "era": "early-modern",
+  "year_label": "1711 年见于《旁观者》",
+  "year_start": 1711,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "shipwreck",
+    "slavery",
+    "betrayal",
+    "market"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Richard Steele, “Inkle and Yarico”, The Spectator, No. 11, 1711",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Frank Felsenstein, English Trader, Indian Maid: Representing Gender, Race, and Slavery in the New World, Johns Hopkins University Press, 1999",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Bartolomé de las Casas, Historia de las Indias, 16th century",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-2019-wide-sargasso",
+    "cma-115160-village-of-ancestors"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "英语",
+  "original_language_en": "English",
+  "textual_witness": "故事最早见于 1711 年《旁观者》，是文学化的“真实故事”；后世版本增加细节，Yarico 的形象随时代变化。",
+  "textual_witness_en": "The story first appeared in The Spectator in 1711 as a literary “true story”; later versions add detail, and Yarico’s image changes with the period.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "英国商人英克尔在美洲被俘，印第安女子亚里科救了他；他答应带她回英国，却把她卖到巴巴多斯的奴隶市场。",
+  "summary_en": "The English trader Inkle is captured in the Americas; an Indigenous woman, Yarico, saves him, and he promises to take her to England but sells her in the Barbados slave market."
+}

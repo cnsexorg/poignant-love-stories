@@ -1,0 +1,68 @@
+{
+  "id": "vows-companionship-mwana-kupona",
+  "title_zh": "姆瓦娜·库波娜给女儿的诗",
+  "title_en": "Mwana Kupona’s Poem for Her Daughter",
+  "door": "vows",
+  "collection": "companionship",
+  "collection_order": 11,
+  "culture": "africa",
+  "country": "Kenya",
+  "place": "拉穆群岛",
+  "place_en": "Lamu Archipelago, Kenya",
+  "era": "early-modern",
+  "year_label": "约 1858",
+  "year_start": 1858,
+  "bond": "family",
+  "form": "poetry",
+  "motifs": [
+    "mother",
+    "instruction",
+    "marriage",
+    "manuscript"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Mwana Kupona, Utendi wa Mwana Kupona, c. 1858, tr. Jan Knappert, in Swahili Islamic Poetry, Brill, 1971",
+      "note": "本文的主要文本依据；诗以斯瓦希里语写成，Knappert 的译本保留了母亲对女儿的劝诫结构。",
+      "note_en": "The main textual basis; the poem is in Swahili, and Knappert’s translation preserves the mother-to-daughter structure of instruction."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Lyndon Harries, Swahili Poetry, Oxford University Press, 1962",
+      "note": "用于核对斯瓦希里诗歌的格律、阿拉伯字母书写与东非沿海的抄本文化。",
+      "note_en": "Used for Swahili prosody, Arabic-script writing, and manuscript culture on the East African coast."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Patricia Romero, “Mwana Kupona”, in African Writers, ed. C. Brian Cox, Scribner’s, 1997",
+      "note": "用于核对诗人身份、拉穆/帕泰背景与作品的接受史。",
+      "note_en": "Used for the poet’s identity, her Lamu/Pate background, and the reception of the poem."
+    }
+  ],
+  "image_ids": [
+    "cma-153765-widow-song",
+    "cma-168426-griot-memory"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "斯瓦希里语",
+  "original_language_en": "Swahili",
+  "textual_witness": "诗作以斯瓦希里语阿拉伯字母抄本流传，现存多份东非沿海抄本；本文依 Knappert 的校译本，不把口头演唱当作唯一形态。",
+  "textual_witness_en": "The poem circulated in Swahili Arabic-script manuscripts, several of which survive from the East African coast; this retelling follows Knappert’s edition and does not treat oral performance as its only form.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "拉穆女诗人姆瓦娜·库波娜在生命末期写下长诗，教女儿如何面对婚姻、家务、宗教与一个并不总是温柔的世界。",
+  "summary_en": "Near the end of her life, the Lamu poet Mwana Kupona writes a long poem teaching her daughter how to face marriage, household work, religion, and a world that is not always kind."
+}

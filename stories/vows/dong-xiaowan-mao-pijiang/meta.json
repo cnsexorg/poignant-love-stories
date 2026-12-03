@@ -1,0 +1,68 @@
+{
+  "id": "vows-companionship-dong-xiaowan-mao-pijiang",
+  "title_zh": "董小宛与冒辟疆",
+  "title_en": "Dong Xiaowan and Mao Pijiang",
+  "door": "vows",
+  "collection": "companionship",
+  "collection_order": 19,
+  "culture": "china",
+  "country": "中国",
+  "place": "如皋/南京",
+  "place_en": "Rugao and Nanjing, China",
+  "era": "early-modern",
+  "year_label": "17 世纪中叶",
+  "year_start": 1640,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "courtesan",
+    "war",
+    "garden",
+    "ink"
+  ],
+  "source_type": "memoir",
+  "sources": [
+    {
+      "type": "memoir",
+      "primary": true,
+      "citation": "Mao Pijiang, Yingmei’an Yiyu (Recollections from the Shadow-Plum Studio), 17th century",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Dorothy Ko, Teachers of the Inner Chambers: Women and Culture in Seventeenth-Century China, Stanford University Press, 1994",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Jonathan Spence, Return to Dragon Mountain, Viking, 2007",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-167673-othello-desdemona",
+    "cma-118253-paolo-francesca"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "汉语",
+  "original_language_en": "Chinese",
+  "textual_witness": "故事主要来自冒辟疆《影梅庵忆语》，是男性视角的悼亡回忆；董小宛的形象与事迹需与同时代笔记互证。",
+  "textual_witness_en": "The story comes mainly from Mao Pijiang’s Shadow-Plum Studio Recollections, a male-authored mourning memoir; Dong Xiaowan’s image and deeds must be checked against other contemporary notes.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "秦淮名妓董小宛嫁给冒辟疆，战乱中跟着他逃难，操持家务，最后病死在如皋；他写了一本书怀念她。",
+  "summary_en": "Dong Xiaowan, a famous courtesan of Nanjing, marries Mao Pijiang, follows him through war and displacement, runs his household, and dies of illness in Rugao; he writes a book in her memory."
+}

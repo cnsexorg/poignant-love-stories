@@ -1,0 +1,68 @@
+{
+  "id": "vows-betrayal-tinirau-kae",
+  "title_zh": "蒂尼劳与卡埃",
+  "title_en": "Tinirau and Kae",
+  "door": "vows",
+  "collection": "betrayal",
+  "collection_order": 12,
+  "culture": "pacific",
+  "country": "New Zealand",
+  "place": "新西兰",
+  "place_en": "Aotearoa New Zealand",
+  "era": "medieval",
+  "year_label": "毛利口传",
+  "year_start": 1200,
+  "bond": "family",
+  "form": "myth",
+  "motifs": [
+    "whale",
+    "feast",
+    "revenge",
+    "teeth"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Tinirau and Kae, Māori tradition, in George Grey, Polynesian Mythology, 1855",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Margaret Orbell, The Illustrated Encyclopedia of Māori Myth and Legend, 1995",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Te Ara: The Encyclopedia of New Zealand, “Tinirau and Kae”",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-1961-hinemoa",
+    "cma-1969-hinemoa"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "毛利语",
+  "original_language_en": "Māori",
+  "textual_witness": "故事以毛利口传与 19 世纪记录本流传；Kae 的所作所为与复仇方式在不同 iwi（部落）版本中不同。",
+  "textual_witness_en": "The story circulated in Māori oral tradition and nineteenth-century records; Kae’s offence and the revenge vary between iwi versions.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "卡埃借走蒂尼劳的鲸鱼，却害死了它；蒂尼劳用一支舞、一排牙齿和一只鸟，把背叛者从人群里认出来。",
+  "summary_en": "Kae borrows Tinirau’s whale and kills it; Tinirau uses a dance, a row of teeth, and a bird to pick the betrayer out of the crowd."
+}

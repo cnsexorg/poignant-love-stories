@@ -1,0 +1,68 @@
+{
+  "id": "vows-betrayal-annie-palmer",
+  "title_zh": "玫瑰厅的白女巫",
+  "title_en": "Annie Palmer of Rose Hall",
+  "door": "vows",
+  "collection": "betrayal",
+  "collection_order": 14,
+  "culture": "caribbean",
+  "country": "Jamaica",
+  "place": "蒙特哥贝",
+  "place_en": "Montego Bay, Jamaica",
+  "era": "modern",
+  "year_label": "19 世纪传说",
+  "year_start": 1800,
+  "bond": "romantic",
+  "form": "folktale",
+  "motifs": [
+    "plantation",
+    "witch",
+    "murder",
+    "haunting"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Annie Palmer, White Witch of Rose Hall, Jamaican legend, in collected folklore and local histories",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Jamaica National Heritage Trust, Rose Hall Great House, heritage record",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Edward Long, The History of Jamaica, 1774",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-2019-wide-sargasso",
+    "cma-153765-widow-song"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "英语",
+  "original_language_en": "English",
+  "textual_witness": "Annie Palmer 的故事以牙买加口传、旅游叙事与 20 世纪小说流传；历史档案中的 Rose Hall 女主人与传说中的“白女巫”并不完全对应。",
+  "textual_witness_en": "The Annie Palmer story circulated in Jamaican oral tradition, tourism narrative, and twentieth-century fiction; the historical mistress of Rose Hall does not fully match the legendary “White Witch.”",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "玫瑰厅的女主人安妮·帕尔默被传为会巫术、杀丈夫的“白女巫”；庄园还在，游客说她夜里仍在大厅里走动。",
+  "summary_en": "Annie Palmer, mistress of Rose Hall, is remembered as a witch who killed her husbands; the house still stands, and visitors say she walks its hall at night."
+}

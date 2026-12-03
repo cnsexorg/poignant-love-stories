@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-chandra-tara",
+  "title_zh": "钱德拉与塔拉",
+  "title_en": "Chandra and Tara",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 27,
+  "culture": "south-asia",
+  "country": "India",
+  "place": "吠陀宇宙",
+  "place_en": "Vedic cosmos",
+  "era": "ancient",
+  "year_label": "吠陀与往世书传统",
+  "year_start": -500,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "moon",
+    "jealousy",
+    "scandal",
+    "son"
+  ],
+  "source_type": "myth",
+  "sources": [
+    {
+      "type": "myth",
+      "primary": true,
+      "citation": "Chandra and Tara, Puranic tradition, in Wendy Doniger, The Hindus: An Alternative History, 2009",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "J. A. B. van Buitenen, The Bhagavata Purana, 1983",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cornelia Dimmitt and J. A. B. van Buitenen, Classical Hindu Mythology, 1978",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "met-843752-layla-kalighat",
+    "cma-170847-mirabai-krishna"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "梵语",
+  "original_language_en": "Sanskrit",
+  "textual_witness": "故事以往世书与史诗传统流传，不同文本对 Chandra、Tara 与 Brihaspati 的关系有不同说法；本文依最常见的“偷情—生子—归还”版本。",
+  "textual_witness_en": "The story circulated in Puranic and epic tradition, and texts differ on the relations among Chandra, Tara, and Brihaspati; this retelling follows the common “seduction—birth—return” version.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "月神钱德拉爱上老师布里哈斯帕蒂的妻子塔拉，把她带走；一场大战后，塔拉回到丈夫身边，生下的儿子布达成了月亮的王朝祖先。",
+  "summary_en": "The moon god Chandra loves Tara, wife of his teacher Brihaspati, and takes her away; after a great war Tara returns to her husband, and her son Budha becomes the ancestor of the lunar dynasty."
+}

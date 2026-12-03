@@ -1,0 +1,69 @@
+{
+  "id": "vows-wedding-wai-lia",
+  "title_zh": "瓦伊利亚水洞",
+  "title_en": "The Wai Lia Waterhole",
+  "door": "vows",
+  "collection": "wedding",
+  "collection_order": 11,
+  "culture": "southeast-asia",
+  "country": "Timor-Leste",
+  "place": "包考",
+  "place_en": "Baucau, Timor-Leste",
+  "era": "contemporary",
+  "year_label": "口传起源故事，2025 年记录",
+  "year_start": 2025,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "spring",
+    "dog",
+    "cave",
+    "tais"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Jose da Costa, “Sacred Water”, Inside Indonesia 162, October–December 2025",
+      "url": "https://www.insideindonesia.org/editions/edition-162-oct-dec-2025/essay-sacred-water",
+      "note": "本文依包考 Waima’a 社区口传的 Wai Lia 起源故事；作者何塞·达科斯塔记录其父的讲述。",
+      "note_en": "This retelling follows the Wai Lia origin story told in the Waima’a community of Baucau, recorded by Jose da Costa from his father."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Jose da Costa, The Boy from the East, autobiography, extract published 2025",
+      "note": "用于核对包考泉水系统、印尼占领时期的家庭经历与地方祭祀。",
+      "note_en": "Used for the Baucau spring system, the family’s experience under Indonesian occupation, and local rituals."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Vannessa Hearman, “Baucau’s Water”, Inside Indonesia 162, 2025",
+      "note": "用于核对 Wai Lia 在包考老城的位置、石灰岩含水层与社区用水压力。",
+      "note_en": "Used for Wai Lia’s location in Baucau old town, the limestone aquifer, and pressure on community water."
+    }
+  ],
+  "image_ids": [
+    "cma-168757-bayajidda-daurama",
+    "cma-168759-bayajidda-daurama"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "Waima’a 语",
+  "original_language_en": "Waima’a",
+  "textual_witness": "故事以包考 Waima’a 社区口传流传，2025 年由何塞·达科斯塔以英文记录；不存在早期写本。",
+  "textual_witness_en": "The story circulates orally in the Waima’a community of Baucau and was recorded in English by Jose da Costa in 2025; there is no early manuscript.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "两兄弟追着一只沾湿的狗找到地下泉水；弟弟在洞里失踪七天，从另一端的 Wai Lia 出来，娶了包考的姑娘，两个村子从此结成亲家。",
+  "summary_en": "Two brothers follow a wet dog to an underground spring; the younger disappears for seven days, emerges at Wai Lia, marries a Baucau woman, and links two villages as kin."
+}

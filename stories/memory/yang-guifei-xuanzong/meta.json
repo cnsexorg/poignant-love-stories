@@ -1,0 +1,68 @@
+{
+  "id": "memory-legend-yang-guifei-xuanzong",
+  "title_zh": "杨贵妃与唐玄宗",
+  "title_en": "Yang Guifei and Emperor Xuanzong",
+  "door": "memory",
+  "collection": "legend",
+  "collection_order": 16,
+  "culture": "china",
+  "country": "中国",
+  "place": "长安/马嵬坡",
+  "place_en": "Chang’an and Mawei, China",
+  "era": "medieval",
+  "year_label": "755–756",
+  "year_start": 755,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "palace",
+    "pear blossom",
+    "road",
+    "silk"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Sima Guang, Zizhi Tongjian, 1084, chapters on the An Lushan Rebellion",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Bai Juyi, “Chang hen ge” (Song of Everlasting Sorrow), 9th century",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Howard S. Levy, Biography of Huang Ch’ao, 1961; and Denis Twitchett, The Cambridge History of China, Vol. 3, 1979",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-124945-antony-cleopatra-first-meeting",
+    "cma-148794-antony-cleopatra-wedding"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "汉语",
+  "original_language_en": "Chinese",
+  "textual_witness": "杨贵妃与玄宗的故事见于两《唐书》《资治通鉴》，白居易《长恨歌》与陈鸿《长恨歌传》做了文学化加工；马嵬坡之死的细节有不同说法。",
+  "textual_witness_en": "The story appears in the two Tang histories and the Zizhi Tongjian; Bai Juyi’s “Song of Everlasting Sorrow” and Chen Hong’s prose account literary elaborated it, and details of her death at Mawei vary.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "唐玄宗爱上儿媳杨玉环，把她封为贵妃；安史之乱爆发，逃到马嵬坡时禁军逼他赐死她，他照做了，此后余生都在想她。",
+  "summary_en": "Emperor Xuanzong loves his son’s wife Yang Yuhuan and makes her his consort; when the An Lushan rebellion breaks out, at Mawei his guards force him to order her death, and he spends the rest of his life remembering her."
+}

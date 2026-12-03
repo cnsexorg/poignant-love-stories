@@ -1,0 +1,68 @@
+{
+  "id": "vows-companionship-christina-azzolino",
+  "title_zh": "克里斯蒂娜女王与阿佐利诺",
+  "title_en": "Queen Christina and Azzolino",
+  "door": "vows",
+  "collection": "companionship",
+  "collection_order": 25,
+  "culture": "europe",
+  "country": "Sweden/Italy",
+  "place": "斯德哥尔摩/罗马",
+  "place_en": "Stockholm and Rome",
+  "era": "early-modern",
+  "year_label": "17 世纪",
+  "year_start": 1650,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "queen",
+    "abdication",
+    "letters",
+    "rome"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Queen Christina of Sweden, letters to Cardinal Decio Azzolino, 17th century",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Veronica Buckley, Christina, Queen of Sweden: The Restless Life of a European Eccentric, Fourth Estate, 2004",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Susanna Åkerman, Queen Christina of Sweden and Her Circle, Brill, 1991",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-148794-antony-cleopatra-wedding",
+    "cma-124945-antony-cleopatra-first-meeting"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "瑞典语/法语/意大利语",
+  "original_language_en": "Swedish, French, Italian",
+  "textual_witness": "克里斯蒂娜与阿佐利诺的通信存于意大利档案；两人的关系是亲密友谊/爱情，是否 consummated 无定论，本文不把猜测当事实。",
+  "textual_witness_en": "Christina and Azzolino’s letters survive in Italian archives; their relationship was an intimate friendship/love, whether consummated is unsettled, and this retelling does not treat speculation as fact.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "瑞典女王克里斯蒂娜退位后住在罗马，与红衣主教阿佐利诺相爱；他们不能结婚，只写信，直到她死。",
+  "summary_en": "After abdicating, Queen Christina of Sweden lives in Rome and loves Cardinal Azzolino; they cannot marry, so they write letters until she dies."
+}

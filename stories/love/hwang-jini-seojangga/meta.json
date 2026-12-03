@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-hwang-jini-seojangga",
+  "title_zh": "黄真伊与徐长可",
+  "title_en": "Hwang Jini and Seojangga",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 30,
+  "culture": "east-asia",
+  "country": "Korea",
+  "place": "开城",
+  "place_en": "Kaesong, Korea",
+  "era": "early-modern",
+  "year_label": "16 世纪",
+  "year_start": 1500,
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": [
+    "courtesan",
+    "sijo",
+    "moon",
+    "parting"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Hwang Jini, sijo poems and legends of the Joseon gisaeng, 16th century",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "David R. McCann, Early Korean Literature: Selections and Introductions, Columbia University Press, 2000",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Michael J. Seth, A History of Korea: From Antiquity to the Present, Rowman & Littlefield, 2010",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-155586-tale-of-kieu",
+    "cma-160456-tale-of-kieu"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "韩语/汉语",
+  "original_language_en": "Korean and Chinese",
+  "textual_witness": "黄真伊是朝鲜朝 gisaeng 与诗人，作品以 sijo 与汉诗流传；她与徐长可的故事见于后世笔记，细节有传说成分。",
+  "textual_witness_en": "Hwang Jini was a Joseon gisaeng and poet whose works survive as sijo and Chinese-style verse; the story with Seojangga comes from later notes and has legendary elements.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "朝鲜名妓黄真伊爱上书生徐长可，跟他走了一段路；他要去赶考，她留在原地，写诗送他，此后一生没有再相见。",
+  "summary_en": "The Joseon gisaeng Hwang Jini loves the scholar Seojangga and travels part of the road with him; he must go to the examinations, she stays behind, writes him a poem, and they never meet again."
+}

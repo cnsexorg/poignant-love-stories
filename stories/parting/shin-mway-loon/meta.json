@@ -1,0 +1,70 @@
+{
+  "id": "parting-separation-shin-mway-loon",
+  "title_zh": "信梅伦与敏南达",
+  "title_en": "Shin-Mway-Loon and Min-Nanda",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 21,
+  "culture": "southeast-asia",
+  "country": "Myanmar",
+  "place": "仰光河两岸",
+  "place_en": "Yangon River, Myanmar",
+  "era": "early-modern",
+  "year_label": "口传传说，19 世纪记录",
+  "year_start": 1800,
+  "bond": "romantic",
+  "form": "folktale",
+  "motifs": [
+    "cemetery",
+    "crocodile",
+    "right arm",
+    "rainbow"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Shin-Mway-Loon and Min-Nanda, Burmese legend, SEAsite, Northern Illinois University",
+      "url": "https://seasite.niu.edu/Burmese/legends/Legends/Shin-Mway-Loon/shinmwayloon1.htm",
+      "note": "本文依 SEAsite 的英文全文；缅甸口传版本在细节上（如公主名字、鳄鱼结局）有差异。",
+      "note_en": "This retelling follows the SEAsite English text; Burmese oral versions differ in detail, including the princess’s name and the crocodile’s fate."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Maung Htin Aung, Folk Tales of Burma, Oxford University Press, 1976",
+      "note": "用于核对缅甸民间故事的叙事传统与地方背景。",
+      "note_en": "Used for Burmese folktale tradition and local setting."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Thailex, “Shin Mway Loon and Min Nandar”, Thailand Travel Encyclopedia",
+      "url": "https://thailex.info/THAILEX/THAILEXENG/LEXICON/Lexicon%20-%20Shin%20Mway%20Loon%20and%20Min%20Nandar.htm",
+      "note": "用于对照另一版本的结局：鳄鱼被国王处死，恋人火葬的烟化成彩虹。",
+      "note_en": "Used for a variant ending: the crocodile is executed and the smoke of the lovers’ pyres becomes a rainbow."
+    }
+  ],
+  "image_ids": [
+    "cma-136656-sunjata-sogolon",
+    "cma-153765-widow-song"
+  ],
+  "sensitivity": "content_note",
+  "content_note_zh": "故事包含难产、死亡与恋人殉情，以概述处理。",
+  "content_note_en": "The story includes death in childbirth and the lovers’ deaths, summarized without graphic detail.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "缅甸语",
+  "original_language_en": "Burmese",
+  "textual_witness": "故事以缅甸口传与 19–20 世纪英文转述流传；SEAsite 文本是常见英文版本，但非唯一“定本”。",
+  "textual_witness_en": "The story circulated in Burmese oral tradition and nineteenth–twentieth-century English retellings; the SEAsite text is a common English version, not the only authorised one.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "公主信梅伦出生在坟场，王子敏南达骑鳄鱼过河与她相会；一次“枕右臂”的试探，让鳄鱼、王子和公主一起走向死亡。",
+  "summary_en": "Princess Shin-Mway-Loon is born in a cemetery; Prince Min-Nanda rides a crocodile across the river to meet her. A test of sleeping on his right arm leads crocodile, prince, and princess to death."
+}

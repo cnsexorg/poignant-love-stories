@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-aiman-sholpan",
+  "title_zh": "艾曼与绍尔潘",
+  "title_en": "Aiman and Sholpan",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 17,
+  "culture": "caucasus-central-asia",
+  "country": "Kazakhstan",
+  "place": "哈萨克草原",
+  "place_en": "Kazakh steppe",
+  "era": "early-modern",
+  "year_label": "口传史诗，19 世纪记录",
+  "year_start": 1800,
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "brothers",
+    "jealousy",
+    "horse race",
+    "lament"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Aiman-Sholpan, Kazakh epic, in Thomas G. Winner, The Oral Art and Literature of the Kazakhs, 1958",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Daniel Prior, The Semetey of Kenje Kara, 2006",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "H. B. Paksoy, Alpamysh: Central Asian Identity under Russian Rule, 1989",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-95718-knight-panther",
+    "cma-154908-bamsi-beyrek"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "哈萨克语",
+  "original_language_en": "Kazakh",
+  "textual_witness": "史诗以哈萨克口传与 19 世纪记录本流传；Aiman 与 Sholpan 的关系在不同版本中是夫妻、恋人还是嫂叔，本文依最常见的“恋人”版本。",
+  "textual_witness_en": "The epic circulated in Kazakh oral tradition and nineteenth-century recordings; Aiman and Sholpan are variously spouses, lovers, or in-laws, and this retelling follows the most common “lovers” version.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "艾曼爱上绍尔潘，绍尔潘却被许配给他的哥哥；兄弟之间的荣誉与嫉妒把三个人推上马背，最后只剩一首哀歌。",
+  "summary_en": "Aiman loves Sholpan, but Sholpan is betrothed to his brother; honour and jealousy among brothers put all three on horseback, leaving only a lament."
+}

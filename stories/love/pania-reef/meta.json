@@ -1,0 +1,68 @@
+{
+  "id": "love-missed-pania-reef",
+  "title_zh": "礁石上的帕尼亚",
+  "title_en": "Pania of the Reef",
+  "door": "love",
+  "collection": "missed",
+  "collection_order": 13,
+  "culture": "pacific",
+  "country": "New Zealand",
+  "place": "纳皮尔",
+  "place_en": "Napier, New Zealand",
+  "era": "early-modern",
+  "year_label": "毛利口传，19 世纪记录",
+  "year_start": 1800,
+  "bond": "romantic",
+  "form": "folktale",
+  "motifs": [
+    "sea",
+    "reef",
+    "return",
+    "loss"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Pania of the Reef, Māori tradition, in James Cowan, Fairy Folk Tales of the Maori, 1925",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Margaret Orbell, The Illustrated Encyclopedia of Māori Myth and Legend, 1995",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Te Ara: The Encyclopedia of New Zealand, “Pania of the Reef”",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-1961-hinemoa",
+    "cma-1969-hinemoa"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "毛利语",
+  "original_language_en": "Māori",
+  "textual_witness": "故事以纳皮尔地区毛利口传与 19–20 世纪记录流传；Pania 的身份是海精灵，不是历史人物。",
+  "textual_witness_en": "The story circulated in Māori oral tradition around Napier and in nineteenth–twentieth-century records; Pania is a sea spirit, not a historical person.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "海精灵帕尼亚爱上岸上的青年，答应只要他不问她的来处就留下；他问了，她回到礁石，只留下海浪的声音。",
+  "summary_en": "The sea spirit Pania loves a young man on shore and stays as long as he does not ask where she comes from; he asks, and she returns to the reef, leaving only the sound of waves."
+}

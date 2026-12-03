@@ -1,0 +1,68 @@
+{
+  "id": "parting-separation-wanjiru",
+  "title_zh": "万吉鲁",
+  "title_en": "Wanjiru",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 23,
+  "culture": "africa",
+  "country": "Kenya",
+  "place": "基库尤高地",
+  "place_en": "Kikuyu highlands",
+  "era": "early-modern",
+  "year_label": "口传故事",
+  "year_start": 1800,
+  "bond": "romantic",
+  "form": "folktale",
+  "motifs": [
+    "sacrifice",
+    "rain",
+    "underground",
+    "return"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Wanjiru, Kikuyu oral narrative, in Jomo Kenyatta, Facing Mount Kenya, 1938",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "John S. Mbiti, African Religions and Philosophy, 1969",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Jan Vansina, Oral Tradition as History, 1985",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-136656-sunjata-sogolon",
+    "cma-115160-village-of-ancestors"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "基库尤语",
+  "original_language_en": "Kikuyu",
+  "textual_witness": "故事以基库尤口传与 20 世纪民族志记录流传；Wanjiru 的“被大地吞没”在不同版本中有不同解释。",
+  "textual_witness_en": "The story circulated in Kikuyu oral tradition and twentieth-century ethnography; Wanjiru’s disappearance into the earth is interpreted differently in different versions.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "村庄干旱，占卜说需要一个小女孩献祭；万吉鲁被放进土里，雨水来了，她的爱人下去找她，把她带回来。",
+  "summary_en": "A village suffers drought; divination demands a young girl, Wanjiru is placed in the earth, rain comes, and her lover goes down to bring her back."
+}

@@ -1,0 +1,68 @@
+{
+  "id": "vows-wedding-manco-capac-mama-ocllo",
+  "title_zh": "曼科·卡帕克与玛玛·奥克略",
+  "title_en": "Manco Capac and Mama Ocllo",
+  "door": "vows",
+  "collection": "wedding",
+  "collection_order": 15,
+  "culture": "americas",
+  "country": "Peru",
+  "place": "库斯科",
+  "place_en": "Cusco, Peru",
+  "era": "medieval",
+  "year_label": "印加起源传说",
+  "year_start": 1200,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "sun",
+    "staff",
+    "city",
+    "founding"
+  ],
+  "source_type": "myth",
+  "sources": [
+    {
+      "type": "myth",
+      "primary": true,
+      "citation": "Manco Capac and Mama Ocllo, Inca origin myth, in Inca Garcilaso de la Vega, Comentarios Reales, 1609",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "María Rostworowski, History of the Inca Realm, Cambridge University Press, 1999",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Brian S. Bauer, The Sacred Landscape of the Inca, University of Texas Press, 1998",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-168750-moon-rabbit",
+    "cma-144221-two-volcanoes"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "克丘亚语",
+  "original_language_en": "Quechua",
+  "textual_witness": "印加起源有两个主要版本：Manco Capac 与兄弟姐妹从 Pacaritambo 出来，或他与 Mama Ocllo 从的的喀喀湖出来；本文取后者。",
+  "textual_witness_en": "Inca origin has two main versions: Manco Capac and his siblings emerging from Pacaritambo, or he and Mama Ocllo coming from Lake Titicaca; this retelling follows the latter.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "太阳神派儿子曼科·卡帕克和女儿玛玛·奥克略从的的喀喀湖出发，用金杖找到库斯科，教人建城、种地、织布。",
+  "summary_en": "The sun sends his son Manco Capac and daughter Mama Ocllo from Lake Titicaca; with a golden staff they find Cusco and teach people to build, farm, and weave."
+}

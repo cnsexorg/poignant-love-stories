@@ -1,0 +1,68 @@
+{
+  "id": "love-missed-arzu-kamber",
+  "title_zh": "阿尔祖与坎贝尔",
+  "title_en": "Arzu and Kamber",
+  "door": "love",
+  "collection": "missed",
+  "collection_order": 11,
+  "culture": "caucasus-central-asia",
+  "country": "Azerbaijan",
+  "place": "高加索",
+  "place_en": "Caucasus",
+  "era": "early-modern",
+  "year_label": "口传传奇",
+  "year_start": 1700,
+  "bond": "romantic",
+  "form": "folktale",
+  "motifs": [
+    "servant",
+    "horse",
+    "letter",
+    "exile"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Arzu and Kamber, Azerbaijani folk romance, in Azeri oral literature collections",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Ilhan Başgöz, Turkish Folklore and Oral Literature, 1998",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "E. J. W. Gibb, A History of Ottoman Poetry, 1900",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-97084-bamsi-beyrek",
+    "cma-95058-knight-panther"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "阿塞拜疆语",
+  "original_language_en": "Azerbaijani",
+  "textual_witness": "故事以高加索口传与 ashik 唱本流传；Arzu 与 Kamber 的身份在不同版本中从公主/仆人变成两个贵族青年。",
+  "textual_witness_en": "The story circulated in Caucasian oral and ashik songbooks; the ranks of Arzu and Kamber vary from princess/servant to two noble youths.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "阿尔祖与坎贝尔从小一起长大，家族把坎贝尔流放；他回来时，阿尔祖已经被迫出嫁，两人只隔着一场婚礼的距离。",
+  "summary_en": "Arzu and Kamber grow up together; their families exile Kamber, and when he returns Arzu has been forced into marriage, leaving them one wedding apart."
+}

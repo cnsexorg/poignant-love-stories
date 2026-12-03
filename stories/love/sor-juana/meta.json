@@ -1,0 +1,76 @@
+{
+  "id": "love-secret-love-sor-juana",
+  "title_zh": "索尔·胡安娜的夜与信",
+  "title_en": "Sor Juana’s Night and Letters",
+  "door": "love",
+  "collection": "secret-love",
+  "collection_order": 12,
+  "culture": "americas",
+  "country": "Mexico",
+  "place": "墨西哥城",
+  "place_en": "Mexico City, New Spain",
+  "era": "early-modern",
+  "year_label": "1648–1695",
+  "year_start": 1648,
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": [
+    "convent",
+    "night",
+    "letter",
+    "knowledge"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Sor Juana Inés de la Cruz, Poems, Protest, and a Dream, tr. Margaret Sayers Peden, Penguin Classics, 1997",
+      "note": "本文所引诗与《答复》的主要英译底本；爱情十四行诗不指定收信人，本文也不替她指定。",
+      "note_en": "The main English basis for the poems and the Respuesta; the love sonnets name no addressee, and this retelling does not invent one."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Octavio Paz, Sor Juana: Or, the Traps of Faith, tr. Margaret Sayers Peden, Harvard University Press, 1988",
+      "note": "用于核对修女院生活、宫廷关系与 1690 年代的思想审查。",
+      "note_en": "Used for convent life, court connections, and the intellectual censorship of the 1690s."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Electa Arenal and Amanda Powell (eds.), The Answer / La Respuesta, Feminist Press, 1994",
+      "note": "用于分析《答复》中关于女性受教育权的论证与自传段落。",
+      "note_en": "Used for the argument on women’s education and the autobiographical passages in the Respuesta."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Biblioteca Virtual Miguel de Cervantes, Sor Juana Inés de la Cruz, obras digitales",
+      "url": "https://www.cervantesvirtual.com/portales/sor_juana_ines_de_la_cruz/",
+      "note": "作品数字影像与书目，用于核对篇目与版本。",
+      "note_en": "Digital works and bibliography used to check titles and editions."
+    }
+  ],
+  "image_ids": [
+    "cma-132038-abelard-heloise",
+    "cma-150055-montaigne-laboesie"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "涉及修女院生活、情感压抑与宗教审查，以概述处理。",
+  "content_note_en": "The text involves convent life, emotional restraint, and religious censorship, summarized without sensational detail.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "西班牙语",
+  "original_language_en": "Spanish",
+  "textual_witness": "索尔·胡安娜生前刊行的作品包括《Inundación castálida》（1689）等；《答复》写于 1691 年，以抄本与刊本流传。本文依 Peden 译本。",
+  "textual_witness_en": "Works published in her lifetime include the Inundación castálida (1689); the Respuesta was written in 1691 and circulated in manuscript and print. This retelling follows Peden’s translation.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "新西班牙最博学的女人在修女院里写情诗、写神学、替女人争受教育的权利；她爱的对象始终没有名字，权力却知道她在爱。",
+  "summary_en": "The most learned woman in New Spain writes love poems, theology, and a defence of women’s education from her convent; the beloved is never named, but power knows she loves."
+}

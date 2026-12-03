@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-eteriani",
+  "title_zh": "埃特里亚尼",
+  "title_en": "Eteriani",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 18,
+  "culture": "caucasus-central-asia",
+  "country": "Georgia",
+  "place": "高加索山地",
+  "place_en": "Georgian highlands",
+  "era": "medieval",
+  "year_label": "口传史诗",
+  "year_start": 1200,
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "hunting",
+    "tower",
+    "betrayal",
+    "lament"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Eteriani, Georgian epic, in Donald Rayfield, The Literature of Georgia: A History, 2000",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "John Colarusso, Nart Sagas from the Caucasus, Princeton University Press, 2002",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Georgian National Academy of Sciences, Kartuli poema, 1960s",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-95058-knight-panther",
+    "cma-95718-knight-panther"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "格鲁吉亚语",
+  "original_language_en": "Georgian",
+  "textual_witness": "Eteriani 以格鲁吉亚山地口传与 19 世纪记录本流传；结局在不同版本中从殉情变为复仇。",
+  "textual_witness_en": "Eteriani circulated in Georgian mountain oral tradition and nineteenth-century recordings; endings vary from double death to revenge.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "王子阿贝萨洛姆爱上平民女子埃特里，宫廷却把她许给他的谋士；一场狩猎、一座塔和一杯毒酒，把三个人都关进了故事。",
+  "summary_en": "Prince Abesalom loves the commoner Eteri, but the court gives her to his adviser; a hunt, a tower, and a cup of poison lock all three inside the story."
+}

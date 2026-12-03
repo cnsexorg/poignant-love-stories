@@ -1,0 +1,77 @@
+{
+  "id": "vows-promise-culhwch-olwen",
+  "title_zh": "库尔威奇与奥尔温",
+  "title_en": "Culhwch and Olwen",
+  "door": "vows",
+  "collection": "promise",
+  "collection_order": 13,
+  "culture": "europe",
+  "country": "Wales",
+  "place": "威尔士",
+  "place_en": "Wales",
+  "era": "medieval",
+  "year_label": "约 11–12 世纪",
+  "year_start": 1100,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "quest",
+    "giant",
+    "boar",
+    "comb"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Culhwch and Olwen, tr. Sioned Davies, The Mabinogion, Oxford University Press, 2007",
+      "note": "本文以 Sioned Davies 译本为主要文本锚点；该译本依据《白书》与《红书》的威尔士语文本。",
+      "note_en": "Sioned Davies’s translation is the main textual anchor; it is based on the Welsh texts in the White Book and the Red Book."
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Culhwch and Olwen: A translation of the oldest Arthurian tale, culhwch.info",
+      "url": "https://culhwch.info/index.html",
+      "note": "可对照的英文译本与段落编号，用于核对任务清单与人物关系。",
+      "note_en": "A parallel English translation with section numbers, used to check the task list and kinship relations."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Rachel Bromwich and D. Simon Evans (eds.), Culhwch and Olwen: An Edition and Study of the Oldest Arthurian Tale, University of Wales Press, 1992",
+      "note": "学术版与语言学研究；用于文本年代、抄本关系与专名解释。",
+      "note_en": "Scholarly edition and linguistic study used for dating, manuscript relations, and proper names."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "The White Book of Rhydderch (c. 1350) and The Red Book of Hergest (c. 1400), National Library of Wales",
+      "url": "https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/the-mabinogion",
+      "note": "两份主要中古威尔士写本；本文不引具体页面，仅说明文本留存。",
+      "note_en": "The two principal medieval Welsh manuscripts; no specific folio is quoted."
+    }
+  ],
+  "image_ids": [
+    "cma-152710-swan-maiden",
+    "cma-132114-selkie"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "中古威尔士语",
+  "original_language_en": "Middle Welsh",
+  "textual_witness": "文本主要见于《白书》（约 1350）与《红书》（约 1400）；本文以 Sioned Davies 的现代译本为阅读底本。",
+  "textual_witness_en": "The tale survives chiefly in the White Book (c. 1350) and the Red Book (c. 1400); this retelling follows Sioned Davies’s modern translation.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "库尔威奇被继母诅咒，只能娶巨人之女奥尔温；亚瑟答应他的请求，于是一连串几乎不可能完成的任务把“求婚”变成了一场王国总动员。",
+  "summary_en": "Cursed by his stepmother to marry only Olwen, daughter of a giant, Culhwch asks Arthur for the boon; the courtship becomes a kingdom-wide labour of impossible tasks."
+}

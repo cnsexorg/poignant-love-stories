@@ -1,0 +1,15 @@
+# Roro Jonggrang and the Thousand Temples
+
+The temples of Prambanan stand on the plain of Central Java, not far from Yogyakarta. The main complex is dedicated to Shiva; three tall stone towers stand side by side, with scenes from the Ramayana carved on the galleries. Guides point to a smaller female statue and say: that is Roro Jonggrang. The story begins with the statue, not with an inscription.
+  
+  Legend says Bandung Bondowoso, prince of Pengging, defeated the king of Prambanan. Before the king dies, the prince sees his daughter, Roro Jonggrang, and demands to marry her. She does not want to marry her father’s killer and dares not refuse him outright. She says: if you can build a thousand temples in one night, I will marry you. She thinks the task is impossible. He accepts.
+  
+  He summons spirits and demons and orders them to carry stone, carve, and stack towers. That night the building site is bright with fire, and the sound of stone reaches the villages. Roro Jonggrang sees the temples rising and knows they will be finished before dawn. She wakes the women of the village and has them pound rice, burn straw, and beat bamboo to make the sounds of morning. The roosters think day has come and crow. The demons think the night is over and drop their tools.
+  
+  The prince discovers the trick. The sky has not lightened, and one temple is still missing. In fury he turns Roro Jonggrang to stone to make the thousandth. The story says this is how Prambanan’s thousand temples were completed, and that the female statue is the princess herself. Archaeologists will tell you that Prambanan does not have a thousand temples; the main group and surrounding ruins fall far short. The legend does not need accuracy. It needs an explanation for why a single goddess statue is worshipped in a temple.
+  
+  The story is easily read as “a clever woman defeats a powerful man,” but the ending is not a victory. Roro Jonggrang delays marriage with a lie; the prince fixes her in stone with violence. Her body changes from “bride” to “statue,” from an object of exchange to part of a viewing site. Visitors pass her every day and rarely think that she was a woman who did not want to marry a conqueror.
+  
+  Another reading treats it as a myth of construction: a thousand temples cannot be built in a night without supernatural labour, and the rooster’s crow represents natural time interrupting the time of the project. Javanese agricultural society used roosters to divide night from morning; the princess uses that signal to make the demons misread the hour. Her weapon is not a knife but the ordinary sounds of a village: rice-pounding, burning straw, roosters.
+  
+  Today Roro Jonggrang is one of Yogyakarta’s most famous legendary figures; ballet, television, and souvenirs all use her. Her story is romanticised and reduced to “princess and prince.” But the statue is still there, and the stone face has no expression. She was not conquered by love. She was frozen by rage. When the sunset hits the Shiva tower, tourists take photographs and guides tell the story, and she continues to stand in the numbering of the thousand temples.

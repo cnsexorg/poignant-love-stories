@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-safiye-murad",
+  "title_zh": "萨菲耶与穆拉德三世",
+  "title_en": "Safiye and Murad III",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 36,
+  "culture": "middle-east-persia",
+  "country": "Turkey/Albania",
+  "place": "伊斯坦布尔",
+  "place_en": "Istanbul",
+  "era": "early-modern",
+  "year_label": "16 世纪",
+  "year_start": 1560,
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "harem",
+    "venice",
+    "mother",
+    "power"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Ottoman court chronicles and Venetian relazioni on Safiye Sultan, 16th–17th century",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Leslie P. Peirce, The Imperial Harem, 1993",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Maria Pia Pedani, “Safiye’s Household and Venetian Diplomacy”, Turcica, 2000",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-135708-antar-abla",
+    "cma-113109-antar-abla"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "奥斯曼土耳其语/阿尔巴尼亚语",
+  "original_language_en": "Ottoman Turkish and Albanian",
+  "textual_witness": "萨菲耶是阿尔巴尼亚裔，被卖入后宫，成为穆拉德三世的宠妃；她与威尼斯的联系、与太后努尔巴努的权力斗争有史料依据。",
+  "textual_witness_en": "Safiye was Albanian-born, sold into the harem, and became Murad III’s favourite; her Venetian ties and power struggle with Nurbanu are documented.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "阿尔巴尼亚女孩萨菲耶被卖进奥斯曼后宫，成为穆拉德三世的宠妃；她跟婆婆努尔巴努争权，最后被儿子软禁。",
+  "summary_en": "An Albanian girl sold into the Ottoman harem becomes Murad III’s favourite; she fights her mother-in-law Nurbanu for power and is finally confined by her son."
+}

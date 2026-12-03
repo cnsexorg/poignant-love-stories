@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-pele-kamapuaa",
+  "title_zh": "佩莱与卡马普阿阿",
+  "title_en": "Pele and Kamapua‘a",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 20,
+  "culture": "pacific",
+  "country": "United States (Hawai‘i)",
+  "place": "夏威夷岛",
+  "place_en": "Hawai‘i Island",
+  "era": "medieval",
+  "year_label": "口传神话",
+  "year_start": 1200,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "pig god",
+    "volcano",
+    "rain",
+    "incompatibility"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Pele and Kamapua‘a, in Martha Beckwith, Hawaiian Mythology, Yale University Press, 1940",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Nathaniel B. Emerson, Unwritten Literature of Hawaii, 1909",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Margaret Orbell, The Illustrated Encyclopedia of Māori Myth and Legend, 1995",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-1961-hinemoa",
+    "cma-1969-hinemoa"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "夏威夷语",
+  "original_language_en": "Hawaiian",
+  "textual_witness": "故事以夏威夷口传与 19–20 世纪记录本流传；Kamapua‘a 的形态在不同版本中是猪、半猪半人或多重化身。",
+  "textual_witness_en": "The story circulated in Hawaiian oral tradition and nineteenth–twentieth-century recordings; Kamapua‘a appears as a pig, a half-pig, or a shape-shifter in different versions.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "猪神卡马普阿阿爱上火山女神佩莱；雨水和岩浆无法住在同一张床上，他们试过，最后把岛分成两半。",
+  "summary_en": "The pig god Kamapua‘a loves the volcano goddess Pele; rain and lava cannot share a bed, and after they try, the island is divided between them."
+}

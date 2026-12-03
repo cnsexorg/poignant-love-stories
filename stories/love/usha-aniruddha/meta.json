@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-usha-aniruddha",
+  "title_zh": "乌莎与阿尼鲁达",
+  "title_en": "Usha and Aniruddha",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 26,
+  "culture": "south-asia",
+  "country": "India",
+  "place": "阿萨姆",
+  "place_en": "Assam",
+  "era": "medieval",
+  "year_label": "《薄伽梵往世书》",
+  "year_start": 900,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "dream",
+    "abduction",
+    "fortress",
+    "wedding"
+  ],
+  "source_type": "myth",
+  "sources": [
+    {
+      "type": "myth",
+      "primary": true,
+      "citation": "Bhagavata Purana, Book 10, Usha and Aniruddha episode",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Wendy Doniger, The Hindus: An Alternative History, Penguin, 2009",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "J. A. B. van Buitenen, The Bhagavata Purana, Princeton University Press, 1983",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "met-446291-layla-desert",
+    "met-843752-layla-kalighat"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "梵语",
+  "original_language_en": "Sanskrit",
+  "textual_witness": "故事见于《薄伽梵往世书》与后世往世书传统；Usha 的梦境与 Chitralekha 的帮助是核心母题。",
+  "textual_witness_en": "The story appears in the Bhagavata Purana and later Puranic tradition; Usha’s dream and Chitralekha’s help are the core motifs.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "公主乌莎梦见一个男人，醒来后一定要找到他；女友画遍三界，终于认出克里希纳的孙子阿尼鲁达，于是把他从梦中偷到现实。",
+  "summary_en": "Princess Usha dreams of a man and insists on finding him; her friend paints the three worlds, identifies Aniruddha, Krishna’s grandson, and brings him from dream into waking life."
+}

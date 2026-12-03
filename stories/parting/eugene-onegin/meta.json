@@ -1,0 +1,68 @@
+{
+  "id": "parting-separation-eugene-onegin",
+  "title_zh": "叶甫盖尼·奥涅金",
+  "title_en": "Eugene Onegin",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 16,
+  "culture": "europe",
+  "country": "Russia",
+  "place": "圣彼得堡与乡村",
+  "place_en": "St Petersburg and the countryside",
+  "era": "modern",
+  "year_label": "1825–1832 写作，1833 出版",
+  "year_start": 1833,
+  "bond": "romantic",
+  "form": "novel",
+  "motifs": [
+    "letter",
+    "duel",
+    "ball",
+    "refusal"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Alexander Pushkin, Eugene Onegin, tr. James E. Falen, Oxford World’s Classics, 1995",
+      "note": "本文的主要英文译本；章节顺序依 1833 年定本，不采用连载体差异。",
+      "note_en": "The main English translation; chapter order follows the 1833 final text, not serial variants."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Vladimir Nabokov, Eugene Onegin: A Commentary, 4 vols., Princeton University Press, 1964",
+      "note": "用于核对诗句细节、时代背景与 Pushkin 的改写史。",
+      "note_en": "Used for details of the verse, the period background, and Pushkin’s revision history."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Yuri Lotman, Pushkin, tr. A. I. Cook, Indiana University Press, 1995",
+      "note": "用于分析俄国贵族社会、决斗制度与小说中的“多余的人”。",
+      "note_en": "Used for Russian noble society, the duel code, and the “superfluous man” in the novel."
+    }
+  ],
+  "image_ids": [
+    "cma-123915-petrarch-laura",
+    "cma-161634-petrarch-laura"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "作品涉及决斗、拒婚与情感羞辱，以概述处理。",
+  "content_note_en": "The work involves a duel, a refusal, and emotional humiliation, summarized without sensational detail.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "俄语",
+  "original_language_en": "Russian",
+  "textual_witness": "普希金 1823–1831 年间写作，1833 年出完整本；连载体与定本在章节顺序和结尾上有差异。本文依 Falen 译本。",
+  "textual_witness_en": "Pushkin wrote the novel in verse between 1823 and 1831; the complete edition appeared in 1833. Serial and final versions differ in chapter order and ending; this retelling follows Falen’s translation.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "塔季扬娜把初恋写进信里，奥涅金却把它当成一场需要礼貌处理的麻烦；多年后角色互换，拒绝的人成了被拒绝的人。",
+  "summary_en": "Tatyana puts her first love into a letter; Onegin treats it as a nuisance to be handled politely. Years later the roles reverse, and the one who refused becomes the one refused."
+}

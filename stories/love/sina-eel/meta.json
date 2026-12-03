@@ -1,0 +1,68 @@
+{
+  "id": "love-forbidden-sina-eel",
+  "title_zh": "西娜与鳗鱼",
+  "title_en": "Sina and the Eel",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 21,
+  "culture": "pacific",
+  "country": "Samoa",
+  "place": "萨摩亚",
+  "place_en": "Samoa",
+  "era": "medieval",
+  "year_label": "口传神话",
+  "year_start": 1200,
+  "bond": "romantic",
+  "form": "myth",
+  "motifs": [
+    "eel",
+    "coconut",
+    "water",
+    "transformation"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Sina and the Eel, Samoan legend, in Augustin Krämer, The Samoa Islands, 1900s",
+      "note": "主要文本依据；情节与人物名依此版本核对。",
+      "note_en": "Primary textual basis; plot and names checked against this version."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Margaret Mead, Coming of Age in Samoa, 1928",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Margaret Orbell, The Illustrated Encyclopedia of Māori Myth and Legend, 1995",
+      "note": "用于历史、语言与文本流传背景。",
+      "note_en": "Used for historical, linguistic, and transmission background."
+    }
+  ],
+  "image_ids": [
+    "cma-1969-hinemoa",
+    "cma-1961-hinemoa"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "萨摩亚语",
+  "original_language_en": "Samoan",
+  "textual_witness": "故事以萨摩亚口传与 19–20 世纪民族志记录流传；不同岛屿版本对鳗鱼的身份与西娜的去向有差异。",
+  "textual_witness_en": "The story circulated in Samoan oral tradition and nineteenth–twentieth-century ethnographic records; versions differ on the eel’s identity and Sina’s fate.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "一条鳗鱼爱上萨摩亚女孩西娜，追着她从河边到海边；它被杀后，头埋进土里，长出了第一棵椰子树。",
+  "summary_en": "An eel loves the Samoan girl Sina and follows her from river to sea; after it is killed, its head is buried and the first coconut tree grows."
+}

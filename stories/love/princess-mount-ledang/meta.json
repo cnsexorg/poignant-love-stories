@@ -1,0 +1,68 @@
+{
+  "id": "love-pursuit-princess-mount-ledang",
+  "title_zh": "金山公主的条件",
+  "title_en": "The Princess of Mount Ledang",
+  "door": "love",
+  "collection": "pursuit",
+  "collection_order": 16,
+  "culture": "southeast-asia",
+  "country": "Malaysia",
+  "place": "柔佛·金山",
+  "place_en": "Mount Ledang, Johor, Malaysia",
+  "era": "early-modern",
+  "year_label": "马六甲苏丹国，15–16 世纪",
+  "year_start": 1500,
+  "bond": "romantic",
+  "form": "folktale",
+  "motifs": [
+    "mountain",
+    "impossible tasks",
+    "bridge",
+    "refusal"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Sejarah Melayu (Malay Annals), ed. W. G. Shellabear, 1896; English tr. C. C. Brown, Journal of the Malayan Branch of the Royal Asiatic Society, 1952",
+      "note": "《马来纪年》记载苏丹马哈茂德远征金山；本文区分纪年中的历史记述与后世口传的“求婚条件”。",
+      "note_en": "The Sejarah Melayu records Sultan Mahmud’s expedition to Mount Ledang; this retelling distinguishes the annalistic record from later oral “marriage conditions.”"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Barbara Watson Andaya and Leonard Y. Andaya, A History of Malaysia, 2nd ed., University of Hawaii Press, 2001",
+      "note": "用于核对马六甲苏丹国的政治结构、通往内地的远征与地方传说背景。",
+      "note_en": "Used for the Malacca Sultanate’s political structure, expeditions into the interior, and the setting of local legends."
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "C. C. Brown, “The Princess of Mount Ophir”, Journal of the Malayan Branch of the Royal Asiatic Society, 1952",
+      "note": "用于比较不同版本的“七盘蚊心”“七罐泪”等母题。",
+      "note_en": "Used to compare versions of the “seven trays of mosquito hearts” and “seven jars of tears” motifs."
+    }
+  ],
+  "image_ids": [
+    "rietberg-204-panji",
+    "cma-1917-panji"
+  ],
+  "sensitivity": "none",
+  "content_note_zh": "",
+  "content_note_en": "",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03",
+  "updated_at": "2026-12-03",
+  "original_language": "马来语",
+  "original_language_en": "Malay",
+  "textual_witness": "《马来纪年》有多个抄本；金山公主的完整“不可能条件”主要见于后世口传与文学改写，而非纪年正文。",
+  "textual_witness_en": "The Sejarah Melayu survives in several manuscripts; the full “impossible conditions” of the princess belong mainly to later oral and literary versions, not the annalistic core.",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
+  "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
+  "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
+  "summary_zh": "马六甲的苏丹想娶金山上的公主；公主开出一串不可能完成的条件，苏丹走到一半就明白，这不是邀请，是拒绝。",
+  "summary_en": "The Sultan of Malacca wants to marry the princess of Mount Ledang; she names a series of impossible conditions, and halfway there he understands: this is not an invitation but a refusal."
+}
