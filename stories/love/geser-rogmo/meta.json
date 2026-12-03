@@ -1,0 +1,85 @@
+{
+  "id": "love-pursuit-geser-rogmo",
+  "title_zh": "草场尽头的赛马",
+  "title_en": "The Race at the Edge of the Pasture",
+  "door": "love",
+  "collection": "pursuit",
+  "collection_order": 12,
+  "culture": "caucasus-central-asia",
+  "place": "蒙古高原与青藏高原（版本流传地）",
+  "era": "early-modern",
+  "year_label": "1716 年北京刻本；更早的口传传统",
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "horse",
+    "race",
+    "disguise",
+    "turquoise",
+    "mucus",
+    "living-epic"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Igor de Rachewiltz and Li Narangoa, trans., Joro's Youth: The First Part of the Mongolian Epic of Geser Khan (ANU Press, 2017), Chapter One",
+      "url": "https://press.anu.edu.au/publications/joros-youth",
+      "note": "据 1716 年北京蒙古文刻本译出的第一章；约罗的出生、罗格莫的射箭与摔跤招亲、绿松石与羊肋条、赛马等情节依此本。译文为本站编辑性重述，不是逐行翻译。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "UNESCO Intangible Cultural Heritage, 'Gesar epic tradition' (Nomination 00204, inscribed 2009)",
+      "url": "https://ich.unesco.org/en/RL/gesar-epic-tradition-00204",
+      "note": "藏、蒙、土族社区的活态史诗；用于核对演唱方式、社区场景与‘串珠’结构。该页附有社区同意书与申报材料。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "China Intangible Cultural Heritage Network, 'Gesar (Geser)'",
+      "url": "https://www.ihchina.cn/gesaer.html",
+      "note": "中国非遗网的项目页，列出西藏、内蒙古、青海、甘肃、四川、云南、新疆的社区与传承人；用于核对活态传承与保护实践。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Xinhua, 'Plateau village preserves oral tradition of Tibetan epic', 2 April 2019",
+      "url": "http://www.xinhuanet.com/english/2019-04/02/c_137944080.htm",
+      "note": "青海果洛州 Durbud 村的田野报道：牧民在家中唱史诗、冬季教孩子、赛马与节庆演唱；用于说明当代社区实践，不把报道当作史诗文本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Horse (1955.295), Tang dynasty",
+      "url": "https://clevelandart.org/art/1955.295",
+      "note": "唐三彩马，作为欧亚草原马匹与赛马文化的物质参照；不是《格斯尔》插图，也不证明故事现场。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Green Tara (1970.156), Central Tibet, c. 1260s",
+      "url": "https://clevelandart.org/art/1970.156",
+      "note": "中部西藏绿度母唐卡，作为藏传佛教视觉语境；与约罗的故事无直接叙事对应。"
+    }
+  ],
+  "image_ids": [
+    "cma-1955-geser",
+    "cma-1970-geser"
+  ],
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Horse, Tang dynasty",
+    "Cleveland Museum of Art, CC0: Green Tara, Central Tibet"
+  ],
+  "original_language": "Mongolian (1716 Beijing print); Tibetan and Mongolian oral traditions",
+  "textual_witness": "藏语口传传统；1716 年北京蒙古文刻本；2017 年 ANU Press 英译第一章。",
+  "translation_note": "中文为本站据英译与注释所作的编辑性重述，不是蒙古文诗歌的逐行翻译；人名按英译转写。",
+  "image_note": "两图均为博物馆藏品，提供马匹与藏传佛教的物质文化语境，不是《格斯尔》的叙事现场或历史插图。",
+  "sensitivity": "content_note",
+  "content_note_zh": "含家庭暴力、杀戮牲畜、以假血欺骗、女性在婚姻竞争中被当作奖品等情节；本文以概述处理，不描写身体细节。",
+  "content_note_en": "Includes domestic violence, slaughter of livestock, deception with blood, and a woman staked as a prize in a marriage contest; these are summarised rather than depicted in physical detail.",
+  "status": "published",
+  "score": 88,
+  "published_at": "2026-12-03"
+}

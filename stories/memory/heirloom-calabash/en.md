@@ -8,9 +8,7 @@ Khayanga often visited her parents' graves and told them the hardships of her da
 
 A few shallow lines crossed the shell, left by drying; she rubbed the surface with her palm many times, and the lines slowly smoothed. The rim had worn a shallow arc from her nails; held long enough, the warmth of her palm passed into the wall. The gourd had held millet beer and spring water; the wall carried shallow marks from different years, one deep, one light.
 
-The gourd had its fixed place in the hut: hung under the beam, not high off the ground, within reach. Porridge and milk were served from it, and when guests came they drank from this same gourd. The wooden water ladle lay beside it; before and after use the gourd's mouth was turned inward.
-
-The wall of the shell had soaked up years of milk and porridge; a thin skin had formed inside, so that things poured out did not cling. On festival days, when millet porridge was shared, the gourd passed from hand to hand, each person drinking a mouthful before it went back under the beam.
+The gourd had its fixed place in the hut: hung under the beam, not high off the ground, within reach. Porridge and milk were served from it; when guests came, the host took it down, shared a drink, and hung it back. On festival days, when millet porridge was shared, the gourd passed from hand to hand, each person drinking a mouthful before it returned under the beam. The wooden water ladle lay beside it; before and after use the gourd's mouth was turned inward.
 
 In the rains the gourd hung high, clear of the damp rising from the wall base; in the dry season the sun was fierce and the shell dried out, and every few days she wiped it with a damp cloth. All year round the gourd's place under the beam did not move.
 
@@ -28,4 +26,4 @@ For many years after, the gourd's place was not moved. People were added to the 
 
 When she grew old, she gave the gourd to the next daughter in the family. On the day of the handover she led the young woman to the river, told her of the moss on the stones, the stone edge that had cracked the shell, and the moment when she washed her feet and closed her eyes. The young woman held the gourd and ran a finger along the seam once. There was no other object in the handover; the gourd was placed in her hands with one instruction: wash the gourd in the morning before milking. The young woman nodded and kept the words.
 
-The gourd was hung on the new hut's shelf, in the same place, not high off the ground. Every morning, before milking, the person who had taken it down first carried the gourd to the river, scooped water, rinsed the shell inside and out, wiped it dry, and only then poured in the milk. The bright polish on the shell wore on year after year; the old mark along the rim was still there.
+The beam in the new hut was lower than the old one; hung there, the gourd's rim came level with a person's brow. On the first morning the new keeper followed the order the old woman had taught: fetch water, wash the shell, and only then milk. When she had finished, she hung the gourd back under the beam and let her fingers rest on the seam; the fine ridge was still there, like a sentence not yet finished.

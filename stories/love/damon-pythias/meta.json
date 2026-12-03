@@ -1,0 +1,70 @@
+{
+  "id": "love-kindred-damon-pythias",
+  "title_zh": "叙拉古的期限",
+  "title_en": "The Deadline at Syracuse",
+  "door": "love",
+  "collection": "kindred",
+  "collection_order": 12,
+  "culture": "europe",
+  "place": "西西里·叙拉古",
+  "era": "ancient",
+  "year_label": "公元前4世纪·传说层",
+  "bond": "friendship",
+  "form": "history",
+  "motifs": [
+    "friendship",
+    "surety",
+    "tyrant",
+    "deadline"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Cicero, De Officiis III.45, Perseus Digital Library",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.03.0017",
+      "note": "达蒙为皮西厄斯作保、狄奥尼修斯设定期限、皮西厄斯归来一节，依此段；正文对白为概述，不逐字照录。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Valerius Maximus, Memorable Deeds and Sayings IV.7.ext.1, trans. D. R. Shackleton Bailey (Loeb Classical Library, 2000)",
+      "note": "用于核对故事在罗马例证传统中的版本与结局差异；不同作家对国王是否释放二人说法不一。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "David Konstan, Friendship in the Classical World (Cambridge University Press, 1997)",
+      "note": "用于核对古希腊罗马友谊观念、毕达哥拉斯学派同门关系与“以命作保”的伦理语境。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Tetradrachm of Syracuse (1916.976)",
+      "url": "https://www.clevelandart.org/art/1916.976",
+      "note": "叙拉古银币，作城邦与狄奥尼修斯时代物质背景参照；币面为四马战车与阿瑞图萨，不是达蒙与皮西厄斯肖像。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Mosaic Glass Inlay with Theatre Mask (2026.16)",
+      "url": "https://www.clevelandart.org/art/2026.16",
+      "note": "罗马时期玻璃戏剧面具镶嵌，作古代剧场与表演文化的参照；与本故事无直接图像对应。"
+    }
+  ],
+  "image_ids": [
+    "cma-1916-damon-pythias",
+    "cma-2026-damon-pythias"
+  ],
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Tetradrachm of Syracuse",
+    "Cleveland Museum of Art, CC0: Mosaic Glass Inlay with Theatre Mask"
+  ],
+  "sensitivity": "mention",
+  "content_note_zh": "含死刑威胁与暴君统治背景；正文不描写行刑细节。",
+  "content_note_en": "Includes the threat of execution and tyrannical rule; the account does not describe the execution itself.",
+  "status": "published",
+  "score": 86,
+  "published_at": "2026-12-03"
+}

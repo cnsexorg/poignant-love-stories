@@ -1,0 +1,84 @@
+{
+  "id": "love-pursuit-hinemoa-tutanekai",
+  "title_zh": "六个葫芦",
+  "title_en": "Six Gourds",
+  "door": "love",
+  "collection": "pursuit",
+  "collection_order": 13,
+  "culture": "pacific",
+  "place": "新西兰·罗托鲁瓦湖",
+  "era": "medieval",
+  "year_label": "前殖民时期口传；1849 年写定",
+  "bond": "romantic",
+  "form": "folktale",
+  "motifs": [
+    "lake",
+    "flute",
+    "gourds",
+    "night-swim",
+    "political-marriage"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Wiremu Maihi Te Rangikāheke, manuscript account of Hinemoa and Tūtānekai (1849); English in George Grey, Polynesian Mythology (1855), chapter 15",
+      "url": "https://standardebooks.org/ebooks/george-grey/polynesian-mythology/text/chapter-15",
+      "note": "最早的毛利语写定本为 Te Rangikāheke 1849 年手稿；此处用 Grey 1855 年英文译本作可打开的文本，正文对白为概述，不逐字照录。Grey 未充分承认 Te Rangikāheke 的贡献，译文须连同这一层阅读。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Rosemary Du Plessis, 'Māori love stories', Te Ara: The Encyclopedia of New Zealand, 2011",
+      "url": "https://teara.govt.nz/en/love-and-romance/page-1",
+      "note": "用于核对 hinemoa 与图塔内凯的家族、政治婚姻、蒂基与 hoa takatāpui 的关系，以及故事在当代的接受。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Ani Sharland, 'Hinemoa & Tūtānekai - a love story', Rotorua Library, 2020",
+      "url": "https://pakiaka.rotorualibrary.govt.nz/nodes/view/193",
+      "note": "罗托鲁瓦图书馆的社区整理本，致谢 Don Stafford Collection 与 Rotorua Museum Education Team；用于核对四只脚、船队与和亲结局。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Rotorua Museum education resource, 'Hinemoa rāua ko Tutanekai'",
+      "url": "https://www.rotoruamuseum.co.nz/",
+      "note": "用于核对骨笛 Murirangaranga 的来历、家族传承、1890 年入奥克兰博物馆与 1993 年归还；博物馆官网为入口，具体 PDF 由馆方教育资料提供。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Neck Pendant (Hei-tiki) (1969.107)",
+      "url": "https://clevelandart.org/art/1969.107",
+      "note": "19 世纪毛利绿玉吊坠，作为物质文化语境；不是 hinemoa 的饰物，也不证明故事现场。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Treasure Box (Wakahuia) (1961.405)",
+      "url": "https://clevelandart.org/art/1961.405",
+      "note": "19 世纪毛利木制珍宝箱，用于存放个人饰物；作为物质文化语境，不是叙事插图。"
+    }
+  ],
+  "image_ids": [
+    "cma-1969-hinemoa",
+    "cma-1961-hinemoa"
+  ],
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Neck Pendant (Hei-tiki)",
+    "Cleveland Museum of Art, CC0: Treasure Box (Wakahuia)"
+  ],
+  "original_language": "Māori",
+  "textual_witness": "前殖民时期口传；1849 年 Te Rangikāheke 毛利语手稿；1855 年 Grey 英文译本；20 世纪以来的社区与博物馆整理本。",
+  "translation_note": "中文为本站据英文译本与社区资料所作的编辑性重述，不是毛利语逐行翻译；人名与地名按毛利语拼写。",
+  "image_note": "两图均为 19 世纪毛利器物，提供饰物与珍宝箱的物质文化语境；不是 hinemoa 的画像，也不是故事现场。",
+  "sensitivity": "content_note",
+  "content_note_zh": "含夜泳、裸身入水、家族包办婚姻、暴力与死亡背景（骨笛来历）；本文以概述处理，不描写身体细节。",
+  "content_note_en": "Includes a night swim, nudity in the water, arranged marriage, and a violent death behind the flute's origin; these are summarised rather than depicted in physical detail.",
+  "status": "published",
+  "score": 87,
+  "published_at": "2026-12-03"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "love-pursuit-their-eyes-were-watching-god",
+  "title_zh": "梨树与地平线",
+  "title_en": "The Pear Tree and the Horizon",
+  "door": "love",
+  "collection": "pursuit",
+  "collection_order": 14,
+  "culture": "americas",
+  "place": "美国·佛罗里达州伊顿维尔与大沼泽地",
+  "era": "modern",
+  "year_label": "1937 年小说；故事设定于 1920—1930 年代",
+  "bond": "romantic",
+  "form": "novel",
+  "motifs": [
+    "pear-tree",
+    "horizon",
+    "porch",
+    "hurricane",
+    "checkers",
+    "overalls"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Zora Neale Hurston, Their Eyes Were Watching God (1937; Harper Perennial Modern Classics, 2006)",
+      "url": "https://www.harpercollins.com/products/their-eyes-were-watching-god-zora-neale-hurston",
+      "note": "小说本身；本文为研究性重述，情节与人物依 1937 年文本，不复制长段原文。梨树、头巾、两百美元、飓风、疯狗、审判等细节均出自小说。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Tracy L. Bealer, 'The Kiss of Memory: The Problem of Love in Hurston's Their Eyes Were Watching God', African American Review 43:2/3 (2009), 311–327",
+      "url": "https://doi.org/10.1353/afa.2009.0039",
+      "note": "用于‘爱情与权力同一张床’的论点，以及对珍妮—茶饼关系之矛盾性的分析；不把小说读成纯粹浪漫。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "National Endowment for the Arts, 'Their Eyes Were Watching God' (The Big Read)",
+      "url": "https://www.arts.gov/initiatives/nea-big-read/their-eyes-were-watching-god",
+      "note": "用于核对小说出版史、1937 年接受与 1970 年代经典化；也用于佛罗里达与伊顿维尔的地理背景。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Alice Walker, 'Looking for Zora', in In Search of Our Mothers' Gardens (1983)",
+      "url": "https://www.nytimes.com/1975/03/16/archives/looking-for-zora.html",
+      "note": "用于 1970 年代对赫斯顿的重新发现；Walker 的寻访文章是经典化过程的一部分，不是小说文本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Gamin (2003.40), Augusta Savage, c. 1929",
+      "url": "https://clevelandart.org/art/2003.40",
+      "note": "哈莱姆文艺复兴雕塑家奥古斯塔·萨维奇的黑人男孩胸像；作为 1920—30 年代黑人艺术与城市生活的视觉语境，不是珍妮或茶饼的肖像。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, The Power of Music (1991.110), William Sidney Mount, 1847",
+      "url": "https://clevelandart.org/art/1991.110",
+      "note": "19 世纪美国乡村音乐场景；作为非裔美国音乐与门廊社交的视觉参照，不是小说插图，也不把人物定型化。"
+    }
+  ],
+  "image_ids": [
+    "cma-2003-their-eyes",
+    "cma-1991-their-eyes"
+  ],
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Gamin, Augusta Savage",
+    "Cleveland Museum of Art, CC0: The Power of Music, William Sidney Mount"
+  ],
+  "original_language": "English",
+  "textual_witness": "1937 年 J. B. Lippincott 初版；2006 年 Harper Perennial Modern Classics 版。",
+  "translation_note": "中文为本站据英文原著与批评文献所作的研究性重述；方言对白为概述，不冒充原文转写。",
+  "image_note": "两图均为博物馆藏品，提供 1920—30 年代黑人艺术与 19 世纪美国音乐场景的视觉语境；不是小说人物肖像，也不把黑人生活当作‘地方色彩’。",
+  "sensitivity": "content_note",
+  "content_note_zh": "含种族主义、家庭暴力、飓风、狂犬病、枪击与审判不公；本文以分析和概述处理，不描写血腥或身体细节。",
+  "content_note_en": "Includes racism, domestic violence, a hurricane, rabies, a shooting, and a wrongful trial; these are discussed analytically and in summary, without graphic or physical detail.",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-03"
+}

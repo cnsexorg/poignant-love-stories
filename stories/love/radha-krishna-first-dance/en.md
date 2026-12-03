@@ -2,7 +2,7 @@
 
 With spring, the kumuda flowers opened one after another through the forests of Vrindavan, bees circling the blossoms. At evening the cattle were brought home, and the herdswomen walked back in groups, smoke spreading over the thatched roofs. It was then that the flute began, from the bamboo grove by the river bend, its tune low but running on from one note to the next, catching at people's steps.
 
-Morning mist lay close to the grass before it cleared; cattle chewed their cud in the pens, and the boys' mothers ground millet in front of the houses. When the cattle came home at evening, the herdswomen walked back in groups, smoke spreading over the thatched roofs. The flute began at that hour, from the bamboo grove by the river bend, its tune low but running on from one note to the next, catching at people's steps.
+Before dawn the mist lay close to the grass; in the yards the cattle chewed their cud and the boys' mothers ground millet at the door. Radha had risen earlier than the others. She swept the threshold, set the milk pot on the fire, and twice went out to the lane to look toward the river. The flute of the night before had not left her; she could still hear where it paused for breath.
 
 Radha sat in front of her own house twisting a thread, and her hand stopped in midair when she heard it. She knew that flute, knew the way the player fingered it. The sheep had not yet been penned for the night; she dropped the thread ball into the basket, rose, and set off toward the forest. The sun had already dropped behind the treetops, light leaking through the leaves onto her arms in patches of gold.
 

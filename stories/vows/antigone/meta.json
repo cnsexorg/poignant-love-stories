@@ -1,0 +1,64 @@
+{
+  "id": "vows-family-antigone",
+  "title_zh": "忒拜城外的土",
+  "title_en": "The Dust outside Thebes",
+  "door": "vows",
+  "collection": "family",
+  "collection_order": 11,
+  "culture": "europe",
+  "place": "希腊·忒拜",
+  "era": "ancient",
+  "year_label": "公元前5世纪",
+  "bond": "family",
+  "form": "drama",
+  "motifs": [
+    "burial",
+    "law",
+    "family",
+    "tomb"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Sophocles, Antigone, trans. Richard C. Jebb, Perseus Digital Library",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0175",
+      "note": "安提戈涅在宫门外与伊斯墨涅对话、两次葬兄、被押入墓室、海蒙与欧律狄刻自尽等情节，依此剧；正文对白为概述，不逐字照录。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Mark Griffith, Sophocles: Antigone (Cambridge University Press, 1999)",
+      "note": "用于核对城邦法、神法、葬礼义务与雅典演剧背景；不把安提戈涅读成现代意义上的个人主义殉道者。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Red-Figure Calyx-Krater with Medea in Chariot (1991.1)",
+      "url": "https://www.clevelandart.org/art/1991.1",
+      "note": "南意大利红绘陶器，作希腊悲剧在陶器图像中的呈现参照；画面是美狄亚，不是安提戈涅，不能当作剧本插图。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Oedipus at Colonus (2002.3)",
+      "url": "https://www.clevelandart.org/art/2002.3",
+      "note": "1798 年法国油画，作俄狄浦斯家族在后世艺术中的形象参照；与《安提戈涅》的舞台现场无直接对应。"
+    }
+  ],
+  "image_ids": [
+    "cma-1991-antigone",
+    "cma-2002-antigone"
+  ],
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Red-Figure Calyx-Krater with Medea in Chariot",
+    "Cleveland Museum of Art, CC0: Oedipus at Colonus"
+  ],
+  "sensitivity": "content_note",
+  "content_note_zh": "含自杀、死亡、曝尸与城邦暴力；叙述以剧本情节为主，不描写自尽细节。",
+  "content_note_en": "Includes suicide, death, exposure of a corpse, and state violence. The account follows the play and does not describe the method of suicide in detail.",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-03"
+}

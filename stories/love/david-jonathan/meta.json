@@ -1,0 +1,71 @@
+{
+  "id": "love-kindred-david-jonathan",
+  "title_zh": "基比亚的弓",
+  "title_en": "The Bow of Gibeah",
+  "door": "love",
+  "collection": "kindred",
+  "collection_order": 11,
+  "culture": "middle-east-persia",
+  "place": "黎凡特·基比亚与耶路撒冷",
+  "era": "ancient",
+  "year_label": "铁器时代·传说层",
+  "bond": "friendship",
+  "form": "myth",
+  "motifs": [
+    "covenant",
+    "bow",
+    "kingship",
+    "lament"
+  ],
+  "source_type": "myth",
+  "sources": [
+    {
+      "type": "myth",
+      "primary": true,
+      "citation": "1 Samuel 18–20, New Revised Standard Version Updated Edition, Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=1%20Samuel%2018-20&version=NRSVUE",
+      "note": "约拿单与大卫心相契、赠衣与兵器、立约、扫罗掷枪、箭号分别等情节，依此三章；正文对白为概述，不逐字照录。"
+    },
+    {
+      "type": "myth",
+      "primary": true,
+      "citation": "2 Samuel 1, New Revised Standard Version Updated Edition, Bible Gateway",
+      "url": "https://www.biblegateway.com/passage/?search=2%20Samuel%201&version=NRSVUE",
+      "note": "基利波战败、约拿单之死、大卫的哀歌《弓》及“过于妇女的爱情”一句，依此章；正文只取大意并标出解释边界。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Robert Alter, The David Story: A Translation with Commentary of 1 and 2 Samuel (W. W. Norton, 1999)",
+      "note": "用于核对希伯来文本的叙事结构、盟约语汇与哀歌体例；不把后世同性爱解读当作经文原意。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, David Triumphant over Goliath (1992.131)",
+      "url": "https://www.clevelandart.org/art/1992.131",
+      "note": "意大利文艺复兴青铜大卫像，作后世大卫形象接受史的视觉参照；不是圣经现场实物，也不画约拿单。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, David Victorious over Goliath (1966.126)",
+      "url": "https://www.clevelandart.org/art/1966.126",
+      "note": "1722 年佛罗伦萨陶塑，作大卫—歌利亚题材在后世艺术中的呈现参照；与基比亚盟约无直接对应。"
+    }
+  ],
+  "image_ids": [
+    "cma-1992-david-jonathan",
+    "cma-1966-david-jonathan"
+  ],
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: David Triumphant over Goliath",
+    "Cleveland Museum of Art, CC0: David Victorious over Goliath"
+  ],
+  "sensitivity": "content_note",
+  "content_note_zh": "含战争、死亡与自杀相关背景；关于大卫与约拿单的关系，正文区分经文叙述与后世同性爱解读，不替文本补写身体细节。",
+  "content_note_en": "Includes war, death, and suicide-adjacent material. On David and Jonathan, the text distinguishes the biblical narrative from later same-sex readings and does not invent physical detail.",
+  "status": "published",
+  "score": 88,
+  "published_at": "2026-12-03"
+}

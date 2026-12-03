@@ -1,0 +1,78 @@
+{
+  "id": "memory-relics-hadrian-antinous",
+  "title_zh": "尼罗河上的安提诺斯",
+  "title_en": "Antinous on the Nile",
+  "door": "memory",
+  "collection": "relics",
+  "collection_order": 11,
+  "culture": "europe",
+  "place": "罗马帝国·尼罗河与罗马",
+  "era": "ancient",
+  "year_label": "公元130年",
+  "bond": "romantic",
+  "form": "history",
+  "motifs": [
+    "grief",
+    "portrait",
+    "obelisk",
+    "deification",
+    "power"
+  ],
+  "source_type": "history",
+  "sources": [
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Historia Augusta, Life of Hadrian 14.5–7, LacusCurtius",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Historia_Augusta/Hadrian/1*.html",
+      "note": "安提诺斯落水而死、哈德良哀恸、为其建城与立像的记载，依此传；正文对死因只列异说，不作定论。"
+    },
+    {
+      "type": "history",
+      "primary": true,
+      "citation": "Cassius Dio, Roman History 69.11, LacusCurtius",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/69*.html",
+      "note": "安提诺斯之死的三种说法（失足、自愿投水、为占卜/献祭）及哈德良的纪念，依此卷；正文明确标为异说。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Royston Lambert, Beloved and God: The Story of Hadrian and Antinous (Viking, 1984)",
+      "note": "用于核对安提诺斯生平、安提诺波利斯建城、肖像类型与帝国崇拜的传播；不把后世小说化细节当作史料。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Thorsten Opper, Hadrian: Empire and Conflict (British Museum Press, 2008)",
+      "note": "用于核对哈德良巡行、罗马帝国行省政治与安提诺斯纪念物的物质背景。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Interior of the Pantheon, Rome (1974.39)",
+      "url": "https://www.clevelandart.org/art/1974.39",
+      "note": "哈德良时期重建的万神殿内部，18世纪油画；作哈德良建筑政策与罗马城市空间的参照，不是安提诺斯纪念物。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Portrait Head of a Youth (1947.188)",
+      "url": "https://www.clevelandart.org/art/1947.188",
+      "note": "公元1世纪罗马时期青年头像，作罗马肖像类型与青年形象的物质参照；并非安提诺斯像，不能当作本人肖像。"
+    }
+  ],
+  "image_ids": [
+    "cma-1974-hadrian-antinous",
+    "cma-1947-hadrian-antinous"
+  ],
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Interior of the Pantheon, Rome",
+    "Cleveland Museum of Art, CC0: Portrait Head of a Youth"
+  ],
+  "sensitivity": "content_note",
+  "content_note_zh": "含同性关系、溺水死亡、帝国权力与神化崇拜；正文不描写性细节，并明确区分古代记载与后世解读。",
+  "content_note_en": "Includes a same-sex relationship, drowning, imperial power, and deification. The account does not describe sexual detail and distinguishes ancient testimony from later interpretation.",
+  "status": "published",
+  "score": 88,
+  "published_at": "2026-12-03"
+}

@@ -4,13 +4,13 @@
     "order": 1,
     "titleZh": "《格萨尔》来源包",
     "titleEn": "Source pack: The Epic of King Gesar",
-    "dekZh": "一部仍在演唱、仍在扩展的活态史诗；在没有社区来源之前，我们不把它写成一篇“异国史诗故事”。",
-    "dekEn": "A living epic still sung and still expanding; until community sources are in place, we do not turn it into an “exotic epic story.”",
+    "dekZh": "一部仍在演唱、仍在扩展的活态史诗；本站以 1716 年北京刻本的第一章写成《草场尽头的赛马》，并把社区来源与版本差异放在正文旁边。",
+    "dekEn": "A living epic still sung and still expanding; this site has written \"The Race at the Edge of the Pasture\" from the first chapter of the 1716 Beijing print, with community sources and textual variation kept beside the text.",
     "kind": "活态史诗",
     "dateLabelZh": "活态传统",
     "dateLabelEn": "Living tradition",
-    "bodyZh": "《格萨尔》是藏族、蒙古族、土族、裕固族等民族共享的史诗传统，主要流传于青藏高原、蒙古高原及周边地区。它讲述岭国国王格萨尔降伏妖魔、统一部落、护持佛法的故事；不同地区、不同艺人、不同文本之间的差异极大，长度也从数十万行到数百万行不等。\n\n我们把它放进来源包，而不是直接写成一篇故事，原因有三：第一，它不是一个“固定文本”，而是活态表演传统；第二，它的宗教、族群与政治语境复杂，脱离社区来源容易把史诗变成“东方奇观”；第三，现有中文与英文材料多为节译或改编，不能支撑一篇“完整叙事”。\n\n这个来源包收什么：联合国教科文组织人类非物质文化遗产名录的条目；中国、蒙古国、西藏与青海的史诗研究机构目录；藏语、蒙古语文本的翻译与整理版本；艺人（仲堪/说唱艺人）的表演录音与研究成果。我们不收：旅游宣传、没有出处的“格萨尔王爱情故事”、把格萨尔与某位历史人物简单对应的网络文章。\n\n如果将来写成故事，我们会先做社区咨询，明确哪些段落可以公开讲述、哪些属于仪式或地方知识；不把神圣叙事改写成“爱情线”，也不把格萨尔的婚姻与战争简化成浪漫情节。",
-    "bodyEn": "The Epic of King Gesar is a shared epic tradition of Tibetan, Mongolian, Tu, Yugur, and other peoples, transmitted mainly across the Tibetan Plateau, the Mongolian Plateau, and neighbouring regions. It tells of King Gesar of Ling subduing demons, unifying tribes, and protecting the Dharma; versions differ enormously by region, performer, and text, ranging from hundreds of thousands to millions of lines.\n\nWe place it in a source pack rather than writing a story directly for three reasons: it is not a “fixed text” but a living performance tradition; its religious, ethnic, and political contexts are complex, and extracting it from community sources easily turns the epic into “Oriental spectacle”; and most Chinese and English materials available to us are abridgements or adaptations, not enough for a “complete narrative.”\n\nWhat this pack collects: the UNESCO Intangible Cultural Heritage listing; catalogues from epic research institutions in China, Mongolia, Tibet, and Qinghai; translations and edited versions of Tibetan and Mongolian texts; recordings and studies of performers (drongpa/gesar bards). We do not collect tourism copy, unsourced “Gesar love stories,” or internet articles that simply identify Gesar with a historical figure.\n\nIf we later write a story, we will first consult communities about which passages may be told publicly and which belong to ritual or local knowledge; we will not rewrite sacred narrative into a “love line,” nor reduce Gesar’s marriages and wars to romance.",
+    "bodyZh": "《格萨尔》是藏族、蒙古族、土族、裕固族等民族共享的史诗传统，主要流传于青藏高原、蒙古高原及周边地区。它讲述岭国国王格萨尔降伏妖魔、统一部落、护持佛法的故事；不同地区、不同艺人、不同文本之间的差异极大，长度也从数十万行到数百万行不等。\n\n本站现在把它写成《草场尽头的赛马》：依据 ANU Press 2017 年据 1716 年北京蒙古文刻本译出的第一章，只重述约罗与罗格莫的婚约、赛马与伪装，不补写仪式细节，也不把藏、蒙、土族社区的活态史诗说成一个固定文本。文章仍标明：这是编辑性重述，不是社区授权的版本；读者应把联合国教科文组织条目、中国非遗网与果洛的田野报道放在正文旁边一起读。",
+    "bodyEn": "The Epic of King Gesar is a shared epic tradition of Tibetan, Mongolian, Tu, Yugur, and other peoples, transmitted mainly across the Tibetan Plateau, the Mongolian Plateau, and neighbouring regions. It tells of King Gesar of Ling subduing demons, unifying tribes, and protecting the Dharma; versions differ enormously by region, performer, and text, ranging from hundreds of thousands to millions of lines.\n\nWe place it in a source pack rather than writing a story directly for three reasons: it is not a “fixed text” but a living performance tradition; its religious, ethnic, and political contexts are complex, and extracting it from community sources easily turns the epic into “Oriental spectacle”; and most Chinese and English materials available to us are abridgements or adaptations, not enough for a “complete narrative.”\n\nWhat this pack collects: the UNESCO Intangible Cultural Heritage listing; catalogues from epic research institutions in China, Mongolia, Tibet, and Qinghai; translations and edited versions of Tibetan and Mongolian texts; recordings and studies of performers (drongpa/gesar bards). We do not collect tourism copy, unsourced “Gesar love stories,” or internet articles that simply identify Gesar with a historical figure.\n\nThis site now presents it as \"The Race at the Edge of the Pasture\", based on the ANU Press 2017 translation of the 1716 Beijing Mongolian print. It retells only the betrothal, the horse race, and the disguises, without inventing ritual detail or turning the living epic of Tibetan, Mongolian, and Tu communities into a fixed text. The article states that it is an editorial retelling, not a community-authorised version; readers should keep the UNESCO entry, the China ICH page, and the Golog field report beside it.",
     "links": [
       {
         "labelZh": "UNESCO：格萨尔史诗",
@@ -22,6 +22,9 @@
         "labelEn": "China Intangible Cultural Heritage",
         "url": "https://www.ihchina.cn/"
       }
+    ],
+    "storyRefs": [
+      "love-pursuit-geser-rogmo"
     ]
   },
   {
@@ -29,13 +32,13 @@
     "order": 2,
     "titleZh": "Hinemoa 来源包",
     "titleEn": "Source pack: Hinemoa",
-    "dekZh": "一个关于游泳、笛声与禁忌的毛利传统；先做来源，不急着把它写成“私奔故事”。",
-    "dekEn": "A Māori tradition of swimming, flute music, and prohibition; sources first, not another “elopement story.”",
+    "dekZh": "一个被维多利亚时代英文改写过的毛利故事；本站以 1849 年手稿、Te Ara 与罗托鲁瓦社区整理本写成《六个葫芦》，保留政治婚姻与 Tiki 的位置。",
+    "dekEn": "A Maori story rewritten by Victorian English; this site has written \"Six Gourds\" from the 1849 manuscript, Te Ara, and a Rotorua community account, keeping the political marriage and Tiki in view.",
     "kind": "口传传统",
     "dateLabelZh": "口传传统",
     "dateLabelEn": "Oral tradition",
-    "bodyZh": "Hinemoa 是新西兰毛利人的一个著名传统：一位高等级女性游过罗托鲁瓦湖，循着笛声找到恋人 Tūtānekai。故事涉及湖泊、岛屿、部落身份、婚姻禁忌与女性主动行动；它在 19 世纪被记录、翻译、出版，后来成为旅游、歌剧、电影与学校教材的常见题材。\n\n我们暂不把它写成故事，因为现有英文版本大多经过维多利亚时代的改写，把 Hinemoa 变成“为爱游泳的少女”，削弱了她作为高等级女性的政治身份，也淡化了部落间的婚姻规则。没有毛利社区来源与毛利语文本的对照，很容易把故事写成“浪漫冒险”。\n\n这个来源包收什么：毛利语文本与早期记录；新西兰 Te Ara 百科全书、Te Papa 博物馆的条目；毛利学者关于罗托鲁瓦、Tūtānekai 与 Hinemoa 传统的研究；旅游宣传与歌剧改编只作为“接受史”材料，不作为事实来源。\n\n如果将来写成故事，我们会先确认：Hinemoa 属于哪个 hapū/iwi？故事有哪些版本？哪些细节属于公共叙事，哪些属于地方知识？不把“游泳”写成唯一的英雄行为，也不把她的选择从部落政治中抽出来。",
-    "bodyEn": "Hinemoa is a well-known Māori tradition: a high-ranking woman swims across Lake Rotorua, following the sound of a flute to her lover Tūtānekai. The story involves the lake, an island, tribal identity, marriage prohibition, and female initiative; it was recorded, translated, and published in the nineteenth century and later became a staple of tourism, opera, film, and school textbooks.\n\nWe do not yet write it as a story because most English versions passed through Victorian rewriting, turning Hinemoa into “the girl who swam for love,” weakening her political status as a high-ranking woman and blurring inter-tribal marriage rules. Without Māori community sources and comparison with Māori-language texts, it is easy to turn the story into “romantic adventure.”\n\nWhat this pack collects: Māori-language texts and early records; entries in Te Ara and Te Papa; Māori scholarship on Rotorua, Tūtānekai, and the Hinemoa tradition; tourism copy and opera adaptations only as reception history, not as factual sources.\n\nIf we later write a story, we will first establish which hapū/iwi Hinemoa belongs to, which versions exist, and which details are public narrative and which are local knowledge. We will not make “swimming” the only heroic act, nor pull her choice out of tribal politics.",
+    "bodyZh": "Hinemoa 是新西兰毛利人的一个著名传统：一位高等级女性游过罗托鲁瓦湖，循着笛声找到恋人 Tūtānekai。故事涉及湖泊、岛屿、部落身份、婚姻禁忌与女性主动行动；它在 19 世纪被记录、翻译、出版，后来成为旅游、歌剧、电影与学校教材的常见题材。\n\n本站现在把它写成《六个葫芦》：以 Te Rangikāheke 1849 年手稿的英文转写、Te Ara 的条目与罗托鲁瓦图书馆的社区整理本为依据，保留 Hinemoa 的高等级身份、两族和亲、Tiki 与 hoa takatāpui 的关系，以及骨笛 Murirangaranga 的归还史。文章不把“夜泳”写成唯一的英雄行为，也不把维多利亚时代的英文改写当作毛利口传的透明原件。",
+    "bodyEn": "Hinemoa is a well-known Māori tradition: a high-ranking woman swims across Lake Rotorua, following the sound of a flute to her lover Tūtānekai. The story involves the lake, an island, tribal identity, marriage prohibition, and female initiative; it was recorded, translated, and published in the nineteenth century and later became a staple of tourism, opera, film, and school textbooks.\n\nWe do not yet write it as a story because most English versions passed through Victorian rewriting, turning Hinemoa into “the girl who swam for love,” weakening her political status as a high-ranking woman and blurring inter-tribal marriage rules. Without Māori community sources and comparison with Māori-language texts, it is easy to turn the story into “romantic adventure.”\n\nWhat this pack collects: Māori-language texts and early records; entries in Te Ara and Te Papa; Māori scholarship on Rotorua, Tūtānekai, and the Hinemoa tradition; tourism copy and opera adaptations only as reception history, not as factual sources.\n\nThis site now presents it as \"Six Gourds\", using the English rendering of Te Rangikāheke's 1849 manuscript, the Te Ara entry, and the Rotorua Library community account. It keeps Hinemoa's high rank, the peace between two peoples, the relationship with Tiki and hoa takatāpui, and the return of the bone flute Murirangaranga. The article does not make the night swim the only heroic act, nor does it treat the Victorian English rewriting as a transparent original.",
     "links": [
       {
         "labelZh": "Te Ara：毛利传统",
@@ -47,6 +50,9 @@
         "labelEn": "Te Papa: Māori collections",
         "url": "https://www.tepapa.govt.nz/"
       }
+    ],
+    "storyRefs": [
+      "love-pursuit-hinemoa-tutanekai"
     ]
   },
   {
@@ -54,13 +60,13 @@
     "order": 3,
     "titleZh": "《藻海无边》来源包",
     "titleEn": "Source pack: Wide Sargasso Sea",
-    "dekZh": "一部 1966 年的小说，不能当作历史档案；它是对《简·爱》的回应，也是对殖民与性别的重写。",
-    "dekEn": "A 1966 novel is not a historical archive; it answers Jane Eyre and rewrites colonialism and gender.",
+    "dekZh": "一部重写《简·爱》的后殖民小说；本站以研究性文章《藻海没有岸》处理，只做短引与情节概述，不全文转载。",
+    "dekEn": "A postcolonial novel that rewrites Jane Eyre; this site treats it in the research essay \"The Sargasso Has No Shore\", with short quotations and plot summary only.",
     "kind": "现代小说",
     "dateLabelZh": "1966 年",
     "dateLabelEn": "1966",
-    "bodyZh": "《藻海无边》（Wide Sargasso Sea）是加勒比作家 Jean Rhys 1966 年出版的小说，被视为《简·爱》的前传与回应。它重写 Bertha Mason（Antoinette Cosway）的加勒比背景、婚姻与疯狂，把夏洛蒂·勃朗特笔下的“阁楼上的疯女人”还原成一个有殖民历史、家族创伤与语言困境的人。\n\n它是 20 世纪版权作品，不能全文转载，也不能把小说情节当作历史事实。我们的来源包只做研究性使用：短引、情节概述、人物与主题分析；不提供盗版文本，不把 Antoinette 当成“真实历史人物”。\n\n这个来源包收什么：Jean Rhys 的生平与加勒比背景研究；《简·爱》与《藻海无边》的互文研究；后殖民与女性主义批评；多米尼克、牙买加的历史与奴隶制档案；作者书信与访谈。我们不收：把小说当“历史真相”的旅游文章、没有出处的“Bertha 原型”猜测。\n\n如果将来写相关文章，我们会把“小说如何重写经典”与“历史中的加勒比女性如何生活”分开；不把 Antoinette 的悲剧简化为“爱情失败”，也不把 Rhys 的文学想象当成殖民档案。",
-    "bodyEn": "Wide Sargasso Sea is a 1966 novel by the Caribbean writer Jean Rhys, read as a prequel and response to Jane Eyre. It rewrites the Caribbean background, marriage, and madness of Bertha Mason (Antoinette Cosway), restoring the “madwoman in the attic” as a person shaped by colonial history, family trauma, and linguistic displacement.\n\nIt is a twentieth-century copyrighted work; we cannot reproduce it in full, nor treat its plot as historical fact. This source pack is for research use only: short quotation, plot summary, character and theme analysis; no pirated text, and no treatment of Antoinette as a “real historical person.”\n\nWhat this pack collects: studies of Rhys’s life and Caribbean context; scholarship on the intertext between Jane Eyre and Wide Sargasso Sea; postcolonial and feminist criticism; historical and slavery archives of Dominica and Jamaica; author letters and interviews. We do not collect tourism articles that treat the novel as “historical truth,” or unsourced guesses about Bertha’s “original.”\n\nIf we later write on this, we will separate “how the novel rewrites a classic” from “how Caribbean women actually lived in history”; we will not reduce Antoinette’s tragedy to “failed love,” nor treat Rhys’s imagination as colonial archive.",
+    "bodyZh": "《藻海无边》（Wide Sargasso Sea）是加勒比作家 Jean Rhys 1966 年出版的小说，被视为《简·爱》的前传与回应。它重写 Bertha Mason（Antoinette Cosway）的加勒比背景、婚姻与疯狂，把夏洛蒂·勃朗特笔下的“阁楼上的疯女人”还原成一个有殖民历史、家族创伤与语言困境的人。\n\n它是 20 世纪版权作品，不能全文转载，也不能把小说情节当作历史事实。我们的来源包只做研究性使用：短引、情节概述、人物与主题分析；不提供盗版文本，不把 Antoinette 当成“真实历史人物”。\n\n这个来源包收什么：Jean Rhys 的生平与加勒比背景研究；《简·爱》与《藻海无边》的互文研究；后殖民与女性主义批评；多米尼克、牙买加的历史与奴隶制档案；作者书信与访谈。我们不收：把小说当“历史真相”的旅游文章、没有出处的“Bertha 原型”猜测。\n\n本站现在把它写成《藻海没有岸》：一篇研究性文章，不是小说改写，也不是全文转载。文章只概述情节、短引概念，把安托瓦内特的嫁妆、改名、Granbois 蜜月与英国阁楼放回殖民婚姻法、奴隶制与后殖民批评中；不把小说当历史档案，也不把安托瓦内特的悲剧简化为“爱情失败”。",
+    "bodyEn": "Wide Sargasso Sea is a 1966 novel by the Caribbean writer Jean Rhys, read as a prequel and response to Jane Eyre. It rewrites the Caribbean background, marriage, and madness of Bertha Mason (Antoinette Cosway), restoring the “madwoman in the attic” as a person shaped by colonial history, family trauma, and linguistic displacement.\n\nIt is a twentieth-century copyrighted work; we cannot reproduce it in full, nor treat its plot as historical fact. This source pack is for research use only: short quotation, plot summary, character and theme analysis; no pirated text, and no treatment of Antoinette as a “real historical person.”\n\nWhat this pack collects: studies of Rhys’s life and Caribbean context; scholarship on the intertext between Jane Eyre and Wide Sargasso Sea; postcolonial and feminist criticism; historical and slavery archives of Dominica and Jamaica; author letters and interviews. We do not collect tourism articles that treat the novel as “historical truth,” or unsourced guesses about Bertha’s “original.”\n\nThis site now presents it as \"The Sargasso Has No Shore\": a research essay, not a novelisation or a full reproduction. It summarises plot, quotes only short phrases, and places Antoinette's dowry, renaming, Granbois honeymoon, and English attic inside colonial marriage law, slavery, and postcolonial criticism. It does not treat the novel as a historical archive or reduce Antoinette's tragedy to a failed romance.",
     "links": [
       {
         "labelZh": "British Library：Wide Sargasso Sea",
@@ -72,6 +78,9 @@
         "labelEn": "WorldCat search",
         "url": "https://search.worldcat.org/search?q=Wide+Sargasso+Sea"
       }
+    ],
+    "storyRefs": [
+      "parting-separation-wide-sargasso-sea"
     ]
   },
   {
@@ -79,13 +88,13 @@
     "order": 4,
     "titleZh": "《他们眼望上苍》来源包",
     "titleEn": "Source pack: Their Eyes Were Watching God",
-    "dekZh": "Zora Neale Hurston 1937 年的小说：爱情、种族、劳动与南方黑人女性的自我形成。",
-    "dekEn": "Zora Neale Hurston’s 1937 novel: love, race, labour, and a Southern Black woman’s self-formation.",
+    "dekZh": "一部常被误读为“爱情小说”的非裔美国经典；本站以研究性文章《梨树与地平线》处理，把爱情放回种族、劳动与父权制。",
+    "dekEn": "An African American classic often misread as a love story; this site treats it in the research essay \"The Pear Tree and the Horizon\", placing love inside race, labour, and patriarchy.",
     "kind": "现代小说",
     "dateLabelZh": "1937 年",
     "dateLabelEn": "1937",
-    "bodyZh": "《他们眼望上苍》（Their Eyes Were Watching God）是 Zora Neale Hurston 1937 年出版的小说，讲 Janie Crawford 在佛罗里达的黑人社区中经历三次婚姻，逐渐形成自己的声音与欲望。它涉及种族隔离、黑人劳动、性别权力、口传文化与非裔美国人的方言书写。\n\n它是 20 世纪版权作品；我们只做研究性来源包，不全文转载。小说中的方言与叙事框架常被误读为“民俗风味”，其实它们是 Hurston 对黑人英语、口述传统与叙事权威的精心处理。把 Janie 的故事简化为“爱情小说”，会忽略她对婚姻、财产与自我定义的持续谈判。\n\n这个来源包收什么：Hurston 的生平与人类学训练；1930 年代佛罗里达的黑人社区历史；非裔美国文学批评；关于方言、口述传统与女性叙事的讨论；小说出版史与最初接受情况。我们不收：把 Janie 当“恋爱脑”的通俗书评、没有出处的“Hurston 爱情观”语录。\n\n如果将来写相关文章，我们会把“小说中的爱情”放回种族与劳动制度中；不把 Janie 的三段婚姻当成“择偶指南”，也不把 Hurston 的方言实验当成“真实口语”的透明记录。",
-    "bodyEn": "Their Eyes Were Watching God is a 1937 novel by Zora Neale Hurston. It follows Janie Crawford through three marriages in Black communities in Florida as she forms her own voice and desire. It engages racial segregation, Black labour, gender power, oral culture, and African American dialect writing.\n\nIt is a twentieth-century copyrighted work; we offer a research source pack only, not full reproduction. The novel’s dialect and narrative frame are often misread as “folk flavour,” but they are Hurston’s careful handling of Black English, oral tradition, and narrative authority. Reducing Janie’s story to a “love novel” ignores her ongoing negotiation of marriage, property, and self-definition.\n\nWhat this pack collects: Hurston’s life and anthropological training; histories of Black Florida in the 1930s; African American literary criticism; discussions of dialect, oral tradition, and women’s narrative; publication history and early reception. We do not collect popular reviews that treat Janie as “boy-crazy,” or unsourced “Hurston quotes on love.”\n\nIf we later write on this, we will place “love in the novel” back inside race and labour institutions; we will not turn Janie’s three marriages into a “dating guide,” nor treat Hurston’s dialect experiment as a transparent record of “real speech.”",
+    "bodyZh": "《他们眼望上苍》（Their Eyes Were Watching God）是 Zora Neale Hurston 1937 年出版的小说，讲 Janie Crawford 在佛罗里达的黑人社区中经历三次婚姻，逐渐形成自己的声音与欲望。它涉及种族隔离、黑人劳动、性别权力、口传文化与非裔美国人的方言书写。\n\n它是 20 世纪版权作品；我们只做研究性来源包，不全文转载。小说中的方言与叙事框架常被误读为“民俗风味”，其实它们是 Hurston 对黑人英语、口述传统与叙事权威的精心处理。把 Janie 的故事简化为“爱情小说”，会忽略她对婚姻、财产与自我定义的持续谈判。\n\n这个来源包收什么：Hurston 的生平与人类学训练；1930 年代佛罗里达的黑人社区历史；非裔美国文学批评；关于方言、口述传统与女性叙事的讨论；小说出版史与最初接受情况。我们不收：把 Janie 当“恋爱脑”的通俗书评、没有出处的“Hurston 爱情观”语录。\n\n本站现在把它写成《梨树与地平线》：一篇研究性文章，不是小说改写，也不是全文转载。文章把珍妮的三次婚姻放回佛罗里达黑人小镇、1928 年奥基乔比飓风、种族主义与父权制中，引用 Bealer 对“爱与权力同一张床”的分析；不把茶饼写成完美情人，也不把 Hurston 的方言实验当成“真实口语”的透明记录。",
+    "bodyEn": "Their Eyes Were Watching God is a 1937 novel by Zora Neale Hurston. It follows Janie Crawford through three marriages in Black communities in Florida as she forms her own voice and desire. It engages racial segregation, Black labour, gender power, oral culture, and African American dialect writing.\n\nIt is a twentieth-century copyrighted work; we offer a research source pack only, not full reproduction. The novel’s dialect and narrative frame are often misread as “folk flavour,” but they are Hurston’s careful handling of Black English, oral tradition, and narrative authority. Reducing Janie’s story to a “love novel” ignores her ongoing negotiation of marriage, property, and self-definition.\n\nWhat this pack collects: Hurston’s life and anthropological training; histories of Black Florida in the 1930s; African American literary criticism; discussions of dialect, oral tradition, and women’s narrative; publication history and early reception. We do not collect popular reviews that treat Janie as “boy-crazy,” or unsourced “Hurston quotes on love.”\n\nThis site now presents it as \"The Pear Tree and the Horizon\": a research essay, not a novelisation or a full reproduction. It places Janie's three marriages inside a Black Florida town, the 1928 Okeechobee hurricane, racism, and patriarchy, and draws on Bealer's argument that love and power share a bed. It does not make Tea Cake a perfect lover or treat Hurston's dialect experiment as a transparent record of \"real speech\".",
     "links": [
       {
         "labelZh": "British Library：Their Eyes Were Watching God",
@@ -97,6 +106,9 @@
         "labelEn": "WorldCat search",
         "url": "https://search.worldcat.org/search?q=Their+Eyes+Were+Watching+God"
       }
+    ],
+    "storyRefs": [
+      "love-pursuit-their-eyes-were-watching-god"
     ]
   },
   {

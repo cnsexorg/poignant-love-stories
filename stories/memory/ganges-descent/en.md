@@ -4,9 +4,7 @@ Before full dawn the ghat steps stand in the river water. The priest squats at t
 
 The line the priest tells begins with an ancient king. His sixty thousand sons were burned to ash in fire, their souls stranded in the nether world, with no water to purify them. When the throne passed to the branch of Bhagiratha, he vowed to bring the heavenly Ganga down, so the water could reach the nether world and gather his ancestors' ashes.
 
-Those sixty thousand sons, searching for the sacrificial horse, dug down toward the nether world and disturbed a hermit in his cave; one opening of his eyes burned them all to ash. Elders of the village tell only that the fire rose quickly, without dwelling on the search for the horse. Bhagiratha was the remaining heir of the line; he stood by the river carrying his ancestors' tablets and knew only heavenly water could wash the ash clean.
-
-The hill households do not keep the number sixty thousand; they remember ancestors turned to ash and a bloodline nearly cut off. When they tell the family matter, they begin at Bhagiratha's branch: why he left home for the mountain, where he held his austerity, what vow he made at the ghat. Numbers and titles are the city priest's account; the family's hardship is the account by the hill hearth. Each side takes what it needs and does not correct the other.
+The hill households begin with the day Bhagiratha left home: he carried a copper pot and a packet of his ancestors' ashes, and how long he stayed on the mountain depends on who is telling it. The priest gives the scriptures' sixty thousand and one year; the hill people count generations by their own line. The two numbers meet at the ferry, and neither side gives way.
 
 What stood in the way was the river itself. The Ganga flowed in the sky; let her fall straight to earth, her weight would split the soil and harm both land and people. Someone had to receive her halfway and break the force. Bhagiratha performed austerity to win Shiva's consent to this task; the heavenly boon and the earthly reception both had to be earned first.
 

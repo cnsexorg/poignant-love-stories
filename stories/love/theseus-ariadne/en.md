@@ -2,17 +2,15 @@
 
 At the entrance to the Cretan Labyrinth, the Athenian boys and girls sent as tribute lined up. Ariadne, daughter of King Minos, stood in the colonnade and watched the young man named Theseus in the line. He had come among the volunteers to enter the Labyrinth and kill the man-bull creature inside. The light in the colonnade was dim; she held the thread ball hidden in her sleeve.
 
-King Minos of Crete, after his son was killed in Athens, demanded tribute from the city: seven boys and seven girls each time, shut into the Labyrinth for the creature. Theseus, son of the Athenian king, volunteered among the tribute to settle the matter with his own hands once he reached Crete. When the ship landed, the tribute was escorted into the town, watched by crowds in the street.
+Minos demanded the tribute because his son Androgeos had been killed in Athens; Crete was strong and Athens weak, and the terms set seven pairs of youths and girls every nine years. When the ship landed, the tribute was marched into the town and the streets gathered to watch, some counting which shipment this was. Theseus stood among them without giving his name.
 
 The Labyrinth was built by Daedalus, its passages coiled so that those inside could not find the way back. Ariadne gave Theseus the thread ball in secret, telling him to tie one end to the door pillar when he entered, pay out the thread along the way, and after the monster was dead follow it back out. The ball had been taken from the women's workroom unnoticed; the cotton was wound tight, with a loose knot at the end.
 
-Ariadne, Minos' daughter, saw the Athenian youths at the palace and fixed on Theseus. She came to him in secret by night and told him the way to survive: the creature was strong and could not be fought bare-handed; the exit depended on the thread. The ball she brought was wound tight; the cotton had passed through her hands once, checked for knots.
+Ariadne had been watching him for some days. She knew the Labyrinth had no way out and that her father would make no exception for an Athenian; to give him the thread was to tie her own life to it. She came by night anyway, pressed the ball into his hand, and said only: tie the end to the doorpost before you go in.
 
 Theseus entered the Labyrinth. The thread ran out in his hand, stretching along the wall base. In the depths the monster heard the footsteps and charged. He held his own in the narrow passage, got the better of it, then turned to look for the thread and followed it back through layer after layer of corridor to the entrance. By night the party boarded ship and left Crete; Ariadne went with them.
 
-After leaving Crete, the party sailed a stretch on the open water. They kept watch through the night and put ashore by day for fresh water. Ariadne stayed beside Theseus, speaking of her days in the palace, of the night she had taken the thread ball out. The mood aboard eased; everyone assumed that after the escape each would have a place to go.
-
-Having escaped the Labyrinth, the party went back aboard, still shaken. The tribute boys and girls followed Theseus on board, thinking themselves clear, bound for Athens. Ariadne stood at the stern, watching the Cretan shore sink low behind her.
+They sailed for days, putting ashore by day for water and keeping watch at night. Ariadne stood at the stern and watched the Cretan coast sink; she asked what Athens was like, and Theseus said the walls were not high and the harbor busy. Everyone aboard assumed that after the escape each would have a place to go.
 
 The ship put in first at the island of Naxos. Vineyards sloped the hills, and the shore was a stretch of sand; the night was calm. The party rested on the island. Ariadne, worn from days of travel, fell asleep on the beach. On Theseus' side, by the disposition of divine will and the ship's course, the anchor was raised before dawn without waking her.
 
