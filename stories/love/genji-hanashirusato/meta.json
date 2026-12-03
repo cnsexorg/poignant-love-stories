@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Murasaki Shikibu, Genji Monogatari, ch. 11 \"Hanachiru Sato\", Japanese Text Initiative, University of Virginia",
       "url": "https://jti.lib.virginia.edu/japanese/genji/original.html",
-      "note": "花散里为丽景殿女御之妹、寡居旧宅、源氏久疏造访而不怨、二条院偏院掌家事等人物关系与情节依《源氏物语》第十一卷核对；本篇按小说人物处理，不写成史传。"
+      "note": "花散里为丽景殿女御之妹、寡居旧宅、源氏久疏造访而不怨、二条院偏院掌家事等人物关系与情节依《源氏物语》第十一卷核对；本篇按小说人物处理，不写成史传。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, The Tale of Genji",
       "url": "https://www.britannica.com/topic/The-Tale-of-Genji",
-      "note": "工具书条目：核对《源氏物语》成书年代、紫式部作者归属、平安朝宫廷与女眷生活背景。"
+      "note": "工具书条目：核对《源氏物语》成书年代、紫式部作者归属、平安朝宫廷与女眷生活背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Section of an Illustrated Tale of Genji Poetry Contest, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1989.119",
-      "note": "日本《源氏物语》绘卷残段，作为平安朝物语题材的同文化圈视觉参照；画面为诗歌合卷场景，不绘花散里本人。"
+      "note": "日本《源氏物语》绘卷残段，作为平安朝物语题材的同文化圈视觉参照；画面为诗歌合卷场景，不绘花散里本人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

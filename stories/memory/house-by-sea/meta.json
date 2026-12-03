@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Stephen, Duncan. “The Stephens in St Ives,” Virginia Woolf Bulletin 59 (2018), SAS-Space open-access PDF",
       "url": "https://sas-space.sas.ac.uk/9267/1/The%20Stephens%20in%20St%20Ives_Virginia%20Woolf%20Bulletin%2C%2059%20%282018%29.pdf",
-      "note": "Stephen 一家 1881 年租下 Talland House、1882–1894 年每年夏天租住、子女出生年份与 1936 年 5 月 Virginia 与 Leonard Woolf 重返花园的记述，均据该公报所引书信与回忆录记录。"
+      "note": "Stephen 一家 1881 年租下 Talland House、1882–1894 年每年夏天租住、子女出生年份与 1936 年 5 月 Virginia 与 Leonard Woolf 重返花园的记述，均据该公报所引书信与回忆录记录。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Virginia Woolf Society of Great Britain, Virginia Woolf's Holiday Homes in the Country",
       "url": "http://virginiawoolfsociety.org.uk/resources/virginia-woolfs-holiday-homes-in-the-country/",
-      "note": "交叉核对 Talland House 的租住年份、位置（Talland Road, St Ives）与海湾、灯塔眺望关系。"
+      "note": "交叉核对 Talland House 的租住年份、位置（Talland Road, St Ives）与海湾、灯塔眺望关系。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "“Virginia Woolf and the Artistic Heritage of St Ives,” Cambridge Core chapter",
       "url": "https://www.cambridge.org/core/books/abs/virginia-woolf-and-heritage/virginia-woolf-and-the-artistic-heritage-of-st-ives/B7A95DCC4E09A7822B0361DD1B011167",
-      "note": "交叉核对圣艾夫斯海岸景观、Stephen 家暑期居所与 Woolf 后期写作之间的对应。"
+      "note": "交叉核对圣艾夫斯海岸景观、Stephen 家暑期居所与 Woolf 后期写作之间的对应。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

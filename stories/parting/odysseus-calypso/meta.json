@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Homer, Odyssey, Book V (Calypso, the raft, departure from Ogygia), Perseus Scaife Atlas",
       "url": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0012.tlg002.perseus-eng4:5.97-5.333/",
-      "note": "第五卷为本文骨架：赫耳墨斯传旨、卡吕普索造筏相助、酒囊水囊与干粮、十七天航程及波塞冬风暴一段，依史诗原文。"
+      "note": "第五卷为本文骨架：赫耳墨斯传旨、卡吕普索造筏相助、酒囊水囊与干粮、十七天航程及波塞冬风暴一段，依史诗原文。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Humanities LibreTexts, World Mythology, Book V: Calypso—Ulysses reaches Scheria on a raft",
       "url": "https://human.libretexts.org/Courses/Arapahoe_Community_College/World_Mythology_(Stafinbil)_-_Under_Construction/03%3A_Classical_Greece_and_Rome/3.14%3A_Book-_The_Odyssey_(Homer)/3.14.01%3A_Books/3.14.1.05%3A_Book_V",
-      "note": "高校课程本第五卷导读，核对卡吕普索留客七年、许诺不朽、木筏下海与十八天见岸等情节顺序。"
+      "note": "高校课程本第五卷导读，核对卡吕普索留客七年、许诺不朽、木筏下海与十八天见岸等情节顺序。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Tritoness or Scylla Relief Applique, late 200s BCE, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1985.184",
-      "note": "希腊化时期青铜海怪贴饰；用于海岛与地中海神话氛围，不充当人物肖像。"
+      "note": "希腊化时期青铜海怪贴饰；用于海岛与地中海神话氛围，不充当人物肖像。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     }
   ],
   "image_ids": [

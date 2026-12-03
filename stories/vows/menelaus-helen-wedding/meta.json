@@ -24,35 +24,40 @@
       "primary": true,
       "citation": "Apollodorus, The Library, Book 3, tr. Sir James George Frazer, Theoi Classical Texts Library",
       "url": "https://www.theoi.com/Text/Apollodorus3.html",
-      "note": "求婚者集会、奥德修斯献策、廷达柔斯令众人起誓、选定墨涅拉俄斯一节依此卷 3.10 记载。"
+      "note": "求婚者集会、奥德修斯献策、廷达柔斯令众人起誓、选定墨涅拉俄斯一节依此卷 3.10 记载。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Helen of Troy'",
       "url": "https://www.britannica.com/topic/Helen-Greek-mythology",
-      "note": "核对海伦、墨涅拉俄斯、帕里斯与特洛伊战争的人物关系框架。"
+      "note": "核对海伦、墨涅拉俄斯、帕里斯与特洛伊战争的人物关系框架。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Box Mirror with Head of Athena (disk), 330–270 BCE, bronze partially gilt, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1972.66.b",
-      "note": "希腊古典时代铜镜，用于斯巴达女性妆奁的器物参照。"
+      "note": "希腊古典时代铜镜，用于斯巴达女性妆奁的器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Box Mirror with Head of Athena (lid), 330–270 BCE, bronze partially gilt, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1972.66.a",
-      "note": "同一铜镜的盖面，与前件配成一组。"
+      "note": "同一铜镜的盖面，与前件配成一组。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Dancing Eros, 300–200 BCE, terracotta, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1915.1",
-      "note": "希腊化时期赤陶小爱神，用于同文化圈婚礼宴乐的图像参照。"
+      "note": "希腊化时期赤陶小爱神，用于同文化圈婚礼宴乐的图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

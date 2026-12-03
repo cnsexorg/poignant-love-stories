@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Kalidasa, Abhijnanashakuntala, trans. Sir William Jones (1789), e-text hosted by Columbia University, Institute for Advanced Studies on Asia",
       "url": "http://www.columbia.edu/itc/mealac/pritchett/00litlinks/shakuntala_jones/",
-      "note": "国王猎鹿入净修林、与沙恭达罗相识、赠指环、干闼婆成婚、杜尔婆娑诅咒、指环落水被鱼吞、朝堂不认、渔夫献环、林间与亲子婆罗重逢等情节，依此剧七幕核对；人物关系与结局以剧本为准。"
+      "note": "国王猎鹿入净修林、与沙恭达罗相识、赠指环、干闼婆成婚、杜尔婆娑诅咒、指环落水被鱼吞、朝堂不认、渔夫献环、林间与亲子婆罗重逢等情节，依此剧七幕核对；人物关系与结局以剧本为准。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Women enjoying the river at the forest's edge (recto) and flowering marigold (verso), Cleveland Museum of Art (170890)",
       "url": "https://clevelandart.org/art/2013.351",
-      "note": "十八世纪印度细密画，林边河畔女子与金盏花，作为净修林环境与女子群像的南亚视觉参照；画作不临具体剧情。"
+      "note": "十八世纪印度细密画，林边河畔女子与金盏花，作为净修林环境与女子群像的南亚视觉参照；画作不临具体剧情。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Pair of Bangles, Cleveland Museum of Art (147562)",
       "url": "https://clevelandart.org/art/1973.64",
-      "note": "古印度鎏金铜镯，作为指环/手饰信物的同文化器用参照；年代早于剧本成书。"
+      "note": "古印度鎏金铜镯，作为指环/手饰信物的同文化器用参照；年代早于剧本成书。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Kalidasa, Abhijnana Shakuntalam, Sanskrit text with English translation (Saradaranjan Ray, 1946), Wisdom Library",
       "url": "https://www.wisdomlib.org/hinduism/book/abhijnana-shakuntalam-sanskrit-and-english",
-      "note": "梵英对照本，核对净修林相识、赠指环、干闼婆成婚、杜尔婆娑诅咒与鱼腹得环等情节；与 Columbia 藏 William Jones 1789 译本互参。"
+      "note": "梵英对照本，核对净修林相识、赠指环、干闼婆成婚、杜尔婆娑诅咒与鱼腹得环等情节；与 Columbia 藏 William Jones 1789 译本互参。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

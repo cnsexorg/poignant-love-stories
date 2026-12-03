@@ -26,28 +26,32 @@
       "primary": true,
       "citation": "The Mahabharata, Adi Parva, Pauloma Parva (Ruru and Pramadvara)",
       "url": "https://www.deeptome.com/read/hin/m01/m01006.htm",
-      "note": "卢卢与普拉摩德瓦罗订婚、婚前被蛇咬死、天人使者告知可分寿复生、卢卢献出余下寿命一半、婚后恨蛇及蜥蜴一段的叙事依此《摩诃婆罗多》初篇。"
+      "note": "卢卢与普拉摩德瓦罗订婚、婚前被蛇咬死、天人使者告知可分寿复生、卢卢献出余下寿命一半、婚后恨蛇及蜥蜴一段的叙事依此《摩诃婆罗多》初篇。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Vyasa Mahabharata, Pauloma Parva summary",
       "url": "https://www.vyasaonline.com/pauloma-parva-2/",
-      "note": "核对星宿婚期、分寿复生与卢卢此后仇视蛇类的情节脉络。"
+      "note": "核对星宿婚期、分寿复生与卢卢此后仇视蛇类的情节脉络。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Krishna Quells the Serpent Kaliya, from a Bhagavata Purana, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2018.141",
-      "note": "印度细密画中的蛇王题材，用作林间蛇患段落的图像参照。"
+      "note": "印度细密画中的蛇王题材，用作林间蛇患段落的图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/37955",
-      "note": "仙人净修林场景，对应故事的森林修行背景。"
+      "note": "仙人净修林场景，对应故事的森林修行背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

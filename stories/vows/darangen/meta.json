@@ -25,28 +25,32 @@
       "primary": true,
       "citation": "Darangen: In Original Maranao Verse with English Translation, Volume One, trans. Ma. Delia Coronel et al., Maranao text transcribed by Hadji Lawa Cali (Marawi: Mindanao State University Folklore Division, 1986)",
       "url": "https://filameducation.com/wp-content/uploads/Darangen.pdf",
-      "note": "PDF 为第一卷扫描，含前三部故事的马拉瑙文本与英文韵译；开篇引文据第 22—23 页，中文为本站据英文转译。"
+      "note": "PDF 为第一卷扫描，含前三部故事的马拉瑙文本与英文韵译；开篇引文据第 22—23 页，中文为本站据英文转译。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "UNESCO Intangible Cultural Heritage, 'Darangen epic of the Maranao people of Lake Lanao', inscribed 2008",
       "url": "https://ich.unesco.org/en/RL/darangen-epic-of-the-maranao-people-of-lake-lanao-00159",
-      "note": "用于核对十七个循环、约七万二千行、婚礼演唱、kulintang 与 kudyapi 伴奏、习惯法编码与 2008 年列入名录。"
+      "note": "用于核对十七个循环、约七万二千行、婚礼演唱、kulintang 与 kudyapi 伴奏、习惯法编码与 2008 年列入名录。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Wikimedia Commons, 'Lumad Kulintang (Philippines)', photograph by Obsidian Soul, CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Lumad_Kulintang_(Philippines).jpg",
-      "note": "Bukidnon 的 Lumad kulintang 合奏乐器，用于说明棉兰老岛锣乐的物质形制；不是马拉瑙婚礼现场，也不证明 Darangen 的演奏组合。"
+      "note": "Bukidnon 的 Lumad kulintang 合奏乐器，用于说明棉兰老岛锣乐的物质形制；不是马拉瑙婚礼现场，也不证明 Darangen 的演奏组合。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Sword (Kalis or Sundang) (1916.744), Philippines, Mindanao, before 1916",
       "url": "https://clevelandart.org/art/1916.744",
-      "note": "棉兰老岛 kalis/sundang 剑，作为岛内金属工艺与战争语境的物证；不是班图甘的武器。"
+      "note": "棉兰老岛 kalis/sundang 剑，作为岛内金属工艺与战争语境的物证；不是班图甘的武器。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Vera Brittain, Testament of Youth: An Autobiographical Study of the Years 1900–1925 (1933), OpenLibrary work record",
       "url": "https://openlibrary.org/works/OL18390429W/Testament-of-youth",
-      "note": "回忆录与战时日记为正文骨架；订婚经过、志愿救护队服役、罗兰死讯的电话经过，均以该回忆录及其后续书信整理本为准。"
+      "note": "回忆录与战时日记为正文骨架；订婚经过、志愿救护队服役、罗兰死讯的电话经过，均以该回忆录及其后续书信整理本为准。",
+      "note_en": "Primary memoir or eyewitness account; treated as a situated recollection, not a neutral record."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Western Front Association, “23 December 1915: Roland A Leighton”",
       "url": "https://www.westernfrontassociation.com/on-this-day/23-december-1915-roland-a-leighton/",
-      "note": "核对罗兰·莱顿中弹地点（埃布泰尔纳铁丝网前）、救护站（卢万库尔）、死亡日期 1915 年 12 月 23 日，以及节礼日由家中电话转告死讯的经过。"
+      "note": "核对罗兰·莱顿中弹地点（埃布泰尔纳铁丝网前）、救护站（卢万库尔）、死亡日期 1915 年 12 月 23 日，以及节礼日由家中电话转告死讯的经过。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Oxford War Collections, “Intro to WW1 Poetry: Vera Brittain”",
       "url": "https://war.web.ox.ac.uk/intro-to-ww1-poetry-vera-brittain",
-      "note": "核对薇拉·布里顿的生平年份、VAD 护士服役路线（巴克斯顿、伦敦、马耳他、法国海岸救护站）与战后转向和平运动的背景。"
+      "note": "核对薇拉·布里顿的生平年份、VAD 护士服役路线（巴克斯顿、伦敦、马耳他、法国海岸救护站）与战后转向和平运动的背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

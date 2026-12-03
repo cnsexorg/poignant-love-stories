@@ -25,28 +25,32 @@
       "primary": true,
       "citation": "Chris Baker and Pasuk Phongpaichit, The Tale of Khun Chang Khun Phaen: Siam’s Great Folk Epic of Love and War, Silkworm Books, 2010",
       "url": "https://search.worldcat.org/search?q=The+Tale+of+Khun+Chang+Khun+Phaen+Baker+Pasuk",
-      "note": "完整英文散文译本，用于核对人物关系、战争、法庭与结局；不同泰文版本之间的差异依校勘说明处理。"
+      "note": "完整英文散文译本，用于核对人物关系、战争、法庭与结局；不同泰文版本之间的差异依校勘说明处理。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Khun Chang Khun Phaen, Wachirayan Library standard edition, 1917–1918",
       "url": "https://search.worldcat.org/search?q=Khun+Chang+Khun+Phaen+Wachirayan",
-      "note": "泰文标准版书目记录；用于核对 1872 年首次印刷、1917–18 年标准版与文本长度。"
+      "note": "泰文标准版书目记录；用于核对 1872 年首次印刷、1917–18 年标准版与文本长度。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Khun Chang Khun Phaen\"",
       "url": "https://www.britannica.com/topic/Khun-Chang-Khun-Phaen",
-      "note": "工具书条目，用于核对故事梗概、阿瑜陀耶背景与泰国文学史位置。"
+      "note": "工具书条目，用于核对故事梗概、阿瑜陀耶背景与泰国文学史位置。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "National Library of Thailand, Thai literary manuscripts and printed collections",
       "url": "https://www.nlt.go.th/",
-      "note": "泰国国家图书馆入口，用于查找泰文抄本、印刷本与版本信息；不把现代简介当作原始文本。"
+      "note": "泰国国家图书馆入口，用于查找泰文抄本、印刷本与版本信息；不把现代简介当作原始文本。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

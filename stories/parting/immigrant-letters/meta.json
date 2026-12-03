@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Ellis Island arrival records and oral histories, National Park Service chronology",
       "url": "https://home.nps.gov/elis/learn/historyculture/ellis-island-chronology.htm",
-      "note": "核对 1907 年为埃利斯岛入境高峰、登记大厅检查流程与行李牌制度；本篇人物为综合形象，未采用可具名个人。"
+      "note": "核对 1907 年为埃利斯岛入境高峰、登记大厅检查流程与行李牌制度；本篇人物为综合形象，未采用可具名个人。",
+      "note_en": "Primary memoir or eyewitness account; treated as a situated recollection, not a neutral record."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Statue of Liberty–Ellis Island Foundation, 'Overview + History: Ellis Island'",
       "url": "https://www.statueofliberty.org/ellis-island/overview-history/",
-      "note": "交叉核对 1892 年开放以来经岛上岸的移民规模、主要来源地与 1907 年高峰记录。"
+      "note": "交叉核对 1892 年开放以来经岛上岸的移民规模、主要来源地与 1907 年高峰记录。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Chest-on-Chest, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1976.170",
-      "note": "美洲收藏的实木高柜；非本篇叙事现场，取作行李/箱笼的同文化圈器物参照。"
+      "note": "美洲收藏的实木高柜；非本篇叙事现场，取作行李/箱笼的同文化圈器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

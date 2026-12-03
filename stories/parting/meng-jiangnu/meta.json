@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "西府曲子《孟姜女》（孟姜女哭长城）演唱记录，陕西师范大学历史文化名城栏目",
       "url": "http://lishiwenhua.snnu.edu.cn/info/1604/18589.htm",
-      "note": "记录了地方曲子戏中《孟姜女》的唱词、工尺谱与演唱音频；本文千里送寒衣、月令唱词等口传细节依此记录，唱本中人名称呼各本不一。"
+      "note": "记录了地方曲子戏中《孟姜女》的唱词、工尺谱与演唱音频；本文千里送寒衣、月令唱词等口传细节依此记录，唱本中人名称呼各本不一。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "肖波《科学与传说的争辩及孟姜女故事演进》，武汉大学传统文化研究中心",
       "url": "https://ric.whu.edu.cn/info/1006/4098.htm",
-      "note": "梳理杞梁妻故事从《礼记·檀弓》《孟子》到《说苑》《列女传》崩城情节的流变，及后世附会为秦筑城民夫的过程；用于区分早期记载与后世口传层。"
+      "note": "梳理杞梁妻故事从《礼记·檀弓》《孟子》到《说苑》《列女传》崩城情节的流变，及后世附会为秦筑城民夫的过程；用于区分早期记载与后世口传层。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Camel with Rider (Tomb Figure), Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1970.57",
-      "note": "陶骆驼与骑俑，表现北行长途行旅；用于千里寻夫一段的路途氛围，不充当故事人物形象。"
+      "note": "陶骆驼与骑俑，表现北行长途行旅；用于千里寻夫一段的路途氛围，不充当故事人物形象。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

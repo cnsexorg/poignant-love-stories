@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Yasunari Kawabata, The Old Capital, opening chapter excerpt, Writers in Kyoto",
       "url": "https://writersinkyoto.com/2015/04/23/fiction/the-flowers-of-spring/",
-      "note": "开篇千重子与町屋老枫、紫罗兰花圃的场景依此核对；人物关系（弃婴、孪生姐妹、北山村落）以小说文本为准。"
+      "note": "开篇千重子与町屋老枫、紫罗兰花圃的场景依此核对；人物关系（弃婴、孪生姐妹、北山村落）以小说文本为准。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Nobel Prize, Biography: Yasunari Kawabata (1968)",
       "url": "https://www.nobelprize.org/prizes/literature/1968/kawabata/biographical/",
-      "note": "交叉核对作家生平与《古都》受奖背景；小说为虚构作品，人物与情节不作史实处理。"
+      "note": "交叉核对作家生平与《古都》受奖背景；小说为虚构作品，人物与情节不作史实处理。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Princeton University Library Catalog, The old Capital (trans. J. Martin Holman, 1987)",
       "url": "https://catalog.princeton.edu/catalog/994365033506421",
-      "note": "译本与章节结构核对；人物名、北山杉木村等地名以译本章节为准。"
+      "note": "译本与章节结构核对；人物名、北山杉木村等地名以译本章节为准。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Viewing Cherry Blossoms at Gotenyama, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2026.46",
-      "note": "日本江户花景挂轴，作同文化圈图像参照；画中赏樱场景与本篇叙事无关。"
+      "note": "日本江户花景挂轴，作同文化圈图像参照；画中赏樱场景与本篇叙事无关。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

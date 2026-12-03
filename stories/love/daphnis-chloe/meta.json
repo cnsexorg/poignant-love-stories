@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Longus, Daphnis and Chloe (Thornley translation), e-text PDF hosted by the University of North Carolina Wilmington course pages",
       "url": "https://people.uncw.edu/deagona/lit/Longus.pdf",
-      "note": "弃婴被牧人收养、同坡放牧、爱意觉醒、牧人斐勒塔斯点破、多尔孔求亲、海盗掳走克洛伊、达佛尼斯驾船追赶、潘神相助营救、信物核对与两家允婚等情节，依朗戈斯这部田园小说核对；人物关系与结局以原著为准。"
+      "note": "弃婴被牧人收养、同坡放牧、爱意觉醒、牧人斐勒塔斯点破、多尔孔求亲、海盗掳走克洛伊、达佛尼斯驾船追赶、潘神相助营救、信物核对与两家允婚等情节，依朗戈斯这部田园小说核对；人物关系与结局以原著为准。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Fragment of a Goat's Head, Cleveland Museum of Art (108868)",
       "url": "https://clevelandart.org/art/1926.538",
-      "note": "古希腊羊头雕刻残片，作为牧场牲畜母题的同文化器用参照；年代晚于故事成书。"
+      "note": "古希腊羊头雕刻残片，作为牧场牲畜母题的同文化器用参照；年代晚于故事成书。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Piping and Dancing Satyr, Cleveland Museum of Art (124395)",
       "url": "https://clevelandart.org/art/1945.366",
-      "note": "古希腊吹笛舞蹈萨堤罗斯雕像，对应田园牧歌中芦笛与歌舞的场景母题；神话形象，非故事人物。"
+      "note": "古希腊吹笛舞蹈萨堤罗斯雕像，对应田园牧歌中芦笛与歌舞的场景母题；神话形象，非故事人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Longus, Daphnis and Chloe, the Athenian Society translation (In Parentheses Greek Series, York University e-text PDF)",
       "url": "https://www.yorku.ca/inpar/longus_daphnis.pdf",
-      "note": "另一英译本全文，核对弃婴被牧人收养、同坡放牧、爱意觉醒、海盗掳走与两家允婚等主线；与既有 Thornley 译本 UNCW 录文互参。"
+      "note": "另一英译本全文，核对弃婴被牧人收养、同坡放牧、爱意觉醒、海盗掳走与两家允婚等主线；与既有 Thornley 译本 UNCW 录文互参。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

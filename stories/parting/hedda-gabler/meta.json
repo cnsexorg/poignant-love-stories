@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Henrik Ibsen, Hedda Gabler, Project Gutenberg eBook #4093 (Gosse & Archer translation)",
       "url": "https://www.gutenberg.org/ebooks/4093",
-      "note": "四幕剧全文：赫达与泰斯曼、洛博格、埃尔维斯特太太、布莱法官的关系，手稿被焚、洛博格之死与结尾依此核对；人物姓名以该文本为准。"
+      "note": "四幕剧全文：赫达与泰斯曼、洛博格、埃尔维斯特太太、布莱法官的关系，手稿被焚、洛博格之死与结尾依此核对；人物姓名以该文本为准。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Henrik Ibsen\"",
       "url": "https://www.britannica.com/biography/Henrik-Ibsen",
-      "note": "作者生平与 1890 年代挪威中产阶级戏剧背景；用于核对时代氛围。"
+      "note": "作者生平与 1890 年代挪威中产阶级戏剧背景；用于核对时代氛围。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Portrait of a Woman, c.1748",
       "url": "https://clevelandart.org/art/1948.183",
-      "note": "配图来源与 CC0 授权；18 世纪欧洲女性肖像，非剧中人物，仅作同时代欧洲女性形象参照。"
+      "note": "配图来源与 CC0 授权；18 世纪欧洲女性肖像，非剧中人物，仅作同时代欧洲女性形象参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

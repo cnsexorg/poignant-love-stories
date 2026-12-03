@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "国家级非物质文化遗产“白蛇传传说”条目，杭州市文化广电旅游局",
       "url": "https://wgly.hangzhou.gov.cn/art/2022/11/18/art_1229733138_58948191.html",
-      "note": "核对传说在杭州的流传脉络，以及它与断桥、雷峰塔、西湖的地理绑定；本篇只写桥与湖，不复述斗法与镇压情节。"
+      "note": "核对传说在杭州的流传脉络，以及它与断桥、雷峰塔、西湖的地理绑定；本篇只写桥与湖，不复述斗法与镇压情节。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "国家级非物质文化遗产“西湖传说”条目，杭州市文化广电旅游局",
       "url": "https://wgly.hangzhou.gov.cn/art/2022/11/18/art_1229733138_58948194.html",
-      "note": "西湖周边地名传说的层积与流传方式；雪后桥名的解释按本地口头说法处理，不写作确定史实。"
+      "note": "西湖周边地名传说的层积与流传方式；雪后桥名的解释按本地口头说法处理，不写作确定史实。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Landscape Album in Various Styles: Landscape with Artist on a Bridge, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1955.37.7",
-      "note": "中国文人桥景册页，作同文化圈图像参照；画中人物与本篇叙事无关。"
+      "note": "中国文人桥景册页，作同文化圈图像参照；画中人物与本篇叙事无关。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Boats at Anchor on West Lake at the City Gate, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1978.68",
-      "note": "西湖船景册页，湖上岸线与舟楫气氛参照。"
+      "note": "西湖船景册页，湖上岸线与舟楫气氛参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

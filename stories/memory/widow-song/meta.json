@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Carine Planeke, \"Pain, Rhythm, and Relation: Funerary Lament Among the Punu of Congo-Brazzaville\", Yearbook for Traditional Music 47 (2015): 97–115, Cambridge Core",
       "url": "https://www.cambridge.org/core/journals/yearbook-for-traditional-music/article/abs/pain-rhythm-and-relation-funerary-lament-among-the-punu-of-congobrazzaville/72D2512604104C35745A3C057075BCB0",
-      "note": "克里斯汀·马桑加（Christine Matsanga）哀歌的田野记录：丈夫在利伯维尔住处火灾中去世、回程前夕、丧期吟唱与女伴应和；唱词译介见 pp.102–107。"
+      "note": "克里斯汀·马桑加（Christine Matsanga）哀歌的田野记录：丈夫在利伯维尔住处火灾中去世、回程前夕、丧期吟唱与女伴应和；唱词译介见 pp.102–107。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "ICTM, Yearbook for Traditional Music Vol. 47 (2015), supplementary audio and analysis note",
       "url": "https://www.ictmusic.org/yearbook/yearbook-traditional-music-vol-47-2015",
-      "note": "确认马桑加哀歌录音随刊附出，分析与唱词转写、翻译见 pp.102–107；作为录音出处记录。"
+      "note": "确认马桑加哀歌录音随刊附出，分析与唱词转写、翻译见 pp.102–107；作为录音出处记录。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Commemorative figure (lefem), Cleveland Museum of Art (153765)",
       "url": "https://clevelandart.org/art/1987.62",
-      "note": "中非纪念雕像，作为丧仪与家屋记忆的同文化圈器物参照；不对应马桑加本人。"
+      "note": "中非纪念雕像，作为丧仪与家屋记忆的同文化圈器物参照；不对应马桑加本人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

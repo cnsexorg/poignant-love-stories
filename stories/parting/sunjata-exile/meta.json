@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Sunjata, Gambian version, trans. Gordon Innes, Bamba Suso and Banna Kanute, NOVA Open Publishing course text",
       "url": "https://pressbooks.nvcc.edu/eng2552026/chapter/sunjata/",
-      "note": "曼德史诗口传记录本：松迪亚塔出生、幼年不能行走、铁杖站立、母亲索戈隆携子流亡至梅马一段依此译本；史诗中预言与归来情节属口传传统。"
+      "note": "曼德史诗口传记录本：松迪亚塔出生、幼年不能行走、铁杖站立、母亲索戈隆携子流亡至梅马一段依此译本；史诗中预言与归来情节属口传传统。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Columbia World Epics, “Epic of Sun-Jata”: authentic transcribed performances and editions",
       "url": "https://edblogs.columbia.edu/worldepics/project/epic-of-sundiata/",
-      "note": "核对 Sunjata 史诗的口传记录传统、主要译本（Conrad/Innes/Diabaté 等）与曼丁哥族群背景；不用于具体情节改写。"
+      "note": "核对 Sunjata 史诗的口传记录传统、主要译本（Conrad/Innes/Diabaté 等）与曼丁哥族群背景；不用于具体情节改写。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Kora, before 1918, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1918.352",
-      "note": "格利伴奏用的科拉琴；用于史诗口头传唱的乐器传统，不充当人物形象。"
+      "note": "格利伴奏用的科拉琴；用于史诗口头传唱的乐器传统，不充当人物形象。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     }
   ],
   "image_ids": [

@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "Hikayat Panji Semirang, MS Br. 126, National Library of Indonesia, Jakarta; Malay text discussed in 'The Sexual Orientation of Panji: Cultural Construction in Intermediation', Lekesan: Interdisciplinary Journal of Asia Pacific Arts, 2020",
       "url": "https://doi.org/10.31091/lekesan.v3i2.1167",
-      "note": "Br. 126 抄本本身未数字化；DOI 页面提供论文摘要与 PDF，论文附抄本描述、情节概述与英译片段。中文正文为编辑性重述，不逐字翻译。"
+      "note": "Br. 126 抄本本身未数字化；DOI 页面提供论文摘要与 PDF，论文附抄本描述、情节概述与英译片段。中文正文为编辑性重述，不逐字翻译。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "UNESCO Memory of the World, 'Panji Tales Manuscripts', inscribed 2017",
       "url": "https://www.unesco.org/en/memory-world/panji-tales-manuscripts",
-      "note": "用于核对 2017 年入选、五国联合提名、250 余部抄本与至少八种语言。"
+      "note": "用于核对 2017 年入选、五国联合提名、250 余部抄本与至少八种语言。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Leiden University Libraries, 'Panji Tales Manuscripts' digital collection",
       "url": "https://digitalcollections.universiteitleiden.nl/panji",
-      "note": "莱顿大学图书馆的 Panji 抄本数字化入口；用于核对抄本的地理分布与语言。"
+      "note": "莱顿大学图书馆的 Panji 抄本数字化入口；用于核对抄本的地理分布与语言。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Museum Rietberg, Zurich, Mask of Panji (RIN 204), Java, c. 1850; photograph by Andreas Praefcke, public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Java_Maske_Panji_Museum_Rietberg_RIN_204.jpg",
-      "note": "木雕彩绘面具，约 1850 年，爪哇；作为 Panji 表演传统的物质语境，不是钱德拉·基拉娜的画像。"
+      "note": "木雕彩绘面具，约 1850 年，爪哇；作为 Panji 表演传统的物质语境，不是钱德拉·基拉娜的画像。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Sarong (1917.26), Java, north coast, mid-19th century",
       "url": "https://clevelandart.org/art/1917.26",
-      "note": "棉质蜡染 sarong；作为 19 世纪爪哇织物与演出服装的语境，不证明具体戏服。"
+      "note": "棉质蜡染 sarong；作为 19 世纪爪哇织物与演出服装的语境，不证明具体戏服。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

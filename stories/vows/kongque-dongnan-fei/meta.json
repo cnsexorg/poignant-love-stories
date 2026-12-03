@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "《古诗为焦仲卿妻作》（《孔雀东南飞》），《玉台新咏》卷一，识典古籍全文库",
       "url": "https://www.shidianguji.com/book/CADAL02068327/chapter/1l1tv3c0wisdk",
-      "note": "长诗原文：兰芝织素、阿母逼休、仲卿陈情、临别留物、太守下聘、青庐赴水、合葬华山各节依此核对；三日断五匹、箱帘六七十、赍钱三百万、杂彩三百匹、从人四五百等数量均出自原诗。"
+      "note": "长诗原文：兰芝织素、阿母逼休、仲卿陈情、临别留物、太守下聘、青庐赴水、合葬华山各节依此核对；三日断五匹、箱帘六七十、赍钱三百万、杂彩三百匹、从人四五百等数量均出自原诗。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "中国国家图书馆，《〈孔雀东南飞〉研究》PDF 论文",
       "url": "https://www.nlc.cn/upload/attachments/2026-05-15/bc33380e.pdf",
-      "note": "用于核对诗中服制、婚俗（青庐、丝履、聘礼）与汉代庐江地方背景；诗句异文以原诗通行整理本为准。"
+      "note": "用于核对诗中服制、婚俗（青庐、丝履、聘礼）与汉代庐江地方背景；诗句异文以原诗通行整理本为准。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Chest for Storing Garments, 1400s, lacquered wood with mother-of-pearl inlay, Cleveland Museum of Art (148009)",
       "url": "https://clevelandart.org/art/1975.10",
-      "note": "中国传统嫁妆箱笼的实物参照；画面为明代漆器衣箱，不作为焦刘故事现场。"
+      "note": "中国传统嫁妆箱笼的实物参照；画面为明代漆器衣箱，不作为焦刘故事现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

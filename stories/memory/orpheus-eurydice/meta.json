@@ -26,28 +26,32 @@
       "primary": true,
       "citation": "Ovid, Metamorphoses, Book 10, translated by Sir Samuel Garth, John Dryden, et al., Internet Classics Archive",
       "url": "https://classics.mit.edu/Ovid/metam.10.tenth.html",
-      "note": "俄耳甫斯与欧律狄刻故事的主要文本依据：婚礼蛇咬、下冥界、冥王条件、洞口回头与第二次死亡。"
+      "note": "俄耳甫斯与欧律狄刻故事的主要文本依据：婚礼蛇咬、下冥界、冥王条件、洞口回头与第二次死亡。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "myth",
       "primary": true,
       "citation": "Virgil, Georgics, Book 4, translated by J. W. MacKail, Internet Classics Archive",
       "url": "https://classics.mit.edu/Virgil/georgics.4.iv.html",
-      "note": "另一传统：欧律狄刻责备俄耳甫斯“疯狂”，但说她不再恨他；用于核对两版情节差异。"
+      "note": "另一传统：欧律狄刻责备俄耳甫斯“疯狂”，但说她不再恨他；用于核对两版情节差异。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Orpheus', Greek mythology",
       "url": "https://www.britannica.com/topic/Orpheus-Greek-mythology",
-      "note": "概述俄耳甫斯的身世、音乐、下冥界与死后头颅漂流莱斯博斯岛；用于核对基本情节。"
+      "note": "概述俄耳甫斯的身世、音乐、下冥界与死后头颅漂流莱斯博斯岛；用于核对基本情节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Marcantonio Raimondi, Orpheus and Eurydice, ca. 1500–1506, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/342621",
-      "note": "文艺复兴版画，表现俄耳甫斯与欧律狄刻在冥界边缘；作为同文化圈图像参照。"
+      "note": "文艺复兴版画，表现俄耳甫斯与欧律狄刻在冥界边缘；作为同文化圈图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

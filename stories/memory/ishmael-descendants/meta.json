@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Genesis 21, New International Version, Bible Gateway",
       "url": "https://www.biblegateway.com/passage/?search=Genesis+21&version=NIV",
-      "note": "夏甲被逐、以实玛利在旷野、天使开眼见井的情节依据；本文井与弓箭手一段据此。"
+      "note": "夏甲被逐、以实玛利在旷野、天使开眼见井的情节依据；本文井与弓箭手一段据此。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "myth",
       "primary": false,
       "citation": "Genesis 25:12–18, New International Version, Bible Gateway",
       "url": "https://www.biblegateway.com/passage/?search=Genesis+25&version=NIV",
-      "note": "以实玛利十二子与十二首领、地界从哈腓拉到书珥的记载；本文十二支名录与地界叙述据此。"
+      "note": "以实玛利十二子与十二首领、地界从哈腓拉到书珥的记载；本文十二支名录与地界叙述据此。",
+      "note_en": "Secondary myth scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Qur'an Manuscript Folio (recto), 800s–900s, ink, gold and color on parchment, Cleveland Museum of Art (114268)",
       "url": "https://clevelandart.org/art/1933.494.a",
-      "note": "阿拉伯书法写本同文化圈器物参照；不对应文中井或人物。"
+      "note": "阿拉伯书法写本同文化圈器物参照；不对应文中井或人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

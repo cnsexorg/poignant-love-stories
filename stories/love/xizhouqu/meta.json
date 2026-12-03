@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "《西洲曲》古辞，《乐府诗集》卷七十二·杂曲歌辞十二（国学导航）",
       "url": "http://www.guoxue123.com/jijijibu/0201/00yfsj/072.htm",
-      "note": "全诗三十二句原文依此页核对：折梅寄江北、杏子红单衫、伯劳乌臼、采红莲、莲子青如水、望飞鸿、青楼栏杆、南风吹梦到西洲，季节推移与意象均以此本为准。"
+      "note": "全诗三十二句原文依此页核对：折梅寄江北、杏子红单衫、伯劳乌臼、采红莲、莲子青如水、望飞鸿、青楼栏杆、南风吹梦到西洲，季节推移与意象均以此本为准。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Brocade with Lotus Flowers, 1600s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1994.293",
-      "note": "清代莲纹锦缎，莲花与莲叶纹样，作为诗中采莲、莲心红透意象的同文化器物参照。"
+      "note": "清代莲纹锦缎，莲花与莲叶纹样，作为诗中采莲、莲心红透意象的同文化器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "River Village: Fisherman's Joy, 1600s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1978.66",
-      "note": "江南水乡村落册页，河网、舟楫与屋舍齐备，作为西洲、南塘一带水路环境的视觉参照。"
+      "note": "江南水乡村落册页，河网、舟楫与屋舍齐备，作为西洲、南塘一带水路环境的视觉参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Ten Bamboo Studio Handbook: Plum Blossoms, 1700s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1984.45.2.14",
-      "note": "十竹斋画谱梅花版画，对应开篇折梅寄江北的梅枝意象；画谱不绘诗中人物。"
+      "note": "十竹斋画谱梅花版画，对应开篇折梅寄江北的梅枝意象；画谱不绘诗中人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "《西洲曲》全诗原文及注释（古诗文网）",
       "url": "https://m.gushiwen.cn/mingju/juv_48d3a8d67d35.aspx",
-      "note": "三十二句原文与折梅寄江北、采莲南塘、莲子青如水、望飞鸿、青楼栏杆、南风吹梦等意象，与既有《乐府诗集》卷七十二录文互参。"
+      "note": "三十二句原文与折梅寄江北、采莲南塘、莲子青如水、望飞鸿、青楼栏杆、南风吹梦等意象，与既有《乐府诗集》卷七十二录文互参。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

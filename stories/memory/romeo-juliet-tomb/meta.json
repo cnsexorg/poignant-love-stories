@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Verona official tourism portal, POI record: Juliet's Tomb and Frescoes Museum, San Francesco al Corso",
       "url": "https://www.visitverona.it/en/poi/juliet-s-tomb-and-frescoes-museum",
-      "note": "墓室位置（路易吉·达·波尔托街五号）、原方济各会修道院地下墓室、空红色大理石石棺及 1938 年迁入现址等城市传统记录；本篇墓所与游客场景依此，传说归属已在正文标明。"
+      "note": "墓室位置（路易吉·达·波尔托街五号）、原方济各会修道院地下墓室、空红色大理石石棺及 1938 年迁入现址等城市传统记录；本篇墓所与游客场景依此，传说归属已在正文标明。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "William Shakespeare, Romeo and Juliet, Project Gutenberg eBook No. 1112",
       "url": "https://www.gutenberg.org/ebooks/1112",
-      "note": "核对戏文人物与维罗纳背景；本篇不复述情节，只写墓所现场。"
+      "note": "核对戏文人物与维罗纳背景；本篇不复述情节，只写墓所现场。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Romeo and Juliet\"",
       "url": "https://www.britannica.com/topic/Romeo-and-Juliet",
-      "note": "交叉核对作品年代、维罗纳地名传统与十八世纪以来旅客观瞻脉络。"
+      "note": "交叉核对作品年代、维罗纳地名传统与十八世纪以来旅客观瞻脉络。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Tomb of Nero, 1763, etching, Cleveland Museum of Art (147901)",
       "url": "https://clevelandart.org/art/1974.255",
-      "note": "配图为欧洲石棺墓葬题材版画，作语境参照；非朱丽叶石棺原物。"
+      "note": "配图为欧洲石棺墓葬题材版画，作语境参照；非朱丽叶石棺原物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

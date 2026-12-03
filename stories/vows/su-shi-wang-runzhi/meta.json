@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "苏轼《祭亡妻同安郡君文》，元祐八年（1093）",
       "url": "https://www.shidianguji.com/zh/book/HY0648/chapter/1kp3m1iucvrbe",
-      "note": "祭文原文：妇职既修、母仪甚敦，三子如一，爱出于天；从我南行，菽水欣然；惟有同穴，尚蹈此言。本文人物关系、随迁贬谪与同穴遗愿依此核对。"
+      "note": "祭文原文：妇职既修、母仪甚敦，三子如一，爱出于天；从我南行，菽水欣然；惟有同穴，尚蹈此言。本文人物关系、随迁贬谪与同穴遗愿依此核对。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "周云容《眉山苏氏家风家教解密（三）：兴衰无不本于闺门》，澎湃新闻",
       "url": "https://m.thepaper.cn/newsDetail_forward_26042534",
-      "note": "记述王闰之为王弗堂妹、继室，抚苏迈如己出，随苏轼历宦海沉浮；用于核对婚年、子女与黄州家世细节。"
+      "note": "记述王闰之为王弗堂妹、继室，抚苏迈如己出，随苏轼历宦海沉浮；用于核对婚年、子女与黄州家世细节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden, 1745, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1982.68.6",
-      "note": "中国闺中女红题材册页，作为家庭日常劳作的器物参照；画面本身绘后世园景，不作苏轼家中现场。"
+      "note": "中国闺中女红题材册页，作为家庭日常劳作的器物参照；画面本身绘后世园景，不作苏轼家中现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

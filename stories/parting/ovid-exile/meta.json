@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Ovid, Tristia (LCL 151), Loeb Classical Library, Harvard University Press",
       "url": "https://www.loebclassics.com/view/ovid-tristia/1924/pb_LCL151.131.xml",
-      "note": "《哀怨集》为奥维德流放途中及托米斯所作；本文离城、海路、边城苦寒、寄诗回罗马一段依此组诗，流放缘由 carmen et error 亦出自其自述。"
+      "note": "《哀怨集》为奥维德流放途中及托米斯所作；本文离城、海路、边城苦寒、寄诗回罗马一段依此组诗，流放缘由 carmen et error 亦出自其自述。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Dickinson Classics Online, Ovid, Tristia IV.6 (ed. Amy Richlin et al.)",
       "url": "https://dco.dickinson.edu/ovid/tristia-iv-6",
-      "note": "核对《哀怨集》书信体结构、向妻子与友人陈情、担心作品散佚等内容；卷次与人物称谓以此为参照。"
+      "note": "核对《哀怨集》书信体结构、向妻子与友人陈情、担心作品散佚等内容；卷次与人物称谓以此为参照。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Thalia, after 1490, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1924.432.16",
-      "note": "文艺复兴塔罗牌中的田园诗神塔利亚；用于诗人与诗歌传统的图像，不充当奥维德肖像。"
+      "note": "文艺复兴塔罗牌中的田园诗神塔利亚；用于诗人与诗歌传统的图像，不充当奥维德肖像。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

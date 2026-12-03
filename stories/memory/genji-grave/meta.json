@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Murasaki Shikibu, Genji Monogatari, ch. 40 \"Minori\" (御法, The Rites) and ch. 41 \"Maboroshi\", Japanese Text Initiative, University of Virginia",
       "url": "https://jti.lib.virginia.edu/japanese/genji/original.html",
-      "note": "紫之上病中受戒、法事与身后墓所场景依《源氏物语》御法、幻两卷；本篇只写墓所与法事现场，人物为小说角色。"
+      "note": "紫之上病中受戒、法事与身后墓所场景依《源氏物语》御法、幻两卷；本篇只写墓所与法事现场，人物为小说角色。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"The Tale of Genji\"",
       "url": "https://www.britannica.com/topic/The-Tale-of-Genji",
-      "note": "核对作品成书年代、平安朝宫廷背景与章节构成。"
+      "note": "核对作品成书年代、平安朝宫廷背景与章节构成。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Section of an Illustrated Tale of Genji Poetry Contest, 1400s, Cleveland Museum of Art (154405)",
       "url": "https://clevelandart.org/art/1989.119",
-      "note": "配图为《源氏物语》后世绘卷残段，作作品语境参照；图片池内无平安朝墓所实景藏品。"
+      "note": "配图为《源氏物语》后世绘卷残段，作作品语境参照；图片池内无平安朝墓所实景藏品。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

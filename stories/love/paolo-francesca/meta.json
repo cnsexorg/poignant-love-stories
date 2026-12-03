@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Dante Alighieri, The Divine Comedy, Inferno Canto V, Project Gutenberg Etext #1004",
       "url": "https://www.gutenberg.org/files/1004/1004-h/1004-h.htm",
-      "note": "《地狱》第五卷原诗：两人共读兰斯洛特传奇、书页一吻、“那卷书与写书人是牵线者”、当日不再读下去；本文读书一场与诗句引用依此核对。"
+      "note": "《地狱》第五卷原诗：两人共读兰斯洛特传奇、书页一吻、“那卷书与写书人是牵线者”、当日不再读下去；本文读书一场与诗句引用依此核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Danteworlds, University of Texas at Austin, Francesca: Circle 2, Inferno 5",
       "url": "http://danteworlds.laits.utexas.edu/textpopup/inf0501.html",
-      "note": "大学教学资料库核对：弗朗切斯卡约 1275 年出于政治联姻嫁与吉安乔托·马拉泰斯塔，保罗为其小叔子；但丁之前无早于《神曲》的记载，薄伽丘以后的细节属后世补充。"
+      "note": "大学教学资料库核对：弗朗切斯卡约 1275 年出于政治联姻嫁与吉安乔托·马拉泰斯塔，保罗为其小叔子；但丁之前无早于《神曲》的记载，薄伽丘以后的细节属后世补充。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Dante's Divine Comedy, Inferno Canto 5 commentary",
       "url": "https://dantecomedy.com/welcome/inferno/inferno-canto-5/",
-      "note": "诗篇注疏本记述发现与遇害的经过：乔万尼闯入居室、两人被杀于房中；用于核对事件结局与当事人身份关系。"
+      "note": "诗篇注疏本记述发现与遇害的经过：乔万尼闯入居室、两人被杀于房中；用于核对事件结局与当事人身份关系。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Francesco Allegrini, The Departure of Aeneas Announced to Dido?, 1624–63, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/338013",
-      "note": "十七世纪意大利古典题材素描，绘传说中的爱人诀别；作为意大利中古题材绘画的视觉参照，画作本身取自维吉尔《埃涅阿斯纪》，不被当作保罗与弗朗切斯卡现场。"
+      "note": "十七世纪意大利古典题材素描，绘传说中的爱人诀别；作为意大利中古题材绘画的视觉参照，画作本身取自维吉尔《埃涅阿斯纪》，不被当作保罗与弗朗切斯卡现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

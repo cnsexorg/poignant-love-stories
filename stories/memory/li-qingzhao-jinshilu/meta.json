@@ -24,35 +24,40 @@
       "primary": true,
       "citation": "李清照《金石录后序》全文，古诗文岛",
       "url": "https://m.gushiwen.cn/gushiwen_047b4832b4.aspx",
-      "note": "本篇第一人称失物清单的文本骨架：建中辛巳嫁入赵家、相国寺典衣市碑文、青州十年校书、徐熙牡丹图二十万、靖康南运十五车、越州夜盗、手泽如新而墓木已拱，均依此原文脉络。"
+      "note": "本篇第一人称失物清单的文本骨架：建中辛巳嫁入赵家、相国寺典衣市碑文、青州十年校书、徐熙牡丹图二十万、靖康南运十五车、越州夜盗、手泽如新而墓木已拱，均依此原文脉络。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": true,
       "citation": "李清照《金石錄後序》全文，中國詩詞網（gushicionline 條目頁）",
       "url": "https://www.gushicionline.com/tw/poems/149391",
-      "note": "《金石录后序》全文錄文（繁體），與古文島頁互校：右金石錄三十卷、建中辛巳始歸趙氏、朔望質衣步入相國寺、屏居青州十年、徐熙牡丹圖留信宿、十五車南渡、建炎己酉卒於建康、越州盜竊、手澤如新而墓木已拱等段落均見此篇。"
+      "note": "《金石录后序》全文錄文（繁體），與古文島頁互校：右金石錄三十卷、建中辛巳始歸趙氏、朔望質衣步入相國寺、屏居青州十年、徐熙牡丹圖留信宿、十五車南渡、建炎己酉卒於建康、越州盜竊、手澤如新而墓木已拱等段落均見此篇。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Zhao Mengfu Writing the Heart Sutra in Exchange for Tea, 1542–43, Cleveland Museum of Art (138688)",
       "url": "https://clevelandart.org/art/1963.102",
-      "note": "写经手卷与纸册的视觉参照；画作内容为赵孟頫换茶写经，不附会为本篇家中现场。"
+      "note": "写经手卷与纸册的视觉参照；画作内容为赵孟頫换茶写经，不附会为本篇家中现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Carved Lacquer Scroll Box, 1736–95, Cleveland Museum of Art (144690)",
       "url": "https://clevelandart.org/art/1969.32",
-      "note": "收卷藏匣的器物参照；雕漆盒用于说明卷轴入箱、系绳、磨损的存放方式。"
+      "note": "收卷藏匣的器物参照；雕漆盒用于说明卷轴入箱、系绳、磨损的存放方式。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Calligraphy in Running Style based on Wang Bo's Essay on Tengwang Pavilion, 1811, Cleveland Museum of Art (162091)",
       "url": "https://clevelandart.org/art/2001.42",
-      "note": "行书手卷，作为书法纸卷的年代与形制参照；卷文与本篇情节无关。"
+      "note": "行书手卷，作为书法纸卷的年代与形制参照；卷文与本篇情节无关。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

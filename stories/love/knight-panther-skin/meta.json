@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Shota Rustaveli, Vepkhistqaosani (The Knight in the Panther’s Skin), Georgian text, 12th century, c. 6,648 lines",
       "url": "https://www.nplg.gov.ge/",
-      "note": "格鲁吉亚国家议会图书馆藏本/文本入口；用于核对长诗结构、人物与关键情节。"
+      "note": "格鲁吉亚国家议会图书馆藏本/文本入口；用于核对长诗结构、人物与关键情节。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Shota Rustaveli, The Knight in the Panther’s Skin, English translation by Marjory Wardrop, 1912",
       "url": "https://search.worldcat.org/search?q=The+Knight+in+the+Panther%27s+Skin+Wardrop",
-      "note": "公版英文译本的书目记录；用于核对英文人名、地名与段落划分，不把 Wardrop 的维多利亚语体当作唯一解释。"
+      "note": "公版英文译本的书目记录；用于核对英文人名、地名与段落划分，不把 Wardrop 的维多利亚语体当作唯一解释。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"The Knight in the Panther’s Skin\"",
       "url": "https://www.britannica.com/topic/The-Knight-in-the-Panthers-Skin",
-      "note": "工具书条目，用于核对鲁斯塔维利生平、塔玛尔女王时代、长诗长度与文学史位置。"
+      "note": "工具书条目，用于核对鲁斯塔维利生平、塔玛尔女王时代、长诗长度与文学史位置。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

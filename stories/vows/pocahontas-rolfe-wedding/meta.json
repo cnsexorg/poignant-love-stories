@@ -24,35 +24,40 @@
       "primary": true,
       "citation": "Encyclopedia Virginia, 'Pocahontas (d. 1617)'",
       "url": "https://encyclopediavirginia.org/entries/pocahontas-d-1617/",
-      "note": "综合殖民地早期记录与档案条目，核对玛托阿卡受洗、1614 年 4 月 5 日成婚、叔父见证及 1617 年格雷夫森德离世等信息。"
+      "note": "综合殖民地早期记录与档案条目，核对玛托阿卡受洗、1614 年 4 月 5 日成婚、叔父见证及 1617 年格雷夫森德离世等信息。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), Library of Congress digital record",
       "url": "https://www.loc.gov/item/rc01002778/",
-      "note": "弗吉尼亚殖民地早期记录数字化副本，用于核对 1613—1614 年殖民地与波瓦坦联盟关系、罗尔夫求婚与成婚背景。"
+      "note": "弗吉尼亚殖民地早期记录数字化副本，用于核对 1613—1614 年殖民地与波瓦坦联盟关系、罗尔夫求婚与成婚背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Wedding Jar, 1800s, Eastern Band of Cherokee, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1933.16",
-      "note": "北美东南部陶罐器物，用于部族饮食与婚嫁器物的参照。"
+      "note": "北美东南部陶罐器物，用于部族饮食与婚嫁器物的参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Bandolier Bag, 1850–1900, Anishinaabe, beadwork on wool cloth, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1982.61",
-      "note": "北美原住民珠饰挎包，用于同文化圈织物工艺参照。"
+      "note": "北美原住民珠饰挎包，用于同文化圈织物工艺参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Locket, 1700s, gold and crystal with woven hair, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1942.67",
-      "note": "近代早期纪念坠饰，用于随身信物的器物参照。"
+      "note": "近代早期纪念坠饰，用于随身信物的器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

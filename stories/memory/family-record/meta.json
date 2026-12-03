@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Death register (kakocho), Jōdo Shinshū tradition, Japan, 17th–18th century, gold on blue-dyed paper with silk inset paintings, Chester Beatty Library CBL J 1049.5 (separated folios 1049.1–4; 29–48), Europeana record 1100/6522",
       "url": "https://www.europeana.eu/nl/item/1100/6522?page=5",
-      "note": "册籍形制：三十叶主册、蓝纸金书、绢画夹页、历史散裂与别藏编号；本文条目内容、订正注与叶页分藏的依据。"
+      "note": "册籍形制：三十叶主册、蓝纸金书、绢画夹页、历史散裂与别藏编号；本文条目内容、订正注与叶页分藏的依据。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Shūmon Aratame Chō: Japan's Population Registers, Journal of Family History (Sage Journals, DOI 10.1177/036319908601100401)",
       "url": "https://journals.sagepub.com/doi/10.1177/036319908601100401",
-      "note": "日本近世寺院依附登记制度背景：条目记录姓名、亲属关系与迁居补注；与册籍实物互证。"
+      "note": "日本近世寺院依附登记制度背景：条目记录姓名、亲属关系与迁居补注；与册籍实物互证。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Family Record, 1875, wood engraving, Cleveland Museum of Art (121582)",
       "url": "https://clevelandart.org/art/1942.1417",
-      "note": "家族名册主题同文化圈图像参照；年代晚于本册设定，不对应册籍本身。"
+      "note": "家族名册主题同文化圈图像参照；年代晚于本册设定，不对应册籍本身。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

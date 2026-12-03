@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Murasaki Shikibu, Genji Monogatari, chapters Kiritsubo, Momiji no Ga; Japanese Text Initiative, University of Virginia",
       "url": "https://jti.lib.virginia.edu/japanese/genji/original.html",
-      "note": "《源氏物语》日文原典章节目录；源氏幼年丧母、藤壶入宫、私通怀孕、冷泉出生、母子入宫等情节与人物关系，依小说原卷核对。"
+      "note": "《源氏物语》日文原典章节目录；源氏幼年丧母、藤壶入宫、私通怀孕、冷泉出生、母子入宫等情节与人物关系，依小说原卷核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "LitCharts, The Tale of Genji by Shikibu Murasaki, Plot Summary",
       "url": "https://www.litcharts.com/lit/the-tale-of-genji/summary",
-      "note": "小说情节综述：藤壶病归娘家期间源氏造访、三月内证实怀孕、冷泉出生后貌同源氏、藤壶晋中宫后的恐惧；用于核对事件次序与心理线索。"
+      "note": "小说情节综述：藤壶病归娘家期间源氏造访、三月内证实怀孕、冷泉出生后貌同源氏、藤壶晋中宫后的恐惧；用于核对事件次序与心理线索。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Section of an Illustrated Tale of Genji Poetry Contest, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1989.119",
-      "note": "《源氏物语》绘卷残段，绘与歌对置；作为平安朝宫廷读歌、绘卷传统的视觉参照，不被当作情节现场。"
+      "note": "《源氏物语》绘卷残段，绘与歌对置；作为平安朝宫廷读歌、绘卷传统的视觉参照，不被当作情节现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

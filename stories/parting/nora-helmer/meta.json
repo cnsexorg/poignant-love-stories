@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Henrik Ibsen, A Doll's House, Project Gutenberg eBook #2542 (Martin Adamson & David Widger translation)",
       "url": "https://www.gutenberg.org/ebooks/2542",
-      "note": "三幕剧全文：娜拉与海尔茂、三个孩子、奶妈、债主克洛克斯塔夫的关系，结尾交还钥匙、离家一场依此核对；人物姓名与家庭结构以该文本为准。"
+      "note": "三幕剧全文：娜拉与海尔茂、三个孩子、奶妈、债主克洛克斯塔夫的关系，结尾交还钥匙、离家一场依此核对；人物姓名与家庭结构以该文本为准。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"A Doll's House\"",
       "url": "https://www.britannica.com/topic/A-Dolls-House",
-      "note": "核对 1879 年出版与首演、Torvald 的银行职员身份、娜拉伪造签名借款救夫等背景情节。"
+      "note": "核对 1879 年出版与首演、Torvald 的银行职员身份、娜拉伪造签名借款救夫等背景情节。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Henrik Ibsen\"",
       "url": "https://www.britannica.com/biography/Henrik-Ibsen",
-      "note": "作者生平与 19 世纪中叶挪威中产阶级现实主义戏剧背景；用于核对时代与地域氛围。"
+      "note": "作者生平与 19 世纪中叶挪威中产阶级现实主义戏剧背景；用于核对时代与地域氛围。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

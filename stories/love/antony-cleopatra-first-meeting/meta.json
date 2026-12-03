@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Plutarch, Life of Antony, ch. 25–27, Thayer translation, University of Chicago Penelope Web",
       "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Antony*.html",
-      "note": "克利奥帕特拉沿基德纳斯河乘金尾紫帆大船抵达塔尔苏斯、银桨乐队、女神装束、安东尼上船会面各节依此传核对；会面时间地点与器物描述出自普鲁塔克记载。"
+      "note": "克利奥帕特拉沿基德纳斯河乘金尾紫帆大船抵达塔尔苏斯、银桨乐队、女神装束、安东尼上船会面各节依此传核对；会面时间地点与器物描述出自普鲁塔克记载。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Mark Antony\"",
       "url": "https://www.britannica.com/topic/Mark-Antony-Roman-general",
-      "note": "后三头政治格局、安东尼与埃及结盟的历史背景条目，用于核对罗马行省与地中海政治语境。"
+      "note": "后三头政治格局、安东尼与埃及结盟的历史背景条目，用于核对罗马行省与地中海政治语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleopatra, 1515–50, engraving, Cleveland Museum of Art (124945)",
       "url": "https://clevelandart.org/art/1946.395",
-      "note": "早期版画中的克利奥帕特拉形象，作为埃及王室女性服饰与珠饰氛围的视觉参照；画面并非塔尔苏斯会面现场。"
+      "note": "早期版画中的克利奥帕特拉形象，作为埃及王室女性服饰与珠饰氛围的视觉参照；画面并非塔尔苏斯会面现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

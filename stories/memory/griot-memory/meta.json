@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "David C. Conrad (ed.), *Sunjata: A West African Epic of the Mande Peoples*, Hackett Publishing, 2004; excerpts from a performance by Djanka Tassey Condé of Fadama, Guinea; translated with assistance of Djobba Kamara and Lansana Magasouba",
       "url": "https://davidcconrad.com/books/sunjata",
-      "note": "Condé 演唱选段、整理本编纂方式与译者协助署名；本文老段子与后补赞辞分列、师承边界的依据。"
+      "note": "Condé 演唱选段、整理本编纂方式与译者协助署名；本文老段子与后补赞辞分列、师承边界的依据。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Friends of Mali, “Sunjata the Lion King and His Griot,” Timbuktu education series",
       "url": "https://vafriendsofmali.org/education/teaching-timbuktu/teaching-the-community/sunjata-the-lion-king-and-his-griot/",
-      "note": "核对杰利在曼德社会中的角色：谱系记忆、赞辞与宴席唱诵；与 Conrad 整理本互证。"
+      "note": "核对杰利在曼德社会中的角色：谱系记忆、赞辞与宴席唱诵；与 Conrad 整理本互证。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Kora, Cleveland Museum of Art (98653)",
       "url": "https://clevelandart.org/art/1918.352",
-      "note": "西非科拉琴同文化圈器物参照；不对应 Condé 所用乐器。"
+      "note": "西非科拉琴同文化圈器物参照；不对应 Condé 所用乐器。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

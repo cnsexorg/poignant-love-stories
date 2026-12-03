@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Jiryis, Fida, “Non voglio riaprire le mie ferite…,” testimonianza di Maher Daoud di Iqrit, Amicizia Italo-Palestinese dossier",
       "url": "https://amiciziaitalo-palestinese.org/dossier-articoli-42/3518-ritorneremo-la-storia-di-iqrit",
-      "note": "具名后裔口述记录：Maher Daoud，43 岁，居 Mi'ilya，妻 Njoud；祖父为 Iqrit 穆克塔尔，经营店铺、橄榄榨坊与烟草生意；父亲 1948 年时 12 岁；母亲葬于 Iqrit 墓园；受难周五驱车祭扫；碑上姓名与村诗人 Aouni Sbeit 引语均出自该文。"
+      "note": "具名后裔口述记录：Maher Daoud，43 岁，居 Mi'ilya，妻 Njoud；祖父为 Iqrit 穆克塔尔，经营店铺、橄榄榨坊与烟草生意；父亲 1948 年时 12 岁；母亲葬于 Iqrit 墓园；受难周五驱车祭扫；碑上姓名与村诗人 Aouni Sbeit 引语均出自该文。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Iqrit Village Association, A Historical Overview of Iqrit",
       "url": "https://iqrit.org/en/a-historical-overview/",
-      "note": "交叉核对 Iqrit 村址、希腊礼天主教堂与钟楼遗存、1948 年撤离、1950 年村屋拆除、1951 年法院判决等经过。"
+      "note": "交叉核对 Iqrit 村址、希腊礼天主教堂与钟楼遗存、1948 年撤离、1950 年村屋拆除、1951 年法院判决等经过。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Palestine Chronicle, “We Shall Return: The Story of Iqrit”",
       "url": "https://www.palestinechronicle.com/we-shall-return-the-story-of-iqrit/",
-      "note": "核对后裔重返山村、教堂值守与墓园安葬的往返模式；村名、年代与地形依此交叉印证。"
+      "note": "核对后裔重返山村、教堂值守与墓园安葬的往返模式；村名、年代与地形依此交叉印证。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Overview of Palestinian Oral Testimonies and Archives, International University College, Israel",
       "url": "https://cris.iucc.ac.il/portal/files/2031268/8/Overview_of_Palestinian_Oral_Testimonies_and_Archives.pdf",
-      "note": "口述记录与档案互证的方法层级；本篇人物、姓名与引语以第一篇具名口述记录为准。"
+      "note": "口述记录与档案互证的方法层级；本篇人物、姓名与引语以第一篇具名口述记录为准。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

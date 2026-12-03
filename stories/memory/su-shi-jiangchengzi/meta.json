@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "苏轼《江城子·乙卯正月二十日夜记梦》，汉典诗词录文及注释",
       "url": "https://sc.zdic.net/song/0809/14/1768af21751049722ff4bdd98fc66012.html",
-      "note": "悼亡词全文与题注：苏轼十九岁娶王弗，十年后王弗亡故归葬眉山；1075 年在密州梦见王弗而作；词中窗下梳妆、相顾无言、明月短松冈等场景依此。"
+      "note": "悼亡词全文与题注：苏轼十九岁娶王弗，十年后王弗亡故归葬眉山；1075 年在密州梦见王弗而作；词中窗下梳妆、相顾无言、明月短松冈等场景依此。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Su Shi\"",
       "url": "https://www.britannica.com/biography/Su-Shi",
-      "note": "核对苏轼生平、仕宦南北奔走与密州任上的背景；不据后世改编补写情节。"
+      "note": "核对苏轼生平、仕宦南北奔走与密州任上的背景；不据后世改编补写情节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mirror with Auspicious Animals Surrounded by Rings of Squares and Semicircles, Cleveland Museum of Art (159133)",
       "url": "https://clevelandart.org/art/1995.324",
-      "note": "中国古代铜镜，作为词中妆台铜镜的同文化圈器物参照；藏品本身不属苏轼时代。"
+      "note": "中国古代铜镜，作为词中妆台铜镜的同文化圈器物参照；藏品本身不属苏轼时代。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Dream Journey to Mt. Tiantai, Cleveland Museum of Art (148362)",
       "url": "https://clevelandart.org/art/1975.75",
-      "note": "东亚梦游题材绘画，作为词中幽梦还乡一段的视觉参照。"
+      "note": "东亚梦游题材绘画，作为词中幽梦还乡一段的视觉参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

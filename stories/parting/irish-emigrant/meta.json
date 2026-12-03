@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Parks Canada, '1847: A tragic year at Grosse Île', Grosse Île and the Irish Memorial National Historic Site",
       "url": "https://www.pc.gc.ca/lhn-nhs/qc/grosseile/culture/histoire-history/1847?wbdisable=true",
-      "note": "核对 1847 年饥荒移民抵达魁北克港、格罗斯岛检疫站与海路、检疫期间死亡人数的官方记录；本篇人物处境据此写成综合形象，未采用可具名个人。"
+      "note": "核对 1847 年饥荒移民抵达魁北克港、格罗斯岛检疫站与海路、检疫期间死亡人数的官方记录；本篇人物处境据此写成综合形象，未采用可具名个人。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Parks Canada, 'Grosse Île and the Irish Memorial: Frequently Asked Questions'",
       "url": "https://www.pc.gc.ca/lhn-nhs/qc/grosseile/visit/info/faq.aspx",
-      "note": "交叉核对 1847 航季进港人数、海路死亡与登陆人数，以及科克—魁北克航线的移民背景。"
+      "note": "交叉核对 1847 航季进港人数、海路死亡与登陆人数，以及科克—魁北克航线的移民背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Navicella (recto); Two Drawings of Ships (verso), Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1961.38",
-      "note": "欧洲船舰素描；非本篇叙事现场，仅取同文化圈的海路语境。"
+      "note": "欧洲船舰素描；非本篇叙事现场，仅取同文化圈的海路语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

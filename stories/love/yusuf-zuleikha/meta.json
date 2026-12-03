@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Qur'an 12, Surah Yusuf, verses 21–35, 50–57, quran.com",
       "url": "https://www.quran.com/12",
-      "note": "经典第十二章：优素福被卖入阿齐兹家、祖莱克拉扯衣襟、妇人切水果割伤手、入狱解梦、执掌仓储、家人团聚；本文埃及一段情节依此章核对。"
+      "note": "经典第十二章：优素福被卖入阿齐兹家、祖莱克拉扯衣襟、妇人切水果割伤手、入狱解梦、执掌仓储、家人团聚；本文埃及一段情节依此章核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Telos, \"Yusuf u Zulaykha (یوسف و زلیخا) – Jami\"",
       "url": "https://thetelos.org/yusuf-u-zulaykha-%D9%8A%D9%88%D8%B3%D9%81-%D9%88-%D8%B2%D9%84%D9%8A%D8%AE%D8%A7-jami/",
-      "note": "贾米《优素福与祖莱卡》长诗介绍：成诗于 1483 年，祖莱卡寡居憔悴、晚年重逢优素福并终成眷属；结尾一段依此长诗传统处理，与《古兰经》章文区分。"
+      "note": "贾米《优素福与祖莱卡》长诗介绍：成诗于 1483 年，祖莱卡寡居憔悴、晚年重逢优素福并终成眷属；结尾一段依此长诗传统处理，与《古兰经》章文区分。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Religions (MDPI), \"The Themes of Love and Beauty in the Sūrat Yūsuf and the Jāmī’s Leylā o Majnūn\"",
       "url": "https://mdpi-res.com/d_attachment/religions/religions-17-00226/article_deploy/religions-17-00226.pdf?version=1770889183",
-      "note": "学术论文梳理《优素福》章与波斯爱情叙事诗中爱情、美貌、考验母题；用于核对妇人割手、美色考验等情节在两类文本中的位置。"
+      "note": "学术论文梳理《优素福》章与波斯爱情叙事诗中爱情、美貌、考验母题；用于核对妇人割手、美色考验等情节在两类文本中的位置。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Folio: Khamsa of Nizami (verso) and Haft Awrang of Jami (recto), 1540–70, Shiraz, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1947.500",
-      "note": "十六世纪波斯双页抄本，背面绘胡斯陆与席琳一段，正面为贾米《七宝座》波斯诗行；作为波斯爱情诗抄本与细密画传统的器物参照。"
+      "note": "十六世纪波斯双页抄本，背面绘胡斯陆与席琳一段，正面为贾米《七宝座》波斯诗行；作为波斯爱情诗抄本与细密画传统的器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

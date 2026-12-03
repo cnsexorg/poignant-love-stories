@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "William Shakespeare, The Tragedy of Romeo and Juliet, Act I Scene 5, Project Gutenberg EBook #1112",
       "url": "https://www.gutenberg.org/ebooks/1112",
-      "note": "舞会一场依此核对：罗密欧蒙面入场、隔厅望见朱丽叶、提伯尔特被老凯普莱特拦住、二人握手互答十四行并亲吻、奶妈传话、事后互问家世各节。"
+      "note": "舞会一场依此核对：罗密欧蒙面入场、隔厅望见朱丽叶、提伯尔特被老凯普莱特拦住、二人握手互答十四行并亲吻、奶妈传话、事后互问家世各节。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Romeo and Juliet\"",
       "url": "https://www.britannica.com/topic/Romeo-and-Juliet",
-      "note": "剧目成书年代、维罗纳家族世仇背景与舞台演出传统的工具书条目，用于核对文化语境。"
+      "note": "剧目成书年代、维罗纳家族世仇背景与舞台演出传统的工具书条目，用于核对文化语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cross Section of the Hôtel de Ville, 1739–40, ball decoration and illumination, Cleveland Museum of Art (166699)",
       "url": "https://clevelandart.org/art/2008.408",
-      "note": "欧洲近代宫廷宴会厅堂剖面素描，作为舞会灯火、宾客与厅堂布置的视觉参照；画面并非维罗纳舞会现场。"
+      "note": "欧洲近代宫廷宴会厅堂剖面素描，作为舞会灯火、宾客与厅堂布置的视觉参照；画面并非维罗纳舞会现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

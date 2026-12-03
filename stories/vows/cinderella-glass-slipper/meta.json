@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Charles Perrault, \"Cinderella; or, The Little Glass Slipper\" (Cendrillon), tr. Robert Samber, Anderson/Pitt folktexts archive",
       "url": "https://sites.pitt.edu/~dash/perrault06.html",
-      "note": "佩罗童话英译文：继母女与两姐、灶边劳作、仙女教母以南瓜、六鼠、蜥蜴化车驾侍从、两夜舞会、午夜限刻、失落玻璃鞋、全城试鞋、宽恕两姐各嫁绅士各节依此核对；佩罗本无削足流血情节，据原译本处理。"
+      "note": "佩罗童话英译文：继母女与两姐、灶边劳作、仙女教母以南瓜、六鼠、蜥蜴化车驾侍从、两夜舞会、午夜限刻、失落玻璃鞋、全城试鞋、宽恕两姐各嫁绅士各节依此核对；佩罗本无削足流血情节，据原译本处理。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "The Blue Fairy Book and Other Fairy Tales, Project Gutenberg eBook #52719 (Perrault tales)",
       "url": "https://www.gutenberg.org/ebooks/52719",
-      "note": "早期英译本对照本，用于核对玻璃鞋、南瓜车、午夜钟声等母题在通行译本中的写法；译本整理不替代佩罗原文。"
+      "note": "早期英译本对照本，用于核对玻璃鞋、南瓜车、午夜钟声等母题在通行译本中的写法；译本整理不替代佩罗原文。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Washerwomen, c. 1850, Charles Joseph Grips, Cleveland Museum of Art (133026)",
       "url": "https://clevelandart.org/art/1955.451",
-      "note": "欧洲十九世纪洗衣女工题材版画，作为灰姑娘灶边劳作处境的视觉参照；画面并非童话场景。"
+      "note": "欧洲十九世纪洗衣女工题材版画，作为灰姑娘灶边劳作处境的视觉参照；画面并非童话场景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

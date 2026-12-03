@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Encyclopaedia Britannica, “Nelson Mandela”",
       "url": "https://www.britannica.com/biography/Nelson-Mandela",
-      "note": "核对两人一九五八年结婚、一九六四年入狱、罗本岛关押至一九八二年、一九九〇年二月十一日获释、一九九二年分居与一九九六年离婚；条目为工具书记述，狱中通信细节未作逐字引用。"
+      "note": "核对两人一九五八年结婚、一九六四年入狱、罗本岛关押至一九八二年、一九九〇年二月十一日获释、一九九二年分居与一九九六年离婚；条目为工具书记述，狱中通信细节未作逐字引用。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Royal Beadwork Breast Cover (Incebetha), Cleveland Museum of Art (456948)",
       "url": "https://clevelandart.org/art/2022.49.b",
-      "note": "南部非洲祖鲁/科萨风格串珠饰物，作为当地女性饰物与信物的视觉参照；饰物不属曼德拉家族。"
+      "note": "南部非洲祖鲁/科萨风格串珠饰物，作为当地女性饰物与信物的视觉参照；饰物不属曼德拉家族。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Necklace (Amazipho), Cleveland Museum of Art (168479)",
       "url": "https://clevelandart.org/art/2010.231",
-      "note": "祖鲁串珠项链，与串珠饰物同属南部非洲工艺传统；作为陪伴物的视觉参照。"
+      "note": "祖鲁串珠项链，与串珠饰物同属南部非洲工艺传统；作为陪伴物的视觉参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, “Winnie Madikizela-Mandela”",
       "url": "https://www.britannica.com/biography/Winnie-Madikizela-Mandela",
-      "note": "核对温妮为社会工作者、一九五八年与曼德拉结婚、一九七七至一九八五年遭内部流放、一九九二年分居、一九九六年离婚等事实；狱中通信细节以曼德拉条目与公开档案记述为准。"
+      "note": "核对温妮为社会工作者、一九五八年与曼德拉结婚、一九七七至一九八五年遭内部流放、一九九二年分居、一九九六年离婚等事实；狱中通信细节以曼德拉条目与公开档案记述为准。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

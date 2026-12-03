@@ -24,42 +24,48 @@
       "primary": true,
       "citation": "Valmiki, Ramayana, Uttara Kanda, tr. Ralph T. H. Griffith, Sacred Texts archive",
       "url": "https://www.sacred-texts.com/hin/rama/index.htm",
-      "note": "史诗文本；支持阿约提亚城中的议论、罗摩派罗什曼那弃置悉多于蚁垤道院、双胞胎罗婆俱舍长大、马祭唱诗、集会请誓与大地收回悉多的情节。"
+      "note": "史诗文本；支持阿约提亚城中的议论、罗摩派罗什曼那弃置悉多于蚁垤道院、双胞胎罗婆俱舍长大、马祭唱诗、集会请誓与大地收回悉多的情节。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Ramayana'",
       "url": "https://www.britannica.com/topic/Ramayana-Indian-epic",
-      "note": "核对史诗整体结构、罗摩与悉多的人物关系，以及后篇（Uttara Kanda）所载被弃与大地收母的传统情节。"
+      "note": "核对史诗整体结构、罗摩与悉多的人物关系，以及后篇（Uttara Kanda）所载被弃与大地收母的传统情节。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "World History Encyclopedia, 'Ramayana'",
       "url": "https://www.worldhistory.org/Ramayana/",
-      "note": "核对蚁垤编成史诗、教给罗摩双子的传承脉络，以及史诗在南亚文化中的流传背景。"
+      "note": "核对蚁垤编成史诗、教给罗摩双子的传承脉络，以及史诗在南亚文化中的流传背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Rama and Sita enthroned with Lakshmana and Hanuman, 1875–1900, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2003.152",
-      "note": "加尔各答画派（Kalighat）水粉画，罗摩与悉多并坐朝堂；对应阿约提亚宫廷场景。"
+      "note": "加尔各答画派（Kalighat）水粉画，罗摩与悉多并坐朝堂；对应阿约提亚宫廷场景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Jatayu hinders Ravana's chariot trying to prevent Sita's abduction, c. 1800, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2003.111.a",
-      "note": "史诗版画，楞伽掳走悉多的前史情节；作为议论所由起的背景图像。"
+      "note": "史诗版画，楞伽掳走悉多的前史情节；作为议论所由起的背景图像。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Bharata and Shatrughna set out from Ayodhya to fetch Rama back, c. 1800, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2018.119",
-      "note": "史诗版画，阿约提亚王族出行场景；同文化圈人物与城邑题材参照。"
+      "note": "史诗版画，阿约提亚王族出行场景；同文化圈人物与城邑题材参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -24,35 +24,40 @@
       "primary": false,
       "citation": "The Metropolitan Museum of Art, object 2000.556 (Tiffany & Co. Brooch, 1868)",
       "url": "https://www.metmuseum.org/art/collection/search/16805",
-      "note": "制作者 Tiffany & Co.、年份 1868、出土地纽约、材料金/珍珠/黑珐琅/头发、直径四厘米、2000 年罗滕斯特里奇捐赠入藏，均依此馆藏记录；佩戴者与所蓄发者身份未见于记录，正文不补写姓名与关系。"
+      "note": "制作者 Tiffany & Co.、年份 1868、出土地纽约、材料金/珍珠/黑珐琅/头发、直径四厘米、2000 年罗滕斯特里奇捐赠入藏，均依此馆藏记录；佩戴者与所蓄发者身份未见于记录，正文不补写姓名与关系。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": true,
       "citation": "CMSMC, \"The Performativity of Mourning Jewellery\" (scholarly paper on Victorian hairwork)",
       "url": "https://cmsmc.org/publications/performativity-of-mourning-jewellery",
-      "note": "十九世纪中后期欧美头发纪念首饰的形制、佩戴与哀悼语境，用于核对时代背景；该文讨论的英国本土哀悼戒指与本篇纽约实例同属一个 hairwork 传统。"
+      "note": "十九世纪中后期欧美头发纪念首饰的形制、佩戴与哀悼语境，用于核对时代背景；该文讨论的英国本土哀悼戒指与本篇纽约实例同属一个 hairwork 传统。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": true,
       "citation": "“Queen Victoria and the Photographic Expression of Widowhood”, 19: Interdisciplinary Studies in the Long Nineteenth Century（Birkbeck, University of London）",
       "url": "https://19.bbk.ac.uk/article/id/4717/",
-      "note": "学术论文条目：十九世纪哀悼首饰最常见的形制是镶嵌人发的首饰，黑珐琅、缟玛瑙、煤玉为常用材料，头发作为与逝者肉身相连的纪念；用于核对本篇发编胸针的时代材质、黑珐琅配色与贴身佩戴的哀悼语境。"
+      "note": "学术论文条目：十九世纪哀悼首饰最常见的形制是镶嵌人发的首饰，黑珐琅、缟玛瑙、煤玉为常用材料，头发作为与逝者肉身相连的纪念；用于核对本篇发编胸针的时代材质、黑珐琅配色与贴身佩戴的哀悼语境。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Aberdeen Art Gallery & Museums, ABDMS071996: Sentimental Hairwork Brooch（19th century, human hair, pinchbeck）",
       "url": "https://emuseum.aberdeencity.gov.uk/objects/94428/sentimental-hairwork-brooch",
-      "note": "19 世纪发艺首饰图录条目：长方形底座，玻璃面下压编辫人发；条目说明发艺首饰在 19 世纪随感伤首饰风尚普及，哀悼发饰通常配黑珐琅或煤玉边。形制与编发方式参照，藏品非本篇原物。"
+      "note": "19 世纪发艺首饰图录条目：长方形底座，玻璃面下压编辫人发；条目说明发艺首饰在 19 世纪随感伤首饰风尚普及，哀悼发饰通常配黑珐琅或煤玉边。形制与编发方式参照，藏品非本篇原物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Finger Ring with Figure of Nike, 300s BCE, Cleveland Museum of Art (152815)",
       "url": "https://clevelandart.org/art/1985.66",
-      "note": "金戒指首饰形制参照；藏品年代与题材早于本篇，不附会为发饰原物。"
+      "note": "金戒指首饰形制参照；藏品年代与题材早于本篇，不附会为发饰原物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

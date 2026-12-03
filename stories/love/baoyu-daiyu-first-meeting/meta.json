@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "曹雪芹、高鹗《红楼梦》第三回「托内兄如海荐西宾 接外孙贾母惜孤女」，识典古籍全文库",
       "url": "https://www.shidianguji.com/book/SWX0013/chapter/1l0pypco2ek96",
-      "note": "黛玉进荣国府、贾母接见、宝黛初见、问玉摔玉各节依此回目核对；人物次序、厅堂陈设与夜间丫鬟问灯的情节均出自本回。"
+      "note": "黛玉进荣国府、贾母接见、宝黛初见、问玉摔玉各节依此回目核对；人物次序、厅堂陈设与夜间丫鬟问灯的情节均出自本回。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Dream of the Red Chamber\"",
       "url": "https://www.britannica.com/topic/Dream-of-the-Red-Chamber",
-      "note": "小说成书背景、贾林两家关系与人物谱系的工具书条目，用于核对清代贵族家庭的文化语境。"
+      "note": "小说成书背景、贾林两家关系与人物谱系的工具书条目，用于核对清代贵族家庭的文化语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Music in the Jade Palace, 1736–95, multicolor woodblock print, Cleveland Museum of Art (679111)",
       "url": "https://clevelandart.org/art/2025.83",
-      "note": "清代仕女题材套色木版画，作为同时代中国女性服饰与家居氛围的视觉参照；画面并非宝黛情节现场。"
+      "note": "清代仕女题材套色木版画，作为同时代中国女性服饰与家居氛围的视觉参照；画面并非宝黛情节现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

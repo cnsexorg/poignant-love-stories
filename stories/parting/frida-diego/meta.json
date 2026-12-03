@@ -24,42 +24,48 @@
       "primary": true,
       "citation": "Frida Kahlo Foundation, detailed biography (frida-kahlo.org)",
       "url": "https://www.frida-kahlo-foundation.org/biography.html",
-      "note": "传记年表；支持 1929 年成婚、父母态度与“大象与鸽子”绰号、双方婚外关系、与妹妹克里斯蒂娜一事、1939 年离婚与 1940 年复婚的经过。"
+      "note": "传记年表；支持 1929 年成婚、父母态度与“大象与鸽子”绰号、双方婚外关系、与妹妹克里斯蒂娜一事、1939 年离婚与 1940 年复婚的经过。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Frida Kahlo'",
       "url": "https://www.britannica.com/biography/Frida-Kahlo",
-      "note": "核对 1925 年车祸与长期病痛、1930–33 年随迭戈旅居美国、数次妊娠中止及与迭戈两次婚姻的整体脉络。"
+      "note": "核对 1925 年车祸与长期病痛、1930–33 年随迭戈旅居美国、数次妊娠中止及与迭戈两次婚姻的整体脉络。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Diego Rivera'",
       "url": "https://www.britannica.com/biography/Diego-Rivera",
-      "note": "核对迭戈的壁画生涯、1931 年《弗里达与迭戈·里维拉》中的形象，以及两人在美国各城市的旅居经过。"
+      "note": "核对迭戈的壁画生涯、1931 年《弗里达与迭戈·里维拉》中的形象，以及两人在美国各城市的旅居经过。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Artist's Studio, 19th–20th century, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2012.41",
-      "note": "画室场景油画；对应两位画家日常作画的工作空间。"
+      "note": "画室场景油画；对应两位画家日常作画的工作空间。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Water Jar (Olla), probably 19th century, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1923.1082",
-      "note": "墨西哥粗陶水罐；同文化器物参照。"
+      "note": "墨西哥粗陶水罐；同文化器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mural Fragment with Elite Male and Maguey Cactus Leaves, 15th–16th century, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1963.252",
-      "note": "墨西哥壁画残片与龙舌兰纹样；对应迭戈所从事的本土壁画传统。"
+      "note": "墨西哥壁画残片与龙舌兰纹样；对应迭戈所从事的本土壁画传统。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

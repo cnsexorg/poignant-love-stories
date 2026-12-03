@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Abbé Prévost, Manon Lescaut (1731), Project Gutenberg EBook #468, English translation",
       "url": "https://www.gutenberg.org/ebooks/468",
-      "note": "格里厄与玛侬在亚眠相识、连夜乘车赴巴黎、巴黎数年的挥霍与赌局、两度入狱、发配路易斯安那及沼泽中病逝，依小说情节核对；对白为情境重构，未伪造原话。"
+      "note": "格里厄与玛侬在亚眠相识、连夜乘车赴巴黎、巴黎数年的挥霍与赌局、两度入狱、发配路易斯安那及沼泽中病逝，依小说情节核对；对白为情境重构，未伪造原话。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Manon Lescaut, Antoine François Prévost, Alma Classics / Bloomsbury edition page",
       "url": "https://www.bloomsbury.com/us/manon-lescaut-9781847498144/",
-      "note": "核对小说 1731 年初版即遭查禁、1753 年修订本的文本背景与现代学界版本信息。"
+      "note": "核对小说 1731 年初版即遭查禁、1753 年修订本的文本背景与现代学界版本信息。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Prisoner of War Writing a Letter, 1910s, lithograph, Cleveland Museum of Art (107063)",
       "url": "https://clevelandart.org/art/1925.1059",
-      "note": "狱中写信题材版画，作本篇监禁与离散段落的同文化圈参照；画面不绘格里厄或玛侬。"
+      "note": "狱中写信题材版画，作本篇监禁与离散段落的同文化圈参照；画面不绘格里厄或玛侬。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

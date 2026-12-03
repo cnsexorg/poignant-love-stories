@@ -26,28 +26,32 @@
       "primary": true,
       "citation": "Hans Christian Andersen, The Steadfast Tin Soldier, Project Gutenberg",
       "url": "https://www.gutenberg.org/ebooks/32571",
-      "note": "二十五名锡兵、独腿锡兵与纸舞女、排水沟纸船、鱼腹往返、被投入炉中、灰中留下锡心的情节依此安徒生童话文本。"
+      "note": "二十五名锡兵、独腿锡兵与纸舞女、排水沟纸船、鱼腹往返、被投入炉中、灰中留下锡心的情节依此安徒生童话文本。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Andersen Works Register, The Steadfast Tin Soldier, H.C. Andersen Centre",
       "url": "https://andersen.sdu.dk/vaerk/register/info_e.html?oph=1&vid=20",
-      "note": "核对作品发表年份与篇目著录信息。"
+      "note": "核对作品发表年份与篇目著录信息。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Angelica and Medoro, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1944.20",
-      "note": "欧洲绘画中的一对恋人形象，用作锡兵与舞女相互凝望一段的背景参照。"
+      "note": "欧洲绘画中的一对恋人形象，用作锡兵与舞女相互凝望一段的背景参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Oath of Abraham's Servant, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1969.1",
-      "note": "欧洲叙事绘画，用作室内叙事段落的图像参照。"
+      "note": "欧洲叙事绘画，用作室内叙事段落的图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

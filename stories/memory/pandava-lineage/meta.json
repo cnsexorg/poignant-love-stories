@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "The Mahabharata of Krishna-Dwaipayana Vyasa (Calcutta edition, vol. 4, Ashvamedhika/Mausala Parva 段), Internet Archive",
       "url": "https://archive.org/details/mahabharataofkri04calcuoft",
-      "note": "坚战后继位、帕里克希特继位与般度五子出走雪山的史诗依据；本文世系次序据此文本。"
+      "note": "坚战后继位、帕里克希特继位与般度五子出走雪山的史诗依据；本文世系次序据此文本。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Mahabharata, Sripedia e-book corpus (ibiblio), Parva-by-parva text index",
       "url": "https://www.ibiblio.org/sripedia/ebooks/mb/",
-      "note": "核对史诗卷次划分与遗腹孙、坚夜迦耶一线的记载位置；与 Calcutta 版互证。"
+      "note": "核对史诗卷次划分与遗腹孙、坚夜迦耶一线的记载位置；与 Calcutta 版互证。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Rama and Sita enthroned with Lakshmana and Hanuman attending, from a Kalighat album, c. 1890, Cleveland Museum of Art (162510)",
       "url": "https://clevelandart.org/art/2003.152",
-      "note": "印度宫廷登基群像同文化圈图像参照；罗摩题材，不对应俱卢世系人物。"
+      "note": "印度宫廷登基群像同文化圈图像参照；罗摩题材，不对应俱卢世系人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

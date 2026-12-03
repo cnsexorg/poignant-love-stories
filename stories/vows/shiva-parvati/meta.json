@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Kalidasa, Kumārasambhava, Canto 1 (English commentary with Sanskrit verses, Sri Kanchi Kamakoti Peetham)",
       "url": "https://kamakoti.org/kamakoti/articles/Kumara-Sambhavam/Kumara-Sambhavam1.html",
-      "note": "希瓦万与弥那生女帕尔瓦蒂（乌玛）、那罗陀预言、帕尔瓦蒂侍奉湿婆等主干情节据此篇核对；迦摩被第三只眼焚化、七仙人提亲等情节属史诗与往世书传统。"
+      "note": "希瓦万与弥那生女帕尔瓦蒂（乌玛）、那罗陀预言、帕尔瓦蒂侍奉湿婆等主干情节据此篇核对；迦摩被第三只眼焚化、七仙人提亲等情节属史诗与往世书传统。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Smithsonian's National Museum of Asian Art, “Shiva, Nataraja, Lord of the Dance”",
       "url": "https://asia-archive.si.edu/learn/india-shiva-nataraja-lord-of-the-dance/shiva/",
-      "note": "核对湿婆作为瑜伽行者、火葬场居者与帕尔瓦蒂之夫的神祇定位；博物馆教育条目，不承担故事主干。"
+      "note": "核对湿婆作为瑜伽行者、火葬场居者与帕尔瓦蒂之夫的神祇定位；博物馆教育条目，不承担故事主干。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Parvati Placing a Wedding Garland on Shiva (verso), Cleveland Museum of Art (162469)",
       "url": "https://clevelandart.org/art/2003.129",
-      "note": "帕瓦蒂为湿婆戴花环的绘画，与婚礼戴花环情节直接对应；画作年代晚于传说本身。"
+      "note": "帕瓦蒂为湿婆戴花环的绘画，与婚礼戴花环情节直接对应；画作年代晚于传说本身。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "Leo Tolstoy, Anna Karenina, translated by Constance Garnett, Project Gutenberg",
       "url": "https://www.gutenberg.org/ebooks/1399",
-      "note": "主要文本依据：车站初见、舞会往来、赛马坠马、家中沉默对质、出国归来后的社交排斥与车站结局；人名与情节依此核对。"
+      "note": "主要文本依据：车站初见、舞会往来、赛马坠马、家中沉默对质、出国归来后的社交排斥与车站结局；人名与情节依此核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Anna Karenina'",
       "url": "https://www.britannica.com/topic/Anna-Karenina",
-      "note": "核对小说连载年代、俄国上流社会背景与人物关系框架。"
+      "note": "核对小说连载年代、俄国上流社会背景与人物关系框架。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Toilet, from The Rape of the Lock by Alexander Pope, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1953.136",
-      "note": "欧洲贵族女性梳妆场景的版画，用于社交圈段落的器物与服饰参照。"
+      "note": "欧洲贵族女性梳妆场景的版画，用于社交圈段落的器物与服饰参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Prisoner of War Writing a Letter, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1925.1059",
-      "note": "写信人伏案书写的欧洲图像，用于短信在两人之间传递的段落。"
+      "note": "写信人伏案书写的欧洲图像，用于短信在两人之间传递的段落。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Woman in a Striped Dress, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1944.431",
-      "note": "十九世纪欧洲女性服饰肖像，作为安娜日常装束的同文化参照。"
+      "note": "十九世纪欧洲女性服饰肖像，作为安娜日常装束的同文化参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

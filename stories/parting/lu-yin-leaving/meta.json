@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "中国作家网，庐隐作者专页（《海滨故人》1925 年商务印书馆初版记录）",
       "url": "https://www.chinawriter.com.cn/xdzj/628.shtml",
-      "note": "核对作者学历履历、五四知识青年情绪及《海滨故人》1925 年商务印书馆出版等记录；小说书信体结构与五位女学生人物关系以此为据。"
+      "note": "核对作者学历履历、五四知识青年情绪及《海滨故人》1925 年商务印书馆出版等记录；小说书信体结构与五位女学生人物关系以此为据。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "福州市人民政府门户网站，庐隐生平与家世记述",
       "url": "https://www.fuzhou.gov.cn/zgfzzt/zjrc/mdfc/lswh/201811/t20181112_2674264.htm",
-      "note": "核对作者家世、早岁经历与福州籍贯背景；用于交代时代与家庭处境。"
+      "note": "核对作者家世、早岁经历与福州籍贯背景；用于交代时代与家庭处境。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Two Women with Needlework in a Garden, 1800s",
       "url": "https://clevelandart.org/art/1982.68.6",
-      "note": "配图来源与 CC0 授权；仕女庭院针线场景参照，非小说人物。"
+      "note": "配图来源与 CC0 授权；仕女庭院针线场景参照，非小说人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

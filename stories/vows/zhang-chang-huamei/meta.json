@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "班固《汉书》卷七十六·赵尹韩张两王传（全文录文镜像，国学导航）",
       "url": "http://www.guoxue123.com/shibu/0101/00hs/088.htm",
-      "note": "张敞生平、治京兆捕盗、画眉应对与终不得大位均据此传；引文“闺房之内，夫妇之私，有过于画眉者”出自本传。"
+      "note": "张敞生平、治京兆捕盗、画眉应对与终不得大位均据此传；引文“闺房之内，夫妇之私，有过于画眉者”出自本传。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Court Official (Tomb Figure), Cleveland Museum of Art (137280)",
       "url": "https://clevelandart.org/art/1962.216",
-      "note": "中国古代官吏陶俑，作为汉代官员形象的视觉参照；俑非张敞本人。"
+      "note": "中国古代官吏陶俑，作为汉代官员形象的视觉参照；俑非张敞本人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mirror with Auspicious Animals Surrounded by Rings of Squares and Semicircles, Cleveland Museum of Art (159133)",
       "url": "https://clevelandart.org/art/1995.324",
-      "note": "汉末青铜镜，与文中对镜画眉的器物情境相应；镜饰纹样不对应故事内容。"
+      "note": "汉末青铜镜，与文中对镜画眉的器物情境相应；镜饰纹样不对应故事内容。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": true,
       "citation": "班固《汉书》卷七十六·赵尹韩张两王传（Chinese Text Project 全文校本）",
       "url": "https://ctext.org/han-shu/zhao-yin-han-zhang-liang-wang-zhuan",
-      "note": "与国学导航录文互校：张敞字子高、徙居杜陵、守京兆尹捕盗、为妇画眉、“闺房之内，夫妇之私，有过于画眉者”答辞、无威仪及终不得大位，均出此传。"
+      "note": "与国学导航录文互校：张敞字子高、徙居杜陵、守京兆尹捕盗、为妇画眉、“闺房之内，夫妇之私，有过于画眉者”答辞、无威仪及终不得大位，均出此传。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     }
   ],
   "image_ids": [

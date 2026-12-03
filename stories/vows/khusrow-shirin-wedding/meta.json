@@ -24,42 +24,48 @@
       "primary": true,
       "citation": "Nizami Ganjavi, Khusrow and Shirin (Khamsa, second poem); Thomas J. Watson Library digital collection, Metropolitan Museum of Art",
       "url": "https://libmma.contentdm.oclc.org/digital/api/collection/p15324coll10/id/84424/download",
-      "note": "霍斯陆寻访希琳、法尔哈德凿山、两人成婚及后续结局的诗歌脉络依据；该文献为博物馆图书馆数字化的研究与抄本资料。"
+      "note": "霍斯陆寻访希琳、法尔哈德凿山、两人成婚及后续结局的诗歌脉络依据；该文献为博物馆图书馆数字化的研究与抄本资料。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Marriage of Khusrau and Shirin, folio from a Khamsa (Quintet) of Nizami, 1524–25, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/446602",
-      "note": "成婚场景的同时代细密画记录，用于核对宫廷仪典与人物装束的图像传统。"
+      "note": "成婚场景的同时代细密画记录，用于核对宫廷仪典与人物装束的图像传统。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Poet Nizami Reading a Fragment from His Khamsa, 1600s, Persian miniature, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1947.500.b",
-      "note": "波斯诗人与五卷诗题材细密画，用于同文化圈文学图像参照。"
+      "note": "波斯诗人与五卷诗题材细密画，用于同文化圈文学图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Velvet Fragment with Khusrau Sees Shirin Bathing, 1600s, silk and metal thread, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1944.499.b",
-      "note": "《霍斯陆与希琳》题材丝绒残片，用于故事在织物上流传的参照。"
+      "note": "《霍斯陆与希琳》题材丝绒残片，用于故事在织物上流传的参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Beaker with Seated Princes, 1180–1220, Mina'i ware, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1917.977",
-      "note": "波斯釉彩杯器，用于宴饮器物的同文化圈参照。"
+      "note": "波斯釉彩杯器，用于宴饮器物的同文化圈参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "literature",
       "primary": true,
       "citation": "Encyclopaedia Britannica, “Neẓāmī”",
       "url": "https://www.britannica.com/biography/Nezami",
-      "note": "核对作者尼扎米（约一一四一—一二〇九）生平及其五卷诗（Khamsa）结构：第二部浪漫史诗即《霍斯陆与希琳》；故事脉络以博物馆图书馆数字化抄本与本条互校。"
+      "note": "核对作者尼扎米（约一一四一—一二〇九）生平及其五卷诗（Khamsa）结构：第二部浪漫史诗即《霍斯陆与希琳》；故事脉络以博物馆图书馆数字化抄本与本条互校。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     }
   ],
   "image_ids": [

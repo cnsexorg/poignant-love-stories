@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Qays and Lubna: fragments from Kitab al-Aghani, edited and analyzed in CEJSH journal record",
       "url": "https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.f3e13565-91e1-3f73-b03f-8d9f36fa97f9",
-      "note": "辑录《诗歌集成》中凯斯·伊本·达里赫与卢布娜条目所附散文与诗行片段；两人族属、别离与以诗寄名的本事以此条为据。"
+      "note": "辑录《诗歌集成》中凯斯·伊本·达里赫与卢布娜条目所附散文与诗行片段；两人族属、别离与以诗寄名的本事以此条为据。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Adam Talib, Abbasid Pastoral Love Poetry (course guide, University of Washington)",
       "url": "https://adamtalib.com/pdfs/TALIB-Abbasid-Pastoral-UW34-2026.pdf",
-      "note": "早期阿拉伯情诗传统的学术梳理，用于核对凯斯—卢布娜一类情侣诗人在诗史中的位置；不以此改写本事细节。"
+      "note": "早期阿拉伯情诗传统的学术梳理，用于核对凯斯—卢布娜一类情侣诗人在诗史中的位置；不以此改写本事细节。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Luster Wall Tile with a Couple (94963)",
       "url": "https://clevelandart.org/art/1915.524",
-      "note": "波斯釉面砖上的成对人物，作近东情侣题材视觉参照；年代与地域均晚于故事背景。"
+      "note": "波斯釉面砖上的成对人物，作近东情侣题材视觉参照；年代与地域均晚于故事背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Fragment with Inscription (137341)",
       "url": "https://clevelandart.org/art/1962.264",
-      "note": "带阿拉伯铭文的织物残片，与诗行口传母题互参；铭文内容不与故事挂钩。"
+      "note": "带阿拉伯铭文的织物残片，与诗行口传母题互参；铭文内容不与故事挂钩。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

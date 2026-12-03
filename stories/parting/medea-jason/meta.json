@@ -26,35 +26,40 @@
       "primary": true,
       "citation": "Euripides, Medea, translated by E. P. Coleridge, Internet Classics Archive",
       "url": "https://classics.mit.edu/Euripides/medea.html",
-      "note": "美狄亚被弃、克瑞翁驱逐、赠与毒袍、杀死亲子与乘龙车离去的主要文本依据。"
+      "note": "美狄亚被弃、克瑞翁驱逐、赠与毒袍、杀死亲子与乘龙车离去的主要文本依据。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Medea', Greek mythology",
       "url": "https://www.britannica.com/topic/Medea-Greek-mythology",
-      "note": "用于核对美狄亚的科尔基斯出身、帮助伊阿宋取得金羊毛、后续流亡与复仇传统。"
+      "note": "用于核对美狄亚的科尔基斯出身、帮助伊阿宋取得金羊毛、后续流亡与复仇传统。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Paulus Bor, The Disillusioned Medea, ca. 1640, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/435713",
-      "note": "十七世纪油画，表现美狄亚在幽暗室内独坐、手扶剑柄；用于被弃后的心理场景。"
+      "note": "十七世纪油画，表现美狄亚在幽暗室内独坐、手扶剑柄；用于被弃后的心理场景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "René Boyvin, Medea Embarks with Jason, 1563, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/787840",
-      "note": "铜版画，表现美狄亚随伊阿宋登上阿尔戈号离开科尔基斯。"
+      "note": "铜版画，表现美狄亚随伊阿宋登上阿尔戈号离开科尔基斯。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "René Boyvin, Medea Flees from Jason, 1563, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/787846",
-      "note": "铜版画，表现美狄亚持剑逃离、伊阿宋追赶；用于结局的图像传统。"
+      "note": "铜版画，表现美狄亚持剑逃离、伊阿宋追赶；用于结局的图像传统。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

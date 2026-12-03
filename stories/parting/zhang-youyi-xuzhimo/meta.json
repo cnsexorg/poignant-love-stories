@@ -24,42 +24,48 @@
       "primary": true,
       "citation": "张幼仪口述、张邦梅记录《小脚与西服》（后改名《安之如仪：张幼仪回忆录》），澎湃新闻转载摘录",
       "url": "https://m.thepaper.cn/newsDetail_forward_1665490",
-      "note": "回忆录口述记录，支持两人婚姻经过、离异后的态度，以及她在德国求学、回国后从业自立的叙述；文中只取可与其他记载互证的事实。"
+      "note": "回忆录口述记录，支持两人婚姻经过、离异后的态度，以及她在德国求学、回国后从业自立的叙述；文中只取可与其他记载互证的事实。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "《环球人物》：小脚与西服不搭调，人民日报海外版",
       "url": "http://paper.people.com.cn/hqrw/html/2012-07/06/content_1080917.htm?div=-1",
-      "note": "核对 1921 年前后两人在欧洲的处境、徐志摩托人传话要求离婚的经过，以及亲友在中间传话的细节。"
+      "note": "核对 1921 年前后两人在欧洲的处境、徐志摩托人传话要求离婚的经过，以及亲友在中间传话的细节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "光明网：和徐志摩离婚后，她迎来开挂大女主人生",
       "url": "https://m.gmw.cn/2023-09/13/content_1303513069.htm",
-      "note": "核对回忆录成书版本，以及张幼仪出任上海女子商业储蓄银行副总裁、后与人合开服装行的后半生经历。"
+      "note": "核对回忆录成书版本，以及张幼仪出任上海女子商业储蓄银行副总裁、后与人合开服装行的后半生经历。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Bird on Pomegranate, 1700–1750, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2025.108",
-      "note": "清代苏州套色木版画，花鸟题材；作为本批中国故事的器物图像参照，画面不绘当事人。"
+      "note": "清代苏州套色木版画，花鸟题材；作为本批中国故事的器物图像参照，画面不绘当事人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Transitional Blue-and-White Square Bottle, 1628–1722, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2018.293",
-      "note": "过渡期青花瓷方瓶；同文化器物参照。"
+      "note": "过渡期青花瓷方瓶；同文化器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Chest for Storing Garments, 15th century, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1975.10",
-      "note": "螺钿漆器衣箱；对应故事中随身箱笼、携带衣物离家的器物线索。"
+      "note": "螺钿漆器衣箱；对应故事中随身箱笼、携带衣物离家的器物线索。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "William Shakespeare, The Merchant of Venice, Acts II–III, Project Gutenberg EBook #1515",
       "url": "https://www.gutenberg.org/ebooks/1515",
-      "note": "杰西卡男装出逃、窗口下递钱匣、随洛伦佐上船赴贝尔蒙特成婚，以及母亲莉娅之戒被换猴一节，依剧本第二、三幕核对；对白为情境重构，未伪造原话。"
+      "note": "杰西卡男装出逃、窗口下递钱匣、随洛伦佐上船赴贝尔蒙特成婚，以及母亲莉娅之戒被换猴一节，依剧本第二、三幕核对；对白为情境重构，未伪造原话。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": true,
       "citation": "Folger Shakespeare Library, The Merchant of Venice（在线权威校本，杰西卡与洛伦佐情节）",
       "url": "https://www.folger.edu/shakespeares-works/the-merchant-of-venice/",
-      "note": "收录第二、三幕杰西卡男装携珠宝随洛伦佐夜出威尼斯、赴贝尔蒙特成婚一节；与 Project Gutenberg #1515 全文本互校。"
+      "note": "收录第二、三幕杰西卡男装携珠宝随洛伦佐夜出威尼斯、赴贝尔蒙特成婚一节；与 Project Gutenberg #1515 全文本互校。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight, c. 1870, albumen print, Cleveland Museum of Art (167673)",
       "url": "https://clevelandart.org/art/2009.350",
-      "note": "月夜威尼斯水景照片，作本篇夜窗、火把与运河背景的同文化圈场景参照；画面不绘杰西卡一行。"
+      "note": "月夜威尼斯水景照片，作本篇夜窗、火把与运河背景的同文化圈场景参照；画面不绘杰西卡一行。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "View of Venice, 1500, woodcut from six blocks, Cleveland Museum of Art (127250)",
       "url": "https://clevelandart.org/art/1949.565",
-      "note": "早期威尼斯城市全景木刻，作本篇街巷与码头环境参照。"
+      "note": "早期威尼斯城市全景木刻，作本篇街巷与码头环境参照。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

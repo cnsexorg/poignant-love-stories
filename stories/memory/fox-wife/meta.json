@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "아카데미한국정신문화연구원 디지털 한글 박물관 위키백과 「구미호」",
       "url": "https://dh.aks.ac.kr/Edu/wiki/index.php/%EA%B5%AC%EB%AF%B8%ED%98%B8",
-      "note": "学术整理本记九尾狐化女、与人类通婚、原形被照破后归山等母题；本文狐妻成家、禁忌被照破、归山的骨架依此条目，村中劝诫说与家常说两说并记。"
+      "note": "学术整理本记九尾狐化女、与人类通婚、原形被照破后归山等母题；本文狐妻成家、禁忌被照破、归山的骨架依此条目，村中劝诫说与家常说两说并记。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "국가유산진흥원 「구미호」 민속자료 항목",
       "url": "https://www.kh.or.kr/brd/board/741/L/menu/740?bbIdx=112290&brdType=R",
-      "note": "官方民俗机构条目记狐形女子与村落异文分布；用于核对九尾、化形等通行母题，不取未载的人名地名。"
+      "note": "官方民俗机构条目记狐形女子与村落异文分布；用于核对九尾、化形等通行母题，不取未载的人名地名。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Kuzunoha Dancer, Cleveland Museum of Art (103281)",
       "url": "https://clevelandart.org/art/1921.350",
-      "note": "日本江户舞乐图中狐女舞姿，作为东亚狐妻题材的同圈绘画参照；画作不充当朝鲜山村现场。"
+      "note": "日本江户舞乐图中狐女舞姿，作为东亚狐妻题材的同圈绘画参照；画作不充当朝鲜山村现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

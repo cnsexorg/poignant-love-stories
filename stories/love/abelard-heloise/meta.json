@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Peter Abelard, Historia Calamitatum (The Story of My Misfortunes), ch. VII, tr. Henry Adams Bellows, Christian Classics Ethereal Library",
       "url": "https://ccel.org/ccel/abelard/misfortunes.iii.vii.html",
-      "note": "阿伯拉尔自述原书章节：埃洛伊斯怀孕、送往布列塔尼、儿子阿斯特罗拉伯出生、婚事与富尔贝尔的报复；本文情节骨架与年代依此核对。"
+      "note": "阿伯拉尔自述原书章节：埃洛伊斯怀孕、送往布列塔尼、儿子阿斯特罗拉伯出生、婚事与富尔贝尔的报复；本文情节骨架与年代依此核对。",
+      "note_en": "Primary memoir or eyewitness account; treated as a situated recollection, not a neutral record."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Fordham University, Medieval Sourcebook: Peter Abelard, Historia Calamitatum [The Story of My Misfortunes]",
       "url": "https://sourcebooks.fordham.edu/source/abelard-sel.asp",
-      "note": "大学历史资料库对阿伯拉尔生平、埃洛伊斯的学识与修道院生涯的概述；用于核对两人出家后的去向与历史背景。"
+      "note": "大学历史资料库对阿伯拉尔生平、埃洛伊斯的学识与修道院生涯的概述；用于核对两人出家后的去向与历史背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Europeana, \"The correspondence of Heloise and Abelard: love, friendship and philosophy in the Middle Ages\"",
       "url": "https://www.europeana.eu/cs/stories/the-correspondence-of-heloise-and-abelard-love-friendship-and-philosophy-in-the-middle-ages",
-      "note": "欧洲数字文化平台对两人关系的记述：12 世纪初、四十岁的名师与十八岁学生、秘密婚姻、生子、富尔贝尔下令报复；用于交叉核对人物年龄与事件次序。"
+      "note": "欧洲数字文化平台对两人关系的记述：12 世纪初、四十岁的名师与十八岁学生、秘密婚姻、生子、富尔贝尔下令报复；用于交叉核对人物年龄与事件次序。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Single Leaf from a Decretum by Gratian, 1160–65, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1954.598",
-      "note": "十二世纪教会法抄本残页，作为阿伯拉尔所处的巴黎教士与律法世界的器物参照；画作本身绘教会法案例，不被当作两人交往现场。"
+      "note": "十二世纪教会法抄本残页，作为阿伯拉尔所处的巴黎教士与律法世界的器物参照；画作本身绘教会法案例，不被当作两人交往现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

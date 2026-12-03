@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "China Culture, \"Shaoxing Opera: Butterfly Lovers\", State Council Information Office cultural portal",
       "url": "http://en.chinaculture.org/library/2008-01/24/content_59846_3.htm",
-      "note": "越剧改编本的完整情节记述：结拜、三年同窗、十八里相送、许婚马家、梁山伯病死、祝英台祭坟入墓、化蝶；人物关系与结局依此核对。"
+      "note": "越剧改编本的完整情节记述：结拜、三年同窗、十八里相送、许婚马家、梁山伯病死、祝英台祭坟入墓、化蝶；人物关系与结局依此核对。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Shanghai Daily, \"The Butterfly Lovers live on\", Shine.cn archive",
       "url": "https://archive.shine.cn/sunday/now-and-then/The-Butterfly-Lovers-live-on/shdaily.shtml",
-      "note": "地方报刊对传说背景的记述：东晋背景、上虞出身、女扮男装赴杭州求学、路上结识梁山伯；用于核对地点与出身。"
+      "note": "地方报刊对传说背景的记述：东晋背景、上虞出身、女扮男装赴杭州求学、路上结识梁山伯；用于核对地点与出身。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "梁祝传说（Ⅰ-7，2006 第一批国家级非物质文化遗产），中国非物质文化遗产网·中国非物质文化遗产数字博物馆",
       "url": "https://www.ihchina.cn/project_details/12187/",
-      "note": "官方非遗条目：梁祝传说自晋代形成，流传于宁波、上虞、杭州、宜兴、济宁、汝南等地；化蝶、祭坟入墓等为口传与后世艺术层积；本文按口传传统处理，不把后世细节写成东晋事实。"
+      "note": "官方非遗条目：梁祝传说自晋代形成，流传于宁波、上虞、杭州、宜兴、济宁、汝南等地；化蝶、祭坟入墓等为口传与后世艺术层积；本文按口传传统处理，不把后世细节写成东晋事实。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Saying Farewell at Xunyang (Song of the Pipa), 1500s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1954.581",
-      "note": "明代送别夜泊手卷，作为中国送别题材绘画的视觉参照；画作本身绘白居易《琵琶行》，不被当作梁祝情节现场。"
+      "note": "明代送别夜泊手卷，作为中国送别题材绘画的视觉参照；画作本身绘白居易《琵琶行》，不被当作梁祝情节现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

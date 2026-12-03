@@ -26,21 +26,24 @@
       "primary": true,
       "citation": "Donald K. Chung, The Three Day Promise: A Korean Soldier's Memoir (Tallahassee: Father and Son Pub., 1989), Princeton University Library catalog record DS921.6 .C45 1989",
       "url": "https://catalog.princeton.edu/catalog/9933455103506421",
-      "note": "回忆录馆藏记录；作者郑东圭（Donald K. Chung）1950 年随南撤队伍离北、向母亲许下三天内归家的承诺、三十余年后寻亲的自述以此书为依据。"
+      "note": "回忆录馆藏记录；作者郑东圭（Donald K. Chung）1950 年随南撤队伍离北、向母亲许下三天内归家的承诺、三十余年后寻亲的自述以此书为依据。",
+      "note_en": "Primary memoir or eyewitness account; treated as a situated recollection, not a neutral record."
     },
     {
       "type": "memoir",
       "primary": false,
       "citation": "Donald K. Chung, The Three Day Promise: A Korean Soldier's Memoir, Open Library edition record OL8443607M",
       "url": "https://openlibrary.org/books/OL8443607M",
-      "note": "版本记录核对书名、作者、出版年与题材（Korean War personal narratives）。"
+      "note": "版本记录核对书名、作者、出版年与题材（Korean War personal narratives）。",
+      "note_en": "Secondary memoir scholarship or contextual source."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "American Red Cross, Reconnecting Families",
       "url": "http://www.redcross.org/about-us/our-work/international-services/reconnecting-families.html",
-      "note": "红十字国际寻人网络的工作方式说明，核对冲突中离散家庭经组织传递简短消息、登记寻亲的流程。"
+      "note": "红十字国际寻人网络的工作方式说明，核对冲突中离散家庭经组织传递简短消息、登记寻亲的流程。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

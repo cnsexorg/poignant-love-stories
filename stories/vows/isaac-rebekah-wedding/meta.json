@@ -24,35 +24,40 @@
       "primary": true,
       "citation": "Genesis 24, New International Version, Bible Gateway",
       "url": "https://www.biblegateway.com/passage/?search=Genesis+24&version=NIV",
-      "note": "埃利以撒赴故乡求亲、井边遇黎贝加、金环金镯、家人问准、归途入撒拉帐篷一节，依此章记载。"
+      "note": "埃利以撒赴故乡求亲、井边遇黎贝加、金环金镯、家人问准、归途入撒拉帐篷一节，依此章记载。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Isaac'",
       "url": "https://www.britannica.com/topic/Isaac",
-      "note": "核对以撒、黎贝加与亚伯拉罕家族的人物关系与经文背景。"
+      "note": "核对以撒、黎贝加与亚伯拉罕家族的人物关系与经文背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Fragment, before 1968, silk compound twill weave, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1968.226",
-      "note": "古代近东织物残片，用于同地区服饰织物参照。"
+      "note": "古代近东织物残片，用于同地区服饰织物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Decorative Plaque: Man; and Griffin in Combat, 900–800 BCE, ivory, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1968.45",
-      "note": "新亚述时期象牙饰板，用于铁器时代早期近东器物参照。"
+      "note": "新亚述时期象牙饰板，用于铁器时代早期近东器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Fragment with Senmurvs, prior to 1971, silk lampas weave, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1971.22",
-      "note": "丝织纹样残片，用于同文化圈纺织工艺参照。"
+      "note": "丝织纹样残片，用于同文化圈纺织工艺参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

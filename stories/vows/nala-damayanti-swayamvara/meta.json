@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "The Mahabharata, Book 3: Vana Parva, Nalopakhyana Parva, Section LVII ( Ganguli translation), ibiblio",
       "url": "https://www.ibiblio.org/sripedia/ebooks/mb/m03/m03057.htm",
-      "note": "史诗译本原文：达摩衍蒂在五位那罗形影中凭眨眼辨认凡人、以花环选中那罗、诸王惊叹、诸神赐福各节依此核对；四位天神、花环、赐恩典数目出自本节。"
+      "note": "史诗译本原文：达摩衍蒂在五位那罗形影中凭眨眼辨认凡人、以花环选中那罗、诸王惊叹、诸神赐福各节依此核对；四位天神、花环、赐恩典数目出自本节。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Wisdom Library, \"Story of Damayantī\" (Puranic Encyclopaedia)",
       "url": "https://www.wisdomlib.org/hinduism/compilation/puranic-encyclopaedia/d/doc241514.html",
-      "note": "用于核对天鹅传信、诸神化作那罗形貌、隐身入内室、祈祷显相等情节次序；属史诗传统的整理条目。"
+      "note": "用于核对天鹅传信、诸神化作那罗形貌、隐身入内室、祈祷显相等情节次序；属史诗传统的整理条目。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "A blindfolded suitor is brought before a princess (recto), 1755, Cleveland Museum of Art (170872)",
       "url": "https://clevelandart.org/art/2013.343.a",
-      "note": "印度莫卧儿宫廷选婿/求婚题材细密画，作为厅堂求婚场面的视觉参照；画面并非那罗与达摩衍蒂。"
+      "note": "印度莫卧儿宫廷选婿/求婚题材细密画，作为厅堂求婚场面的视觉参照；画面并非那罗与达摩衍蒂。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

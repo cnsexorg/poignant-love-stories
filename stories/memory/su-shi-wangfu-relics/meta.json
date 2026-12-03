@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "苏轼《江城子·乙卯正月二十日夜记梦》，古诗文岛",
       "url": "https://www.gushiwen.cn/GuShiWen_d9251ace87.aspx",
-      "note": "词中十年生死、千里孤坟、小轩窗正梳妆、相顾无言、明月夜短松冈等场景与收束依此词原文；梦境与梳妆细节按词境重构。"
+      "note": "词中十年生死、千里孤坟、小轩窗正梳妆、相顾无言、明月夜短松冈等场景与收束依此词原文；梦境与梳妆细节按词境重构。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": true,
       "citation": "苏轼《亡妻王氏墓志铭》，古诗文岛",
       "url": "https://m.gushiwen.cn/shiwenv_9dbcf45ec290.aspx",
-      "note": "王弗出身青神王方、十六岁归轼、子迈、敏而静、从官凤翔、治平二年卒于京师、葬彭山可龙里，均依此墓志；帘后辨人一节据墓志“问知其详”一节展开。"
+      "note": "王弗出身青神王方、十六岁归轼、子迈、敏而静、从官凤翔、治平二年卒于京师、葬彭山可龙里，均依此墓志；帘后辨人一节据墓志“问知其详”一节展开。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mirror with Three Pairs of Bixie around a Loti-form Knob, mid-600s, Cleveland Museum of Art (159145)",
       "url": "https://clevelandart.org/art/1995.335",
-      "note": "铜镜器物参照；唐代青铜镜形制，不附会为王弗妆奁实物。"
+      "note": "铜镜器物参照；唐代青铜镜形制，不附会为王弗妆奁实物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Dream Journey to Mt. Tiantai, 1814, Cleveland Museum of Art (148362)",
       "url": "https://clevelandart.org/art/1975.75",
-      "note": "入梦山水的视觉参照；画作题材为天台梦游，与本篇梦境同属梦归母题，不绘苏家旧宅。"
+      "note": "入梦山水的视觉参照；画作题材为天台梦游，与本篇梦境同属梦归母题，不绘苏家旧宅。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

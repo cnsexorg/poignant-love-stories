@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "紫式部《源氏物语》御法卷（与谢野晶子译，青空文库 #5056）",
       "url": "https://www.aozora.gr.jp/cards/000052/files/5056_13291.html",
-      "note": "紫之上病弱、千部《法华经》供养、与明石御方及花散里作别、托付庭园花木、夏日辞世等情节均据此卷核对。"
+      "note": "紫之上病弱、千部《法华经》供养、与明石御方及花散里作别、托付庭园花木、夏日辞世等情节均据此卷核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, “The Tale of Genji”",
       "url": "https://www.britannica.com/topic/The-Tale-of-Genji",
-      "note": "核对《源氏物语》成书时代、平安宫廷背景，以及紫之上为物语虚构人物的定位。"
+      "note": "核对《源氏物语》成书时代、平安宫廷背景，以及紫之上为物语虚构人物的定位。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Album of Illustrations for the Tale of Genji, Cleveland Museum of Art (136664)",
       "url": "https://clevelandart.org/art/1961.202",
-      "note": "《源氏物语》绘卷册页，作为平安宫廷与物语场景的视觉参照；画中人物不对应当事人。"
+      "note": "《源氏物语》绘卷册页，作为平安宫廷与物语场景的视觉参照；画中人物不对应当事人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

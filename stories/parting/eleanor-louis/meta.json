@@ -24,42 +24,48 @@
       "primary": true,
       "citation": "Ralph Diceto, Chronica; Ralph of Coggeshall, Chronicon Anglicanum, 21 March 1152 annals entry, reproduced on All About History",
       "url": "https://allabouthistory.co.uk/History/m3/1130-1154-Anarchy",
-      "note": "十二世纪编年体记事，载 1152 年 3 月 21 日法王路易七世与王后埃莉诺婚姻解除；作为原始纪年记录核对事件日期与经过。"
+      "note": "十二世纪编年体记事，载 1152 年 3 月 21 日法王路易七世与王后埃莉诺婚姻解除；作为原始纪年记录核对事件日期与经过。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Eleanor of Aquitaine'",
       "url": "https://www.britannica.com/biography/Eleanor-of-Aquitaine",
-      "note": "核对埃莉诺的领地继承、1137 年与路易成婚、第二次十字军中的疏离，以及 1152 年婚姻被宣告无效、改嫁亨利二世的整体脉络。"
+      "note": "核对埃莉诺的领地继承、1137 年与路易成婚、第二次十字军中的疏离，以及 1152 年婚姻被宣告无效、改嫁亨利二世的整体脉络。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Spartacus Educational, 'Eleanor of Aquitaine'",
       "url": "https://spartacus-educational.com/Eleanor_of_Aquitaine.htm",
-      "note": "核对博让西会议的主持大主教、代表埃莉诺出庭的兰斯大主教、四等血亲依据、女儿合法身份与监护权归属，以及领地归还的保证。"
+      "note": "核对博让西会议的主持大主教、代表埃莉诺出庭的兰斯大主教、四等血亲依据、女儿合法身份与监护权归属，以及领地归还的保证。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Portrait of a Woman, c. 1748, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1948.183",
-      "note": "欧洲女性肖像油画；作为王后身份的人物图像参照，画面不绘埃莉诺本人。"
+      "note": "欧洲女性肖像油画；作为王后身份的人物图像参照，画面不绘埃莉诺本人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Queen of Sheba, 1911, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1940.738",
-      "note": "王室女性人物素描；同文化圈的人物题材参照。"
+      "note": "王室女性人物素描；同文化圈的人物题材参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Belt for a Lady's Dress, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1930.742",
-      "note": "女性服饰带具；作为中世纪贵族女性随身装束的器物参照。"
+      "note": "女性服饰带具；作为中世纪贵族女性随身装束的器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

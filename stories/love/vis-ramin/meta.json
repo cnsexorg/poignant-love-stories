@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Fakhr al-Dīn Asʿad Gorgānī, Vīs o Rāmīn, Persian full text, Ganjur (ganjoor.net)",
       "url": "https://ganjoor.net/asad/veysoramin/",
-      "note": "古尔加尼《维斯与拉明》波斯文长诗全文页，承载故事的原典文本；莫巴德占取维斯、乳母巫术、私情暴露、拉明另娶古尔、夺权即位等情节依长诗核对。"
+      "note": "古尔加尼《维斯与拉明》波斯文长诗全文页，承载故事的原典文本；莫巴德占取维斯、乳母巫术、私情暴露、拉明另娶古尔、夺权即位等情节依长诗核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "J. T. P. de Bruijn, \"Vīs and Rāmīn: an anomaly among Iranian courtly romances\", Journal of the Royal Asiatic Society, Cambridge Core",
       "url": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/vis-and-ramin-an-anomaly-among-iranian-courtly-romances/3771FED1DBC766AD4BBFEBD20308591B",
-      "note": "学术论文核对：古尔加尼长诗作于 1040–1054 年，依据散佚的巴列维语原本；莫巴德占取维斯、乳母巫术、私情暴露、拉明另娶古尔、夺权即位等情节次序以此文梳理。"
+      "note": "学术论文核对：古尔加尼长诗作于 1040–1054 年，依据散佚的巴列维语原本；莫巴德占取维斯、乳母巫术、私情暴露、拉明另娶古尔、夺权即位等情节次序以此文梳理。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Fragment of Silk Taffeta with \"Rose and Nightingale\" Motif, Safavid Iran, Cleveland Museum of Art (1943.91)",
       "url": "https://clevelandart.org/art/1943.91",
-      "note": "波斯宫廷鸟纹丝织品实物，用于核对故事所处的波斯宫廷器物与装饰语境；器物不被当作维斯与拉明交往的现场。"
+      "note": "波斯宫廷鸟纹丝织品实物，用于核对故事所处的波斯宫廷器物与装饰语境；器物不被当作维斯与拉明交往的现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Luster Dish with Seated Prince, 1170–1220, Kashan, Seljuq Iran, Cleveland Museum of Art (1951.289)",
       "url": "https://clevelandart.org/art/1951.289",
-      "note": "十二至十三世纪波斯彩釉陶盘，盘心绘坐地王子；作为中世纪波斯宫廷生活的器物参照，与长诗中的王廷场景互参。"
+      "note": "十二至十三世纪波斯彩釉陶盘，盘心绘坐地王子；作为中世纪波斯宫廷生活的器物参照，与长诗中的王廷场景互参。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "元稹《莺莺传》，《太平广记》卷四八八",
       "url": "https://m.gushiwen.cn/guwen/bookv_344ca5c855d9.aspx",
-      "note": "主要文本依据：普救寺相遇、红娘传话、明月三五夜诗笺、西厢往来、赴京应试、一别之后各自嫁娶、过门求见不得与两首谢绝诗；人名、地点与结局依此核对。"
+      "note": "主要文本依据：普救寺相遇、红娘传话、明月三五夜诗笺、西厢往来、赴京应试、一别之后各自嫁娶、过门求见不得与两首谢绝诗；人名、地点与结局依此核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "《太平广记》卷四八八·杂传记五，国学导航",
       "url": "http://www.guoxue123.com/zhibu/0401/01tpgj/490.htm",
-      "note": "对读传文段落：张生年二十三、贞元年间、蒲之东十余里普救寺，以及传末时人对张生忍情的议论。"
+      "note": "对读传文段落：张生年二十三、贞元年间、蒲之东十余里普救寺，以及传末时人对张生忍情的议论。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "View of the Gardens and Buddhist Temple of Pekin, 1860 albumen print, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2026.58",
-      "note": "寺院园林景致照片，作为普救寺庭院与廊庑环境的同文化参照。"
+      "note": "寺院园林景致照片，作为普救寺庭院与廊庑环境的同文化参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Story of the Western Chamber – The Delivery of the Love Letter, 1736–95 polychrome woodblock print, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2025.66",
-      "note": "《西厢记》传书版画，对应诗笺与丫鬟传话的段落；题材为后世改编，不作唐代现场。"
+      "note": "《西厢记》传书版画，对应诗笺与丫鬟传话的段落；题材为后世改编，不作唐代现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden, 1745 album leaf, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1982.68.6",
-      "note": "园中女红场景册页，作为莺莺与红娘日常起居的同文化图像参照。"
+      "note": "园中女红场景册页，作为莺莺与红娘日常起居的同文化图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

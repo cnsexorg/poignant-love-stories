@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Murasaki Shikibu, The Tale of Genji, chapter 40 “Minori” (御法), trans. Suematsu Kenchō, Sacred Texts archive",
       "url": "https://www.sacred-texts.com/asia/genji/index.htm",
-      "note": "《源氏物语》御法卷为本文叙事骨架：紫夫人久病、求受戒、临终与法事一段依小说情节；Suematsu 译本为节译本，卷名与人物关系以原著五十卷为准。"
+      "note": "《源氏物语》御法卷为本文叙事骨架：紫夫人久病、求受戒、临终与法事一段依小说情节；Suematsu 译本为节译本，卷名与人物关系以原著五十卷为准。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "ANU Press, chapter “Murasaki’s death” (on the Minori chapter)",
       "url": "https://press.anu.edu.au/downloads/press/p109191/mobile/ch01s17.html",
-      "note": "梳理紫夫人多年病危与缓复、剪发受五戒、临终不再留恋尘世等细节，用于核对人物心境与章节层次。"
+      "note": "梳理紫夫人多年病危与缓复、剪发受五戒、临终不再留恋尘世等细节，用于核对人物心境与章节层次。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Album of Illustrations for the Tale of Genji, 1600s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1961.202",
-      "note": "《源氏物语》绘本帖，17 页双面折页；用于平安物语的绘画传统，不充当具体场景写真。"
+      "note": "《源氏物语》绘本帖，17 页双面折页；用于平安物语的绘画传统，不充当具体场景写真。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

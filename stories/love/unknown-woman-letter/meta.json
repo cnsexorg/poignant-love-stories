@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Stefan Zweig, Brief einer Unbekannten, English translation hosted at shortsonline / xpressenglish",
       "url": "https://xpressenglish.com/our-stories/unknown-woman/",
-      "note": "书信体中篇英译本全文：四十一岁生日收信、十三岁对门暗恋、三夜相会与四枝白玫瑰、独自生产、年赠白玫瑰、最后相遇被付钞票、门房认出、结尾空瓶之请，情节与对白均依此本核对。"
+      "note": "书信体中篇英译本全文：四十一岁生日收信、十三岁对门暗恋、三夜相会与四枝白玫瑰、独自生产、年赠白玫瑰、最后相遇被付钞票、门房认出、结尾空瓶之请，情节与对白均依此本核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Stefan Zweig'",
       "url": "https://www.britannica.com/biography/Stefan-Zweig",
-      "note": "核对作者生平与维也纳出身、心理小说笔法；不把传记细节混入中篇情节。"
+      "note": "核对作者生平与维也纳出身、心理小说笔法；不把传记细节混入中篇情节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Stefan Zweig, 'Letter from an Unknown Woman' (1922), English text at Prospero's Isle",
       "url": "https://www.prosperosisle.org/spip.php?article958",
-      "note": "另一版英译全文，用于核对书信体叙述顺序与结尾：女人死后信才被读到，男子始终未认出她。"
+      "note": "另一版英译全文，用于核对书信体叙述顺序与结尾：女人死后信才被读到，男子始终未认出她。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

@@ -24,35 +24,40 @@
       "primary": true,
       "citation": "Ursula Nafula, \"Khayanga and her Gourd\", African Storybook (Storybooks Saide, 0345)",
       "url": "https://global-asp.github.io/storybooks-saide/stories/en/0345/",
-      "note": "葫芦取自父母坟地、随身不离、河边取水时磕裂、唱给父母的歌、母亲声音指点拾片取水洗脚合眼后葫芦复原，均依此已记录的口传故事；原作为水葫芦。"
+      "note": "葫芦取自父母坟地、随身不离、河边取水时磕裂、唱给父母的歌、母亲声音指点拾片取水洗脚合眼后葫芦复原，均依此已记录的口传故事；原作为水葫芦。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "East Carolina University Library, African Art Database, L0159: Maasai gourd vessel（民族志整理条目，Wilson 访谈记录 1995-12-30）",
       "url": "https://web.lib.ecu.edu/africanart/detail.php?id=365",
-      "note": "大学图书馆非洲艺术民族志条目：葫芦盛器广泛用于盛水或棕榈酒，纹饰标识族群与氏族，绳结标识村落，颜色标识家族，常配肩带随身携带；用于核对本篇葫芦盛奶/盛水、家族传用与随身佩戴方式。条目族群为东非马赛，与本篇南部非洲实例非同一件实物。"
+      "note": "大学图书馆非洲艺术民族志条目：葫芦盛器广泛用于盛水或棕榈酒，纹饰标识族群与氏族，绳结标识村落，颜色标识家族，常配肩带随身携带；用于核对本篇葫芦盛奶/盛水、家族传用与随身佩戴方式。条目族群为东非马赛，与本篇南部非洲实例非同一件实物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mandolin (wood, calabash, rawhide, string), Cleveland Museum of Art (98692)",
       "url": "https://clevelandart.org/art/1918.384",
-      "note": "非洲葫芦壳体的器物参照；藏品为乐器，不附会为家用盛器。"
+      "note": "非洲葫芦壳体的器物参照；藏品为乐器，不附会为家用盛器。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Kora (gourd, wood, leather, string), Cleveland Museum of Art (98653)",
       "url": "https://clevelandart.org/art/1918.352",
-      "note": "西非葫芦共鸣体的形制与壳面打磨参照；与本篇南部非家用葫芦非同一件实物。"
+      "note": "西非葫芦共鸣体的形制与壳面打磨参照；与本篇南部非家用葫芦非同一件实物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Male Figure of a Pair, 19th century, Cleveland Museum of Art (168758)",
       "url": "https://clevelandart.org/art/2010.459.1",
-      "note": "非洲木雕人像的文化圈参照；不对应本篇人物。"
+      "note": "非洲木雕人像的文化圈参照；不对应本篇人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

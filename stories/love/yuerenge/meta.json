@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "刘向《说苑·善说》（中国哲学书电子化计划 Ctext）",
       "url": "https://ctext.org/shuo-yuan/shan-shuo",
-      "note": "鄂君子皙泛舟、越人拥楫而歌、子皙召越译楚说、举绣被而覆之的全部情节与歌辞原文依据；引语「吾不知越歌，子试为我楚说之」出自此篇。"
+      "note": "鄂君子皙泛舟、越人拥楫而歌、子皙召越译楚说、举绣被而覆之的全部情节与歌辞原文依据；引语「吾不知越歌，子试为我楚说之」出自此篇。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Boats at Anchor on West Lake at the City Gate, 1150–1200, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1978.68",
-      "note": "南宋夜泊舟景册页，舟中有人弹拨乐器、岸边士人听声，用作江上夜歌场景的同文化视觉参照。"
+      "note": "南宋夜泊舟景册页，舟中有人弹拨乐器、岸边士人听声，用作江上夜歌场景的同文化视觉参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Dish with Landscape and Inscription, 1662–1722, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2019.176",
-      "note": "青花山水诗文盘，山水与题字并置，作为中国江上诗咏题材的器物参照。"
+      "note": "青花山水诗文盘，山水与题字并置，作为中国江上诗咏题材的器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Saying Farewell at Xunyang (Song of the Pipa), 1500s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1954.581",
-      "note": "明代夜泊听乐手卷，同属中国水上舟中闻乐的题材；画作本身绘白居易《琵琶行》，不作越人歌情节现场使用。"
+      "note": "明代夜泊听乐手卷，同属中国水上舟中闻乐的题材；画作本身绘白居易《琵琶行》，不作越人歌情节现场使用。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "《越人歌》原文、译文及本事（古诗文网）",
       "url": "https://www.gushiwen.cn/shiwenv.aspx?id=4a96c8287eb5",
-      "note": "歌辞五句与鄂君子皙泛舟、越人拥楫而歌、召越译楚说之本事，与既有刘向《说苑·善说》ctext 录文互参。"
+      "note": "歌辞五句与鄂君子皙泛舟、越人拥楫而歌、召越译楚说之本事，与既有刘向《说苑·善说》ctext 录文互参。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

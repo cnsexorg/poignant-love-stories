@@ -24,35 +24,40 @@
       "primary": true,
       "citation": "Plutarch, Life of Antony, tr. John Dryden, MIT Classics",
       "url": "https://classics.mit.edu/Plutarch/antony.html",
-      "note": "安东尼召克娄巴特拉赴叙利亚、两人成婚及腓尼基、科厄勒叙利亚、塞浦路斯、奇里乞亚、犹太沿海与纳巴泰阿拉伯等地封赏一节，依此传记载。"
+      "note": "安东尼召克娄巴特拉赴叙利亚、两人成婚及腓尼基、科厄勒叙利亚、塞浦路斯、奇里乞亚、犹太沿海与纳巴泰阿拉伯等地封赏一节，依此传记载。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Cleopatra VII'",
       "url": "https://www.britannica.com/topic/Cleopatra-queen-of-Egypt",
-      "note": "核对克娄巴特拉的王朝身份、与安东尼的关系及罗马方面的反应。"
+      "note": "核对克娄巴特拉的王朝身份、与安东尼的关系及罗马方面的反应。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleopatra, 1515–50, engraving, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1946.395",
-      "note": "以克娄巴特拉为主题的版画肖像，用于人物形象参照。"
+      "note": "以克娄巴特拉为主题的版画肖像，用于人物形象参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Inlay Headdress Fragment, 1550–1292 BCE, faience, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1920.1976",
-      "note": "埃及王室头饰镶嵌残片，用于王冠与妆饰的器物参照。"
+      "note": "埃及王室头饰镶嵌残片，用于王冠与妆饰的器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Meeting of Solomon and the Queen of Sheba, late 1600s–1747, black chalk, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2009.151",
-      "note": "东方女王与君王会面的素描稿，用于跨宫廷联姻场面的同文化圈参照。"
+      "note": "东方女王与君王会面的素描稿，用于跨宫廷联姻场面的同文化圈参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

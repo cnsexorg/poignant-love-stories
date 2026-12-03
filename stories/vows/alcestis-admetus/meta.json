@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Euripides, Alcestis, Loeb Classical Library, LCL 12",
       "url": "https://www.loebclassics.com/view/euripides-alcestis/1994/pb_LCL012.163.xml?readMode=recto",
-      "note": "悲剧原文片段：阿波罗与死神开场争执、阿德墨托斯一家、王后替死、赫拉克勒斯在宫中做客并赴坟地夺回王后；本文人物、地名与待客、面具归来等情节依此剧。"
+      "note": "悲剧原文片段：阿波罗与死神开场争执、阿德墨托斯一家、王后替死、赫拉克勒斯在宫中做客并赴坟地夺回王后；本文人物、地名与待客、面具归来等情节依此剧。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "University of Pennsylvania, Discentes: \"An Appeal to Death: A Dialogue between Apollo and Thanatos (Alcestis 24–76)\"",
       "url": "https://web.sas.upenn.edu/discentes/2025/02/16/an-appeal-to-death-a-dialogue-between-apollo-and-thanatos-alcestis-24-76/",
-      "note": "大学课程页对开场阿波罗与死神对话的译注；用于核对替死安排、珀利阿斯之女身份与赫拉克勒斯一行背景。"
+      "note": "大学课程页对开场阿波罗与死神对话的译注；用于核对替死安排、珀利阿斯之女身份与赫拉克勒斯一行背景。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mirror Support: Siren, c. 475 BCE, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1967.204",
-      "note": "希腊古风时代青铜镜架，作为王宫女子妆奁与宫廷器物世界的参照；器物本身不绘剧中人物。"
+      "note": "希腊古风时代青铜镜架，作为王宫女子妆奁与宫廷器物世界的参照；器物本身不绘剧中人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

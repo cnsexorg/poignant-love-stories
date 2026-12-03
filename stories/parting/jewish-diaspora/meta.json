@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "The Alhambra Decree of 1492, English translation, Florida Atlantic University, 'Historical Hindsights: The Alhambra Decree'",
       "url": "https://www.fau.edu/artsandletters/pjhr/chhre/pdf/hh-alhambra-1492-english.pdf",
-      "note": "核对 1492 年敕令的发布时间、限期改宗或离境、产业变卖与汇票处置等条款；本篇家庭为综合形象，未采用可具名个人。"
+      "note": "核对 1492 年敕令的发布时间、限期改宗或离境、产业变卖与汇票处置等条款；本篇家庭为综合形象，未采用可具名个人。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Revista Vegueta, Universidad de Las Palmas de Gran Canaria, study on the 1492 expulsion and Sephardic dispersion",
       "url": "https://revistavegueta.ulpgc.es/ojs/index.php/revistavegueta/article/download/384/613/1046",
-      "note": "核对塞法迪家庭离境后向葡萄牙、意大利、巴尔干、北非及奥斯曼疆域分散的大致流向。"
+      "note": "核对塞法迪家庭离境后向葡萄牙、意大利、巴尔干、北非及奥斯曼疆域分散的大致流向。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Persian Verses from a Shahnama of Firdausi, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1959.330",
-      "note": "波斯抄本书页；非本篇叙事现场，仅取同文化圈的手抄本流传语境。"
+      "note": "波斯抄本书页；非本篇叙事现场，仅取同文化圈的手抄本流传语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

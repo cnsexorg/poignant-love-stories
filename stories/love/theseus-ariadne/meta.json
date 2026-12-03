@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Catullus, Carmen 64 (Peleus and Thetis; Ariadne on Naxos), Perseus Digital Library",
       "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0003",
-      "note": "阿里阿德涅在纳克索斯岸睡去、醒来船已离岸、绝望呼告一节，依此篇长诗；呼告内容取其大意。"
+      "note": "阿里阿德涅在纳克索斯岸睡去、醒来船已离岸、绝望呼告一节，依此篇长诗；呼告内容取其大意。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "myth",
       "primary": false,
       "citation": "Ovid, Metamorphoses Book VIII, MIT Classics",
       "url": "https://classics.mit.edu/Ovid/metam.8.eighth.html",
-      "note": "克里特贡品、迷宫、弥诺陶洛斯与线团出通道的情节框架依此卷；两书分工在正文注出。"
+      "note": "克里特贡品、迷宫、弥诺陶洛斯与线团出通道的情节框架依此卷；两书分工在正文注出。",
+      "note_en": "Secondary myth scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Piping and Dancing Satyr (124395)",
       "url": "https://clevelandart.org/art/1945.366",
-      "note": "希腊古风时期铜雕，作爱琴海神话世界的工艺参照；萨堤罗斯属狄俄尼索斯随从，不直接对应阿里阿德涅情节。"
+      "note": "希腊古风时期铜雕，作爱琴海神话世界的工艺参照；萨堤罗斯属狄俄尼索斯随从，不直接对应阿里阿德涅情节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Stemless Kylix (149013)",
       "url": "https://clevelandart.org/art/1977.166",
-      "note": "古希腊银质浅杯，作岛上宴饮场景的器物参照；器表图像与本故事无关。"
+      "note": "古希腊银质浅杯，作岛上宴饮场景的器物参照；器表图像与本故事无关。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

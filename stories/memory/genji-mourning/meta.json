@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Murasaki Shikibu, Genji Monogatari, Chapter 3 \"Utsusemi\" (Teika-bon transcription, University of Virginia Japanese Text Initiative)",
       "url": "https://jti.lib.virginia.edu/japanese/genji/original.html",
-      "note": "《源氏物语》空蝉卷原文：雨夜造访、留衣脱身、蝉壳答歌与日后衣物退回等情节依此；人物关系不按后世改编。"
+      "note": "《源氏物语》空蝉卷原文：雨夜造访、留衣脱身、蝉壳答歌与日后衣物退回等情节依此；人物关系不按后世改编。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"The Tale of Genji\"",
       "url": "https://www.britannica.com/topic/The-Tale-of-Genji",
-      "note": "核对物语成书年代、作者与宫廷女性读者背景；不把后世能剧、浮世绘改编当作原情节。"
+      "note": "核对物语成书年代、作者与宫廷女性读者背景；不把后世能剧、浮世绘改编当作原情节。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Scene from the Tale of the Wisteria Robe, Cleveland Museum of Art (152250)",
       "url": "https://clevelandart.org/art/1985.132",
-      "note": "日本物语题材绘卷，作为衣袍与内院场景的同文化圈视觉参照。"
+      "note": "日本物语题材绘卷，作为衣袍与内院场景的同文化圈视觉参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

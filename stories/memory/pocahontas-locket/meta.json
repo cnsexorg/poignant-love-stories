@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Historic Jamestowne, \"Ambassador to England\" (Pocahontas)",
       "url": "https://historicjamestowne.org/history/pocahontas/ambassador-to-england/",
-      "note": "1616 年赴伦敦、引见王室、弗吉尼亚公司委托绘像（现存唯一按本人相貌留存的图像）、1617 年三月病重靠岸格雷夫森德、享年二十二岁、临终遗言“孩子活着就够了”、托马斯留居弗吉尼亚，均依此记述；史密斯被救一节该源亦标注出自史密斯本人、细节有争议。"
+      "note": "1616 年赴伦敦、引见王室、弗吉尼亚公司委托绘像（现存唯一按本人相貌留存的图像）、1617 年三月病重靠岸格雷夫森德、享年二十二岁、临终遗言“孩子活着就够了”、托马斯留居弗吉尼亚，均依此记述；史密斯被救一节该源亦标注出自史密斯本人、细节有争议。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Smithsonian Magazine, \"How Much Do We Really Know About Pocahontas?\"",
       "url": "https://www.smithsonianmag.com/history/how-much-do-we-really-know-about-pocahontas-4206184/",
-      "note": "早期殖民记述的可信度争议、波卡洪塔斯生平与被神化过程，用于核对史实边界；本篇不采用被救叙事的定论。"
+      "note": "早期殖民记述的可信度争议、波卡洪塔斯生平与被神化过程，用于核对史实边界；本篇不采用被救叙事的定论。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, Pocahontas",
       "url": "https://www.britannica.com/biography/Pocahontas-Powhatan-woman",
-      "note": "马托阿卡的部族归属、与罗尔夫的婚姻及子嗣后裔脉络，用于核对人物关系与年代。"
+      "note": "马托阿卡的部族归属、与罗尔夫的婚姻及子嗣后裔脉络，用于核对人物关系与年代。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Locket, 1700s, Cleveland Museum of Art (122381)",
       "url": "https://clevelandart.org/art/1942.67",
-      "note": "欧洲小金盒嵌肖像的器物参照；藏品为十八世纪欧洲首饰，不附会为波卡洪塔斯原物。"
+      "note": "欧洲小金盒嵌肖像的器物参照；藏品为十八世纪欧洲首饰，不附会为波卡洪塔斯原物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

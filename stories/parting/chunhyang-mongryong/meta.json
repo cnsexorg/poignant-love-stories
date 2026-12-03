@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "《春香歌》（Chunhyangga），朝鲜盘索里传统曲目，DBpedia 曲目记录",
       "url": "https://dbpedia.org/page/Chunhyangga",
-      "note": "春香为妓生之女、李梦龙为两班子弟，园中相识、夜下定盟、别离、拒侍受刑、御史归来团圆，依盘索里口传传统核对；原始唱词无单一写定作者，正文传说细节按曲目通行情节处理。"
+      "note": "春香为妓生之女、李梦龙为两班子弟，园中相识、夜下定盟、别离、拒侍受刑、御史归来团圆，依盘索里口传传统核对；原始唱词无单一写定作者，正文传说细节按曲目通行情节处理。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": true,
       "citation": "韩国学中央研究院《韩国民族文化大百科事典》条目「춘향전（春香传）」（EncyKorea E0058064）",
       "url": "https://encykorea.aks.ac.kr/Article/E0058064",
-      "note": "著录此篇为朝鲜时代盘索里系小说，现存完版《烈女春香守节歌》、手写本《南原古事》等三百余种版本；梗概含广寒楼初见、订盟别离、拒侍受刑、御史归来团圆，与 DBpedia《春香歌》条目互证。"
+      "note": "著录此篇为朝鲜时代盘索里系小说，现存完版《烈女春香守节歌》、手写本《南原古事》等三百余种版本；梗概含广寒楼初见、订盟别离、拒侍受刑、御史归来团圆，与 DBpedia《春香歌》条目互证。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Gathering among the Members of Office Censor-General, 1700s, hanging scroll with calligraphy, Cleveland Museum of Art (159835)",
       "url": "https://clevelandart.org/art/1997.147",
-      "note": "朝鲜王朝官场人物题材卷轴，作本篇两班子弟与官场背景的同文化圈参照；画面不绘春香一行。"
+      "note": "朝鲜王朝官场人物题材卷轴，作本篇两班子弟与官场背景的同文化圈参照；画面不绘春香一行。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Bridal Robe (Hwarot), late 1800s, silk satin weave, Cleveland Museum of Art (98884)",
       "url": "https://clevelandart.org/art/1918.552",
-      "note": "朝鲜王朝后期婚服，作本篇婚礼与女子服饰的同文化圈参照。"
+      "note": "朝鲜王朝后期婚服，作本篇婚礼与女子服饰的同文化圈参照。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     }
   ],
   "image_ids": [

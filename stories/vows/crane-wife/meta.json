@@ -26,28 +26,32 @@
       "primary": true,
       "citation": "Tsuru no Ongaeshi (The Crane Wife), Japan Society kamishibai story text",
       "url": "https://www.japansociety.org.uk/usercontent/7ebeb6cac5e0a36191facda5c3a208d4/Tsuru-no-Ongaeshi-Print-Version.pdf",
-      "note": "救鹤、女子归家成婚、织屋不得偷看、七日织布、门缝窥见鹤拔羽为线、真身被见后离去的情节依此口传记录。"
+      "note": "救鹤、女子归家成婚、织屋不得偷看、七日织布、门缝窥见鹤拔羽为线、真身被见后离去的情节依此口传记录。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Japanese/Reader/The Grateful Crane, Wikibooks",
       "url": "https://en.wikibooks.org/wiki/Japanese/Reader/The_Grateful_Crane",
-      "note": "对照鹤女房异文中邻人追问、男子负约与离别一段的叙述脉络。"
+      "note": "对照鹤女房异文中邻人追问、男子负约与离别一段的叙述脉络。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Crane, bronze, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1947.573",
-      "note": "鹤形雕塑，用作故事主角化身的图像参照。"
+      "note": "鹤形雕塑，用作故事主角化身的图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Evening Snow at Kambara, from the Fifty-three Stations of the Tokaido, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1985.317",
-      "note": "雪国冬景浮世绘，对应故事的风雪环境。"
+      "note": "雪国冬景浮世绘，对应故事的风雪环境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

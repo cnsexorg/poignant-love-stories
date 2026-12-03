@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "《列子·汤问》，中国哲学书电子化计划（ctext.org）",
       "url": "https://ctext.org/liezi/tang-wen",
-      "note": "伯牙鼓琴、钟子期听琴，志在高山则曰峨峨乎若泰山、志在流水则曰洋洋乎若江河；本文听琴两段对白与人物关系依此核对。"
+      "note": "伯牙鼓琴、钟子期听琴，志在高山则曰峨峨乎若泰山、志在流水则曰洋洋乎若江河；本文听琴两段对白与人物关系依此核对。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "《吕氏春秋·本味》，中国哲学书电子化计划（ctext.org）",
       "url": "https://ctext.org/lvshi-chunqiu",
-      "note": "钟子期死后伯牙破琴绝弦、终身不复鼓琴的记载；坟前绝弦一段的结局依此篇，地点与年代按传说传统处理。"
+      "note": "钟子期死后伯牙破琴绝弦、终身不复鼓琴的记载；坟前绝弦一段的结局依此篇，地点与年代按传说传统处理。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mingling of Clear and Muddy Water at the Junction of the Jing and Wei Rivers, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1915.618",
-      "note": "中国山水手卷，作为高山流水题材的同文化圈视觉参照；画作本身绘两河交汇，不被当作伯牙听琴现场。"
+      "note": "中国山水手卷，作为高山流水题材的同文化圈视觉参照；画作本身绘两河交汇，不被当作伯牙听琴现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

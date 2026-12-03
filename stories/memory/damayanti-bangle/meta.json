@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Mahabharata, Vana Parva, Nalopakhyana Section LVII (swayamvara), trans. M.N. Dutt, ibiblio",
       "url": "https://www.sacred-texts.com/hin/m03/m03057.htm",
-      "note": "选婿大典上五位形貌相同者、达摩衍蒂辨认那罗并授花环，依此史诗章节；天神化身与会的情节为史诗原貌。"
+      "note": "选婿大典上五位形貌相同者、达摩衍蒂辨认那罗并授花环，依此史诗章节；天神化身与会的情节为史诗原貌。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": true,
       "citation": "Mahabharata, Vana Parva, Nalopakhyana Section LXIV (forest lament and separation), trans. M.N. Dutt, ibiblio",
       "url": "https://www.sacred-texts.com/hin/m03/m03064.htm",
-      "note": "掷骰失国、林中失散、达摩衍蒂返父国、那罗隐名为御者等经过，依此章节；手镯作为随身信物属于民间传讲层，史诗中识别那罗靠的是对答与车技，而非手镯。"
+      "note": "掷骰失国、林中失散、达摩衍蒂返父国、那罗隐名为御者等经过，依此章节；手镯作为随身信物属于民间传讲层，史诗中识别那罗靠的是对答与车技，而非手镯。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, Damayanti",
       "url": "https://www.britannica.com/topic/Damayanti",
-      "note": "那罗与达摩衍蒂故事的史诗归属与人物关系，用于核对轮廓；本篇为史诗人物，非可考史实人物。"
+      "note": "那罗与达摩衍蒂故事的史诗归属与人物关系，用于核对轮廓；本篇为史诗人物，非可考史实人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Pair of Bangles, late 1700s, Cleveland Museum of Art (147562)",
       "url": "https://clevelandart.org/art/1973.64",
-      "note": "南亚手镯器物参照；藏品为近代铜镯，形制与磨损位置可对照，不附会为史诗中那罗夫妇的原物。"
+      "note": "南亚手镯器物参照；藏品为近代铜镯，形制与磨损位置可对照，不附会为史诗中那罗夫妇的原物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

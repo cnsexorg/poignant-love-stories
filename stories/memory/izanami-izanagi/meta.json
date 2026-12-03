@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "《古事记》卷九至十一「黄泉之国」，国学院大学古典文化学事业英译本",
       "url": "https://kojiki.kokugakuin.ac.jp/en/kojiki-en/",
-      "note": "伊邪那岐追入黄泉、门后不可窥视、八雷神、追讨、掷栉与桃、坂石堵塞、千人/一千五百人之约等情节依此三章核对；人名与神名以译本为准。"
+      "note": "伊邪那岐追入黄泉、门后不可窥视、八雷神、追讨、掷栉与桃、坂石堵塞、千人/一千五百人之约等情节依此三章核对；人名与神名以译本为准。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "myth",
       "primary": false,
       "citation": "Nihongi: Chronicles of Japan, Vol. 1, Maricopa Open Digital Press, World Mythology",
       "url": "https://open.maricopa.edu/worldmythologyvolume1godsandcreation/chapter/from-nihongi-chronicles-of-japan-from-the-earliest-times-to-a-d-697-vol-1/",
-      "note": "《日本书纪》中伊邪那岐、伊邪那美兄妹神成婚与分离的平行记载；用于核对两书人名与创世骨架，不混入异文细节。"
+      "note": "《日本书纪》中伊邪那岐、伊邪那美兄妹神成婚与分离的平行记载；用于核对两书人名与创世骨架，不混入异文细节。",
+      "note_en": "Secondary myth scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The White Path Between Two Rivers, Cleveland Museum of Art (133012)",
       "url": "https://clevelandart.org/art/1955.44",
-      "note": "日本十二世纪挂轴，两道河水间的白径，作为黄泉坂道与分界意象的同圈绘画参照；不充当神话现场。"
+      "note": "日本十二世纪挂轴，两道河水间的白径，作为黄泉坂道与分界意象的同圈绘画参照；不充当神话现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Shinto Deity, Cleveland Museum of Art (149369)",
       "url": "https://clevelandart.org/art/1978.3.2",
-      "note": "九世纪日本神道木雕神像，作为神龛旧栉与村落奉神环境的器物参照。"
+      "note": "九世纪日本神道木雕神像，作为神龛旧栉与村落奉神环境的器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

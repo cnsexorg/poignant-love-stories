@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Genesis 35:16–20, King James Version, Wikisource",
       "url": "https://en.wikisource.org/wiki/Bible_(KJV)/Genesis#35",
-      "note": "拉结在以法他路旁生产、难产而死、葬于伯利恒路旁并立柱一节，依《创世记》；便俄尼/便雅悯命名亦见此章。"
+      "note": "拉结在以法他路旁生产、难产而死、葬于伯利恒路旁并立柱一节，依《创世记》；便俄尼/便雅悯命名亦见此章。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "myth",
       "primary": true,
       "citation": "Jeremiah 31:15, King James Version, Wikisource",
       "url": "https://en.wikisource.org/wiki/Bible_(KJV)/Jeremiah#31",
-      "note": "拉玛哭声、拉结为儿女痛哭不肯受安慰一节，依《耶利米书》三十一章；本文将其读作被掳流亡语境下的哀歌。"
+      "note": "拉玛哭声、拉结为儿女痛哭不肯受安慰一节，依《耶利米书》三十一章；本文将其读作被掳流亡语境下的哀歌。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "myth",
       "primary": false,
       "citation": "Fragment of Tomb Cover, 1100s–1200s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1954.780",
-      "note": "中东地区墓盖残片，石刻纹样；用于路旁坟冢的物质传统，不充当拉结墓实物。"
+      "note": "中东地区墓盖残片，石刻纹样；用于路旁坟冢的物质传统，不充当拉结墓实物。",
+      "note_en": "Secondary myth scholarship used for context and comparison."
     }
   ],
   "image_ids": [

@@ -26,21 +26,24 @@
       "primary": true,
       "citation": "The Tale of the Heike, English translation excerpt (Genpei War narrative tradition)",
       "url": "https://www.britannica.com/topic/The-Tale-of-the-Heike",
-      "note": "平家物语口传军记物语的英译文本记录；平家船队、海战与人物名号依物语传统核对。"
+      "note": "平家物语口传军记物语的英译文本记录；平家船队、海战与人物名号依物语传统核对。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "John Wallace, The Tale of Heike: chapter index, Stanford community site",
       "url": "http://www.sonic.net/~tabine/heike081003/Heike_mainpage.html",
-      "note": "物语十二卷及《灌顶卷》分章梗概索引，用于核对坛之浦段落与建礼门院大原出家的章节位置。"
+      "note": "物语十二卷及《灌顶卷》分章梗概索引，用于核对坛之浦段落与建礼门院大原出家的章节位置。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Between the Court and the Battlefield: Samurai Women in the Tale of the Heike, Core Open Access PDF",
       "url": "https://core.ac.uk/download/231180735.pdf",
-      "note": "学术论文，核对二位尼携安德天皇投海、德子被救、大原寂光院及后白河法皇入山探望等记载。"
+      "note": "学术论文，核对二位尼携安德天皇投海、德子被救、大原寂光院及后白河法皇入山探望等记载。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

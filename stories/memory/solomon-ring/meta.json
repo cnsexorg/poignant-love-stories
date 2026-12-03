@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "1 Kings, King James Version, Wikisource",
       "url": "https://en.wikisource.org/wiki/Bible_(King_James)/1_Kings",
-      "note": "所罗门求智慧、断案、建造圣殿的经文轮廓依此卷；经文中没有戒指，本篇戒指情节属后世传说层，已在正文以“传说里”标出。"
+      "note": "所罗门求智慧、断案、建造圣殿的经文轮廓依此卷；经文中没有戒指，本篇戒指情节属后世传说层，已在正文以“传说里”标出。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "myth",
       "primary": true,
       "citation": "Babylonian Talmud, Gittin 68a, Sefaria",
       "url": "https://www.sefaria.org/Gittin.68a?lang=en",
-      "note": "所罗门以指环役使精灵、封镇邪灵的犹太教传说层依据；盗戒、鱼腹寻回一节在犹太教与伊斯兰民间传讲中流布，属同母题的后世变体。"
+      "note": "所罗门以指环役使精灵、封镇邪灵的犹太教传说层依据；盗戒、鱼腹寻回一节在犹太教与伊斯兰民间传讲中流布，属同母题的后世变体。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, Solomon",
       "url": "https://www.britannica.com/biography/Solomon-king-of-Israel",
-      "note": "所罗门王的历史与传说归属、年代与都城背景，用于核对轮廓；戒指故事为神话传说，不作文史定论。"
+      "note": "所罗门王的历史与传说归属、年代与都城背景，用于核对轮廓；戒指故事为神话传说，不作文史定论。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Finger Ring with Figure of Frog, 1353–1337 BCE, Cleveland Museum of Art (97012)",
       "url": "https://clevelandart.org/art/1916.658",
-      "note": "古埃及金戒指器物参照；藏品年代与题材早于且异于本篇，仅作指环形制对照，不附会为所罗门之戒。"
+      "note": "古埃及金戒指器物参照；藏品年代与题材早于且异于本篇，仅作指环形制对照，不附会为所罗门之戒。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

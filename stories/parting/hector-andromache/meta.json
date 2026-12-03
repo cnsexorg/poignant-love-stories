@@ -26,35 +26,40 @@
       "primary": true,
       "citation": "Homer, Iliad, Book 6, translated by Samuel Butler, Internet Classics Archive",
       "url": "https://classics.mit.edu/Homer/iliad.6.vi.html",
-      "note": "赫克托耳回城、斯开亚门与安德洛玛刻相遇、阿斯提阿那克斯被盔甲吓哭、赫克托耳祈祷与安德洛玛刻返家的主要文本依据。"
+      "note": "赫克托耳回城、斯开亚门与安德洛玛刻相遇、阿斯提阿那克斯被盔甲吓哭、赫克托耳祈祷与安德洛玛刻返家的主要文本依据。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Hector', Greek mythology",
       "url": "https://www.britannica.com/topic/Hector-Greek-mythology",
-      "note": "确认赫克托耳为普里阿摩斯与赫卡柏之子、安德洛玛刻之夫、特洛伊主将，并概述其死亡与葬礼。"
+      "note": "确认赫克托耳为普里阿摩斯与赫卡柏之子、安德洛玛刻之夫、特洛伊主将，并概述其死亡与葬礼。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Benjamin West, Hector taking leave of Andromache: the Fright of Astyanax, 1766, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/340717",
-      "note": "十八世纪图像，表现赫克托耳告别、安德洛玛刻与受惊的幼子；用于视觉传统，不当作古代现场。"
+      "note": "十八世纪图像，表现赫克托耳告别、安德洛玛刻与受惊的幼子；用于视觉传统，不当作古代现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Pasquier Grenier of Tournai, Andromache and Priam Urging Hector Not to Go to War, ca. 1470–90, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/467680",
-      "note": "十五世纪挂毯，表现安德洛玛刻与普里阿摩斯劝阻赫克托耳出战。"
+      "note": "十五世纪挂毯，表现安德洛玛刻与普里阿摩斯劝阻赫克托耳出战。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Giovanni Maria Benzoni, Hector lying on his funeral pyre, 19th century, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/209062",
-      "note": "十九世纪大理石浮雕，表现赫克托耳火葬与安德洛玛刻哀悼；用于葬礼场景的后世接受。"
+      "note": "十九世纪大理石浮雕，表现赫克托耳火葬与安德洛玛刻哀悼；用于葬礼场景的后世接受。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

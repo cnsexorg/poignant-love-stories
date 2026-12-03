@@ -26,42 +26,48 @@
       "primary": true,
       "citation": "Igor de Rachewiltz and Li Narangoa, trans., Joro's Youth: The First Part of the Mongolian Epic of Geser Khan (ANU Press, 2017), Chapter One",
       "url": "https://press.anu.edu.au/publications/joros-youth",
-      "note": "据 1716 年北京蒙古文刻本译出的第一章；约罗的出生、罗格莫的射箭与摔跤招亲、绿松石与羊肋条、赛马等情节依此本。译文为本站编辑性重述，不是逐行翻译。"
+      "note": "据 1716 年北京蒙古文刻本译出的第一章；约罗的出生、罗格莫的射箭与摔跤招亲、绿松石与羊肋条、赛马等情节依此本。译文为本站编辑性重述，不是逐行翻译。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "UNESCO Intangible Cultural Heritage, 'Gesar epic tradition' (Nomination 00204, inscribed 2009)",
       "url": "https://ich.unesco.org/en/RL/gesar-epic-tradition-00204",
-      "note": "藏、蒙、土族社区的活态史诗；用于核对演唱方式、社区场景与‘串珠’结构。该页附有社区同意书与申报材料。"
+      "note": "藏、蒙、土族社区的活态史诗；用于核对演唱方式、社区场景与‘串珠’结构。该页附有社区同意书与申报材料。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "China Intangible Cultural Heritage Network, 'Gesar (Geser)'",
       "url": "https://www.ihchina.cn/gesaer.html",
-      "note": "中国非遗网的项目页，列出西藏、内蒙古、青海、甘肃、四川、云南、新疆的社区与传承人；用于核对活态传承与保护实践。"
+      "note": "中国非遗网的项目页，列出西藏、内蒙古、青海、甘肃、四川、云南、新疆的社区与传承人；用于核对活态传承与保护实践。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Xinhua, 'Plateau village preserves oral tradition of Tibetan epic', 2 April 2019",
       "url": "http://www.xinhuanet.com/english/2019-04/02/c_137944080.htm",
-      "note": "青海果洛州 Durbud 村的田野报道：牧民在家中唱史诗、冬季教孩子、赛马与节庆演唱；用于说明当代社区实践，不把报道当作史诗文本。"
+      "note": "青海果洛州 Durbud 村的田野报道：牧民在家中唱史诗、冬季教孩子、赛马与节庆演唱；用于说明当代社区实践，不把报道当作史诗文本。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Horse (1955.295), Tang dynasty",
       "url": "https://clevelandart.org/art/1955.295",
-      "note": "唐三彩马，作为欧亚草原马匹与赛马文化的物质参照；不是《格斯尔》插图，也不证明故事现场。"
+      "note": "唐三彩马，作为欧亚草原马匹与赛马文化的物质参照；不是《格斯尔》插图，也不证明故事现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Green Tara (1970.156), Central Tibet, c. 1260s",
       "url": "https://clevelandart.org/art/1970.156",
-      "note": "中部西藏绿度母唐卡，作为藏传佛教视觉语境；与约罗的故事无直接叙事对应。"
+      "note": "中部西藏绿度母唐卡，作为藏传佛教视觉语境；与约罗的故事无直接叙事对应。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

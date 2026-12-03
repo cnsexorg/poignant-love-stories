@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "梁祝传说（第一批国家级非物质文化遗产名录），中国非物质文化遗产网",
       "url": "https://www.ihchina.cn/project_details/12187/",
-      "note": "官方非遗条目：梁祝传说自晋代形成，流传于宁波、上虞、杭州、宜兴、济宁、汝南等地；本文地方分野与同冢口传内核依此条目，不把戏曲化蝶当作早期记载。"
+      "note": "官方非遗条目：梁祝传说自晋代形成，流传于宁波、上虞、杭州、宜兴、济宁、汝南等地；本文地方分野与同冢口传内核依此条目，不把戏曲化蝶当作早期记载。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "绍兴文理学院越文化研究院《从梁祝文本到梁祝产业的思考》",
       "url": "https://ywh.usx.edu.cn/info/1031/2155.htm",
-      "note": "列出《十道四蕃志》《宣室志》《乾道四明图经》《义忠王庙记》《钱塘遗事》《识小录》等记载先后；本文纸面层累次序与各书所记细节依此核对。"
+      "note": "列出《十道四蕃志》《宣室志》《乾道四明图经》《义忠王庙记》《钱塘遗事》《识小录》等记载先后；本文纸面层累次序与各书所记细节依此核对。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "中国作家网《寻找祝英台》",
       "url": "https://www.chinawriter.com.cn/n1/2023/0509/c442005-32681557.html",
-      "note": "引《乾道四明图经》义妇冢条目与《十道四蕃志》同冢引文；核对鄞县西十里位置、接待院庙基及早期记载阙文。"
+      "note": "引《乾道四明图经》义妇冢条目与《十道四蕃志》同冢引文；核对鄞县西十里位置、接待院庙基及早期记载阙文。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Lily and Butterflies, Cleveland Museum of Art (145907)",
       "url": "https://clevelandart.org/art/1971.132",
-      "note": "元代蝴蝶花卉立轴，作为坟前橘蝶意象的同圈绘画参照；画作不充当梁祝人物现场。"
+      "note": "元代蝴蝶花卉立轴，作为坟前橘蝶意象的同圈绘画参照；画作不充当梁祝人物现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

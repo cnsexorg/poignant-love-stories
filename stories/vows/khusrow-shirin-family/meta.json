@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Nizami Ganjavi, Khosrow and Shirin, tr. Dick Davis, Penguin Classics (Penguin Random House record)",
       "url": "http://prh.com/books/768485/khosrow-and-shirin-by-nezami-ganjavi-translated-with-an-introduction-and-notes-by-dick-davis/",
-      "note": "尼扎米叙事诗译本记录：库斯洛、希琳与王子希尔维耶一线的诗中情节；本文父王衰病、王子继位、弑父与墓前终结等均依诗中记述，不与史料混同。"
+      "note": "尼扎米叙事诗译本记录：库斯洛、希琳与王子希尔维耶一线的诗中情节；本文父王衰病、王子继位、弑父与墓前终结等均依诗中记述，不与史料混同。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Smarthistory, \"Khusraw Discovers Shirin Bathing\"",
       "url": "https://smarthistory.org/khusraw-discovers-shirin-bathing/",
-      "note": "对尼扎米《胡斯陆与席琳》波斯抄本插图与人物背景的艺术史解读；用于核对人物名、波斯宫廷语境与诗画传统。"
+      "note": "对尼扎米《胡斯陆与席琳》波斯抄本插图与人物背景的艺术史解读；用于核对人物名、波斯宫廷语境与诗画传统。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Kay Kaus Luhrasp on his Throne, Shahnama folio, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1962.24",
-      "note": "波斯王座题材细密画，作为宫廷父子、王座与仪仗日常的器物参照；画面人物为《王书》另一故事，不绘库斯洛一家。"
+      "note": "波斯王座题材细密画，作为宫廷父子、王座与仪仗日常的器物参照；画面人物为《王书》另一故事，不绘库斯洛一家。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "Murasaki Shikibu, The Tale of Genji, 'Yugao' chapter, summary and embedded funeral waka (Helen McCullough translation), Willamette University",
       "url": "https://people.willamette.edu/~rloftus/yugao.html",
-      "note": "夕颜卷情节依据：五条篱边摘花、女子扇面题诗、惟光探访、八月十五夜迁入荒宅、六条御息所生魂、夕颜惊逝、惟光料理葬礼；葬礼和歌日文原句与 McCullough 英译依此页核对。"
+      "note": "夕颜卷情节依据：五条篱边摘花、女子扇面题诗、惟光探访、八月十五夜迁入荒宅、六条御息所生魂、夕颜惊逝、惟光料理葬礼；葬礼和歌日文原句与 McCullough 英译依此页核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Columbia University, Asia for Educators: The Tale of Genji, Plot Outline and Analysis of 'Yûgao'",
       "url": "http://www.columbia.edu/itc/eacp/japanworks/special/japan_600ce_genji.htm",
-      "note": "核对平安朝身份等级、隔屏赠诗的交往习俗、源氏十七岁、夕颜地位低微、六条御息所灵体争议等背景；不把学界推测写成小说明文。"
+      "note": "核对平安朝身份等级、隔屏赠诗的交往习俗、源氏十七岁、夕颜地位低微、六条御息所灵体争议等背景；不把学界推测写成小说明文。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Scenes from the Tale of Genji, six-panel folding screen, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2024.160",
-      "note": "《源氏物语》场景屏风画，平安京屋舍与人物群像，作为物语卷章的同文化视觉参照。"
+      "note": "《源氏物语》场景屏风画，平安京屋舍与人物群像，作为物语卷章的同文化视觉参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Album of Illustrations for the Tale of Genji, 1600s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1961.202",
-      "note": "源氏物语绘卷册页，室内女房与屏风场景，用于平安贵族内室氛围参照；不绘夕颜本人。"
+      "note": "源氏物语绘卷册页，室内女房与屏风场景，用于平安贵族内室氛围参照；不绘夕颜本人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Letter Box, 1700s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1972.165",
-      "note": "黑漆描金书信匣，对应物语中扇面赠诗、书札往来的器物传统；日本近代工艺，不作年代同期物证。"
+      "note": "黑漆描金书信匣，对应物语中扇面赠诗、书札往来的器物传统；日本近代工艺，不作年代同期物证。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

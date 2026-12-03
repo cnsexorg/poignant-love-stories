@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Bhāsa, Svapnavāsavadattam (The Dream of Vasavadatta), M. R. Kale & L. S. Bhandare edition with Sanskrit commentary and English translation, Motilal Banarsidass",
       "url": "https://www.motilalbanarsidass.com/products/svapnavasavadatta-of-bhasa-edited-with-a-short-sanskrit-commentary-english-translation-and-critical-notes",
-      "note": "剧本人物：犊子王优陀衍那、阿般提王女婆苏婆达多、大臣约甘达拉衍那；林火失散、梦境重逢的剧作框架依此本核对。"
+      "note": "剧本人物：犊子王优陀衍那、阿般提王女婆苏婆达多、大臣约甘达拉衍那；林火失散、梦境重逢的剧作框架依此本核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Svapnavasavadattam, DBpedia entry on the Sanskrit play by Bhāsa",
       "url": "https://dbpedia.org/page/Svapnavasavadattam",
-      "note": "核对剧作年代、六卷结构与优陀衍那—婆苏婆达多故事归属，作为文本背景参照。"
+      "note": "核对剧作年代、六卷结构与优陀衍那—婆苏婆达多故事归属，作为文本背景参照。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "The Elephant of Maharana Jai Singh of Mewar Catches a Horse by the Tail, c. 1680, Cleveland Museum of Art (314442)",
       "url": "https://clevelandart.org/art/2018.137",
-      "note": "印度宫廷绘画中的马与象，作本篇夜逃坐骑与巡夜象队的同文化圈器物参照；画面绘拉杰普特题材，不绘剧中人物。"
+      "note": "印度宫廷绘画中的马与象，作本篇夜逃坐骑与巡夜象队的同文化圈器物参照；画面绘拉杰普特题材，不绘剧中人物。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

@@ -26,28 +26,32 @@
       "primary": true,
       "citation": "Apuleius, Metamorphoses (The Golden Ass), Book IV.28–VI.24, Cupid and Psyche",
       "url": "https://faculty.georgetown.edu/jod/apuleius/cupid.html",
-      "note": "普绪刻被弃山顶、风送入宫、夜间隐面丈夫、灯油烫伤丘比特、维纳斯三项苦役、冥界盒子与朱庇特赐婚的叙事依此拉丁原文。"
+      "note": "普绪刻被弃山顶、风送入宫、夜间隐面丈夫、灯油烫伤丘比特、维纳斯三项苦役、冥界盒子与朱庇特赐婚的叙事依此拉丁原文。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "myth",
       "primary": false,
       "citation": "Apuleius, Metamorphoses, Loeb Classical Library reader",
       "url": "https://www.loebclassics.com/view/apuleius-metamorphoses/1989/pb_LCL044.289.xml?readMode=reader",
-      "note": "对照第六卷丘比特寻回普绪刻、朱庇特赐不死饮酿与成婚一场的英译。"
+      "note": "对照第六卷丘比特寻回普绪刻、朱庇特赐不死饮酿与成婚一场的英译。",
+      "note_en": "Secondary myth scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Psyche Throwing Herself into the River, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1981.90",
-      "note": "以普绪刻形象为主题的藏品，用作她在山野漂泊段落的图像参照。"
+      "note": "以普绪刻形象为主题的藏品，用作她在山野漂泊段落的图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Aphrodite, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1927.489",
-      "note": "维纳斯神像，对应故事中司爱女神的角色。"
+      "note": "维纳斯神像，对应故事中司爱女神的角色。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

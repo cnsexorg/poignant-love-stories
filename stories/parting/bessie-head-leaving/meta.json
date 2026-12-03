@@ -25,28 +25,32 @@
       "primary": true,
       "citation": "Botswana Writers' Association, \"Bessie Amelia Emery Head\" author bio",
       "url": "https://botswanawriters.org/writers/head.php",
-      "note": "核对 1937 年生于彼得马里茨堡、德班教师训练、开普敦记者生涯、1964 年迁居博茨瓦纳、1986 年卒于塞罗韦；书信档案藏于塞罗韦卡马三世纪念博物馆（Bessie Head Papers）。"
+      "note": "核对 1937 年生于彼得马里茨堡、德班教师训练、开普敦记者生涯、1964 年迁居博茨瓦纳、1986 年卒于塞罗韦；书信档案藏于塞罗韦卡马三世纪念博物馆（Bessie Head Papers）。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": true,
       "citation": "South African History Online, \"Bessie Amelia Head\" 传主生平条目",
       "url": "https://sahistory.org.za/people/bessie-amelia-head",
-      "note": "核对 1937 年生于彼得马里茨堡、德班教会学校受训、开普敦与约翰内斯堡报人生涯、1964 年凭离境许可赴博茨瓦纳塞罗韦任教、1979 年入籍、1986 年卒于塞罗韦；与博茨瓦纳作家协会条目互证。"
+      "note": "核对 1937 年生于彼得马里茨堡、德班教会学校受训、开普敦与约翰内斯堡报人生涯、1964 年凭离境许可赴博茨瓦纳塞罗韦任教、1979 年入籍、1986 年卒于塞罗韦；与博茨瓦纳作家协会条目互证。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Pot, 1900s",
       "url": "https://clevelandart.org/art/1999.192",
-      "note": "配图来源与 CC0 授权；南部非洲陶容器器物参照，非传主遗物。"
+      "note": "配图来源与 CC0 授权；南部非洲陶容器器物参照，非传主遗物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Blanket or Cover (Kaasa), c.1930s or earlier",
       "url": "https://clevelandart.org/art/2024.72",
-      "note": "配图来源与 CC0 授权；非洲羊毛染织物参照，非传主遗物。"
+      "note": "配图来源与 CC0 授权；非洲羊毛染织物参照，非传主遗物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

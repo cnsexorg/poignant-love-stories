@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "William Shakespeare, The Merchant of Venice, Project Gutenberg eBook #1515",
       "url": "https://www.gutenberg.org/ebooks/1515",
-      "note": "戏剧原文：鲍西娅父亲遗嘱三匣选婿、金/银/铅三句铭文、摩洛哥选金得愚人头像、阿拉贡选银得傻子画像、巴萨尼奥选铅得画像与题辞、宣誓保密各节依此核对；三段铭文译文对照原剧。"
+      "note": "戏剧原文：鲍西娅父亲遗嘱三匣选婿、金/银/铅三句铭文、摩洛哥选金得愚人头像、阿拉贡选银得傻子画像、巴萨尼奥选铅得画像与题辞、宣誓保密各节依此核对；三段铭文译文对照原剧。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "University of Pennsylvania Libraries, Online Books Page: The Merchant of Venice, lookup olbp28213",
       "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupid?key=olbp28213",
-      "note": "大学图书馆书目著录，用于核对剧名、出版年份（1600 四开本）与流传版本；不把后世舞台改编当作原剧情节。"
+      "note": "大学图书馆书目著录，用于核对剧名、出版年份（1600 四开本）与流传版本；不把后世舞台改编当作原剧情节。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Boncompagni-Ludovisi-Ottoboni Marriage Casket, c. 1610, Cleveland Museum of Art (147991)",
       "url": "https://clevelandart.org/art/1974.86",
-      "note": "欧洲十七世纪婚礼嫁妆匣实物，作为匣子定亲这一形制的视觉参照；画面并非《威尼斯商人》场景。"
+      "note": "欧洲十七世纪婚礼嫁妆匣实物，作为匣子定亲这一形制的视觉参照；画面并非《威尼斯商人》场景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "The Book of the Thousand Nights and One Night, trans. Richard Burton, 'The Tale of King Yunan and the Sage Duban'",
       "url": "https://www.fulltextarchive.com/book/The-Book-Of-The-Thousand-Nights-And-One/",
-      "note": "故事的一手文本：国王患癣、杜班以槌球发汗治愈、权臣进谗判斩、毒书翻页与头颅诵诗等情节与物件依此核对。"
+      "note": "故事的一手文本：国王患癣、杜班以槌球发汗治愈、权臣进谗判斩、毒书翻页与头颅诵诗等情节与物件依此核对。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'The Arabian Nights'",
       "url": "https://www.britannica.com/topic/Arabian-Nights",
-      "note": "核对《一千零一夜》故事集的口传背景、叙事传统与这类君王—医师—谗臣母题在阿拉伯民间故事中的位置。"
+      "note": "核对《一千零一夜》故事集的口传背景、叙事传统与这类君王—医师—谗臣母题在阿拉伯民间故事中的位置。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Portrait of Nushirwan the Just (verso) from a Shahnama of Firdausi, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1959.330.b",
-      "note": "波斯君王画像与王者书卷传统，用于国王在殿中议事、翻阅医书段落的图像参照。"
+      "note": "波斯君王画像与王者书卷传统，用于国王在殿中议事、翻阅医书段落的图像参照。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Fragment with Equestrian Falconer King, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1971.23",
-      "note": "骑马王室残片，对应国王上马持槌、在场地奔走发汗的段落参照。"
+      "note": "骑马王室残片，对应国王上马持槌、在场地奔走发汗的段落参照。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Ram-Head Drinking Vessel, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1963.479",
-      "note": "波斯地区金属饮器，用于宫中陈设与宴饮环境的器物参照。"
+      "note": "波斯地区金属饮器，用于宫中陈设与宴饮环境的器物参照。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     }
   ],
   "image_ids": [

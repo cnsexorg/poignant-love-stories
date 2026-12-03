@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "Ovid, Heroides XV, Sappho to Phaon, English translation, Theoi Classical Texts Library",
       "url": "https://www.theoi.com/Text/OvidHeroides3.html",
-      "note": "托名萨福致法翁书信全文依此译本核对：西西里远行、火喻、旧日女子、回忆亲吻、无心修饰、林间空地、水仙指引琉卡斯崖、求归与信末两难；该封书信作者归属历来有争议，正文已标明为后世拟作。"
+      "note": "托名萨福致法翁书信全文依此译本核对：西西里远行、火喻、旧日女子、回忆亲吻、无心修饰、林间空地、水仙指引琉卡斯崖、求归与信末两难；该封书信作者归属历来有争议，正文已标明为后世拟作。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Sappho'",
       "url": "https://www.britannica.com/biography/Sappho-Greek-poet",
-      "note": "核对萨福生平年代、莱斯博斯背景、存诗残卷状况；为情跳崖一说标注为后世流传、未必可信的传说，不写入她本人诗作。"
+      "note": "核对萨福生平年代、莱斯博斯背景、存诗残卷状况；为情跳崖一说标注为后世流传、未必可信的传说，不写入她本人诗作。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Head of a Woman, 300–200 BCE, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1916.831",
-      "note": "希腊化时期女性大理石头像，与萨福所处爱琴海女性形象同文化圈；雕像不绘萨福本人。"
+      "note": "希腊化时期女性大理石头像，与萨福所处爱琴海女性形象同文化圈；雕像不绘萨福本人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Red-Figure Kylix: Dionysos and Satyr, c. 480 BCE, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1915.718",
-      "note": "古典初期希腊红彩陶杯，酒会与神话人物场景，作为萨福时代爱琴海器物与饮宴文化参照。"
+      "note": "古典初期希腊红彩陶杯，酒会与神话人物场景，作为萨福时代爱琴海器物与饮宴文化参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Phiale (Libation Dish), 500–400 BCE, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1980.296",
-      "note": "青铜奠酒盘，公元前五世纪希腊祭祀用器，作为同年代古希腊日常与礼仪器物参照。"
+      "note": "青铜奠酒盘，公元前五世纪希腊祭祀用器，作为同年代古希腊日常与礼仪器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

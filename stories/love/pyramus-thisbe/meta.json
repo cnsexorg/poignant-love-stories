@@ -26,35 +26,40 @@
       "primary": true,
       "citation": "Ovid, Metamorphoses, Book IV, 'Pyramus and Thisbe', translated by Sir Samuel Garth et al., Internet Classics Archive",
       "url": "https://classics.mit.edu/Ovid/metam.4.fourth.html",
-      "note": "墙缝传声、尼努斯墓约会、母狮与面纱、桑葚变色与双双自尽的主要文本依据。"
+      "note": "墙缝传声、尼努斯墓约会、母狮与面纱、桑葚变色与双双自尽的主要文本依据。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Pyramus and Thisbe'",
       "url": "https://www.britannica.com/topic/Pyramus-and-Thisbe",
-      "note": "用于核对故事来源、后世改编与莎士比亚《仲夏夜之梦》中的戏中戏关系。"
+      "note": "用于核对故事来源、后世改编与莎士比亚《仲夏夜之梦》中的戏中戏关系。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Lucas van Leyden, Pyramus and Thisbe, 1514, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/360210",
-      "note": "十六世纪铜版画，表现提斯柏发现皮拉摩斯自尽；用于故事的关键瞬间。"
+      "note": "十六世纪铜版画，表现提斯柏发现皮拉摩斯自尽；用于故事的关键瞬间。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Anonymous, German, 17th century, Pyramus and Thisbe, ca. 1580, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/362765",
-      "note": "褐彩描白画，表现夜色中的提斯柏与倒地的皮拉摩斯。"
+      "note": "褐彩描白画，表现夜色中的提斯柏与倒地的皮拉摩斯。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Pont-aux-Choux, Pyramus and Thisbe, ca. 1755–65, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/200795",
-      "note": "彩陶组雕，表现提斯柏扶住濒死的皮拉摩斯；用于十八世纪物质文化中的接受。"
+      "note": "彩陶组雕，表现提斯柏扶住濒死的皮拉摩斯；用于十八世纪物质文化中的接受。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

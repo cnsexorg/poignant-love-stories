@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "杜甫《月夜》（天宝十五载，756），中国华文教育网诗词解读页",
       "url": "http://old.hwjyw.com/zhwh/traditional_culture/zgwx/classic_poems/dufu/200803/t20080312_13979.shtml",
-      "note": "诗题、八句原文与创作背景：杜甫被叛军所拘于长安，家眷在鄜州羌村；本文月夜独看、小儿女未解、香雾云鬟、清辉玉臂、虚幌双照等细节依此诗。"
+      "note": "诗题、八句原文与创作背景：杜甫被叛军所拘于长安，家眷在鄜州羌村；本文月夜独看、小儿女未解、香雾云鬟、清辉玉臂、虚幌双照等细节依此诗。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "汉典诗词，杜甫《月夜》，出处《全唐诗》卷二二四",
       "url": "https://sc.zdic.net/tang/0610/12/a9c652d3c02f51116319039a55b2821f.html",
-      "note": "核对诗作文本、篇目归属与鄜州（今陕西富县）地名；注释说明诗人身在长安、遥想闺中的写法。"
+      "note": "核对诗作文本、篇目归属与鄜州（今陕西富县）地名；注释说明诗人身在长安、遥想闺中的写法。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mountain Landscape in Moonlight, 1200s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1987.37",
-      "note": "宋元月夜山水挂轴，作为诗中月色与清光的视觉参照；画面本身不绘杜甫家中场景。"
+      "note": "宋元月夜山水挂轴，作为诗中月色与清光的视觉参照；画面本身不绘杜甫家中场景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

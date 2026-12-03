@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Homer, Iliad, Perseus Digital Library, Tufts University",
       "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0133",
-      "note": "史诗文本作为地名与山丘记忆的来源；本篇只写希萨利克这块地，不写战争经过与人物告别。"
+      "note": "史诗文本作为地名与山丘记忆的来源；本篇只写希萨利克这块地，不写战争经过与人物告别。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Heinrich Schliemann, Troy and Its Remains (London, 1875), Heidelberg University Library digitized facsimile",
       "url": "https://digi.ub.uni-heidelberg.de/diglit/schliemann1875a/0027?ui_lang=eng",
-      "note": "核对希萨利克发掘经过、长壕开挖与当地农人、村落的记述；发掘层位与年代争议以现代考古共识为准。"
+      "note": "核对希萨利克发掘经过、长壕开挖与当地农人、村落的记述；发掘层位与年代争议以现代考古共识为准。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Ruins in a Rocky Landscape, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1958.472",
-      "note": "欧洲废墟风景油画，作同文化圈图像参照；并非特洛伊遗址实景。"
+      "note": "欧洲废墟风景油画，作同文化圈图像参照；并非特洛伊遗址实景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Farm with Trees in a Hilly Landscape, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1997.37",
-      "note": "丘陵乡野素描，平原与坡地气氛参照。"
+      "note": "丘陵乡野素描，平原与坡地气氛参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

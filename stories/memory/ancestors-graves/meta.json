@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Kings College London, repository thesis: women's roles in burial rituals among the Yoruba of Ile-Ife, southwestern Nigeria (field record of lineage compound graves, Baale, Loogun and isogan guilds)",
       "url": "https://kclpure.kcl.ac.uk/ws/portalfiles/portal/2933262/244106.pdf",
-      "note": "伊费父系宅院葬俗、院主主持、十七至五十岁男子葬事轮值、女眷分派丧饭等田野记录；本篇具体地点落到伊费老城一座家族宅院，传说细节已在正文标明。"
+      "note": "伊费父系宅院葬俗、院主主持、十七至五十岁男子葬事轮值、女眷分派丧饭等田野记录；本篇具体地点落到伊费老城一座家族宅院，传说细节已在正文标明。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "ACJOL, Burial Rituals among the Yoruba: A Case Study of Ogbomoso (compound burials, grave offerings, seventh-day observance)",
       "url": "https://acjol.com/paper/4064.pdf",
-      "note": "交叉核对宅院墙根葬坟、坟前献祭、丧宴数日与周期性供奉等习俗。"
+      "note": "交叉核对宅院墙根葬坟、坟前献祭、丧宴数日与周期性供奉等习俗。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mask, wan-balinga, Bwami society, Lega people, Democratic Republic of the Congo, Cleveland Museum of Art (171268)",
       "url": "https://clevelandart.org/art/2014.1",
-      "note": "配图为中非部族面具，作祖先祭祀语境参照；图片池内无伊费宅院墓葬实景藏品。"
+      "note": "配图为中非部族面具，作祖先祭祀语境参照；图片池内无伊费宅院墓葬实景藏品。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

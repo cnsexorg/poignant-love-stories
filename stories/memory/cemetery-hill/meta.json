@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Duxbury Historical Society, Vermont: Crossett Hill Cemetery survey record, Duxbury, Washington County, Vermont, June 1, 2004",
       "url": "https://duxburyvt.com/download/doc020818.pdf",
-      "note": "本篇落到具体一处：克罗塞特家族墓地，十九座有记录墓葬（1853–1895），干砌片石墙、白松、德文路与海斯路之间坡地；地名、年份、家族与地貌依该墓地记录。"
+      "note": "本篇落到具体一处：克罗塞特家族墓地，十九座有记录墓葬（1853–1895），干砌片石墙、白松、德文路与海斯路之间坡地；地名、年份、家族与地貌依该墓地记录。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Library of Congress, inscriptions from New England burying grounds, transcribed text",
       "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/inscriptionsfrom00alle/inscriptionsfrom00alle.text.txt",
-      "note": "交叉核对新英格兰乡村墓地碑刻体例：花岗岩碑、名字与生卒年月、碑石风化与地衣附着等常见情况。"
+      "note": "交叉核对新英格兰乡村墓地碑刻体例：花岗岩碑、名字与生卒年月、碑石风化与地衣附着等常见情况。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Our Hill from Dumstown, Ohio, 1873, etching, Cleveland Museum of Art (103972)",
       "url": "https://clevelandart.org/art/1922.158",
-      "note": "配图为十九世纪北美乡野坡地题材版画，作山地墓地语境参照；非克罗塞特墓地实景。"
+      "note": "配图为十九世纪北美乡野坡地题材版画，作山地墓地语境参照；非克罗塞特墓地实景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

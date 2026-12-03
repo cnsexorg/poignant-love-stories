@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "George Washington's Last Will and Testament, July 9, 1799 (handwritten transcript), George Washington's Mount Vernon, Primary Source Collections",
       "url": "https://www.mountvernon.org/education/primary-source-collections/primary-source-collections/article/george-washingtons-last-will-and-testament-july-9-1799",
-      "note": "遗嘱正文：债务清偿、受遗赠人份额、William Lee 自由与年金、名下仆从释放与扶助条款；本文条目与署名形制的直接依据。"
+      "note": "遗嘱正文：债务清偿、受遗赠人份额、William Lee 自由与年金、名下仆从释放与扶助条款；本文条目与署名形制的直接依据。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "George Washington's Will, Digital Encyclopedia, George Washington's Mount Vernon",
       "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/george-washington-s-will/",
-      "note": "认证经过、Martha 1800 年 12 月签署解放文书、1801 年元旦生效；与遗嘱正文互证。"
+      "note": "认证经过、Martha 1800 年 12 月签署解放文书、1801 年元旦生效；与遗嘱正文互证。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Portrait of George Washington, Cleveland Museum of Art (124816)",
       "url": "https://clevelandart.org/art/1946.295",
-      "note": "华盛顿肖像同文化圈图像参照；不对应遗嘱签署现场。"
+      "note": "华盛顿肖像同文化圈图像参照；不对应遗嘱签署现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

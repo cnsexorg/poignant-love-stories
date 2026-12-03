@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "《杨绛：集戏剧家、散文家与小说家于一身》，中国作家网",
       "url": "http://www.chinawriter.com.cn/n1/2026/0624/c404091-40746110.html",
-      "note": "记录杨绛生平（1911–2016）、与钱锺书婚姻、女儿钱瑗，以及2003年散文集《我们仨》出版与译介；本文婚姻、牛津读书、一家三口与回忆录成书的骨架依此核对。"
+      "note": "记录杨绛生平（1911–2016）、与钱锺书婚姻、女儿钱瑗，以及2003年散文集《我们仨》出版与译介；本文婚姻、牛津读书、一家三口与回忆录成书的骨架依此核对。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Painting of Three Horses and Four Grooms, Yuan dynasty handscroll, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1960.181",
-      "note": "中国长篇手卷人马题材绘画，作为家中长物、书卷相伴这一日常意象的参照；画面本身不绘钱氏一家。"
+      "note": "中国长篇手卷人马题材绘画，作为家中长物、书卷相伴这一日常意象的参照；画面本身不绘钱氏一家。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Chest for Storing Garments, lacquer and wood, 1400s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1975.10",
-      "note": "储物衣箱，作为迁徙装箱、旧物留存这一动作的器物参照；器物年代与故事年代不同，仅作家用箱具意象。"
+      "note": "储物衣箱，作为迁徙装箱、旧物留存这一动作的器物参照；器物年代与故事年代不同，仅作家用箱具意象。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "人民网文化频道，《105岁杨绛仙逝：这一次“我们仨”重聚不分离》（2016-05-26）",
       "url": "http://culture.people.com.cn/n1/2016/0526/c22219-28380223.html",
-      "note": "权威报刊讣闻与生平大事年表：核对一九三七年钱瑗生于牛津、一九九七年钱瑗去世、一九九八年钱钟书去世、二〇〇三年九十余岁的杨绛出版散文集《我们仨》等节点。"
+      "note": "权威报刊讣闻与生平大事年表：核对一九三七年钱瑗生于牛津、一九九七年钱瑗去世、一九九八年钱钟书去世、二〇〇三年九十余岁的杨绛出版散文集《我们仨》等节点。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

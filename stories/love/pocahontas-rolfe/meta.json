@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "John Rolfe to Sir Thomas Dale, 1614, transcribed letter, Encyclopedia Virginia",
       "url": "https://encyclopediavirginia.org/entries/letter-from-john-rolfe-to-sir-thomas-dale-1614",
-      "note": "罗尔菲在信中权衡迎娶丽贝卡（波卡洪塔斯）的动机：荣耀上帝、引导未信者、维护殖民地体面，以及自身尚未预备好的情意；婚事时间（1614 年 4 月）、婚礼与后续赴英等史实，参引弗吉尼亚殖民记载；她本人的意愿无文字留存，正文不替她补写。"
+      "note": "罗尔菲在信中权衡迎娶丽贝卡（波卡洪塔斯）的动机：荣耀上帝、引导未信者、维护殖民地体面，以及自身尚未预备好的情意；婚事时间（1614 年 4 月）、婚礼与后续赴英等史实，参引弗吉尼亚殖民记载；她本人的意愿无文字留存，正文不替她补写。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), Library of Congress reproduction",
       "url": "https://www.loc.gov/resource/lhbcb.02778/",
-      "note": "同期殖民者记述，核对詹姆斯敦、亨利科定居点与联盟交涉背景；不把后世戏剧化改编当作原始记录。"
+      "note": "同期殖民者记述，核对詹姆斯敦、亨利科定居点与联盟交涉背景；不把后世戏剧化改编当作原始记录。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Bandolier (Shoulder) Bag, Cleveland Museum of Art (151017)",
       "url": "https://clevelandart.org/art/1982.61",
-      "note": "北美原住民珠饰肩袋，作为东岸部落器用的文化参照；藏品年代晚于故事年代，非婚礼遗物。"
+      "note": "北美原住民珠饰肩袋，作为东岸部落器用的文化参照；藏品年代晚于故事年代，非婚礼遗物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

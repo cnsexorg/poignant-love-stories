@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "M. Hiskett, The Bayajida Legend in Hausa Folklore, Journal of African History (Cambridge Core)",
       "url": "https://core-cms.prod.aop.cambridge.org/core/journals/journal-of-african-history/article/abs/bayajida-legend-in-hausa-folklore/83DDB223DA13DEA791789B8A7970F390",
-      "note": "辑录并校勘豪萨口传中的巴吉达传说：博尔努与 Garun Gabas 的家室、Kusugu 井与 Sarki 蛇、道拉玛联姻、巴沃及七城世系，人物与谱系框架据此。"
+      "note": "辑录并校勘豪萨口传中的巴吉达传说：博尔努与 Garun Gabas 的家室、Kusugu 井与 Sarki 蛇、道拉玛联姻、巴沃及七城世系，人物与谱系框架据此。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Historical Nigeria, Bayajida and the Making of the Hausa States",
       "url": "https://historicalnigeria.com/bayajida-and-the-making-of-the-hausa-states/",
-      "note": "豪萨城邦起源传说的现代史述梳理，用于核对七城名号与地域背景；不把口传世系当作信史纪年。"
+      "note": "豪萨城邦起源传说的现代史述梳理，用于核对七城名号与地域背景；不把口传世系当作信史纪年。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Female Figure of a Pair (168759)",
       "url": "https://clevelandart.org/art/2010.459.2",
-      "note": "西非女性木雕立像，作道拉女王形象的地域参照；造像族群与年代均不直接对应传说人物。"
+      "note": "西非女性木雕立像，作道拉女王形象的地域参照；造像族群与年代均不直接对应传说人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Woman's Shawl or Head Covering (674614)",
       "url": "https://clevelandart.org/art/2024.73",
-      "note": "西非靛蓝染头巾织物，作当地女性服饰的材质参照；纹样不与故事挂钩。"
+      "note": "西非靛蓝染头巾织物，作当地女性服饰的材质参照；纹样不与故事挂钩。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

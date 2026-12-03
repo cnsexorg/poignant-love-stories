@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "Mirabai: life, works and attributed songs, The Conscious Library",
       "url": "https://theconsciouslibrary.com/en/masters/mirabai",
-      "note": "核对生平框架：迈尔塔罗陀氏族出身、嫁博杰·拉杰、自认嫁克里希纳、宫廷冷遇、传说德瓦尔卡隐身；页面同时标注约1498–1547年代存疑、存世抄本多晚于十八世纪、作品归属争议，正文据此区分史实与传说。"
+      "note": "核对生平框架：迈尔塔罗陀氏族出身、嫁博杰·拉杰、自认嫁克里希纳、宫廷冷遇、传说德瓦尔卡隐身；页面同时标注约1498–1547年代存疑、存世抄本多晚于十八世纪、作品归属争议，正文据此区分史实与传说。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mira Bai: A Study of Her Life and Devotion, Shodhganga thesis, ch. 4",
       "url": "https://shodhganga.inflibnet.ac.in/bitstream/10603/501208/8/08_chapter%204.pdf",
-      "note": "学术论文中关于婆家冷遇、拒拜家族女神、下毒与解救传说、在像前歌舞对话等情节的汇编；各本传记出入处正文未写成确定史实。"
+      "note": "学术论文中关于婆家冷遇、拒拜家族女神、下毒与解救传说、在像前歌舞对话等情节的汇编；各本传记出入处正文未写成确定史实。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Radha and Krishna meet in the forest during a storm, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2013.352",
-      "note": "印度拉达—克里希纳相会绘画，黑天林中相恋题材；作为米拉拜颂歌中克里希纳意象的同文化视觉参照，不绘米拉拜本人。"
+      "note": "印度拉达—克里希纳相会绘画，黑天林中相恋题材；作为米拉拜颂歌中克里希纳意象的同文化视觉参照，不绘米拉拜本人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Sakhi persuades Radha to meet Krishna, from a Gita Govinda of Jayadeva, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1989.334",
-      "note": "《牧童歌》插图，拉达与克里希纳的情诗传统，与米拉拜以柔爱之忆（madhurya bhava）颂神的诗体脉络同属印度虔爱传统。"
+      "note": "《牧童歌》插图，拉达与克里希纳的情诗传统，与米拉拜以柔爱之忆（madhurya bhava）颂神的诗体脉络同属印度虔爱传统。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Dohra (Song) Five: Bhairava Raga, Kitab-i Nauras, Bijapur, 1570–1627, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2013.330.b",
-      "note": "印度宫廷歌集彩绘手稿，乐调与歌辞并陈，作为虔敬短歌在印度音乐中流传的器物参照。"
+      "note": "印度宫廷歌集彩绘手稿，乐调与歌辞并陈，作为虔敬短歌在印度音乐中流传的器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

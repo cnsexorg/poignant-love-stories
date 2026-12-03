@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Mossi oral tradition: legend of Princess Yennenga, DBpedia legend record",
       "url": "https://dbpedia.org/page/Yennenga",
-      "note": "耶嫩加为达贡巴王纳巴·内德加之女、善骑射，与父争执后骑公马北走，遇猎人里亚莱，生子韦德拉奥果，为莫西人始祖；口传情节依此记录核对，传说细节正文以“传说里讲”标注。"
+      "note": "耶嫩加为达贡巴王纳巴·内德加之女、善骑射，与父争执后骑公马北走，遇猎人里亚莱，生子韦德拉奥果，为莫西人始祖；口传情节依此记录核对，传说细节正文以“传说里讲”标注。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Joseph Ki-Zerbo, The Oral Tradition as a Source of African History, Cambridge University Press",
       "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/669BFB1CC918E306AD31E11BA3F98EFA/S0392192100307386a.pdf/oral_tradition_as_a_source_of_african_history.pdf",
-      "note": "作为非洲口述传统与王国起源叙事的学术背景参照，用于区分传说层与可考史事；本篇不把神话人物当作信史人物处理。"
+      "note": "作为非洲口述传统与王国起源叙事的学术背景参照，用于区分传说层与可考史事；本篇不把神话人物当作信史人物处理。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Head of a Hobbyhorse (korèdugaso), late 1800s–early 1900s, wood and iron, Cleveland Museum of Art (115160)",
       "url": "https://clevelandart.org/art/1935.307",
-      "note": "西非木雕马首，作本篇坐骑与骑乘母题的同文化圈器物参照；雕刻不绘耶嫩加本人。"
+      "note": "西非木雕马首，作本篇坐骑与骑乘母题的同文化圈器物参照；雕刻不绘耶嫩加本人。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     }
   ],
   "image_ids": [

@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Encyclopaedia Britannica, \"Elisabeth, empress of Austria\"",
       "url": "https://www.britannica.com/biography/Elisabeth-empress-of-Austria",
-      "note": "承载生平的传记记录：婚姻、子女、1889 年梅耶林事件后着黑衣、退居宫廷之外常年旅行，以及 1898 年日内瓦遇刺。"
+      "note": "承载生平的传记记录：婚姻、子女、1889 年梅耶林事件后着黑衣、退居宫廷之外常年旅行，以及 1898 年日内瓦遇刺。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Empress Elisabeth of Austria, digitized biography, Library of Congress (gdcmassbookdig, elizabethempress00kc)",
       "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/elizabethempress00kc/elizabethempress00kc.text.txt",
-      "note": "digitized 传记全文交叉核对：鲁道夫死后黑衣、极少露面、常年旅行；国宴上一身黑衣照常含笑等细节。"
+      "note": "digitized 传记全文交叉核对：鲁道夫死后黑衣、极少露面、常年旅行；国宴上一身黑衣照常含笑等细节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Hermine Gallia, Gustav Klimt, Cleveland Museum of Art (146909)",
       "url": "https://clevelandart.org/art/1972.312",
-      "note": "十九世纪末欧洲贵妇正式肖像，作为黑衣皇后形象的同文化圈视觉参照；画中人并非伊丽莎白。"
+      "note": "十九世纪末欧洲贵妇正式肖像，作为黑衣皇后形象的同文化圈视觉参照；画中人并非伊丽莎白。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

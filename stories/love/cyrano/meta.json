@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Edmond Rostand, Cyrano de Bergerac, Act III, balcony scene (English translation, Monadnock Valley Press)",
       "url": "https://monadnock.net/rostand/cyrano1-act3.html",
-      "note": "阳台夜话、西拉诺藏于暗处代克里斯蒂安答话、罗克珊娜被词句打动、克里斯蒂安攀吻等情节依此剧第三幕核对；人物姓名、关系与结局（阿拉斯阵亡、十四年后修道院临终认声）以剧作为准。"
+      "note": "阳台夜话、西拉诺藏于暗处代克里斯蒂安答话、罗克珊娜被词句打动、克里斯蒂安攀吻等情节依此剧第三幕核对；人物姓名、关系与结局（阿拉斯阵亡、十四年后修道院临终认声）以剧作为准。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Under the Trees (from \"The Public Gardens\"), Cleveland Museum of Art (130457)",
       "url": "https://clevelandart.org/art/1953.212",
-      "note": "十九世纪法国园林题材布面画，作为巴黎院落与树荫场景的欧洲视觉参照；年代晚于剧情背景。"
+      "note": "十九世纪法国园林题材布面画，作为巴黎院落与树荫场景的欧洲视觉参照；年代晚于剧情背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Benjamin Fillon, Man of Letters, Cleveland Museum of Art (132487)",
       "url": "https://clevelandart.org/art/1954.935",
-      "note": "蚀刻版画家文人肖像，对应剧中诗人与代写书信者的身份；画像并非西拉诺本人。"
+      "note": "蚀刻版画家文人肖像，对应剧中诗人与代写书信者的身份；画像并非西拉诺本人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Edmond Rostand, Cyrano de Bergerac, Act I (English translation, Brian Hooker), Monadnock Valley Press",
       "url": "https://monadnock.net/rostand/cyrano2-act1.html",
-      "note": "Hooker 译本第一幕，核对剧院场景开场、人物登场与西拉诺形象；与既有 Thomas/Guillemard 译本第三幕（阳台夜话）互参。"
+      "note": "Hooker 译本第一幕，核对剧院场景开场、人物登场与西拉诺形象；与既有 Thomas/Guillemard 译本第三幕（阳台夜话）互参。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

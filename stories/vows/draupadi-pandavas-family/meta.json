@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Mahabharata, Adi Parva, swayamvara and wedding chapter, Swaveda text",
       "url": "https://www.swaveda.com/texts/mahabharata/1186/",
-      "note": "大史诗初选婿大会、阿周那射中靶心、昆提一句话定共妻之事；本文女子出身、选婿经过与五兄弟共居的骨架依此卷。"
+      "note": "大史诗初选婿大会、阿周那射中靶心、昆提一句话定共妻之事；本文女子出身、选婿经过与五兄弟共居的骨架依此卷。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Divya Chadhava, Mahabharata Book 2, Sabha Parva (gambling and exile chapters)",
       "url": "https://divyachadhava.com/en/sanatan-sahitya/mahabharata-2-sabha-parva",
-      "note": "会堂掷骰、押上领地与王后、 forest exile 等章节梳理；用于核对赌局次序、十三年流放与归家情节。"
+      "note": "会堂掷骰、押上领地与王后、 forest exile 等章节梳理；用于核对赌局次序、十三年流放与归家情节。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "A King Gives His Daughter in Marriage, Tuti-nama, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1962.279.339.a",
-      "note": "莫卧儿时期宫廷嫁女细密画，作为史诗时代王室婚姻与宫院日常的器物参照；画面不绘黑公主一家。"
+      "note": "莫卧儿时期宫廷嫁女细密画，作为史诗时代王室婚姻与宫院日常的器物参照；画面不绘黑公主一家。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "Bernal Díaz del Castillo, The True History of the Conquest of New Spain, trans. A. P. Maudslay, Cambridge University Press",
       "url": "https://www.cambridge.org/core/books/true-history-of-the-conquest-of-new-spain/2AB5720AC8543E8F730339C6A41F385D/listing",
-      "note": "兵士目击记录的英译本目录：马林切（多娜·玛丽娜）的语言能力、与阿吉拉尔的翻译配合、同盟谈判与随军经历；人物关系与事件顺序依此核对。"
+      "note": "兵士目击记录的英译本目录：马林切（多娜·玛丽娜）的语言能力、与阿吉拉尔的翻译配合、同盟谈判与随军经历；人物关系与事件顺序依此核对。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "World History Encyclopedia, 'La Malinche: A Complicated Woman in Context'",
       "url": "https://www.worldhistory.org/La_Malinche/",
-      "note": "核对玛琳切在征服过程中的译员与中间人角色，以及后世对她评价分裂的背景。"
+      "note": "核对玛琳切在征服过程中的译员与中间人角色，以及后世对她评价分裂的背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Two-headed Female Figurine, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1990.141",
-      "note": "墨西哥地区前哥伦布女性造像，作为海湾沿岸与中部美洲文化圈的图像参照。"
+      "note": "墨西哥地区前哥伦布女性造像，作为海湾沿岸与中部美洲文化圈的图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Female Figurine with Headdress, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1990.137",
-      "note": "中部美洲女性头饰造像，用于营火与沿岸段落的器物参照。"
+      "note": "中部美洲女性头饰造像，用于营火与沿岸段落的器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mural Fragment with Elite Male and Maguey Cactus Leaves, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1963.252",
-      "note": "中部美洲壁画残片，表现贵族男子与龙舌兰叶，用于特诺奇蒂特兰宫廷环境参照。"
+      "note": "中部美洲壁画残片，表现贵族男子与龙舌兰叶，用于特诺奇蒂特兰宫廷环境参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

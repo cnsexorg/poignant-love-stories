@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "《鲁般鲁饶》，牛相奎、赵净修据三位东巴口诵整理，昆明：云南人民出版社，2009，ISBN 978-7-2220-5835-4",
       "url": "https://www.ljstsg.cn/opac/book/273516",
-      "note": "丽江市图书馆馆藏记录，核对版次、页数与 ISBN；纸本为主要文本层。中文正文为编辑性重述，不逐字翻译。"
+      "note": "丽江市图书馆馆藏记录，核对版次、页数与 ISBN；纸本为主要文本层。中文正文为编辑性重述，不逐字翻译。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "陈艳萍，《血色情殇：纳西族、拉祜族的殉情自杀遗风》，《吉首大学学报（社会科学版）》，2011",
       "url": "https://skxb.jsu.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=191",
-      "note": "用于核对殉情与婚姻制度、改土归流后父母包办的历史关系；不把殉情写成浪漫传统。"
+      "note": "用于核对殉情与婚姻制度、改土归流后父母包办的历史关系；不把殉情写成浪漫传统。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Library of Congress, Naxi pictographic manuscripts, NZD185, 'Romance and Love-related Ceremonies'",
       "url": "https://www.loc.gov/resource/asianscd.asnaxi-nzd185/",
-      "note": "美国国会图书馆藏东巴经写本，31 × 10 厘米；用于核对写本形制、洛克 1924—1945 年收集背景与‘祭风’类目。"
+      "note": "美国国会图书馆藏东巴经写本，31 × 10 厘米；用于核对写本形制、洛克 1924—1945 年收集背景与‘祭风’类目。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "UNESCO Memory of the World, 'Ancient Naxi Dongba Literature Manuscripts', inscribed 2003",
       "url": "https://www.unesco.org/en/memory-world/ancient-naxi-dongba-literature-manuscripts",
-      "note": "用于核对 2003 年入选世界记忆名录与东巴古籍的全球收藏情况。"
+      "note": "用于核对 2003 年入选世界记忆名录与东巴古籍的全球收藏情况。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Wikimedia Commons, 'Naxi Dongba scripture, Yunnan Provincial Museum' and 'Manuscripts in the Yunnan Nationalities Museum', photographs by Daderot, public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Naxi_Dongba_scripture_-_Yunnan_Provincial_Museum_-_DSC02093.JPG",
-      "note": "两图均为云南省博物馆与云南民族博物馆藏东巴经写本；作为写本与图画符号的物质语境，不是《鲁般鲁饶》的特定抄本。"
+      "note": "两图均为云南省博物馆与云南民族博物馆藏东巴经写本；作为写本与图画符号的物质语境，不是《鲁般鲁饶》的特定抄本。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Douglas S. North, 'Italian Migration Movements, 1876 to 1926', NBER Chapters",
       "url": "https://www.nber.org/system/files/chapters/c5116/c5116.pdf",
-      "note": "核对 1876—1926 年意大利向外迁移的规模、阶段与 1900 年后赴美高峰；本篇人物为综合形象，未采用可具名个人。"
+      "note": "核对 1876—1926 年意大利向外迁移的规模、阶段与 1900 年后赴美高峰；本篇人物为综合形象，未采用可具名个人。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "CORE, 'Italian Immigration in the United States' (academic survey)",
       "url": "https://core.ac.uk/download/234048238.pdf",
-      "note": "交叉核对 1880—1920 年意大利赴美军民规模、那不勒斯作为南方主要出发港的地位与往返迁移背景。"
+      "note": "交叉核对 1880—1920 年意大利赴美军民规模、那不勒斯作为南方主要出发港的地位与往返迁移背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Navicella (recto); Two Drawings of Ships (verso), Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1961.38",
-      "note": "欧洲船舰素描；非本篇叙事现场，取作同文化圈海路语境的图像参照。"
+      "note": "欧洲船舰素描；非本篇叙事现场，取作同文化圈海路语境的图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -26,21 +26,24 @@
       "primary": true,
       "citation": "Peace Be on Ibrahim: The Biography and Memories of the Martyr Ibrahim Hadi, trans. Sayyid Haydar Jamaludeen (AIM Foundation / Tales of Valour), English PDF",
       "url": "http://ebrahimhadi.ir/download/english.pdf",
-      "note": "据亲友与姊妹口述汇编的回忆录英译本；伊布拉欣·哈迪的家庭出身、西线作战、1983 年失踪未寻回遗体、母亲与姊妹的记述以该书为依据。"
+      "note": "据亲友与姊妹口述汇编的回忆录英译本；伊布拉欣·哈迪的家庭出身、西线作战、1983 年失踪未寻回遗体、母亲与姊妹的记述以该书为依据。",
+      "note_en": "Primary memoir or eyewitness account; treated as a situated recollection, not a neutral record."
     },
     {
       "type": "memoir",
       "primary": false,
       "citation": "Dust That Never Settles, Introduction Excerpt, Stanford University Press",
       "url": "https://www.sup.org/books/middle-east-studies/dust-never-settles/excerpt/introduction-excerpt",
-      "note": "战争回忆录与战争文学研究导言，核对阵亡者遗物送回家中、家属与牺牲叙事等家庭侧记载。"
+      "note": "战争回忆录与战争文学研究导言，核对阵亡者遗物送回家中、家属与牺牲叙事等家庭侧记载。",
+      "note_en": "Secondary memoir scholarship or contextual source."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica: Iran-Iraq War",
       "url": "https://www.britannica.com/event/Iran-Iraq-War",
-      "note": "工具书条目，核对战争起止日期（1980-09-22 至 1988-08-20）与西线边境战事等背景史实。"
+      "note": "工具书条目，核对战争起止日期（1980-09-22 至 1988-08-20）与西线边境战事等背景史实。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

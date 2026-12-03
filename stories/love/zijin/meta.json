@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "《诗经·郑风·子衿》（中国哲学书电子化计划 Ctext，James Legge 英译）",
       "url": "https://ctext.org/book-of-poetry/zi-jin",
-      "note": "三章原文与 Legge 英译均依此页：青青子衿、青青子佩、城阙等候、一日不见如三月，诗中人物衣着、佩玉与地点细节以此为准。"
+      "note": "三章原文与 Legge 英译均依此页：青青子衿、青青子佩、城阙等候、一日不见如三月，诗中人物衣着、佩玉与地点细节以此为准。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "View of Changmen Gate in Suzhou, 1700s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2025.100",
-      "note": "清代城门版画，城楼、门道与出入行人齐备，作为城阙高台等候场景的同文化建筑参照。"
+      "note": "清代城门版画，城楼、门道与出入行人齐备，作为城阙高台等候场景的同文化建筑参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Landscape Album in Various Styles: Shibiao Waiting for the Moon, 1684, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1955.37.12",
-      "note": "水墨设色册页，单人等待望月的构图，用作台上徘徊等候这一动作的视觉参照。"
+      "note": "水墨设色册页，单人等待望月的构图，用作台上徘徊等候这一动作的视觉参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Landscape Album in Various Styles: Landscape with Artist on a Bridge, 1684, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1955.37.7",
-      "note": "同期山水册页，人物独立桥上眺望景致，同属中国登临远望题材；不绘诗中女子。"
+      "note": "同期山水册页，人物独立桥上眺望景致，同属中国登临远望题材；不绘诗中女子。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "《诗经·郑风·子衿》全诗原文及注释（古诗文网）",
       "url": "https://www.gushiwen.cn/mingju/juv.aspx?id=cadf56b4ae23",
-      "note": "三章原文（青青子衿、青青子佩、城阙等候、一日不见如三月）与既有 ctext James Legge 英译本互参；衣饰、佩玉与地点细节以此为准。"
+      "note": "三章原文（青青子衿、青青子佩、城阙等候、一日不见如三月）与既有 ctext James Legge 英译本互参；衣饰、佩玉与地点细节以此为准。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

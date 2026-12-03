@@ -26,28 +26,32 @@
       "primary": true,
       "citation": "Cheyenne afterlife tradition, spirit journey along the Milky Way to the ancestors' camp, World History Encyclopedia",
       "url": "https://www.worldhistory.org/trans/fr/2-2462/au-dela-cheyenne/",
-      "note": "核对北美平原部族口传中亡魂远行、先到者在营地迎接的观念；正文未使用具体人名，相逢一节按传说笔法处理。"
+      "note": "核对北美平原部族口传中亡魂远行、先到者在营地迎接的观念；正文未使用具体人名，相逢一节按传说笔法处理。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Land of the Grandparents: Pathway of the Dead, North American tribal afterlife records",
       "url": "http://www.unexplainedstuff.com/Afterlife-Mysteries/Tribal-Religions-Land-of-the-grandparents.html",
-      "note": "核对各支系以星空为亡者道路、坟前篝火为魂灵照路的记录。"
+      "note": "核对各支系以星空为亡者道路、坟前篝火为魂灵照路的记录。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "View of Schroon Mountain After a Storm, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1917.1335",
-      "note": "雨后山岳风景，对应草原雷阵雨与虹光初现的环境。"
+      "note": "雨后山岳风景，对应草原雷阵雨与虹光初现的环境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Water Jar (Olla) with Rainbird, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1937.898",
-      "note": "北美西南原住民雨鸟陶罐，用作雨虹与部族生活语境的图像参照。"
+      "note": "北美西南原住民雨鸟陶罐，用作雨虹与部族生活语境的图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

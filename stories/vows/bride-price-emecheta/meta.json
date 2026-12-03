@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Buchi Emecheta, The Bride Price (1976), Open Library work record OL2504681W",
       "url": "https://openlibrary.org/works/OL2504681W/The_Bride_Price",
-      "note": "小说书目记录：主人公阿库娜、弟弟恩纳恩多、父亲以西结、母亲玛·布莱基、继父奥孔克沃、教师奇克·奥富鲁埃、求婚者奥科博西等人物与拉各斯—伊布扎背景依此核对；小说正文未数字化，情节以出版记录与研究条目互证。"
+      "note": "小说书目记录：主人公阿库娜、弟弟恩纳恩多、父亲以西结、母亲玛·布莱基、继父奥孔克沃、教师奇克·奥富鲁埃、求婚者奥科博西等人物与拉各斯—伊布扎背景依此核对；小说正文未数字化，情节以出版记录与研究条目互证。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Bride Price novel, Internet Archive scan record bridepricenovel00emec (LCCN 75046608)",
       "url": "https://archive.org/details/bridepricenovel00emec",
-      "note": "该书馆藏扫描记录，用于核对初版年份（1976，London: Allison and Busby）、篇幅与出版地；扫描件本身未必全文可读。"
+      "note": "该书馆藏扫描记录，用于核对初版年份（1976，London: Allison and Busby）、篇幅与出版地；扫描件本身未必全文可读。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Richa Jha, \"Marriage and Myth in Buchi Emecheta's The Bride Price\", Research Journal of English Language and Literature, 5.1",
       "url": "http://www.rjelal.com/5.1.17/180-187%20%20RICHA%20JHA.pdf",
-      "note": "学术论文：核对奥苏出身忌讳、未付彩礼与难产迷信的关联、阿库娜与奇克的私奔线索；论文为批评整理，不替代小说原文。"
+      "note": "学术论文：核对奥苏出身忌讳、未付彩礼与难产迷信的关联、阿库娜与奇克的私奔线索；论文为批评整理，不替代小说原文。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

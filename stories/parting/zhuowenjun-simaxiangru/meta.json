@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "司马迁《史记·司马相如列传》，识典古籍全文库",
       "url": "https://www.shidianguji.com/book/LS0001/chapter/1j755olw7nxh9_116",
-      "note": "本文人物关系、夜奔成都、临邛当垆、卓王孙分僮百人钱百万及嫁时衣被财物，均依本传核对；文君请相如返临邛一句大意出自本传。"
+      "note": "本文人物关系、夜奔成都、临邛当垆、卓王孙分僮百人钱百万及嫁时衣被财物，均依本传核对；文君请相如返临邛一句大意出自本传。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "《史记》卷一百十七，二十四史全文库",
       "url": "https://24histories.com/shiji/117",
-      "note": "对校本传中卓王孙怒而不分财、文君与相如归成都买田宅为富人一段，用于核对情节走向。"
+      "note": "对校本传中卓王孙怒而不分财、文君与相如归成都买田宅为富人一段，用于核对情节走向。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Wine Cup with Monochrome Red Glaze, 1723–35, porcelain, Cleveland Museum of Art (120216)",
       "url": "https://clevelandart.org/art/1940.978",
-      "note": "中国瓷质酒器，作临邛酒舍酒盏的器物参照；画面绘清代景德镇器物，不绘汉代现场。"
+      "note": "中国瓷质酒器，作临邛酒舍酒盏的器物参照；画面绘清代景德镇器物，不绘汉代现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

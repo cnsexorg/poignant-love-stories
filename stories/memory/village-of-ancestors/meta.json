@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "The Verbal Art of Mobility in West Africa, Ch.3 “Usu Returns to Taabe: Articulating Mobility, Articulating Relationships,” Indiana University Press",
       "url": "https://publish.iupress.indiana.edu/read/the-verbal-art-of-mobility-in-west-africa/section/7bc0e093-72bf-4ac8-8ea5-dd59229773ee",
-      "note": "民族志记录的具名返乡个案：Usu，邻村出身，娶 Taabe 头人家系女子；在西班牙南部生活五年后回塞内加尔，为出生于 Mariwuro 的女儿行洗礼；在 Taabe 树荫棚下与 Rune 等青年饮茶；对话“Hombre”与“C'est bon, c'est bon”出自该章记录的现场交流。"
+      "note": "民族志记录的具名返乡个案：Usu，邻村出身，娶 Taabe 头人家系女子；在西班牙南部生活五年后回塞内加尔，为出生于 Mariwuro 的女儿行洗礼；在 Taabe 树荫棚下与 Rune 等青年饮茶；对话“Hombre”与“C'est bon, c'est bon”出自该章记录的现场交流。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Journal of Rural and Community Development, aged return migrants in rural Nigeria, SAGE",
       "url": "https://journals.sagepub.com/doi/full/10.1177/25166026221086367",
-      "note": "交叉核对城市/海外务工者返乡、村落接纳与亲属分工的访谈背景；本篇具体人物与村落以前述民族志章节为准。"
+      "note": "交叉核对城市/海外务工者返乡、村落接纳与亲属分工的访谈背景；本篇具体人物与村落以前述民族志章节为准。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Figure Representing a Shrine Spirit, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1969.10",
-      "note": "西非造像，作同文化圈图像参照；与本篇人物无直接对应。"
+      "note": "西非造像，作同文化圈图像参照；与本篇人物无直接对应。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Hobbyhorse Head, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1935.307",
-      "note": "西非仪式面具类器物，村落仪式气氛参照。"
+      "note": "西非仪式面具类器物，村落仪式气氛参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

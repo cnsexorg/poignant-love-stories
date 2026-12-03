@@ -24,35 +24,40 @@
       "primary": true,
       "citation": "Royal Archives, Queen Victoria's Journals, entry of 10 February 1840, Royal Collection Trust record",
       "url": "https://www.royal.uk/the-royal-archives",
-      "note": "婚礼当日的日记记录藏于英国皇家档案馆；正文关于誓词、装束与婚后头痛歇卧的细节，与该日记条目及 HRP 传记条目相互印证。"
+      "note": "婚礼当日的日记记录藏于英国皇家档案馆；正文关于誓词、装束与婚后头痛歇卧的细节，与该日记条目及 HRP 传记条目相互印证。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Historic Royal Palaces, 'Queen Victoria' (Kensington Palace history and stories)",
       "url": "https://www.hrp.org.uk/kensington-palace/history-and-stories/queen-victoria/",
-      "note": "核对维多利亚即位、阿尔伯特来访与婚后王室生活的背景信息。"
+      "note": "核对维多利亚即位、阿尔伯特来访与婚后王室生活的背景信息。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Wedding Cup, before 1949, lacquer, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1949.420",
-      "note": "婚礼杯器，用于近代宴饮器物参照。"
+      "note": "婚礼杯器，用于近代宴饮器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Portrait of Constantine Phipps, 1770, watercolor on ivory in a later gold and woven hair bracelet, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1951.437",
-      "note": "微型肖像与发辫手镯，用于随身纪念饰物的器物参照。"
+      "note": "微型肖像与发辫手镯，用于随身纪念饰物的器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Botanical Magazine: White Cape-Coast Lily, 1806, hand-colored engraving, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1955.142",
-      "note": "白色花卉版画，与婚礼白纱的意象对应。"
+      "note": "白色花卉版画，与婚礼白纱的意象对应。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

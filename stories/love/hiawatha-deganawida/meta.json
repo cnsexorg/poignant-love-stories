@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Onondaga Nation, \"History\" — Haudenosaunee oral tradition of the Great Law of Peace",
       "url": "https://onondaganation.org/history/",
-      "note": "哈伊瓦塔丧女后湖边拾贝串珠、和平使者抚慰仪式、五族行止（莫霍克—奥奈达—奥农达加—卡尤加—塞内卡）、托多达霍受约、和平之树与鹰、哈伊瓦塔腰带五符号等节依奥农达加民族官方口述传统核对。"
+      "note": "哈伊瓦塔丧女后湖边拾贝串珠、和平使者抚慰仪式、五族行止（莫霍克—奥奈达—奥农达加—卡尤加—塞内卡）、托多达霍受约、和平之树与鹰、哈伊瓦塔腰带五符号等节依奥农达加民族官方口述传统核对。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, Iroquois Confederacy",
       "url": "https://www.britannica.com/topic/Iroquois-Confederacy",
-      "note": "工具书条目：核对五族联盟的构成、长屋与共匙共盘约定的研究背景，以及口述传统各版本间的差异；本篇按口传传说处理。"
+      "note": "工具书条目：核对五族联盟的构成、长屋与共匙共盘约定的研究背景，以及口述传统各版本间的差异；本篇按口传传说处理。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Basket with Stamped Decoration, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1978.77",
-      "note": "北美原住民编织器物，作为易洛魁物质文化的同地域参照；编篮并非哈伊瓦塔腰带原物。"
+      "note": "北美原住民编织器物，作为易洛魁物质文化的同地域参照；编篮并非哈伊瓦塔腰带原物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

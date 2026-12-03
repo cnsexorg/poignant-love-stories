@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "杜甫《茅屋为秋风所破歌》，古诗文网录文",
       "url": "https://www.gushiwen.cn/GuShiWen.aspx?id=ede7cd7260",
-      "note": "核对草堂秋风卷茅、南村群童抱茅入竹、布衾冷铁、床头屋漏等场景；本篇写浣花溪边那几年的生活，落到竹、茅、雨、邻人。"
+      "note": "核对草堂秋风卷茅、南村群童抱茅入竹、布衾冷铁、床头屋漏等场景；本篇写浣花溪边那几年的生活，落到竹、茅、雨、邻人。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "杜甫《春夜喜雨》，古诗文网录文",
       "url": "https://m.gushiwen.cn/gushiwen_64ad247806.aspx",
-      "note": "核对上元二年春在成都浣花溪草堂所作的夜雨、江船灯火与花色；耕作、邻人往来的日常以此类草堂诗篇为据。"
+      "note": "核对上元二年春在成都浣花溪草堂所作的夜雨、江船灯火与花色；耕作、邻人往来的日常以此类草堂诗篇为据。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Spring Rain: Thatched Hut in the Style of Ni Zan, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2008.108",
-      "note": "中国草堂雨景水墨，作同文化圈图像参照；画中屋宇与本篇草堂无直接对应。"
+      "note": "中国草堂雨景水墨，作同文化圈图像参照；画中屋宇与本篇草堂无直接对应。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cottages in the Misty Grove in Autumn, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1963.588",
-      "note": "溪林茅舍山水册页，村居溪树气氛参照。"
+      "note": "溪林茅舍山水册页，村居溪树气氛参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

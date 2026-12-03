@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "D. L. Ashliman, \"Mermaid Wife\" (Shetland and Orkney silkie tales), University of Pittsburgh folklore collection, type 4080",
       "url": "https://sites.pitt.edu/~dash/type4080.html",
-      "note": "奥克尼/设得兰口传记录：岩岸草皮脱皮、渔夫取皮留妻、皮藏之处、妻子寻皮入海；本文取皮成婚与寻皮离去一节依此汇编，岛际异文并记。"
+      "note": "奥克尼/设得兰口传记录：岩岸草皮脱皮、渔夫取皮留妻、皮藏之处、妻子寻皮入海；本文取皮成婚与寻皮离去一节依此汇编，岛际异文并记。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "USC Digital Folklore Archives, \"The Selkie\" (student-collected oral account)",
       "url": "http://folklore.usc.edu/the-selkie/?print=1",
-      "note": "另一篇采录本：满月上岸、皮被藏于烟囱、妻子留居生子；用于核对藏皮地点与满月上岸母题，不与 Pitt 汇编细节混写。"
+      "note": "另一篇采录本：满月上岸、皮被藏于烟囱、妻子留居生子；用于核对藏皮地点与满月上岸母题，不与 Pitt 汇编细节混写。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Landscape with Tower at Seashore, Cleveland Museum of Art (132114)",
       "url": "https://clevelandart.org/art/1954.674",
-      "note": "1600—1614 年海岸塔影素描，作为奥克尼岩岸与海边小屋环境的同圈参照；不充当故事现场。"
+      "note": "1600—1614 年海岸塔影素描，作为奥克尼岩岸与海边小屋环境的同圈参照；不充当故事现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "The Mahabharata, Stri Parva (Book 11), Kisari Mohan Ganguly translation, plain-text mirror",
       "url": "https://mahabharata.shutri.com/maha11.html",
-      "note": "悲喜篇原文：甘陀利随贵妇赴战场、见难敌尸身晕厥抱尸、向克里希那诉说百子俱亡与儿媳披发奔走等段落依此；史诗口传层积按传统处理。"
+      "note": "悲喜篇原文：甘陀利随贵妇赴战场、见难敌尸身晕厥抱尸、向克里希那诉说百子俱亡与儿媳披发奔走等段落依此；史诗口传层积按传统处理。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Mahabharata\"",
       "url": "https://www.britannica.com/topic/Mahabharata",
-      "note": "核对俱卢之野大战、般度族与俱卢族格局及史诗成书背景；不把神话情节写成信史。"
+      "note": "核对俱卢之野大战、般度族与俱卢族格局及史诗成书背景；不把神话情节写成信史。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Kamakandala dies on hearing the news of Madhava's death, folio 19 from a Madhavanala-Kamakandala, Cleveland Museum of Art (314221)",
       "url": "https://clevelandart.org/art/2018.94",
-      "note": "南印度叙事细密画，以闻丧而恸的题材作为战场哀哭一段的同文化圈视觉参照。"
+      "note": "南印度叙事细密画，以闻丧而恸的题材作为战场哀哭一段的同文化圈视觉参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

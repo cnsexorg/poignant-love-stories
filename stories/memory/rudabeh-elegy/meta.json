@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Ferdowsi, Shahnameh, \"Death of Rustem\" (translation mirror)",
       "url": "https://mehsen.com/shahnameh/RustDeath.htm",
-      "note": "罗斯坦坠坑、射杀沙加德、扎尔与鲁达贝恸哭、鲁达贝散财济贫并为子灵魂祈祷、扎尔筑陵与拉库什并葬，均依此篇；史诗情节按传统转述。"
+      "note": "罗斯坦坠坑、射杀沙加德、扎尔与鲁达贝恸哭、鲁达贝散财济贫并为子灵魂祈祷、扎尔筑陵与拉库什并葬，均依此篇；史诗情节按传统转述。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Ferdowsi, Shahnameh, \"Zal and Rudabeh\" (translation mirror)",
       "url": "https://mehsen.com/shahnameh/Zal_and_Rudabeh.htm",
-      "note": "核对扎尔初生白发被弃、西莫尔格抚养、与鲁达贝成婚及罗斯坦出生的家族脉络。"
+      "note": "核对扎尔初生白发被弃、西莫尔格抚养、与鲁达贝成婚及罗斯坦出生的家族脉络。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Inscribed Tombstone of Shaikh al-Husain ibn Abdallah ibn al-Hasan (died 1110), Cleveland Museum of Art (128073)",
       "url": "https://clevelandart.org/art/1950.9",
-      "note": "波斯地区墓碑石刻，作为筑陵安葬一段的同文化圈器物参照；年代晚于史诗成书。"
+      "note": "波斯地区墓碑石刻，作为筑陵安葬一段的同文化圈器物参照；年代晚于史诗成书。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

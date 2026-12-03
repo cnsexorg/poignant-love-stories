@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "Valmiki, Ramayana, Bala Kanda, trans. Ralph T. H. Griffith",
       "url": "https://www.sacred-texts.com/hin/rama/index.htm",
-      "note": "史诗一手文本：因陀罗伪装乔答摩入舍、乔答摩归来下咒、阿哈利娅化石、罗摩足触石头解救等情节依此卷核对；神话细节标注为传说。"
+      "note": "史诗一手文本：因陀罗伪装乔答摩入舍、乔答摩归来下咒、阿哈利娅化石、罗摩足触石头解救等情节依此卷核对；神话细节标注为传说。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Ramayana: Indian epic'",
       "url": "https://www.britannica.com/topic/Ramayana-Indian-epic",
-      "note": "核对《罗摩衍那》的口传史诗背景、罗摩流放线与诸仙人静修舍情节在全诗中的位置。"
+      "note": "核对《罗摩衍那》的口传史诗背景、罗摩流放线与诸仙人静修舍情节在全诗中的位置。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/37955",
-      "note": "罗摩一行在仙人静修舍的场景，对应罗摩抵达、足触石头解救阿哈利娅段落的图像参照。"
+      "note": "罗摩一行在仙人静修舍的场景，对应罗摩抵达、足触石头解救阿哈利娅段落的图像参照。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Rumal with Scenes from the Ramayana, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/72821",
-      "note": "《罗摩衍那》故事织物组图，用于史诗叙事传统与林中段落的文化参照。"
+      "note": "《罗摩衍那》故事织物组图，用于史诗叙事传统与林中段落的文化参照。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Rama, Sita, and Lakshmana being Honored by Sages, Hanuman, and his Army, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/38551",
-      "note": "仙人礼敬罗摩一行的象牙雕刻，对应静修舍中相见与行礼段落的器物参照。"
+      "note": "仙人礼敬罗摩一行的象牙雕刻，对应静修舍中相见与行礼段落的器物参照。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     }
   ],
   "image_ids": [

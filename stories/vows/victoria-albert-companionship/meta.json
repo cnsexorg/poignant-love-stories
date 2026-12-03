@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Encyclopaedia Britannica, “Albert, Prince Consort”",
       "url": "https://www.britannica.com/biography/Albert-Prince-Consort",
-      "note": "核对两人表兄妹关系、一八三九年求婚与一八四〇年成婚、九个子女名单、阿尔伯特病逝温莎及伤寒死因、维多利亚守寡近四十年等事实。"
+      "note": "核对两人表兄妹关系、一八三九年求婚与一八四〇年成婚、九个子女名单、阿尔伯特病逝温莎及伤寒死因、维多利亚守寡近四十年等事实。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Portrait Miniature of Constantine Phipps in Gold and Woven Hair Bracelet, Cleveland Museum of Art (128815)",
       "url": "https://clevelandart.org/art/1951.437",
-      "note": "十八世纪英国肖像小像与发镯装帧，作为王室肖像与纪念饰物的视觉参照；画中人非阿尔伯特。"
+      "note": "十八世纪英国肖像小像与发镯装帧，作为王室肖像与纪念饰物的视觉参照；画中人非阿尔伯特。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Portrait of a Couple, Cleveland Museum of Art (97155)",
       "url": "https://clevelandart.org/art/1916.793",
-      "note": "十六世纪后期欧洲夫妇双人肖像油画，作为夫妻并坐情境的参照；画中人与英国王室无关。"
+      "note": "十六世纪后期欧洲夫妇双人肖像油画，作为夫妻并坐情境的参照；画中人与英国王室无关。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Royal Family, “Timeline: Queen Victoria and Prince Albert”（英国王室官方年表）",
       "url": "https://www.royal.uk/timeline-queen-victoria-and-prince-albert",
-      "note": "王室官方年表核对一八三九年十月十五日女王依制主动求婚、一八四〇年二月十日成婚、婚后育有九名子女、一八六一年十二月十四日阿尔伯特以伤寒病逝温莎，以及维多利亚此后终身黑衣寡居。"
+      "note": "王室官方年表核对一八三九年十月十五日女王依制主动求婚、一八四〇年二月十日成婚、婚后育有九名子女、一八六一年十二月十四日阿尔伯特以伤寒病逝温莎，以及维多利亚此后终身黑衣寡居。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

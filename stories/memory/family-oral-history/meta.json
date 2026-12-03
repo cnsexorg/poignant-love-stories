@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Slave Narratives: A Folk History of Slavery in the United States from Interviews with Former Slaves, Vol. XI, North Carolina Narratives, Part 2 (FWP, 1936–1938), Project Gutenberg eBook No. 31219",
       "url": "https://www.gutenberg.org/ebooks/31219",
-      "note": "Whitley 访谈逐字稿：母亲 Eliza、父亲 Thomas、十一兄妹名单与口音拼法；本文名字核对、空处留略与转录保留口语形的依据。"
+      "note": "Whitley 访谈逐字稿：母亲 Eliza、父亲 Thomas、十一兄妹名单与口音拼法；本文名字核对、空处留略与转录保留口语形的依据。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Federal Writers' Project: Slave Narrative Project, Vol. 11, North Carolina, Part 2, Jackson–Yellerday, Library of Congress Manuscript Division (mesn.112)",
       "url": "https://www.loc.gov/resource/mesn.112/?sp=16&st=list",
-      "note": "核对访谈编号、记录员 Mary A. Hicks、日期 1937-05-12 与地点 Zebulon, Wake Co.；与 Gutenberg 转录稿互证。"
+      "note": "核对访谈编号、记录员 Mary A. Hicks、日期 1937-05-12 与地点 Zebulon, Wake Co.；与 Gutenberg 转录稿互证。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Portrait of William Leete Stone, Cleveland Museum of Art (136610)",
       "url": "https://clevelandart.org/art/1961.171",
-      "note": "十九世纪美洲男性肖像同文化圈图像参照；不对应 Whitley 本人。"
+      "note": "十九世纪美洲男性肖像同文化圈图像参照；不对应 Whitley 本人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

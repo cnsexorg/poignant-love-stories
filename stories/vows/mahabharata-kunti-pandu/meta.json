@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "The Mahabharata, Adi Parva, Section CXII (Kunti's childhood, Durvasa's mantra, Karna's birth and the basket), Ganguli translation, ibiblio",
       "url": "https://www.ibiblio.org/sripedia/ebooks/mb/m01/m01113.htm",
-      "note": "史诗译本：贡蒂（普利塔）为苏罗塞纳之女、贡提波迦养女，侍奉杜罗婆娑得咒语，召苏利耶生迦尔纳，置篮顺河漂走各节依此核对；咒语所生三子与双马童所生二子名号出自 Adi Parva 同部。"
+      "note": "史诗译本：贡蒂（普利塔）为苏罗塞纳之女、贡提波迦养女，侍奉杜罗婆娑得咒语，召苏利耶生迦尔纳，置篮顺河漂走各节依此核对；咒语所生三子与双马童所生二子名号出自 Adi Parva 同部。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Wisdom Library, The Mahabharata (M. N. Dutt translation), Adi Parva chapter index",
       "url": "https://www.wisdomlib.org/hinduism/book/the-mahabharata-mohan/d/doc4116.html",
-      "note": "史诗整理条目：核对般度与贡蒂、摩陀丽的王廷联姻、Kindama 诅咒与林舍 niyoga 子嗣线索；属史诗传统的现代整理，不替代梵文原典。"
+      "note": "史诗整理条目：核对般度与贡蒂、摩陀丽的王廷联姻、Kindama 诅咒与林舍 niyoga 子嗣线索；属史诗传统的现代整理，不替代梵文原典。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Marriage of Pradyumna and Rukmavati, page from a Bhagavata Purana, Cleveland Museum of Art (148767)",
       "url": "https://clevelandart.org/art/1976.26",
-      "note": "印度宫廷婚礼细密画，作为王廷联姻与花环选婿场面的视觉参照；画面并非俱卢人物。"
+      "note": "印度宫廷婚礼细密画，作为王廷联姻与花环选婿场面的视觉参照；画面并非俱卢人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

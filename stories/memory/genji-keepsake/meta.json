@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Murasaki Shikibu, The Tale of Genji, ch. 41 Maboroshi (幻), Japanese Text Initiative, University of Virginia",
       "url": "https://jti.lib.virginia.edu/japanese/genji/Mur41GR.html",
-      "note": "紫姬亡故后源氏一年居丧、冬日取出旧日书信付火、衣物与残余物封存于橱中的情节脉络，依《源氏物语》第四十一卷；香道、书信分藏等细节按宫廷生活重构，未坐实为某一件现存实物。"
+      "note": "紫姬亡故后源氏一年居丧、冬日取出旧日书信付火、衣物与残余物封存于橱中的情节脉络，依《源氏物语》第四十一卷；香道、书信分藏等细节按宫廷生活重构，未坐实为某一件现存实物。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Encyclopaedia Britannica, Murasaki Shikibu",
       "url": "https://www.britannica.com/biography/Murasaki-Shikibu",
-      "note": "《源氏物语》成书年代、作者身份与六条院宫廷背景，用于核对时代与人物轮廓；本篇为小说人物，非史实人物。"
+      "note": "《源氏物语》成书年代、作者身份与六条院宫廷背景，用于核对时代与人物轮廓；本篇为小说人物，非史实人物。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Letter Box, 19th century, Cleveland Museum of Art (146718)",
       "url": "https://clevelandart.org/art/1972.165",
-      "note": "日本漆函（书信箱）的器物参照；江户至近代形制，不附会为六条院原物。"
+      "note": "日本漆函（书信箱）的器物参照；江户至近代形制，不附会为六条院原物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Writing Box (Suzuribako) with Chapter \"Hatsune\" of the Tale of Genji, Cleveland Museum of Art (145101)",
       "url": "https://clevelandart.org/art/1970.28.b",
-      "note": "砚箱与源氏绘纹的参照；盒面纹样取自《源氏物语》初音卷，与本篇所写御法卷、幻卷情节无关。"
+      "note": "砚箱与源氏绘纹的参照；盒面纹样取自《源氏物语》初音卷，与本篇所写御法卷、幻卷情节无关。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

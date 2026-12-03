@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Emily Brontë, Wuthering Heights, Project Gutenberg eBook #768",
       "url": "https://www.gutenberg.org/ebooks/768",
-      "note": "小说全文：凯瑟琳·恩萧与希斯克利夫在山庄长大、田庄被咬脚、奈莉转述的求婚夜、希斯克利夫雨夜出走与三年后归来等情节依此核对。"
+      "note": "小说全文：凯瑟琳·恩萧与希斯克利夫在山庄长大、田庄被咬脚、奈莉转述的求婚夜、希斯克利夫雨夜出走与三年后归来等情节依此核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Wuthering Heights\"",
       "url": "https://www.britannica.com/topic/Wuthering-Heights",
-      "note": "核对约克郡荒原背景、山庄与田庄的对照关系及小说 1847 年出版信息。"
+      "note": "核对约克郡荒原背景、山庄与田庄的对照关系及小说 1847 年出版信息。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Emily Brontë\"",
       "url": "https://www.britannica.com/biography/Emily-Bronte",
-      "note": "作者生平与约克郡乡村成长背景；用于核对时代氛围。"
+      "note": "作者生平与约克郡乡村成长背景；用于核对时代氛围。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

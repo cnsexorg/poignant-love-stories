@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Manyōshū: The Nippon Gakujutsu Shinkokushi Translation of One Thousand Poems, Tanabata poems, MUA Collection record",
       "url": "http://www.themua.org/collections/items/show/1477",
-      "note": "日本最古和歌集中的七夕牵牛织女歌作，核对双星隔银河、七月七日相会的口传母题；本文情节按日本七夕传说通行讲法处理，不混入中国牛郎织女的羽衣情节。"
+      "note": "日本最古和歌集中的七夕牵牛织女歌作，核对双星隔银河、七月七日相会的口传母题；本文情节按日本七夕传说通行讲法处理，不混入中国牛郎织女的羽衣情节。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": true,
       "citation": "Lafcadio Hearn 译，Japanese Lyrics（1900）七夕（Tanabata）织女传说段，Distant Reader 公开全文文本",
       "url": "https://distantreader.org/stacks/trust/mdp/mdp_39015030694502.txt",
-      "note": "收录日本七夕织女—牵牛隔天河、七夕借鹊桥相会的早期英文译写；与 MUA 藏《万叶集》七夕和歌条目互证，不混入中国牛郎织女羽衣情节。"
+      "note": "收录日本七夕织女—牵牛隔天河、七夕借鹊桥相会的早期英文译写；与 MUA 藏《万叶集》七夕和歌条目互证，不混入中国牛郎织女羽衣情节。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Tsukudajima from Eitai Bridge, 1858, color woodblock print, Cleveland Museum of Art (156858)",
       "url": "https://clevelandart.org/art/1992.73",
-      "note": "江户时代桥与河的浮世绘，作天河渡口与桥架水面的同文化圈场景参照；画面为江户实景，不绘双星。"
+      "note": "江户时代桥与河的浮世绘，作天河渡口与桥架水面的同文化圈场景参照；画面为江户实景，不绘双星。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Pleasure Boats on the Sumida River beneath Shin-Ōhashi Bridge, c. 1792, woodblock print, Cleveland Museum of Art (95400)",
       "url": "https://clevelandart.org/art/1916.1153",
-      "note": "江户河畔桥影与舟船题材版画，作本篇河上夜会的场景参照。"
+      "note": "江户河畔桥影与舟船题材版画，作本篇河上夜会的场景参照。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     }
   ],
   "image_ids": [

@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Qiaopi and Yinxin Correspondence and Remittance Documents from Overseas Chinese, UNESCO Memory of the World Register, 2013",
       "url": "https://www.unesco.org/en/memory-of-the-world-register",
-      "note": "侨批（家书与汇款回执合封）档案的通用形制、寄送路线与家庭往来方式作为本篇叙述依据；人物为综合档案中常见处境写成，未采用可具名的个人家书。"
+      "note": "侨批（家书与汇款回执合封）档案的通用形制、寄送路线与家庭往来方式作为本篇叙述依据；人物为综合档案中常见处境写成，未采用可具名的个人家书。",
+      "note_en": "Primary memoir or eyewitness account; treated as a situated recollection, not a neutral record."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "State Council Information Office of China, 'Hit film brings overseas Chinese remittance letters back into spotlight'",
       "url": "http://english.scio.gov.cn/m/chinavoices/2026-05/22/content_118508322.html",
-      "note": "核对 19—20 世纪闽南、粤东华侨寄信与汇款的网络，以及批信在家庭赡养、子女婚嫁中的作用。"
+      "note": "核对 19—20 世纪闽南、粤东华侨寄信与汇款的网络，以及批信在家庭赡养、子女婚嫁中的作用。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Saying Farewell at Xunyang (Song of the Pipa), 16th century, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1954.581",
-      "note": "中国绢本手卷，水滨送别题材；非本篇叙事现场，仅取同文化圈的送别语境。"
+      "note": "中国绢本手卷，水滨送别题材；非本篇叙事现场，仅取同文化圈的送别语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

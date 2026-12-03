@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Jane Austen, Pride and Prejudice, Project Gutenberg eBook #1342",
       "url": "https://www.gutenberg.org/ebooks/1342",
-      "note": "小说全文：朗伯恩限定继承、班纳特家五女、柯林斯求婚与被拒、夏洛蒂定亲、宾利与简、达西两次求婚、莉迪亚私奔各节依此核对；两千镑年进项、四千镑嫁妆、每女一千镑份例等数字出自原书。"
+      "note": "小说全文：朗伯恩限定继承、班纳特家五女、柯林斯求婚与被拒、夏洛蒂定亲、宾利与简、达西两次求婚、莉迪亚私奔各节依此核对；两千镑年进项、四千镑嫁妆、每女一千镑份例等数字出自原书。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "University of Pennsylvania Libraries, Online Books Page: Pride and Prejudice, Gutenberg lookup #1342",
       "url": "http://digital.library.upenn.edu/webbin/gutbook/lookup?num=1342",
-      "note": "大学图书馆对该 Gutenberg 文本的书目著录，用于核对版本与出版年份（1813）。"
+      "note": "大学图书馆对该 Gutenberg 文本的书目著录，用于核对版本与出版年份（1813）。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Portrait of the Ladies Amabel and Mary Jemima Yorke, c. 1761, Cleveland Museum of Art (122349)",
       "url": "https://clevelandart.org/art/1942.645",
-      "note": "十八世纪英国贵族少女肖像，作为班纳特姐妹所处的教养与门第氛围的视觉参照；画面并非小说人物。"
+      "note": "十八世纪英国贵族少女肖像，作为班纳特姐妹所处的教养与门第氛围的视觉参照；画面并非小说人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

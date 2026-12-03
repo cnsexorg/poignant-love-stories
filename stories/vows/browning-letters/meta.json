@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Elizabeth Barrett Browning, Sonnets from the Portuguese (Project Gutenberg, EBook #2002)",
       "url": "https://www.gutenberg.org/ebooks/2002",
-      "note": "《葡萄牙人的十四行诗》英文全文；第四十三首“How do I love thee? Let me count the ways”及诗序据此核对。"
+      "note": "《葡萄牙人的十四行诗》英文全文；第四十三首“How do I love thee? Let me count the ways”及诗序据此核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, “Elizabeth Barrett Browning”",
       "url": "https://www.britannica.com/biography/Elizabeth-Barrett-Browning",
-      "note": "核对生卒年、温波尔街居家养病、一八四五年通信与见面、一八四六年秘密成婚并赴意大利、一八四九年生子、一八六一年卒于佛罗伦萨。"
+      "note": "核对生卒年、温波尔街居家养病、一八四五年通信与见面、一八四六年秘密成婚并赴意大利、一八四九年生子、一八六一年卒于佛罗伦萨。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Prisoner of War Writing a Letter, Cleveland Museum of Art (107063)",
       "url": "https://clevelandart.org/art/1925.1059",
-      "note": "欧洲近代写信题材石版画，作为两人通信往来的视觉参照；画中人物不对应当事人。"
+      "note": "欧洲近代写信题材石版画，作为两人通信往来的视觉参照；画中人物不对应当事人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

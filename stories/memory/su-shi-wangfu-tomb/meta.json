@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "苏轼《亡妻王氏墓志铭》，古诗文网全文页",
       "url": "https://m.gushiwen.cn/shiwenv_9dbcf45ec290.aspx",
-      "note": "铭文记载卒年二十七、治平二年五月丁亥卒、次年六月壬午葬于眉州东北彭山县安镇乡可龙里、先君先夫人墓西北八步；本篇墓地位置与下葬经过以此为准，不复述悼亡词原文。"
+      "note": "铭文记载卒年二十七、治平二年五月丁亥卒、次年六月壬午葬于眉州东北彭山县安镇乡可龙里、先君先夫人墓西北八步；本篇墓地位置与下葬经过以此为准，不复述悼亡词原文。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Su Shi\"",
       "url": "https://www.britannica.com/biography/Su-Shi",
-      "note": "交叉核对苏轼生平年代、宦游与蜀地籍贯背景；本篇不引用其词作原文。"
+      "note": "交叉核对苏轼生平年代、宦游与蜀地籍贯背景；本篇不引用其词作原文。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mountain Landscape in Moonlight, 1200s, hanging scroll, Cleveland Museum of Art (153729)",
       "url": "https://clevelandart.org/art/1987.37",
-      "note": "配图为宋代山水月夜题材，作松冈墓地语境参照；图片池内无可龙里墓地实景藏品。"
+      "note": "配图为宋代山水月夜题材，作松冈墓地语境参照；图片池内无可龙里墓地实景藏品。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

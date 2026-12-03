@@ -24,42 +24,48 @@
       "primary": true,
       "citation": "Estate of F. Scott and Zelda Fitzgerald, timeline and recorded correspondence",
       "url": "https://www.scottandzelda.com/timeline/",
-      "note": "书信与生平记录档案；支持 1918 年相识、婚前通信、1920 年成婚、1930 年起辗转就诊、两人作品往来以及 1940 年斯科特去世的经过。"
+      "note": "书信与生平记录档案；支持 1918 年相识、婚前通信、1920 年成婚、1930 年起辗转就诊、两人作品往来以及 1940 年斯科特去世的经过。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Zelda Fitzgerald'",
       "url": "https://www.britannica.com/biography/Zelda-Fitzgerald",
-      "note": "核对泽尔达的家庭背景、1930 年起的精神病史、《拯救我的华尔兹》的写作出版，以及与斯科特婚姻破裂的整体脉络。"
+      "note": "核对泽尔达的家庭背景、1930 年起的精神病史、《拯救我的华尔兹》的写作出版，以及与斯科特婚姻破裂的整体脉络。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'F. Scott Fitzgerald'",
       "url": "https://www.britannica.com/biography/F-Scott-Fitzgerald",
-      "note": "核对两人 1920 年成婚、派对与酗酒生活、《夜色温柔》1934 年出版及医生与女病人的情节设置。"
+      "note": "核对两人 1920 年成婚、派对与酗酒生活、《夜色温柔》1934 年出版及医生与女病人的情节设置。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Family Party Playing at Fox and Geese, 1640s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1942.1351.a",
-      "note": "家庭聚会风俗画；对应两人早年派对与家庭生活的氛围。"
+      "note": "家庭聚会风俗画；对应两人早年派对与家庭生活的氛围。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Poppy Filigree Table Lamp, 1906–12, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2018.275",
-      "note": "新艺术风格桌灯；对应夜间写作、灯下稿页的场景器物。"
+      "note": "新艺术风格桌灯；对应夜间写作、灯下稿页的场景器物。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Locket, 19th century, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1942.67",
-      "note": "金饰水晶纪念盒；作为随身信物与纪念物的参照。"
+      "note": "金饰水晶纪念盒；作为随身信物与纪念物的参照。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

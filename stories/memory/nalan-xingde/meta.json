@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "纳兰性德《浣溪沙·谁念西风独自凉》，汉典诗词录文及注释",
       "url": "https://sc.zdic.net/qing/0610/09/a750b75e60a89dc97c52d47f3022e18e.html",
-      "note": "悼亡词全文与注释：西风黄叶、疏窗残阳、赌书泼茶等意象依此；“谁”注为亡妻。"
+      "note": "悼亡词全文与注释：西风黄叶、疏窗残阳、赌书泼茶等意象依此；“谁”注为亡妻。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Chinese Text Project, 纳兰性德 Nalan Xingde 人物条目（生平与家庭）",
       "url": "https://ctext.org/datawiki.pl?if=en&res=868619",
-      "note": "核对纳兰性德生卒、娶卢氏与卢氏产后去世、续娶官氏等生平事实；不据后世演绎补写。"
+      "note": "核对纳兰性德生卒、娶卢氏与卢氏产后去世、续娶官氏等生平事实；不据后世演绎补写。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Wine Cup, Cleveland Museum of Art (135021)",
       "url": "https://clevelandart.org/art/1957.71",
-      "note": "中国古代酒器，作为词中茶酒小杯的同文化圈器物参照；藏品本身不属纳兰时代。"
+      "note": "中国古代酒器，作为词中茶酒小杯的同文化圈器物参照；藏品本身不属纳兰时代。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Drinking in the Moonlight, Cleveland Museum of Art (160128)",
       "url": "https://clevelandart.org/art/1997.89",
-      "note": "东亚月下饮酒题材绘画，作为秋日残阳独坐一段的视觉参照。"
+      "note": "东亚月下饮酒题材绘画，作为秋日残阳独坐一段的视觉参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "UNHCR, Refugees/Migrants Emergency Response – Mediterranean, Europe's Refugee Emergency Response Update #7, October 2015",
       "url": "https://data.unhcr.org/en/documents/download/46401",
-      "note": "核对 2015 年莱斯博斯岛登陆规模、船型超载情况与登岛人员来源构成；本篇家庭为综合形象，未采用可具名个人。"
+      "note": "核对 2015 年莱斯博斯岛登陆规模、船型超载情况与登岛人员来源构成；本篇家庭为综合形象，未采用可具名个人。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "UNHCR, 'Over one million sea arrivals reach Europe in 2015'",
       "url": "https://www.unhcr.org/news/stories/over-one-million-sea-arrivals-reach-europe-2015",
-      "note": "交叉核对经爱琴海进入希腊的总人数、叙利亚/阿富汗/伊拉克人员比例与莱斯博斯作为主要登陆点的背景。"
+      "note": "交叉核对经爱琴海进入希腊的总人数、叙利亚/阿富汗/伊拉克人员比例与莱斯博斯作为主要登陆点的背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Seated Figure holding a Vase or Flask, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1984.222",
-      "note": "中东题材铅浮雕人物；非本篇叙事现场，取作同文化圈的图像语境。"
+      "note": "中东题材铅浮雕人物；非本篇叙事现场，取作同文化圈的图像语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

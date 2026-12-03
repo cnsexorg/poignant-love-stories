@@ -25,28 +25,32 @@
       "primary": true,
       "citation": "George Chigas, Tum Teav: A Translation and Analysis of a Cambodian Literary Classic, Documentation Center of Cambodia, 2005",
       "url": "https://search.worldcat.org/search?q=Tum+Teav+Chigas",
-      "note": "根据 Preah Botumthera Som 1915 年高棉语写定本所作的英译与研究；本文的人物、地名、事件次序依此核对。"
+      "note": "根据 Preah Botumthera Som 1915 年高棉语写定本所作的英译与研究；本文的人物、地名、事件次序依此核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Tum Teav\"",
       "url": "https://www.britannica.com/topic/Tum-Teav",
-      "note": "工具书条目，用于核对故事梗概、19 世纪文本形成与柬埔寨文学史位置。"
+      "note": "工具书条目，用于核对故事梗概、19 世纪文本形成与柬埔寨文学史位置。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Documentation Center of Cambodia (DC-Cam), Tum Teav research and translation records",
       "url": "https://www.dccam.org/",
-      "note": "柬埔寨文献中心对 Tum Teav 译本、版本与教学史的资料入口；用于核对文本流传与后世接受。"
+      "note": "柬埔寨文献中心对 Tum Teav 译本、版本与教学史的资料入口；用于核对文本流传与后世接受。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Étienne Aymonier, Textes khmers, 1878; early French translation of Tum Teav",
       "url": "https://search.worldcat.org/search?q=Etienne+Aymonier+Textes+khmers",
-      "note": "19 世纪法国殖民官员、东方学家 Aymonier 的高棉文本整理与早期法译；用于说明故事进入印刷/殖民档案的路径，不将其法译当作高棉原貌。"
+      "note": "19 世纪法国殖民官员、东方学家 Aymonier 的高棉文本整理与早期法译；用于说明故事进入印刷/殖民档案的路径，不将其法译当作高棉原貌。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

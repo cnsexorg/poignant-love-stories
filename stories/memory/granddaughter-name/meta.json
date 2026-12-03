@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Legacies Project Oral History: Nancy Cornelia Wheeler, interviewed 2022, Ann Arbor District Library (transcript, AADL node 610164)",
       "url": "https://aadl.org/node/610164",
-      "note": "全名拼读、出生日期与出生地、高祖母 Nancy 来历、教母 Alice 与折中名 Cornelia 的协商、姓氏随父系；本文两段名字来历的直接依据。"
+      "note": "全名拼读、出生日期与出生地、高祖母 Nancy 来历、教母 Alice 与折中名 Cornelia 的协商、姓氏随父系；本文两段名字来历的直接依据。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Born in Slavery: Slave Narratives from the Federal Writers' Project, 1936–1938, About this Collection, Library of Congress",
       "url": "https://www.loc.gov/collections/slave-narratives-from-the-federal-writers-project-1936-to-1938/about-this-collection/",
-      "note": "美国非裔家庭称谓与代际取名习惯的口述记录背景互证；不对应 Wheeler 一家具体成员。"
+      "note": "美国非裔家庭称谓与代际取名习惯的口述记录背景互证；不对应 Wheeler 一家具体成员。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Crowell Children at Avondale, 1885–1890, platinum print, Cleveland Museum of Art (162316)",
       "url": "https://clevelandart.org/art/2002.49",
-      "note": "美洲儿童群像同文化圈图像参照；年代早于本文设定，不对应文中人物。"
+      "note": "美洲儿童群像同文化圈图像参照；年代早于本文设定，不对应文中人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

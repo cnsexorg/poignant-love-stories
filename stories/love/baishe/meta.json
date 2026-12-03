@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "杭州市文化广电旅游局, \"Legend of the White Snake\"",
       "url": "https://wgly.hangzhou.gov.cn/art/2013/10/18/art_1229490780_58931800.html",
-      "note": "杭州地方主管部门对白蛇传的记述：断桥借伞定情、婚配行医、法海拆散、雷峰塔镇压；人物关系与主要情节依此核对。"
+      "note": "杭州地方主管部门对白蛇传的记述：断桥借伞定情、婚配行医、法海拆散、雷峰塔镇压；人物关系与主要情节依此核对。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "CCTV News English, \"Legend of the White Snake, an embodiment of Hangzhou\"",
       "url": "http://english.cctv.com/2016/09/04/VIDEAXWpgWERN8UtjPUykiet160904.shtml",
-      "note": "媒体综述：法海困许仙于金山寺、白娘子被镇雷峰塔、塔倒后一家团聚；用于核对结局与两地地点（断桥、金山寺、雷峰塔）。"
+      "note": "媒体综述：法海困许仙于金山寺、白娘子被镇雷峰塔、塔倒后一家团聚；用于核对结局与两地地点（断桥、金山寺、雷峰塔）。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "CTT (Macau Post Office), Legends and Myths IX – The Legend of the White Snake, issue information PDF",
       "url": "https://www.ctt.gov.mo/oss/philately/stampimages/mac201105/issue-info.en.pdf",
-      "note": "邮政题材资料梳理白蛇传脉络：峨眉山千年白蛇、小青、西湖同船借伞、开药铺、金钵镇压；用于交叉核对人物出身与节令情节。"
+      "note": "邮政题材资料梳理白蛇传脉络：峨眉山千年白蛇、小青、西湖同船借伞、开药铺、金钵镇压；用于交叉核对人物出身与节令情节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Island Pagoda, 1873, John Thomson, Qing China, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2026.61",
-      "note": "晚清中国宝塔摄影，作为雷峰塔所在的江南塔影语境参照；照片本身摄于福州闽江，不被当作西湖实景。"
+      "note": "晚清中国宝塔摄影，作为雷峰塔所在的江南塔影语境参照；照片本身摄于福州闽江，不被当作西湖实景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

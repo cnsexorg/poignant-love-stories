@@ -26,27 +26,31 @@
       "primary": true,
       "citation": "Malagasy oral tradition, Baobab Amoureux legend near Morondava",
       "url": "https://face2faceafrica.com/article/madagascar-avenue-of-baobabs-the-site-where-legend-says-star-crossed-lovers-turned-into-trees12",
-      "note": "两人各由家族许配他人、婚后分离、向至上神祷告、死后化为两株交缠猴面包树的传说脉络依此地方记录； Attested 版本不含献祭或自焚情节。"
+      "note": "两人各由家族许配他人、婚后分离、向至上神祷告、死后化为两株交缠猴面包树的传说脉络依此地方记录； Attested 版本不含献祭或自焚情节。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Avenue of the Baobabs, Madagascar, Feelnubia travel folklore record",
-      "note": "核对双生猴面包树的地理位置、树种与当地称谓。 原旅行网站链接已失效，地理与树种信息改以正文所注地方记录核对。"
+      "note": "核对双生猴面包树的地理位置、树种与当地称谓。 原旅行网站链接已失效，地理与树种信息改以正文所注地方记录核对。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Water Transport Jar, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1995.210",
-      "note": "非洲储水器，对应旱季取水与檐下水缸的生活场景。"
+      "note": "非洲储水器，对应旱季取水与檐下水缸的生活场景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Headdress (chi wara), The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1965.325",
-      "note": "非洲农耕题材头饰，用作萨凡纳村落语境的图像参照。"
+      "note": "非洲农耕题材头饰，用作萨凡纳村落语境的图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

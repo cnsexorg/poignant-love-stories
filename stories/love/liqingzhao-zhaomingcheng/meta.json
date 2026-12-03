@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "李清照《金石录后序》，古诗文网全文页",
       "url": "https://m.gushiwen.cn/gushiwen_047b4832b4.aspx",
-      "note": "赌书泼茶一段（饭罢坐归来堂烹茶、指书史言某事在某书某卷第几叶第几行、中者举杯大笑、茶倾覆怀中）、典当衣饰购拓本、南渡散失、赵明诚建炎三年八月十八病逝等情节与日期均依此文核对。"
+      "note": "赌书泼茶一段（饭罢坐归来堂烹茶、指书史言某事在某书某卷第几叶第几行、中者举杯大笑、茶倾覆怀中）、典当衣饰购拓本、南渡散失、赵明诚建炎三年八月十八病逝等情节与日期均依此文核对。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, Li Qingzhao",
       "url": "https://www.britannica.com/topic/Li-Qingzhao",
-      "note": "工具书条目：核对李清照生卒、家世、与赵明诚的金石收藏共同事业，以及南渡后的生平脉络。"
+      "note": "工具书条目：核对李清照生卒、家世、与赵明诚的金石收藏共同事业，以及南渡后的生平脉络。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Zhao Mengfu Writing the Heart (Hridaya) Sutra in Exchange for Tea, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1963.102",
-      "note": "中国书法与茶题材绘画，作为夫妇共读、笔墨生活的同文化圈器物参照；画作本身绘赵孟頫换茶写经，不绘李清照夫妇。"
+      "note": "中国书法与茶题材绘画，作为夫妇共读、笔墨生活的同文化圈器物参照；画作本身绘赵孟頫换茶写经，不绘李清照夫妇。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

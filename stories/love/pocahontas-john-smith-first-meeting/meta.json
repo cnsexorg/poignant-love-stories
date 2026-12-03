@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "John Smith, Chapter 2, Book 3 of The Generall Historie of Virginia, New-England, and the Summer Isles (1624), Encyclopedia Virginia transcription",
       "url": "https://encyclopediavirginia.org/entries/smith-chapter-2-book-3-of-the-generall-historie-of-virginia-new-england-and-the-summer-isles-by-john-1624/",
-      "note": "被俘经过、两块石头、棍棒临头、姑娘以手臂护住史密斯头部、波瓦坦饶命并要求打制器物各节依史密斯 1624 年《通史》记载核对；本文标注为当事人自述，不与后世考证混同。"
+      "note": "被俘经过、两块石头、棍棒临头、姑娘以手臂护住史密斯头部、波瓦坦饶命并要求打制器物各节依史密斯 1624 年《通史》记载核对；本文标注为当事人自述，不与后世考证混同。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "National Park Service, \"Pocahontas: Her Life and Legend,\" Historic Jamestowne",
       "url": "https://home.nps.gov/jame/learn/historyculture/pocahontas-her-life-and-legend.htm",
-      "note": "该页记录学界对营救场面仪式性质的另一种解读，用于核对殖民接触语境；原文仪式说与史密斯自述并列呈现。"
+      "note": "该页记录学界对营救场面仪式性质的另一种解读，用于核对殖民接触语境；原文仪式说与史密斯自述并列呈现。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Basket with Stamped Decoration, early 1800s, ash splints with pigment, Cleveland Museum of Art (149427)",
       "url": "https://clevelandart.org/art/1978.77",
-      "note": "北美东部林地原住民编织器物，作为滨水社群日用器物与材质的视觉参照；画面并非威罗沃科莫科会面现场。"
+      "note": "北美东部林地原住民编织器物，作为滨水社群日用器物与材质的视觉参照；画面并非威罗沃科莫科会面现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

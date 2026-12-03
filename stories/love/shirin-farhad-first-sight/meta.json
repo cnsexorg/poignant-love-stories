@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Nizami Ganjavi, Khusrau and Shirin, Farhad episode, translated prose excerpt, Zoroastrian Centre (UK) archive",
       "url": "http://www.zoroastrian.org.uk/lib/ushao/us71_11.htm",
-      "note": "石匠法尔哈德见画像生情、霍斯陆命其凿通比斯通山以换取席琳、凿山工程、使者假报死讯各节依此篇英译转述核对；山崖纵身一节按记载概述，不写死亡细节。"
+      "note": "石匠法尔哈德见画像生情、霍斯陆命其凿通比斯通山以换取席琳、凿山工程、使者假报死讯各节依此篇英译转述核对；山崖纵身一节按记载概述，不写死亡细节。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Khosrow and Shirin\"",
       "url": "https://www.britannica.com/topic/Khosrow-and-Shirin",
-      "note": "尼扎米叙事诗成书年代、波斯宫廷文化与爱情诗传统的工具书条目，用于核对文化语境。"
+      "note": "尼扎米叙事诗成书年代、波斯宫廷文化与爱情诗传统的工具书条目，用于核对文化语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "An Episode from the Khusrau and Shirin of Nizami, folio from a Khamsa, 1540–70, Cleveland Museum of Art (125573)",
       "url": "https://clevelandart.org/art/1947.500",
-      "note": "波斯细密画抄本插图，作为人物服饰、山岩与画面构图的视觉参照；画面并非比斯通山凿道现场。"
+      "note": "波斯细密画抄本插图，作为人物服饰、山岩与画面构图的视觉参照；画面并非比斯通山凿道现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

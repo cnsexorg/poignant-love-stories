@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Sir Thomas Malory, Le Morte d'Arthur, Volume 1, Project Gutenberg Etext #1251",
       "url": "https://www.gutenberg.org/ebooks/1251",
-      "note": "亚瑟王传奇源于凯尔特—不列颠口传与后世叙事，马洛礼散文汇编本据以写定：兰斯洛特与桂内维尔的私情、暴露后王后受火刑、兰斯洛特劫法场、莫德雷德叛离与王国分裂；人物关系与结局依此核对。"
+      "note": "亚瑟王传奇源于凯尔特—不列颠口传与后世叙事，马洛礼散文汇编本据以写定：兰斯洛特与桂内维尔的私情、暴露后王后受火刑、兰斯洛特劫法场、莫德雷德叛离与王国分裂；人物关系与结局依此核对。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "World History Encyclopedia, Guinevere",
       "url": "https://www.worldhistory.org/Guinevere/",
-      "note": "百科条目综述：私情由隐秘到显露、桂内维尔被判火刑、兰斯洛特营救、亚瑟追讨、莫德雷德趁虚夺权；用于核对事件次序与宫廷政治背景。"
+      "note": "百科条目综述：私情由隐秘到显露、桂内维尔被判火刑、兰斯洛特营救、亚瑟追讨、莫德雷德趁虚夺权；用于核对事件次序与宫廷政治背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Studies in the Lancelot Legend, monograph PDF (Meliagant abduction, blood-stained linen trial)",
       "url": "https://komparativistika.uz/storage/monograph_files/files/monograph.pdf",
-      "note": "兰斯洛特传说研究专著：梅利亚冈特劫走王后、夜访时手被铁条划破、血痕被当作不贞证据、比武洗冤；用于核对克雷蒂安《小车骑士》一段的细节。"
+      "note": "兰斯洛特传说研究专著：梅利亚冈特劫走王后、夜访时手被铁条划破、血痕被当作不贞证据、比武洗冤；用于核对克雷蒂安《小车骑士》一段的细节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Benjamin West, Hector taking leave of Andromache: the Fright of Astyanax, 1766, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/340717",
-      "note": "新古典主义古典题材素描，绘武士与妻儿诀别；作为欧洲骑士—妇人题材绘画的视觉参照，画作本身取自《伊利亚特》，不被当作亚瑟王故事现场。"
+      "note": "新古典主义古典题材素描，绘武士与妻儿诀别；作为欧洲骑士—妇人题材绘画的视觉参照，画作本身取自《伊利亚特》，不被当作亚瑟王故事现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

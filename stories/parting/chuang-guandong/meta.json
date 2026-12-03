@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "国家民族事务委员会，《长城内外都是家：“闯关东”圆梦第二故乡》",
       "url": "https://www.neac.gov.cn/seac/c103391/202301/1160027.shtml",
-      "note": "核对清初封禁、1860 年局部弛禁放垦、1897 年全境开放的政策脉络，以及山东、河北农民赴东北垦荒的背景；本篇人物为综合形象。"
+      "note": "核对清初封禁、1860 年局部弛禁放垦、1897 年全境开放的政策脉络，以及山东、河北农民赴东北垦荒的背景；本篇人物为综合形象。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "池子华，《清代流民“闯关东”现象解读》，中国社会科学院近代史研究所",
       "url": "http://jds.cssn.cn/newzxdt/202101/t20210128_5299810.shtml",
-      "note": "交叉核对“闯关东”称谓由来、封禁时期流民私自出关与 1860 年后合法移民的过程。"
+      "note": "交叉核对“闯关东”称谓由来、封禁时期流民私自出关与 1860 年后合法移民的过程。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "A Vignette of Life on the Frontier, folding fan, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1979.18",
-      "note": "中国扇面画，边地生活题材；非本篇叙事现场，取作同文化圈的图像语境。"
+      "note": "中国扇面画，边地生活题材；非本篇叙事现场，取作同文化圈的图像语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

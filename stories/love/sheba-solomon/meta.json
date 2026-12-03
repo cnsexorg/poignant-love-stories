@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "1 Kings 10:1–13, King James Version, BibleGateway",
       "url": "https://www.biblegateway.com/passage/?search=1+Kings+10&version=KJV",
-      "note": "《列王纪》第十章原典：女王带香料、黄金、宝石赴耶路撒冷，以难解问题考验所罗门；王殿、席次、臣仆冠服与祭品；回赠一百二十他连得黄金；本文圣经一段依此章核对。"
+      "note": "《列王纪》第十章原典：女王带香料、黄金、宝石赴耶路撒冷，以难解问题考验所罗门；王殿、席次、臣仆冠服与祭品；回赠一百二十他连得黄金；本文圣经一段依此章核对。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, Queen of Sheba",
       "url": "https://www.britannica.com/topic/queen-of-Sheba",
-      "note": "工具书条目：示巴王国位于阿拉伯半岛西南，商队载黄金珠宝香料赴以色列；伊斯兰传统称 Bilqis；埃塞俄比亚《众王荣耀》与所罗门王朝传说；用于核对后世传统与圣经记述的分界。"
+      "note": "工具书条目：示巴王国位于阿拉伯半岛西南，商队载黄金珠宝香料赴以色列；伊斯兰传统称 Bilqis；埃塞俄比亚《众王荣耀》与所罗门王朝传说；用于核对后世传统与圣经记述的分界。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "BiblicalTraining Library, Queen of Sheba",
       "url": "https://www.biblicaltraining.org/library/queen-of-sheba",
-      "note": "圣经资料综述：1 Kgs 10:1–13 与 2 Chr 9:1–12；难题考验、王庭盛况、赞美以色列之神、互赠礼物后归国；示巴通常考为今也门一带的萨巴人香料贸易王国。"
+      "note": "圣经资料综述：1 Kgs 10:1–13 与 2 Chr 9:1–12；难题考验、王庭盛况、赞美以色列之神、互赠礼物后归国；示巴通常考为今也门一带的萨巴人香料贸易王国。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Meeting of Solomon and Queen of Sheba, Italian drawing, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2009.151",
-      "note": "欧洲绘画传统中的所罗门与示巴女王会面图；作为这场会面图像母题的参照，画作本身为后世演绎，不被当作公元前十世纪的现场记录。"
+      "note": "欧洲绘画传统中的所罗门与示巴女王会面图；作为这场会面图像母题的参照，画作本身为后世演绎，不被当作公元前十世纪的现场记录。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

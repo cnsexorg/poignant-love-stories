@@ -26,21 +26,24 @@
       "primary": true,
       "citation": "The Mahabharata, Drona Parva (Abhimanyu-vadha), trans. Kisari Mohan Ganguli",
       "url": "https://archive.org/details/mahabharataofkri04calcuoft",
-      "note": "史诗口传传统的一手文本记录；阿比曼尤入阵、阵中战死、乌塔拉怀孕与帕里克希特生还等情节以该译本为准。"
+      "note": "史诗口传传统的一手文本记录；阿比曼尤入阵、阵中战死、乌塔拉怀孕与帕里克希特生还等情节以该译本为准。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "The Mahabharata, Book 7: Drona Parva, Ganguli translation, public-domain mirror",
       "url": "https://druvx13.github.io/Hinduism/m07/m07000.htm",
-      "note": "同一英译全本的可在线核对章节目录，用于核对 Drona Parva 篇章结构与人名。"
+      "note": "同一英译全本的可在线核对章节目录，用于核对 Drona Parva 篇章结构与人名。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Oxford Reference, A Dictionary of Hinduism: Abhimanyu",
       "url": "https://www.oxfordreference.com/display/10.1093/oi/authority.20110803095343976",
-      "note": "工具书条目，交叉核对阿比曼尤十六岁战死、遗孀乌塔拉怀有帕里克希特等关系与年龄。"
+      "note": "工具书条目，交叉核对阿比曼尤十六岁战死、遗孀乌塔拉怀有帕里克希特等关系与年龄。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Homer, Iliad, Perseus Digital Library (Tufts University), Greek text with English translation",
       "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0133",
-      "note": "帕特洛克罗斯掷骰子杀人后避难珀琉斯家、与阿喀琉斯一同长大；第十六章披甲出战、杀萨耳珀冬、城下阵亡；第十八章阿喀琉斯抚灰痛哭、忒提斯请赫淮斯托斯造新甲；第二十三章火葬、金瓮收骨与竞技会，各节依史诗核对。"
+      "note": "帕特洛克罗斯掷骰子杀人后避难珀琉斯家、与阿喀琉斯一同长大；第十六章披甲出战、杀萨耳珀冬、城下阵亡；第十八章阿喀琉斯抚灰痛哭、忒提斯请赫淮斯托斯造新甲；第二十三章火葬、金瓮收骨与竞技会，各节依史诗核对。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, Achilles",
       "url": "https://www.britannica.com/topic/Achilles",
-      "note": "工具书条目：核对阿喀琉斯身世、特洛伊战事脉络，以及帕特洛克罗斯在史诗中的同伴地位；两人关系按《伊利亚特》原文作战友处理。"
+      "note": "工具书条目：核对阿喀琉斯身世、特洛伊战事脉络，以及帕特洛克罗斯在史诗中的同伴地位；两人关系按《伊利亚特》原文作战友处理。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "\"Hector lying on his funeral pyre\", marble relief, The Metropolitan Museum of Art (20.90.62)",
       "url": "https://www.metmuseum.org/art/collection/search/209062",
-      "note": "希腊罗马火葬题材浮雕，作为特洛伊战事与葬礼场景的同地域视觉参照；浮雕人物为赫克托耳遗体，并非帕特洛克罗斯。"
+      "note": "希腊罗马火葬题材浮雕，作为特洛伊战事与葬礼场景的同地域视觉参照；浮雕人物为赫克托耳遗体，并非帕特洛克罗斯。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "Antarah ibn Shaddād, The Muʿallaqa, Arabic text and English translation, The Arabic Poetry",
       "url": "https://thearabicpoetry.com/poem.php?id=14",
-      "note": "悬诗原文与英译依此页核对：开篇焦沃平原阿布拉旧营、四十余头乳驼、羚羊般颈项、遣女婢探讯、黑战马与矛剑战阵、「禁物」之叹；人物出身与部族战争背景由页边生平小传及 Britannica 互证。"
+      "note": "悬诗原文与英译依此页核对：开篇焦沃平原阿布拉旧营、四十余头乳驼、羚羊般颈项、遣女婢探讯、黑战马与矛剑战阵、「禁物」之叹；人物出身与部族战争背景由页边生平小传及 Britannica 互证。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'ʿAntarah ibn Shaddād'",
       "url": "https://www.britannica.com/biography/Antarah-ibn-Shaddad",
-      "note": "核对其父沙达德、生母祖比巴黑奴身份、以战功获自由与父系承认、Abs 与 Dhubyān 之战、后为《安塔拉传奇》主人公；传奇情节与悬诗原文分开处理。"
+      "note": "核对其父沙达德、生母祖比巴黑奴身份、以战功获自由与父系承认、Abs 与 Dhubyān 之战、后为《安塔拉传奇》主人公；传奇情节与悬诗原文分开处理。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mirror Case with Lid, 1000s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1932.13",
-      "note": "波斯黑漆描金镜匣，中东器物传统；作为悬诗时代之后阿拉伯—波斯工艺文化的氛围参照，不绘安塔拉。"
+      "note": "波斯黑漆描金镜匣，中东器物传统；作为悬诗时代之后阿拉伯—波斯工艺文化的氛围参照，不绘安塔拉。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Lampas fragment with blossoms in ogival lattice, 1200s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1915.666",
-      "note": "中东织锦残片，花卉与连拱纹样，作为丝绸织物与部落华美装饰的物质参照。"
+      "note": "中东织锦残片，花卉与连拱纹样，作为丝绸织物与部落华美装饰的物质参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Nishapur Figural Bowl, 900s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1959.249",
-      "note": "尼沙普尔釉下彩陶碗，带人物与骑手纹样，作为中东民间器用与人物造型参照。"
+      "note": "尼沙普尔釉下彩陶碗，带人物与骑手纹样，作为中东民间器用与人物造型参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

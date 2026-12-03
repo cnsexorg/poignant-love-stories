@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "《阿诗玛》，黄铁、杨知勇、刘绮、公刘整理，北京：人民文学出版社，1955；英文版 Ashima, trans. Gladys Yang, Beijing: Foreign Languages Press, 1957/1981",
       "url": "http://www.china.org.cn/english/features/Karst/209169.htm",
-      "note": "纸本版次见 citation；此网页为 China.org.cn 的 'Ashima: A Love Story'，提供情节与一句英译引文，便于核对，不替代纸本。"
+      "note": "纸本版次见 citation；此网页为 China.org.cn 的 'Ashima: A Love Story'，提供情节与一句英译引文，便于核对，不替代纸本。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Xiaoxia Cui, 'A Study on English Translations of Ashima', 2018; cited in 'A Study on the English Translation of Ashima from the Perspective of Translation Aesthetics', Open Access Library Journal, 2021",
       "url": "https://pdf.hanspub.org/ml_2915063.pdf",
-      "note": "用于核对 1955/1957/1981 年 Gladys Yang 英译均据汉文整理本，而非直接据撒尼语；并核对 1986 年李缵绪《阿诗玛原始资料集》二十份原始资料本。"
+      "note": "用于核对 1955/1957/1981 年 Gladys Yang 英译均据汉文整理本，而非直接据撒尼语；并核对 1986 年李缵绪《阿诗玛原始资料集》二十份原始资料本。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "中国非物质文化遗产网，'阿诗玛'，第一批国家级非物质文化遗产名录，2006",
       "url": "https://www.ihchina.cn/project_details/12217/",
-      "note": "用于核对 2006 年入选国家级非遗与撒尼叙事诗的项目信息。"
+      "note": "用于核对 2006 年入选国家级非遗与撒尼叙事诗的项目信息。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Wikimedia Commons, 'Ashima rock 1', photograph by LHOON, CC BY-SA 2.0",
       "url": "https://commons.wikimedia.org/wiki/File:Ashima_rock_1.jpg",
-      "note": "石林中的阿诗玛石柱，2006 年拍摄；是旅游指认现场，不是叙事诗中的‘原石’。"
+      "note": "石林中的阿诗玛石柱，2006 年拍摄；是旅游指认现场，不是叙事诗中的‘原石’。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Wikimedia Commons, 'Yi bimo wizard costume, Yunnan Nationalities Museum', photograph by Daderot, public domain",
       "url": "https://commons.wikimedia.org/wiki/File:Yi_bimo_wizard_costume_-_Yunnan_Nationalities_Museum_-_DSC04181.JPG",
-      "note": "彝族毕摩法衣，云南民族博物馆藏；作为撒尼/彝族仪式与文字传统的物质语境，不是阿诗玛的服饰。"
+      "note": "彝族毕摩法衣，云南民族博物馆藏；作为撒尼/彝族仪式与文字传统的物质语境，不是阿诗玛的服饰。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

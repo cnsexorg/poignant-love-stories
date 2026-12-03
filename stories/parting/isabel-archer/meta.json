@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Henry James, The Portrait of a Lady, vol. I, Project Gutenberg eBook #2833",
       "url": "https://www.gutenberg.org/ebooks/2833",
-      "note": "小说全文：伊莎贝尔、拉尔夫、奥斯蒙德、潘西、古德伍德、沃伯顿勋爵与麦尔夫人的关系，六万英镑遗产与婚后处境依此核对。"
+      "note": "小说全文：伊莎贝尔、拉尔夫、奥斯蒙德、潘西、古德伍德、沃伯顿勋爵与麦尔夫人的关系，六万英镑遗产与婚后处境依此核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Pennsylvania State University, The Portrait of a Lady: A Digital Companion, Introduction",
       "url": "https://portraitofalady.la.psu.edu/introduction/",
-      "note": "大学数字项目：核对小说在詹姆斯早期创作中的位置、伊莎贝尔的自由主题与婚姻困境。"
+      "note": "大学数字项目：核对小说在詹姆斯早期创作中的位置、伊莎贝尔的自由主题与婚姻困境。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "LitCharts, The Portrait of a Lady: Isabel Archer character analysis",
       "url": "https://www.litcharts.com/lit/the-portrait-of-a-lady/characters/isabel-archer",
-      "note": "人物分析参照：伊莎贝尔的性格、继承遗产前后的选择与结局中的歧义。"
+      "note": "人物分析参照：伊莎贝尔的性格、继承遗产前后的选择与结局中的歧义。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

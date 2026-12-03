@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "国家级非物质文化遗产代表性项目：梁祝传说（编号 Ⅰ-7），中国非物质文化遗产网",
       "url": "https://www.ihchina.cn/project_details/12187/",
-      "note": "宁波高桥九龙墟墓所、庙墓格局、双碑与裂缝、八月初七坐夜及初八庙会四天等地方传承记录；本篇只写墓地实地与蝴蝶地方传说，不复述情节。"
+      "note": "宁波高桥九龙墟墓所、庙墓格局、双碑与裂缝、八月初七坐夜及初八庙会四天等地方传承记录；本篇只写墓地实地与蝴蝶地方传说，不复述情节。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "光明日报：鄞州蝶梦——梁祝传说在宁波的传承",
       "url": "https://epaper.gmw.cn/gmrb/html/2016-02/18/nw.D110000gmrb_20160218_2-05.htm",
-      "note": "交叉核对 1997 年金代砖室墓发掘、1547 年（嘉靖丁未）义妇冢碑与姚江九龙墟地点。"
+      "note": "交叉核对 1997 年金代砖室墓发掘、1547 年（嘉靖丁未）义妇冢碑与姚江九龙墟地点。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Tomb Guardian with Animal Head, Tang–Five Dynasties period, Cleveland Museum of Art (161427)",
       "url": "https://clevelandart.org/art/2000.118.1",
-      "note": "配图为中古墓葬镇墓题材石刻，作墓地语境参照；非梁山伯墓碑原物。"
+      "note": "配图为中古墓葬镇墓题材石刻，作墓地语境参照；非梁山伯墓碑原物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

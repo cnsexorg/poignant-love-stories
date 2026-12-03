@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Homer, Odyssey, Book 19, ll. 148–317, tr. A. T. Murray, Perseus Scaife ATLAS",
       "url": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0012.tlg002.perseus-eng3:19.148-19.317/",
-      "note": "珀涅罗珀自述织裹尸布、白日织布夜里拆散、三年后被侍女识破被迫完工；本文织布拆布、储粮被耗、与陌生客人问答一节依此卷。"
+      "note": "珀涅罗珀自述织裹尸布、白日织布夜里拆散、三年后被侍女识破被迫完工；本文织布拆布、储粮被耗、与陌生客人问答一节依此卷。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Center for Hellenic Studies, \"15. Back to the Loom\" (Penelope's web in Odyssey Book 19)",
       "url": "https://chs.harvard.edu/chapter/15-back-to-the-loom/",
-      "note": "哈佛大学希腊研究中心对裹尸布计谋与珀涅罗珀长段叙述的梳理；用于核对三年期限、侍女泄密与居家秩序细节。"
+      "note": "哈佛大学希腊研究中心对裹尸布计谋与珀涅罗珀长段叙述的梳理；用于核对三年期限、侍女泄密与居家秩序细节。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Phiale (Libation Dish), c. 500–400 BCE, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1980.296",
-      "note": "希腊古风时代青铜奠酒杯，作为伊萨卡王室宴饮与器物世界的参照；器物本身不绘故事人物。"
+      "note": "希腊古风时代青铜奠酒杯，作为伊萨卡王室宴饮与器物世界的参照；器物本身不绘故事人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

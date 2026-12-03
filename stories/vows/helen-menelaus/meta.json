@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "Homer, Iliad, translated by Samuel Butler, Internet Classics Archive",
       "url": "https://classics.mit.edu/Homer/iliad.html",
-      "note": "主要口传文本依据：海伦在特洛伊城头辨认阿开亚首领、普里阿摩斯问话、阿芙洛狄忒逼她回到帕里斯身边；围城十年与人物关系依此核对。"
+      "note": "主要口传文本依据：海伦在特洛伊城头辨认阿开亚首领、普里阿摩斯问话、阿芙洛狄忒逼她回到帕里斯身边；围城十年与人物关系依此核对。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Euripides, Helen, translated by E. P. Coleridge, Internet Classics Archive",
       "url": "https://classics.mit.edu/Euripides/helen.html",
-      "note": "对读另一支传说：真海伦滞留埃及、特洛伊城下为影像的情节分支；本文标注为传说异说，不混入荷马叙事。"
+      "note": "对读另一支传说：真海伦滞留埃及、特洛伊城下为影像的情节分支；本文标注为传说异说，不混入荷马叙事。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Helen (Greek mythology)'",
       "url": "https://www.britannica.com/topic/Helen-Greek-mythology",
-      "note": "核对海伦的出身、斯巴达婚姻、被帕里斯带走及战后归返的神话框架。"
+      "note": "核对海伦的出身、斯巴达婚姻、被帕里斯带走及战后归返的神话框架。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Box Mirror with Head of Athena, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1972.66",
-      "note": "希腊青铜镜盒，作为斯巴达宫廷女性梳妆器物的同文化参照。"
+      "note": "希腊青铜镜盒，作为斯巴达宫廷女性梳妆器物的同文化参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Aphrodite, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1927.489",
-      "note": "希腊爱神造像，对应阿芙洛狄忒在传说中促成海伦与帕里斯一节。"
+      "note": "希腊爱神造像，对应阿芙洛狄忒在传说中促成海伦与帕里斯一节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

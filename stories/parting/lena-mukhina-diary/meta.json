@@ -26,21 +26,24 @@
       "primary": true,
       "citation": "Lena Mukhina, Siege Diary entries, My Regiment UK transcript",
       "url": "https://moypolk.uk/diaries",
-      "note": "日记条目一手转录；1941-11-20 起 125 克口粮、阿卡 1942-01-01 亡、母亲 1942-02-08 亡等日期与条目以该转录为准。"
+      "note": "日记条目一手转录；1941-11-20 起 125 克口粮、阿卡 1942-01-01 亡、母亲 1942-02-08 亡等日期与条目以该转录为准。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Anna Reid, review of The Diary of Lena Mukhina (Kovalchuk, Rupasov, Chistikov eds.; trans. Amanda Love Darragh), Literary Review",
       "url": "https://literaryreview.co.uk/ration-book",
-      "note": "已出版日记的书评研究，核对 smertnik 配给卡、木工胶冻、拉多加湖撤离等背景与条目解读。"
+      "note": "已出版日记的书评研究，核对 smertnik 配给卡、木工胶冻、拉多加湖撤离等背景与条目解读。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica: Siege of Leningrad",
       "url": "https://www.britannica.com/event/Siege-of-Leningrad",
-      "note": "工具书条目，核对围困起止时间、拉多加湖补给通道与平民饥荒规模等背景史实。"
+      "note": "工具书条目，核对围困起止时间、拉多加湖补给通道与平民饥荒规模等背景史实。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

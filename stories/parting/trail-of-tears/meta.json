@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "The Gazette (Little Rock), February 6, 1839, reproduced in NPS “They Passed This Way” exhibit audio description, North Shore Riverwalk Park, Trail of Tears National Historic Trail",
       "url": "https://home.nps.gov/articles/000/north-shore-riverwalk-park-exhibit-audio-description.htm",
-      "note": "1839 年 2 月 6 日当地报纸记载 Victoria 号上载有 John Ross 一家，其妻抵 Little Rock 前病逝、葬于城中公墓；同页收 Ross 本人引语“My children became motherless and the remains of Mrs. Ross were left in a strange land.”，以及最后一批约二百人水路队九人病故的记录。"
+      "note": "1839 年 2 月 6 日当地报纸记载 Victoria 号上载有 John Ross 一家，其妻抵 Little Rock 前病逝、葬于城中公墓；同页收 Ross 本人引语“My children became motherless and the remains of Mrs. Ross were left in a strange land.”，以及最后一批约二百人水路队九人病故的记录。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": true,
       "citation": "John G. Burnett, “The Cherokee Removal Through the Eyes of a Private Soldier,” letter of December 11, 1890, full text at ResearchOnLine",
       "url": "https://researchonline.net/removal/firsthand1.htm",
-      "note": "当年护送士兵五十二年之后写下的回忆；其中“11 月 17 日风雪中让出唯一毯子给病孩、头枕马鞍毯、路旁浅葬”的细节，与报纸及 NPS 记载的 2 月 1 日卒于 Victoria 号、葬入城中公墓相抵牾，正文仅作为后世流传的记忆处理，不当作当时史实。"
+      "note": "当年护送士兵五十二年之后写下的回忆；其中“11 月 17 日风雪中让出唯一毯子给病孩、头枕马鞍毯、路旁浅葬”的细节，与报纸及 NPS 记载的 2 月 1 日卒于 Victoria 号、葬入城中公墓相抵牾，正文仅作为后世流传的记忆处理，不当作当时史实。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopedia of Arkansas, “Quatie Ross (1791–1839)”",
       "url": "https://encyclopediaofarkansas.net/entries/quatie-ross-12527/",
-      "note": "核对本名 Elizabeth Brown、父母、与 John Ross 1813 年成婚、子女五人、1838 年 12 月 5 日由侄子 John Drew 率四艘平底船离 Cherokee Agency、Tuscumbia 购 Victoria、1839 年 2 月 1 日肺炎卒于船上、1843 年迁葬 Mount Holly；并辨析让毯传说的出处与年代矛盾。"
+      "note": "核对本名 Elizabeth Brown、父母、与 John Ross 1813 年成婚、子女五人、1838 年 12 月 5 日由侄子 John Drew 率四艘平底船离 Cherokee Agency、Tuscumbia 购 Victoria、1839 年 2 月 1 日肺炎卒于船上、1843 年迁葬 Mount Holly；并辨析让毯传说的出处与年代矛盾。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Southern Spaces, “All Roads Led from Rome: Facing the History of Cherokee Expulsion” (2017)",
       "url": "https://southernspaces.org/2017/all-roads-led-rome-facing-history-cherokee-expulsion/",
-      "note": "核对罗马镇 Ross 宅被佐治亚人接收时 Quatie 起初拒交、衣柜被扔出户外、她签署十日腾屋承诺后携子女赴田纳西的场景（据罗马地区历史博物馆所藏证人回忆转写）。"
+      "note": "核对罗马镇 Ross 宅被佐治亚人接收时 Quatie 起初拒交、衣柜被扔出户外、她签署十日腾屋承诺后携子女赴田纳西的场景（据罗马地区历史博物馆所藏证人回忆转写）。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

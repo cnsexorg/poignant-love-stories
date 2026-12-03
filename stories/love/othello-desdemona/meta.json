@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "William Shakespeare, Othello, Project Gutenberg eBook 1531",
       "url": "https://www.gutenberg.org/ebooks/1531",
-      "note": "布拉班修家中听讲战事、私订终身、议事厅对质、苔丝狄蒙娜当庭择夫、奉命赴塞浦路斯、伊阿古离间、手帕落于卡西奥之手、疑心成祸与结局，依此剧核对；人物关系与悲剧结局以剧本为准。"
+      "note": "布拉班修家中听讲战事、私订终身、议事厅对质、苔丝狄蒙娜当庭择夫、奉命赴塞浦路斯、伊阿古离间、手帕落于卡西奥之手、疑心成祸与结局，依此剧核对；人物关系与悲剧结局以剧本为准。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight, Cleveland Museum of Art (167673)",
       "url": "https://clevelandart.org/art/2009.350",
-      "note": "十九世纪威尼斯夜景油画，作为故事开场城市环境的欧洲视觉参照；画作不临剧中场景。"
+      "note": "十九世纪威尼斯夜景油画，作为故事开场城市环境的欧洲视觉参照；画作不临剧中场景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "View of the Doge's Palace, Venice, Cleveland Museum of Art (152765)",
       "url": "https://clevelandart.org/art/1985.56",
-      "note": "威尼斯总督宫景观版画，作为城邦议事与权力空间的背景参照；年代晚于剧情年代。"
+      "note": "威尼斯总督宫景观版画，作为城邦议事与权力空间的背景参照；年代晚于剧情年代。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "William Shakespeare, Othello, MIT Classics (The Internet Classics Archive) scene index and full play",
       "url": "https://shakespeare.mit.edu/othello/index.html",
-      "note": "与 Project Gutenberg 全文互参，核对议事厅对质、手帕落于卡西奥之手、疑心成祸与结局等场次。"
+      "note": "与 Project Gutenberg 全文互参，核对议事厅对质、手帕落于卡西奥之手、疑心成祸与结局等场次。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "紫式部《源氏物语》明石卷，日本文本典藏（JTI）",
       "url": "https://jti.lib.virginia.edu/japanese/genji/original.html",
-      "note": "须磨流转后至明石、入道父女、所生女儿、召回返都与后来接迎，情节次序依明石卷原文；人物称谓取通行汉译。"
+      "note": "须磨流转后至明石、入道父女、所生女儿、召回返都与后来接迎，情节次序依明石卷原文；人物称谓取通行汉译。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Litcharts, The Tale of Genji: Summary",
       "url": "https://www.litcharts.com/lit/the-tale-of-genji/summary",
-      "note": "全书章节脉络与人物关系的现代导读，用于核对明石卷在全书结构中的位置；不以此改写原文情节。"
+      "note": "全书章节脉络与人物关系的现代导读，用于核对明石卷在全书结构中的位置；不以此改写原文情节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Moon-Viewing Promontory (152499)",
       "url": "https://clevelandart.org/art/1985.320",
-      "note": "海岸岬角望月的浮世绘，作海上月夜场景参照；画面与源氏故事无涉。"
+      "note": "海岸岬角望月的浮世绘，作海上月夜场景参照；画面与源氏故事无涉。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Album of Illustrations for the Tale of Genji (136664)",
       "url": "https://clevelandart.org/art/1961.202",
-      "note": "《源氏物语》绘卷册页，作日本中世物语视觉语境参照；具体画页不指明对应明石情节。"
+      "note": "《源氏物语》绘卷册页，作日本中世物语视觉语境参照；具体画页不指明对应明石情节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

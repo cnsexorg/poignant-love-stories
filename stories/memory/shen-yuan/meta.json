@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "陆游《沈园二首》，古诗文网录文",
       "url": "https://m.gushiwen.cn/shiwenv_c69e5720e858.aspx",
-      "note": "组诗文本与园址（绍兴禹迹寺南）、七十五岁重游及旧池台、春波、柳老不吹绵等意象依此核对；本篇只写园址与器物，不复述两人经过，不重写题壁词句。"
+      "note": "组诗文本与园址（绍兴禹迹寺南）、七十五岁重游及旧池台、春波、柳老不吹绵等意象依此核对；本篇只写园址与器物，不复述两人经过，不重写题壁词句。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "《名篇探妙录·陆游：沈园二首》，光明日报 1999-12-30",
       "url": "http://www.gmw.cn/01gmrb/1999-12/30/GB/GM%5E18286%5E7%5EGM7-3004.HTM",
-      "note": "交叉核对沈园位置、晚年屡游与题壁层积；悼亡背景仅作背景，不入正文情节。"
+      "note": "交叉核对沈园位置、晚年屡游与题壁层积；悼亡背景仅作背景，不入正文情节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman's Buff in a Garden, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1982.68.9",
-      "note": "中国园林题材册页，作同文化圈图像参照；画中儿童戏耍并非沈园现场。"
+      "note": "中国园林题材册页，作同文化圈图像参照；画中儿童戏耍并非沈园现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Happy Birds in a Spring Garden, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2025.39",
-      "note": "春园花鸟版画，园林气氛参照；与本篇叙事无直接对应。"
+      "note": "春园花鸟版画，园林气氛参照；与本篇叙事无直接对应。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

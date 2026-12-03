@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Mira: The Divine Lover, Radha Soami Satsang translation of Mirabai hymns, Internet Archive scan (p. 63 onward)",
       "url": "https://archive.org/details/MiraTheDivineLoverRadhSoamiSatsang/page/n63",
-      "note": "米拉拜拜赞歌传世文本；本篇灵庙唱诵题材与歌中克里希纳、雨季黑云等意象依此核对，不引用未核实的具体歌词。"
+      "note": "米拉拜拜赞歌传世文本；本篇灵庙唱诵题材与歌中克里希纳、雨季黑云等意象依此核对，不引用未核实的具体歌词。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Mirabai\"",
       "url": "https://www.britannica.com/biography/Mirabai",
-      "note": "交叉核对米拉拜生卒年代、梅尔特出身、梅瓦尔婚姻、拒殉夫与游方唱诗等生平背景；入庙融神一段属传说，正文已标明。"
+      "note": "交叉核对米拉拜生卒年代、梅尔特出身、梅瓦尔婚姻、拒殉夫与游方唱诗等生平背景；入庙融神一段属传说，正文已标明。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Gita Govinda: Radha and Krishna in the Forest, 1775–1800, Cleveland Museum of Art (154754)",
       "url": "https://clevelandart.org/art/1989.334",
-      "note": "配图为印度虔信诗画题材，作灵庙语境参照；图片池内无多尔布尔灵庙实景藏品。"
+      "note": "配图为印度虔信诗画题材，作灵庙语境参照；图片池内无多尔布尔灵庙实景藏品。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

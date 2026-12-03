@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Encyclopaedia Britannica, “Akbar”",
       "url": "https://www.britannica.com/biography/Akbar",
-      "note": "核对一五六二年娶琥珀王拉贾·比哈里·马尔之女、拉杰普特—莫卧儿联盟、皇子萨利姆（贾汉吉尔）等事实；条目为工具书记述，《阿克巴本纪》细节未作逐字引用。"
+      "note": "核对一五六二年娶琥珀王拉贾·比哈里·马尔之女、拉杰普特—莫卧儿联盟、皇子萨利姆（贾汉吉尔）等事实；条目为工具书记述，《阿克巴本纪》细节未作逐字引用。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Marriage of Pradyumna and Rukmavati, from a Bhagavata Purana, Cleveland Museum of Art (148767)",
       "url": "https://clevelandart.org/art/1976.26",
-      "note": "十六世纪印度宫廷婚礼场景画，作为联姻仪礼的视觉参照；画中人物不对应阿克巴与琥珀公主。"
+      "note": "十六世纪印度宫廷婚礼场景画，作为联姻仪礼的视觉参照；画中人物不对应阿克巴与琥珀公主。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "A King Gives His Daughter in Marriage, from a Tuti-nama, Cleveland Museum of Art (137864)",
       "url": "https://clevelandart.org/art/1962.279.339.a",
-      "note": "约一五六〇年莫卧儿手抄本插画中的嫁女场面，与政治联姻情境相应；画中人物不对应当事人。"
+      "note": "约一五六〇年莫卧儿手抄本插画中的嫁女场面，与政治联姻情境相应；画中人物不对应当事人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, “Jahangir”",
       "url": "https://www.britannica.com/biography/Jahangir",
-      "note": "核对皇子萨利姆（后改名贾汉吉尔）为阿克巴长子、一六〇五年继位一节；联姻经过、宗教怀柔与西克里营建仍以《阿克巴》条目为准。"
+      "note": "核对皇子萨利姆（后改名贾汉吉尔）为阿克巴长子、一六〇五年继位一节；联姻经过、宗教怀柔与西克里营建仍以《阿克巴》条目为准。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

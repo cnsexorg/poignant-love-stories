@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Massachusetts Historical Society, Adams Family Papers: Letter from Abigail Adams to John Adams, 31 March 1776 (manuscript, Adams Papers Digital Edition)",
       "url": "https://www.masshist.org/database/5",
-      "note": "承载《记住妇女》一信的手稿记录；写信日期、地点（布伦特里）与信中措辞以此件为准。"
+      "note": "承载《记住妇女》一信的手稿记录；写信日期、地点（布伦特里）与信中措辞以此件为准。",
+      "note_en": "Primary memoir or eyewitness account; treated as a situated recollection, not a neutral record."
     },
     {
       "type": "memoir",
       "primary": false,
       "citation": "Dickinson College, Letters between Abigail Adams and John Adams (1776), letters of 31 March and 14 April 1776, transcribed handout",
       "url": "https://blogs.dickinson.edu/fys-pinsker/files/2025/09/Handout-Adams-Letters.pdf",
-      "note": "核对约翰 1776 年 4 月 14 日回信原文（“I cannot but laugh”、男性制度一段），两人书信往返的措辞依此。"
+      "note": "核对约翰 1776 年 4 月 14 日回信原文（“I cannot but laugh”、男性制度一段），两人书信往返的措辞依此。",
+      "note_en": "Secondary memoir scholarship or contextual source."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Declaration Resources Project, Harvard University, “March Highlight: Remembering the Ladies”",
       "url": "https://declaration.fas.harvard.edu/blog/march-ladies",
-      "note": "核对信件写作背景：大陆会议期间、波士顿撤离之后；并核对约翰回信的段落与两人书信往来规模。"
+      "note": "核对信件写作背景：大陆会议期间、波士顿撤离之后；并核对约翰回信的段落与两人书信往来规模。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

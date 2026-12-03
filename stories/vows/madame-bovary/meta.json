@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "Gustave Flaubert, Madame Bovary, translated by Eleanor Marx-Aveling, Project Gutenberg",
       "url": "https://www.gutenberg.org/ebooks/2413",
-      "note": "主要文本依据：托斯特与永镇的婚姻生活、侯爵府舞会、罗多尔福与莱昂两段往来、借债与执达员清查、结局；人名与情节依此核对。"
+      "note": "主要文本依据：托斯特与永镇的婚姻生活、侯爵府舞会、罗多尔福与莱昂两段往来、借债与执达员清查、结局；人名与情节依此核对。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Madame Bovary'",
       "url": "https://www.britannica.com/topic/Madame-Bovary",
-      "note": "核对小说发表年代、外省社会背景与人物关系框架。"
+      "note": "核对小说发表年代、外省社会背景与人物关系框架。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Pair of Covered Tureens on Stand (Paire de pots-à-oille), Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1953.25",
-      "note": "法国十八世纪餐用器皿，用于外省家庭餐桌与日常器物参照。"
+      "note": "法国十八世纪餐用器皿，用于外省家庭餐桌与日常器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Washerwomen, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1955.451",
-      "note": "欧洲乡村劳作女性场景，作为诺曼底乡镇生活的同文化图像参照。"
+      "note": "欧洲乡村劳作女性场景，作为诺曼底乡镇生活的同文化图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Glass Cooler (Seau à verre ordinaire), Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1972.180",
-      "note": "法国玻璃酒具，用于宴席与居家陈设段落的器物参照。"
+      "note": "法国玻璃酒具，用于宴席与居家陈设段落的器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "D. L. Ashliman, \"Swan Maidens: Folktales of Type 400\", University of Pittsburgh folklore collection",
       "url": "https://sites.pitt.edu/~dash/swan.html",
-      "note": "ATU 400 各国口传汇编：湖畔沐浴、羽衣被藏、成婚生育、衣还飞去、寻妻与难题考验；本文骨架与细节取舍依此汇编，异文并记。"
+      "note": "ATU 400 各国口传汇编：湖畔沐浴、羽衣被藏、成婚生育、衣还飞去、寻妻与难题考验；本文骨架与细节取舍依此汇编，异文并记。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "myth",
       "primary": false,
       "citation": "Völundarkviða, stanza 1–5 and prose, Old Norse poem, literal translation, Völuspá.org",
       "url": "https://www.voluspa.org/literal/volundarkvida.htm",
-      "note": "Úlfsjár 湖畔三位披天鹅羽衣的女武神、七冬八年第九年别离的古老歌段；用于核对北欧古传本中的居住年数与离去缘由，不与口传细节混写。"
+      "note": "Úlfsjár 湖畔三位披天鹅羽衣的女武神、七冬八年第九年别离的古老歌段；用于核对北欧古传本中的居住年数与离去缘由，不与口传细节混写。",
+      "note_en": "Secondary myth scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Landscape with a Temple above a Lake, Cleveland Museum of Art (160881)",
       "url": "https://clevelandart.org/art/1999.17",
-      "note": "十六世纪欧洲湖景版画，作为北欧湖泊与林畔小屋环境的同圈视觉参照；不充当故事人物现场。"
+      "note": "十六世纪欧洲湖景版画，作为北欧湖泊与林畔小屋环境的同圈视觉参照；不充当故事人物现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

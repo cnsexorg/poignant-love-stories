@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), full text, Virtual Jamestown, College of William & Mary",
       "url": "https://www.virtualjamestown.org/exist/cocoon/jamestown/fha/J1004",
-      "note": "同期一手记述：波瓦坦之女受洗、与英国人成婚、殖民地与部族休战；本文1614年婚事、家居与两边往来的骨架依此记录。"
+      "note": "同期一手记述：波瓦坦之女受洗、与英国人成婚、殖民地与部族休战；本文1614年婚事、家居与两边往来的骨架依此记录。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopedia Virginia, \"Ralph Hamor (bap. 1589–by October 11, 1626)\"",
       "url": "https://encyclopediavirginia.org/entries/hamor-ralph-bap-1589-by-october-11-1626/",
-      "note": "弗吉尼亚大学线上百科对哈莫在殖民地任职、《True Discourse》成书时间与所载绑架、受洗、婚事的梳理；用于核对年代与事件次序。"
+      "note": "弗吉尼亚大学线上百科对哈莫在殖民地任职、《True Discourse》成书时间与所载绑架、受洗、婚事的梳理；用于核对年代与事件次序。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mother and Child, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2002.31",
-      "note": "母子题材作品，作为家中抚育幼子这一日常动作的参照；作品本身不绘波卡洪塔斯母子。"
+      "note": "母子题材作品，作为家中抚育幼子这一日常动作的参照；作品本身不绘波卡洪塔斯母子。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

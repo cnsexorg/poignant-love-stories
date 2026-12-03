@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Ovid, Metamorphoses Book I, MIT Classics",
       "url": "https://classics.mit.edu/Ovid/metam.1.first.html",
-      "note": "阿波罗射杀巨蟒、讥诮丘普特、金铅双箭、林间追逐、珀涅俄斯河畔变形与月桂归属，情节次序依此卷。"
+      "note": "阿波罗射杀巨蟒、讥诮丘普特、金铅双箭、林间追逐、珀涅俄斯河畔变形与月桂归属，情节次序依此卷。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "myth",
       "primary": false,
       "citation": "Ovid, Metamorphoses (Latin text), Perseus Digital Library",
       "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0029",
-      "note": "拉丁原文对读，用于核对箭簇、河名与变身顺序的古典表述；不据此增饰场景。"
+      "note": "拉丁原文对读，用于核对箭簇、河名与变身顺序的古典表述；不据此增饰场景。",
+      "note_en": "Secondary myth scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Thalia from Tarocchi: Apollo and the Muses (106358)",
       "url": "https://clevelandart.org/art/1924.432.16",
-      "note": "文艺复兴塔罗牌版画中的阿波罗与众缪斯，作阿波罗形象的古典参照；画面与达芙妮情节无关。"
+      "note": "文艺复兴塔罗牌版画中的阿波罗与众缪斯，作阿波罗形象的古典参照；画面与达芙妮情节无关。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Head of a Woman, marble, 300–200 BCE (97197)",
       "url": "https://clevelandart.org/art/1916.831",
-      "note": "希腊古典时期女性头像石雕，作达芙妮身份的古风工艺参照；头像并非达芙妮肖像。"
+      "note": "希腊古典时期女性头像石雕，作达芙妮身份的古风工艺参照；头像并非达芙妮肖像。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

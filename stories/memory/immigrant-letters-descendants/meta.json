@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Emmy E. Werner, Passages to America: Oral Histories of Child Immigrants from Ellis Island and Angel Island, NYPL Research Catalog (b21239777)",
       "url": "https://www.nypl.org/research/research-catalog/bib/b21239777",
-      "note": "移民自述与家书类馆藏记录；本文书信中语言混杂、名字简称与家乡话题反复出现的情境据此层级写成。"
+      "note": "移民自述与家书类馆藏记录；本文书信中语言混杂、名字简称与家乡话题反复出现的情境据此层级写成。",
+      "note_en": "Primary memoir or eyewitness account; treated as a situated recollection, not a neutral record."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "New York Public Library, Ellis Island: American Family Immigration History Center (passenger lists, 1892–1957)",
       "url": "https://www.nypl.org/collections/articles-databases/ellis-island-american-family-immigration-history-center",
-      "note": "纽约港登陆与移民档案的背景参照；年代、航程区间与本文设定相符。"
+      "note": "纽约港登陆与移民档案的背景参照；年代、航程区间与本文设定相符。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Chest-on-Chest, c. 1800, mahogany, Cleveland Museum of Art (148728)",
       "url": "https://clevelandart.org/art/1976.170",
-      "note": "美洲收藏用衣柜/箱柜同文化圈器物参照；不对应文中祖母的箱子。"
+      "note": "美洲收藏用衣柜/箱柜同文化圈器物参照；不对应文中祖母的箱子。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

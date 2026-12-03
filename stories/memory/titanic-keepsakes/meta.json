@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Royal Museums Greenwich, \"The Titanic in our collection\" (Robert Douglas Norman's pocket watch)",
       "url": "https://www.rmg.co.uk/stories/topics/titanic-our-collection",
-      "note": "诺曼二十七岁遇难、金壳怀表随衣物由打捞船 Mackay-Bennett 寻回、表针锈在三点零七分（入水时刻）、为凯特·巴斯在救生艇寻得位置而自己留船、船沉于两点二十分，均依此馆藏记录。"
+      "note": "诺曼二十七岁遇难、金壳怀表随衣物由打捞船 Mackay-Bennett 寻回、表针锈在三点零七分（入水时刻）、为凯特·巴斯在救生艇寻得位置而自己留船、船沉于两点二十分，均依此馆藏记录。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": true,
       "citation": "National Maritime Museum, Titanic watch object record (shipwreck_objects3_titanic_watch.pdf)",
       "url": "https://www.rmg.co.uk/sites/default/files/import/pages/files/shipwreck_objects3_titanic_watch.pdf",
-      "note": "怀表形制、材料与入藏登记信息的补充记录；与馆藏条目互证表针所指时辰与打捞经过。"
+      "note": "怀表形制、材料与入藏登记信息的补充记录；与馆藏条目互证表针所指时辰与打捞经过。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Smithsonian Magazine, \"Why the Titanic Still Fascinates Us\"",
       "url": "https://www.smithsonianmag.com/history/why-the-titanic-still-fascinates-us-98137822/",
-      "note": "1912 年海难的伤亡规模与公众记忆背景，用于核对年代轮廓；本篇只写一件遗物，不展开海难场面。"
+      "note": "1912 年海难的伤亡规模与公众记忆背景，用于核对年代轮廓；本篇只写一件遗物，不展开海难场面。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Ship-Building, Gloucester Harbor, 1857–59, Cleveland Museum of Art (121461)",
       "url": "https://clevelandart.org/art/1942.1312",
-      "note": "海港造船场景的文化圈参照；藏品为十九世纪美国港埠风景，不附会为泰坦尼克号本身。"
+      "note": "海港造船场景的文化圈参照；藏品为十九世纪美国港埠风景，不附会为泰坦尼克号本身。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

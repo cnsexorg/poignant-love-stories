@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Korean Unification Ministry, Inter-Korean Red Cross Talks records: 8th Red Cross plenary meeting and 1985 separated-family homecoming agreement",
       "url": "https://dialogue.unikorea.go.kr/ukd/a/ad/usrtaltotal/View.do?id=19",
-      "note": "核对 1985 年首次南北离散家属故乡访问的达成时间、路线（板门店—首尔/平壤）与双方户数；本篇人物为综合形象。"
+      "note": "核对 1985 年首次南北离散家属故乡访问的达成时间、路线（板门店—首尔/平壤）与双方户数；本篇人物为综合形象。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "e-영상역사관 (National History Museum, Korea), documentary record of the September 1985 hometown visiting groups",
       "url": "https://www.ehistory.go.kr/page/view/movie.jsp?gbn=DH&mediadtl=23498&mediaid=10871&srcgbn=KV",
-      "note": "交叉核对 1985 年 9 月 20—23 日访问团四天行程、南方 35 户与北方 30 户会面的现场记录。"
+      "note": "交叉核对 1985 年 9 月 20—23 日访问团四天行程、南方 35 户与北方 30 户会面的现场记录。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Seven Jeweled Mountain, ten-panel screen, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1989.6",
-      "note": "朝鲜王朝屏风画；非本篇叙事现场，取作同文化圈的图像语境。"
+      "note": "朝鲜王朝屏风画；非本篇叙事现场，取作同文化圈的图像语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

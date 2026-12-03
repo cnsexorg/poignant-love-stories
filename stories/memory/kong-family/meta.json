@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "孔子博物馆藏《孔子世家谱》（清康熙二十三年孔氏刻朱印本，二十四卷，孔毓圻鉴定、孔尚任编次）藏品记录",
       "url": "https://www.kzbwg.cn/wwjj/2020-07-02/1317.html",
-      "note": "谱牒体例：姓源、年表、世系、中兴，二十派六十户繁衍及流寓记；本文卷次结构与条目小注据此。"
+      "note": "谱牒体例：姓源、年表、世系、中兴，二十派六十户繁衍及流寓记；本文卷次结构与条目小注据此。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "至圣孔子基金会：孔子嫡长孙表（第六十一代孔振至第七十代孔广棨）",
       "url": "https://confuciusfoundation.org.cn/newsinfo/953758.html",
-      "note": "核对明代嫡孙名讳、字与袭封次序；与馆藏谱牒世系互证。"
+      "note": "核对明代嫡孙名讳、字与袭封次序；与馆藏谱牒世系互证。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Portrait of a Man at Nanking Tombs / Stone Warriors, c. 1870, albumen print, Cleveland Museum of Art (711659)",
       "url": "https://clevelandart.org/art/2026.69",
-      "note": "中国陵前石仪同文化圈图像参照；年代晚于本文设定，不对应孔氏人物。"
+      "note": "中国陵前石仪同文化圈图像参照；年代晚于本文设定，不对应孔氏人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "National Archives, Atlanta Region, Depression Curriculum: Section 2 (FSA/Resettlement Administration)",
       "url": "http://www.archives.gov/atlanta/education/depression-curriculum/section-2.pdf",
-      "note": "联邦档案对尘暴时期干旱、表土吹失、农户留守与 FSA/RA 拍摄处境的记录；本篇年代、地域与农场处境依此档案层级。"
+      "note": "联邦档案对尘暴时期干旱、表土吹失、农户留守与 FSA/RA 拍摄处境的记录；本篇年代、地域与农场处境依此档案层级。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "USDA Agricultural Research Service, Dust Bowl Photographs",
       "url": "https://infosys.ars.usda.gov/WindErosion/multimedia/dustbowl/dustbowlpics.html",
-      "note": "美国农业部页面著录“Fleeing a dust storm”：农夫 Arthur Coble 与两个儿子，俄克拉荷马州锡马龙县，Arthur Rothstein 摄，1936 年 4 月。"
+      "note": "美国农业部页面著录“Fleeing a dust storm”：农夫 Arthur Coble 与两个儿子，俄克拉荷马州锡马龙县，Arthur Rothstein 摄，1936 年 4 月。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Library of Congress, FSA/OWI Black-and-White Negatives: Farmer and sons walking in the face of a dust storm, Cimarron County, Oklahoma, April 1936, item 2017760335",
       "url": "https://www.loc.gov/pictures/item/2017760335/",
-      "note": "档案照片记录：摄影师 Arthur Rothstein、拍摄时间与地点；图像作处境参照。"
+      "note": "档案照片记录：摄影师 Arthur Rothstein、拍摄时间与地点；图像作处境参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Spearman Reporter (1988-12-29), Southwest Collections, Texas Tech University: Rothstein's famous picture of Arthur Coble and sons Milton and Darrel",
       "url": "https://newspapers.swco.ttu.edu/bitstream/handle/20.500.12255/123693/Spearman_1988_12_29.pdf?sequence=1&isAllowed=y",
-      "note": "交叉核对家庭成员姓名（Arthur Coble、Milton、Darrel）与 Rothstein 现场回忆；旧报馆藏 PDF。"
+      "note": "交叉核对家庭成员姓名（Arthur Coble、Milton、Darrel）与 Rothstein 现场回忆；旧报馆藏 PDF。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

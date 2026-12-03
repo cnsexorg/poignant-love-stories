@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "紫式部《源氏物语》第三帖·空蝉，与谢野晶子日文译本，青空文库",
       "url": "https://www.aozora.gr.jp/cards/000052/files/5018_9760.html",
-      "note": "小君引线、纪伊守宅围棋夜会、源氏夜入居室、空蝉脱身留下小袿、赠答和歌、屡次推辞不再相见等情节，依此帖核对；人物身份（有夫之妇、年轻贵族）与拒绝结局以原作为准。"
+      "note": "小君引线、纪伊守宅围棋夜会、源氏夜入居室、空蝉脱身留下小袿、赠答和歌、屡次推辞不再相见等情节，依此帖核对；人物身份（有夫之妇、年轻贵族）与拒绝结局以原作为准。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"The Tale of Genji\"",
       "url": "https://www.britannica.com/topic/The-Tale-of-Genji",
-      "note": "核对《源氏物语》成书年代（约 1010 年）、作者紫式部与宫廷女性写作背景；条目为工具书概述，不替代原帖情节。"
+      "note": "核对《源氏物语》成书年代（约 1010 年）、作者紫式部与宫廷女性写作背景；条目为工具书概述，不替代原帖情节。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Album of Illustrations for the Tale of Genji, Cleveland Museum of Art (136664)",
       "url": "https://clevelandart.org/art/1961.202",
-      "note": "江户时代《源氏物语》画册册页，作为平安宫廷题材的日本视觉参照；画中并非空蝉一帖具体场景。"
+      "note": "江户时代《源氏物语》画册册页，作为平安宫廷题材的日本视觉参照；画中并非空蝉一帖具体场景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

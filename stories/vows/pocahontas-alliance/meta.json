@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "John Rolfe, \"Letter to Sir Thomas Dale\" (1614), Encyclopedia Virginia (reproducing the original letter)",
       "url": "https://encyclopediavirginia.org/entries/letter-from-john-rolfe-to-sir-thomas-dale-1614",
-      "note": "同期书信记录：罗尔夫信中关于爱慕、宗教教化与殖民地和平三重动机的措辞依此核对；条目附原文与学术评述，立场仍属殖民地一方。"
+      "note": "同期书信记录：罗尔夫信中关于爱慕、宗教教化与殖民地和平三重动机的措辞依此核对；条目附原文与学术评述，立场仍属殖民地一方。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), Library of Congress digitized record gdcmassbookdig.truediscourseofp00hamo",
       "url": "https://www.loc.gov/resource/gdcmassbookdig.truediscourseofp00hamo/",
-      "note": "同期历史记述：罗尔夫求婚、与波卡洪塔斯成婚、婚后和平与贸易、俘虏归还等条约线索依此核对；Hamor 为殖民地当局成员，记述立场偏向定居者一方。"
+      "note": "同期历史记述：罗尔夫求婚、与波卡洪塔斯成婚、婚后和平与贸易、俘虏归还等条约线索依此核对；Hamor 为殖民地当局成员，记述立场偏向定居者一方。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Minnesota State University Pressbooks, \"The Tale of Pocahontas (1614)\"",
       "url": "https://minnstate.pressbooks.pub/ushistory1/chapter/tale-of-pocahontas-1614/",
-      "note": "美国史教材章节：核对 1607 定居、1614 婚礼、1616 赴英、1617 卒于格雷夫森德及托马斯·罗尔夫一支；供殖民背景与年代交叉核对。"
+      "note": "美国史教材章节：核对 1607 定居、1614 婚礼、1616 赴英、1617 卒于格雷夫森德及托马斯·罗尔夫一支；供殖民背景与年代交叉核对。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Bhagavad Gita, chapter 2 (Arjuna's despair and Krishna's counsel), Bhagavad-Gita.org full-text verse page",
       "url": "https://www.bhagavad-gita.org/Gita/verse-02-07.html",
-      "note": "战车立于两军之间、阿周那放下甘狄拔弓不愿作战、黑天以灵魂不灭与武士本分作答、阿周那重新持弓，各节依《薄伽梵歌》第二章核对；黑天立誓不持兵器、只任车夫的设定依《摩诃婆罗多》俱卢篇。"
+      "note": "战车立于两军之间、阿周那放下甘狄拔弓不愿作战、黑天以灵魂不灭与武士本分作答、阿周那重新持弓，各节依《薄伽梵歌》第二章核对；黑天立誓不持兵器、只任车夫的设定依《摩诃婆罗多》俱卢篇。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, Bhagavadgita",
       "url": "https://www.britannica.com/topic/Bhagavadgita",
-      "note": "工具书条目：核对《薄伽梵歌》在《摩诃婆罗多》中的位置、黑天与阿周那的表亲及战友关系，以及后世注疏层积。"
+      "note": "工具书条目：核对《薄伽梵歌》在《摩诃婆罗多》中的位置、黑天与阿周那的表亲及战友关系，以及后世注疏层积。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Jatayu hinders Ravana's chariot trying to prevent Sita's abduction (recto), Kalighat album, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2003.111.a",
-      "note": "印度加尔各答 Kalighat 画派战车题材纸画，作为南亚战车与战场叙事的同文化圈视觉参照；画中为《罗摩衍那》情节，非俱卢之野战场。"
+      "note": "印度加尔各答 Kalighat 画派战车题材纸画，作为南亚战车与战场叙事的同文化圈视觉参照；画中为《罗摩衍那》情节，非俱卢之野战场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

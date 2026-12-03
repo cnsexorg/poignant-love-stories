@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Taketori Monogatari (The Tale of the Bamboo Cutter), tr. F. Victor Dickins, The Old Bamboo-Hewer's Story, 1888, Wikimedia Commons scan (IA cu31924073466520)",
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/The_old_bamboo-hewer%27s_story_%3D_Taketori_monogatari_-_the_earliest_of_the_Japanese_romances%2C_written_in_the_tenth_century_%28IA_cu31924073466520%29.pdf",
-      "note": "古译本扫描本：五位皇子大臣、石钵、蓬莱玉枝、火鼠裘、龙头玉、燕子安贝五件所求宝物及各自败露/失败的经过依此核对；竹中得女、三月长成、归月等情节出自物语本文。"
+      "note": "古译本扫描本：五位皇子大臣、石钵、蓬莱玉枝、火鼠裘、龙头玉、燕子安贝五件所求宝物及各自败露/失败的经过依此核对；竹中得女、三月长成、归月等情节出自物语本文。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Princess Kaguya\"",
       "url": "https://www.britannica.com/topic/Princess-Kaguya",
-      "note": "工具书条目：核对《竹取物语》在日本古典文学中的地位、十世纪成书背景与辉夜姬形象的流传；不把后世动画改编当作原物语情节。"
+      "note": "工具书条目：核对《竹取物语》在日本古典文学中的地位、十世纪成书背景与辉夜姬形象的流传；不把后世动画改编当作原物语情节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Moon Viewing, from The Tale of Heike, Cleveland Museum of Art (146037)",
       "url": "https://clevelandart.org/art/1971.233",
-      "note": "日本中世望月题材绘卷，作为物语中月夜内室与京都氛围的视觉参照；画面并非辉夜姬故事现场。"
+      "note": "日本中世望月题材绘卷，作为物语中月夜内室与京都氛围的视觉参照；画面并非辉夜姬故事现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

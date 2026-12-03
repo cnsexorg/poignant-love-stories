@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Linda Frederick-Malanson, \"Three African Trickster Myths/Tales — Primary Style\", Unit 98.02.04, §3, Yale Teachers Institute",
       "url": "https://teachersinstitute.yale.edu/curriculum/units/1998/2/98.02.04/3",
-      "note": "课程单位整理的南部非洲兔—月口传：月亮遣兔传递回生讯息、兔传错、月掷棍击裂兔唇；本文信使、讯息颠倒、裂唇记号依此采录段落，不混入印度兔本生的火供情节。"
+      "note": "课程单位整理的南部非洲兔—月口传：月亮遣兔传递回生讯息、兔传错、月掷棍击裂兔唇；本文信使、讯息颠倒、裂唇记号依此采录段落，不混入印度兔本生的火供情节。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "TIU Unit 98.02.04, §5 Teacher Bibliography（Rattray, Akan-Ashanti Folk-Tales; Courlander, Treasury of African Folklore 等整理本）",
       "url": "https://teachersinstitute.yale.edu/curriculum/units/1998/2/98.02.04/5",
-      "note": "参考文献目录列出非洲口传整理本与地区分布；用于核对兔形 trickster 在西非、南非的流传范围，本文不超出该单位已采录的母题。"
+      "note": "参考文献目录列出非洲口传整理本与地区分布；用于核对兔形 trickster 在西非、南非的流传范围，本文不超出该单位已采录的母题。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Female Bowl-Bearing Figure, Cleveland Museum of Art (168750)",
       "url": "https://clevelandart.org/art/2010.454",
-      "note": "西非木雕捧盆女性像，作为村落火塘与奉物环境的同圈器物参照；不充当月兔形象。"
+      "note": "西非木雕捧盆女性像，作为村落火塘与奉物环境的同圈器物参照；不充当月兔形象。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

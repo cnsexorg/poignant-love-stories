@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "NobelPrize.org, Yasunari Kawabata Biographical (literary record of Snow Country, 1937)",
       "url": "https://www.nobelprize.org/prizes/literature/1968/kawabata/biographical/",
-      "note": "官方传记条目核对《雪国》1937 年确立川端文学地位；岛村、驹子等人物关系与雪国温泉镇背景以此为据。"
+      "note": "官方传记条目核对《雪国》1937 年确立川端文学地位；岛村、驹子等人物关系与雪国温泉镇背景以此为据。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Washburn University, \"Kawabata Yasunari\" (Bridge literature reference)",
       "url": "https://www.washburn.edu/reference/bridge24/Kawabata.html",
-      "note": "大学课程参考页：分析岛村作为旁观者与驹子、叶子两位女性的对照关系；用于核对人物在小说中的位置。"
+      "note": "大学课程参考页：分析岛村作为旁观者与驹子、叶子两位女性的对照关系；用于核对人物在小说中的位置。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Evening Snow at Kambara, 1833",
       "url": "https://clevelandart.org/art/1985.317",
-      "note": "配图来源与 CC0 授权；东海道雪景版画，日本雪国地貌参照，非小说现场。"
+      "note": "配图来源与 CC0 授权；东海道雪景版画，日本雪国地貌参照，非小说现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

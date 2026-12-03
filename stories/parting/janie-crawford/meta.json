@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Library of America, Zora Neale Hurston writer page",
       "url": "https://www.loa.org/writers/308-zora-neale-hurston/",
-      "note": "作家著作年表：核对《他们眼望上苍》（Their Eyes Were Watching God, 1937）及珍妮三段婚姻、伊顿维尔与沼泽地背景。"
+      "note": "作家著作年表：核对《他们眼望上苍》（Their Eyes Were Watching God, 1937）及珍妮三段婚姻、伊顿维尔与沼泽地背景。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Literary Encyclopedia, Their Eyes Were Watching God (work record)",
       "url": "https://www.litencyc.com/php/sworks.php?rec=true&UID=8257",
-      "note": "作品记录：核对小说写作与出版背景、伊顿维尔原型社区及珍妮人物弧线。"
+      "note": "作品记录：核对小说写作与出版背景、伊顿维尔原型社区及珍妮人物弧线。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Zora Neale Hurston\"",
       "url": "https://www.britannica.com/biography/Zora-Neale-Hurston",
-      "note": "作者生平与哈莱姆文艺复兴位置；核对 1937 年小说出版与佛罗里达民俗取材背景。"
+      "note": "作者生平与哈莱姆文艺复兴位置；核对 1937 年小说出版与佛罗里达民俗取材背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

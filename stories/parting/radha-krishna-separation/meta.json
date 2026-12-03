@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Jayadeva, Gita Govinda (Song of the Cowherd), English translation exhibit, textetc",
       "url": "https://www.textetc.ocasopress.com/exhibits/et-jayadeva-1c.html",
-      "note": "《牧童歌》中罗陀与克里希纳分离、女友往返传语、林中独坐等段落为本文骨架；妒忌、等候与闻笛的意象依原诗。"
+      "note": "《牧童歌》中罗陀与克里希纳分离、女友往返传语、林中独坐等段落为本文骨架；妒忌、等候与闻笛的意象依原诗。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": true,
       "citation": "Jayadeva, Gītagovinda（《牧童歌》）梵语原典，GRETIL 印度古典文献语料库整理本",
       "url": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_jayadeva-gItagovinda-alt.htm",
-      "note": "十二章全本梵语原文，含罗陀与克里希纳分离、女友往返传语、林中独坐等章节；与 textetc 英译文展览本互校。"
+      "note": "十二章全本梵语原文，含罗陀与克里希纳分离、女友往返传语、林中独坐等章节；与 textetc 英译文展览本互校。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Sakhi persuades Radha to meet Krishna, from a Gita Govinda of Jayadeva, c. 1820–25, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1989.334",
-      "note": "《牧童歌》题材细密画，表现女友在罗陀与克里希纳之间撮合传语；用于两人关系的图像传统。"
+      "note": "《牧童歌》题材细密画，表现女友在罗陀与克里希纳之间撮合传语；用于两人关系的图像传统。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Radha and Krishna meet in the forest during a storm, c. 1770, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2013.352",
-      "note": "孟加拉莫卧儿风格细密画，林中相会场景；用于布林达河畔林野氛围，不充当具体情节写真。"
+      "note": "孟加拉莫卧儿风格细密画，林中相会场景；用于布林达河畔林野氛围，不充当具体情节写真。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

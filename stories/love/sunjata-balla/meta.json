@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "David C. Conrad (ed.), Sunjata: A West African Epic of the Mande Peoples, Hackett 2004; translation of a performance by Djanka Tassey Condé of Fadama, Guinea",
       "url": "https://davidcconrad.com/books/sunjata",
-      "note": "松迪亚塔与巴拉萨塞克自幼配对、流亡分离、格里奥被扣索索、基里纳之战后归回、立国后格里奥随侍左右等情节依康拉德译本所记录的口传表演核对；年龄与化鹰等细节按史诗传统处理。"
+      "note": "松迪亚塔与巴拉萨塞克自幼配对、流亡分离、格里奥被扣索索、基里纳之战后归回、立国后格里奥随侍左右等情节依康拉德译本所记录的口传表演核对；年龄与化鹰等细节按史诗传统处理。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Friends of Timbuktu, Virginia, \"Sunjata the Lion King and His Griot\"",
       "url": "https://vafriendsofmali.org/education/teaching-timbuktu/teaching-the-community/sunjata-the-lion-king-and-his-griot/",
-      "note": "教育读本条目：核对曼丁格里奥（jeli）在王权中的记事与颂唱职能，以及松迪亚塔—苏毛罗对抗的口头传承脉络。"
+      "note": "教育读本条目：核对曼丁格里奥（jeli）在王权中的记事与颂唱职能，以及松迪亚塔—苏毛罗对抗的口头传承脉络。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Kora, West Africa, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1918.352",
-      "note": "西非科拉琴实物，作为格里奥乐器传统的同文化圈器物参照；乐器不被当作史诗中巴拉萨塞克所持的原物。"
+      "note": "西非科拉琴实物，作为格里奥乐器传统的同文化圈器物参照；乐器不被当作史诗中巴拉萨塞克所持的原物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

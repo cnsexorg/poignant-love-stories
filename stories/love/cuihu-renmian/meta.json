@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "孟棨《本事诗·情感第一》博陵崔护条",
       "url": "https://gj.zdic.net/jibu/796/23801.html",
-      "note": "扣门讨水、倚桃伫立、别后不至、来年锁扉题诗、老父哭女、枕股祝告复生、以女归之，人物与情节依此条；女子姓名本传未载。"
+      "note": "扣门讨水、倚桃伫立、别后不至、来年锁扉题诗、老父哭女、枕股祝告复生、以女归之，人物与情节依此条；女子姓名本传未载。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "崔护《题都城南庄》",
       "url": "https://sc.zdic.net/tang/0608/23/b6d774389c07ac94c8f34082fdabf6a8.html",
-      "note": "题于左扉的七言诗文本；正文所引「去年今日此门中」一首字句以此为准。"
+      "note": "题于左扉的七言诗文本；正文所引「去年今日此门中」一首字句以此为准。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Cleansing Medicinal Herbs in the Stream on a Spring Day (161705)",
       "url": "https://clevelandart.org/art/2000.69",
-      "note": "春日水畔中国山水手卷，作清明城郊场景的视觉参照；画中人物并非崔护故事。"
+      "note": "春日水畔中国山水手卷，作清明城郊场景的视觉参照；画中人物并非崔护故事。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Ten Bamboo Studio Handbook: Plum Blossoms (151987)",
       "url": "https://clevelandart.org/art/1984.45.2.14",
-      "note": "木刻花卉谱页，与门畔花枝母题互参；题材为梅，不替作桃实考证。"
+      "note": "木刻花卉谱页，与门畔花枝母题互参；题材为梅，不替作桃实考证。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

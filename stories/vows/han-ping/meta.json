@@ -26,28 +26,32 @@
       "primary": true,
       "citation": "干宝《搜神记》卷十一《韩凭妻》，《太平御览》卷五五九引文",
       "url": "https://www.guoxuedashi.com/a/5602qrkl/86075f.html",
-      "note": "韩凭妻被宋康王夺走、密书四句、罚作城旦、夫妇自尽、双冢相望、梓木连理与鸳鸯栖枝的情节依此记录；密书原文与衣带遗文保留原样。"
+      "note": "韩凭妻被宋康王夺走、密书四句、罚作城旦、夫妇自尽、双冢相望、梓木连理与鸳鸯栖枝的情节依此记录；密书原文与衣带遗文保留原样。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "国学大师·典故“鸳翼”条",
       "url": "https://www.guoxuedashi.com/diangu/10136vgez/",
-      "note": "核对“相思树”命名由来及南人谓鸳鸯为夫妇精魂的后世附会。"
+      "note": "核对“相思树”命名由来及南人谓鸳鸯为夫妇精魂的后世附会。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Portrait of a Man at Nanking Tombs / Stone Warriors, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2026.69.a",
-      "note": "南朝陵墓石刻武士形象，用作宋国坟冢段落的图像背景。"
+      "note": "南朝陵墓石刻武士形象，用作宋国坟冢段落的图像背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Tomb Guardians, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2000.118",
-      "note": "镇墓俑群，呼应两座相望之冢的墓葬语境。"
+      "note": "镇墓俑群，呼应两座相望之冢的墓葬语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "The Epic of Gilgamesh, standard Babylonian version, English translation, Ancient Texts archive",
       "url": "https://www.ancienttexts.org/library/mesopotamian/gilgamesh/",
-      "note": "恩奇狄由黏土造出、与兽群同游、莎姆哈特驯服、城门摔跤、同征雪松林杀胡巴巴、杀天牛、恩奇狄受神判病死、吉尔伽美什寻访不死之身、城墙收尾，各节依史诗泥片传统核对。"
+      "note": "恩奇狄由黏土造出、与兽群同游、莎姆哈特驯服、城门摔跤、同征雪松林杀胡巴巴、杀天牛、恩奇狄受神判病死、吉尔伽美什寻访不死之身、城墙收尾，各节依史诗泥片传统核对。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, Gilgamesh",
       "url": "https://www.britannica.com/topic/Gilgamesh",
-      "note": "工具书条目：核对史诗的苏美尔与巴比伦层积、乌鲁克地名、人物关系与研究共识；本文按口传史诗传统处理，不把泥片写成史实传记。"
+      "note": "工具书条目：核对史诗的苏美尔与巴比伦层积、乌鲁克地名、人物关系与研究共识；本文按口传史诗传统处理，不把泥片写成史实传记。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Statue of Gudea, c. 2144–2124 BCE, dolerite, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1963.154",
-      "note": "两河流域拉伽什统治者石雕像，作为美索不达米亚公元前三千纪王权造像的同文化圈器物参照；雕像人物并非吉尔伽美什或恩奇狄。"
+      "note": "两河流域拉伽什统治者石雕像，作为美索不达米亚公元前三千纪王权造像的同文化圈器物参照；雕像人物并非吉尔伽美什或恩奇狄。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "The Book of Dede Korkut, Dresden manuscript (16th century), English translation by Geoffrey Lewis, Penguin Classics, 1974",
       "url": "https://search.worldcat.org/search?q=The+Book+of+Dede+Korkut+Geoffrey+Lewis",
-      "note": "德累斯顿抄本系统的主要英译；巴姆西·贝雷克故事的赛马、射箭、摔跤、掳走、十六年囚禁、琴师归来与认亲次序依此核对。"
+      "note": "德累斯顿抄本系统的主要英译；巴姆西·贝雷克故事的赛马、射箭、摔跤、掳走、十六年囚禁、琴师归来与认亲次序依此核对。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "UNESCO Intangible Cultural Heritage, \"Dede Korkut epic culture\"",
       "url": "https://ich.unesco.org/en/RL/dede-korkut-epic-culture-01499",
-      "note": "联合国教科文组织非物质文化遗产名录条目，用于核对活态传统、传承社区与跨国土库曼/突厥语境。"
+      "note": "联合国教科文组织非物质文化遗产名录条目，用于核对活态传统、传承社区与跨国土库曼/突厥语境。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Book of Dede Korkut\"",
       "url": "https://www.britannica.com/topic/Book-of-Dede-Korkut",
-      "note": "工具书条目，用于核对抄本、故事数目、乌古斯突厥历史背景与文学史位置。"
+      "note": "工具书条目，用于核对抄本、故事数目、乌古斯突厥历史背景与文学史位置。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

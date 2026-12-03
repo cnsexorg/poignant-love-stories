@@ -26,28 +26,32 @@
       "primary": true,
       "citation": "Ferdowsi, Shahnameh (Book of Kings), Zal and Rudabeh, Warner and Warner translation",
       "url": "https://archive.org/details/shahnama01firduoft",
-      "note": "扎尔被弃山崖、西木孚抚育、喀布尔城楼传书、攀城相会、两族议婚与罗斯坦出生的叙事依此史诗卷一；发辫与套索两种攀城记述并存。"
+      "note": "扎尔被弃山崖、西木孚抚育、喀布尔城楼传书、攀城相会、两族议婚与罗斯坦出生的叙事依此史诗卷一；发辫与套索两种攀城记述并存。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Ferdowsi, The Shah Nameh, Internet Classics Archive",
       "url": "https://classics.mit.edu/Ferdowsi/kings.html",
-      "note": "核对史诗中扎尔身世与喀布尔王族谱系的章节脉络。"
+      "note": "核对史诗中扎尔身世与喀布尔王族谱系的章节脉络。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "King Luhrasp Ascends the Throne, from a Shahnama of Firdausi, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1962.24.a",
-      "note": "《列王纪》抄本细密画，用作波斯史诗语境的图像参照。"
+      "note": "《列王纪》抄本细密画，用作波斯史诗语境的图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Princess with Wine Bottle and Cup (recto), The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1947.496.a",
-      "note": "波斯宫廷女性形象，对应鲁达贝的人物身份。"
+      "note": "波斯宫廷女性形象，对应鲁达贝的人物身份。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

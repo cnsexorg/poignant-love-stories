@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Olaudah Equiano, The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African, Project Gutenberg #15399",
       "url": "https://www.gutenberg.org/ebooks/15399",
-      "note": "本篇海路转运、港口辗转、赎身与自述成书的主要依据；出生地等学界尚有争议的细节未作断言，叙述按其自述口径处理。"
+      "note": "本篇海路转运、港口辗转、赎身与自述成书的主要依据；出生地等学界尚有争议的细节未作断言，叙述按其自述口径处理。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Oxford African American Studies Center, 'Personal Narratives as Advocacy Tools'",
       "url": "https://oxfordaasc.com/page/personal-narratives-as-advocacy-tools",
-      "note": "核对十八世纪黑奴自述在史料与公共记忆中的位置，以及此类文本的写作背景。"
+      "note": "核对十八世纪黑奴自述在史料与公共记忆中的位置，以及此类文本的写作背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Slavery in the North, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1925.1003",
-      "note": "非洲题材版画；非本篇叙事现场，仅取同文化圈的历史语境。"
+      "note": "非洲题材版画；非本篇叙事现场，仅取同文化圈的历史语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

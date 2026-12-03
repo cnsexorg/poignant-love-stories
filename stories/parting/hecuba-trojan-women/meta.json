@@ -26,21 +26,24 @@
       "primary": true,
       "citation": "Euripides, Trojan Women, Loeb Classical Library reader",
       "url": "https://www.loebclassics.com/view/euripides-trojan_women/1999/pb_LCL010.9.xml?readMode=reader",
-      "note": "悲剧原作的英希对照读本；赫卡柏、卡珊德拉、安朵洛玛刻、阿斯堤阿那克的分配与结局以该文本为准。"
+      "note": "悲剧原作的英希对照读本；赫卡柏、卡珊德拉、安朵洛玛刻、阿斯堤阿那克的分配与结局以该文本为准。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Euripides, Trojan Women, character and scene outline, California State University, Northridge",
       "url": "https://www.csun.edu/~hcfll004/Euripides-TrojanWomen.html",
-      "note": "剧本人物表与分场梗概，用于核对传令官点名、献祭与遗体归还等场次顺序。"
+      "note": "剧本人物表与分场梗概，用于核对传令官点名、献祭与遗体归还等场次顺序。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "UCL Department of Classics, Euripides' Trojan Women (2013 production notes)",
       "url": "https://www.ucl.ac.uk/classics/about-us/classical-play/past-productions/euripides-trojan-women-2013/euripides-trojan-women",
-      "note": "大学古典学系的剧目导览，交叉核对赫卡柏作为全剧中心人物与女性群像的处境。"
+      "note": "大学古典学系的剧目导览，交叉核对赫卡柏作为全剧中心人物与女性群像的处境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

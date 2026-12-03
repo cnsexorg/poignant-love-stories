@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Urvashi Butalia, The Other Side of Silence: Voices from the Partition of India, Penguin Books India, 1998 (full text PDF)",
       "url": "https://apnaorg.com/books/english/the-other-side-of-silence-voices-from-the-partition-of-india/the-other-side-of-silence-voices-from-the-partition-of-india.pdf",
-      "note": "以口述访谈、书信与档案构成的分治亲历记录，作为本篇家庭处境与迁徙细节的依据；人物为综合形象，未采用可具名个人。"
+      "note": "以口述访谈、书信与档案构成的分治亲历记录，作为本篇家庭处境与迁徙细节的依据；人物为综合形象，未采用可具名个人。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "University of Toronto Press bibliography, 'Unsettling Partition' (Butalia, The Other Side of Silence)",
       "url": "https://utppublishing.com/doi/abs/10.3138/9781442615052.bm2",
-      "note": "交叉核对分治研究的基本框架、十余年访谈方法与旁遮普人口迁移的规模背景。"
+      "note": "交叉核对分治研究的基本框架、十余年访谈方法与旁遮普人口迁移的规模背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "A woman with two children, having abandoned her home, from a Tuti-nama (Tales of a Parrot), Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1962.279.200.b",
-      "note": "印度细密画，妇人携两子离乡入林；非本篇叙事现场，取作同文化圈离乡处境的图像参照。"
+      "note": "印度细密画，妇人携两子离乡入林；非本篇叙事现场，取作同文化圈离乡处境的图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

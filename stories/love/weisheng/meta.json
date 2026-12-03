@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "《庄子·盗跖》尾生抱柱条",
       "url": "https://ctext.org/zhuangzi/dao-zhi/zh",
-      "note": "载「尾生与女子期于梁下，女子不来，水至不去，抱梁柱而死」；此为口传轶事的早期文字载录，正文只据此句，桥上喊话、水痕等场景细节属口传重构。"
+      "note": "载「尾生与女子期于梁下，女子不来，水至不去，抱梁柱而死」；此为口传轶事的早期文字载录，正文只据此句，桥上喊话、水痕等场景细节属口传重构。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Dream Journey among Rivers and Mountains, no. 90 (136296)",
       "url": "https://clevelandart.org/art/1960.182",
-      "note": "江河山水手卷，作桥下河水环境的视觉参照；不画故事人物。"
+      "note": "江河山水手卷，作桥下河水环境的视觉参照；不画故事人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Landscape Album in Various Styles: Landscape with Artist on a Bridge (132929)",
       "url": "https://clevelandart.org/art/1955.37.7",
-      "note": "桥上行人题材册页，与渡口桥景互参；画中情境与尾生故事无涉。"
+      "note": "桥上行人题材册页，与渡口桥景互参；画中情境与尾生故事无涉。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "「尾生抱柱」典故汇释，引《庄子·盗跖》《史记·苏秦列传》《战国策·燕策一》（国学大师）",
       "url": "https://www.guoxuedashi.com/diangu/2015jdcw/",
-      "note": "汇录先秦两汉三种载录的原文引文，核对「期于梁下、女子不来、水至不去、抱梁柱而死」；正文只据《庄子·盗跖》一句，桥上喊话、水痕等场景细节属口传重构。"
+      "note": "汇录先秦两汉三种载录的原文引文，核对「期于梁下、女子不来、水至不去、抱梁柱而死」；正文只据《庄子·盗跖》一句，桥上喊话、水痕等场景细节属口传重构。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     }
   ],
   "image_ids": [

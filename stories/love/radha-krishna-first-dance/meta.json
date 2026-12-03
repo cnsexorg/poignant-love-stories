@@ -25,21 +25,24 @@
       "primary": true,
       "citation": "Jayadeva, Gita Govinda (Rückert German translation, full-text PDF), Goethezeitportal",
       "url": "http://www.goethezeitportal.de/fileadmin/PDF/db/werke/rueckert/rueckert_gitagovinda.pdf",
-      "note": "罗陀的相思与猜忌、女友往返传话、林中共会、雅穆纳河畔夜舞各节依《牧童歌》原诗结构核对；吠陀文学传统中的神人之恋按神话语境处理。"
+      "note": "罗陀的相思与猜忌、女友往返传话、林中共会、雅穆纳河畔夜舞各节依《牧童歌》原诗结构核对；吠陀文学传统中的神人之恋按神话语境处理。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Gita Govinda\"",
       "url": "https://www.britannica.com/topic/Gita-Govinda",
-      "note": "诗人生活年代、作品体裁与虔信派背景的工具书条目，用于核对印度中世纪宗教诗的文化语境。"
+      "note": "诗人生活年代、作品体裁与虔信派背景的工具书条目，用于核对印度中世纪宗教诗的文化语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Radha and Krishna Meet in the Forest During a Storm, c. 1770, gouache on paper, Cleveland Museum of Art (170893)",
       "url": "https://clevelandart.org/art/2013.352",
-      "note": "印度细密画罗陀与克里希那林间相会题材，作为服饰、花木与人物姿态的视觉参照；画面并非某一具体诗节现场。"
+      "note": "印度细密画罗陀与克里希那林间相会题材，作为服饰、花木与人物姿态的视觉参照；画面并非某一具体诗节现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

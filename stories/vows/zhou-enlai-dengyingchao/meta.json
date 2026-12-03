@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "周恩来1951年3月17日家书（载周恩来纪念网·人民网）",
       "url": "http://zhouenlai.people.cn/n1/2020/0817/c409117-31824225.html",
-      "note": "家书原文，“海棠桃李均将盛装笑迎主人”一句与天津一日行程据此；夫妻称谓与通信语气依此核对。"
+      "note": "家书原文，“海棠桃李均将盛装笑迎主人”一句与天津一日行程据此；夫妻称谓与通信语气依此核对。",
+      "note_en": "Primary memoir or eyewitness account; treated as a situated recollection, not a neutral record."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, “Zhou Enlai”",
       "url": "https://www.britannica.com/biography/Zhou-Enlai",
-      "note": "核对周恩来生卒年、身份与配偶邓颖超；条目为工具书记述，不把后世转述当作书信原文。"
+      "note": "核对周恩来生卒年、身份与配偶邓颖超；条目为工具书记述，不把后世转述当作书信原文。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Story of the Western Chamber – The Delivery of the Love Letter, Cleveland Museum of Art (679094)",
       "url": "https://clevelandart.org/art/2025.66",
-      "note": "中国古代递信题材版画，作为书信往来的视觉参照；画中人物不对应当事人。"
+      "note": "中国古代递信题材版画，作为书信往来的视觉参照；画中人物不对应当事人。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

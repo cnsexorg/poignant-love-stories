@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Michel de Montaigne, Essais I.28, \"Of Friendship\", tr. John Florio (1603), Monadnock Valley Press",
       "url": "https://monadnock.net/montaigne/friendship.html",
-      "note": "蒙田随笔原章：与拉博埃西相识相得、两人意志相融、\"因为是他，因为是我\"一句、友人早逝后蒙田整理其文稿；本文相识、托付与撰文各节依此核对。"
+      "note": "蒙田随笔原章：与拉博埃西相识相得、两人意志相融、\"因为是他，因为是我\"一句、友人早逝后蒙田整理其文稿；本文相识、托付与撰文各节依此核对。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, Michel de Montaigne",
       "url": "https://www.britannica.com/topic/Michel-de-Montaigne",
-      "note": "工具书条目：核对蒙田生平、波尔多市长任期、塔楼写作，以及拉博埃西《论自愿为奴》的作者归属与年代背景。"
+      "note": "工具书条目：核对蒙田生平、波尔多市长任期、塔楼写作，以及拉博埃西《论自愿为奴》的作者归属与年代背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Benjamin Fillon, Man of Letters, 1862 etching, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1954.935",
-      "note": "欧洲文人版画像蚀刻，作为十六世纪法国读书人世界的同地域器物参照；版画人物并非蒙田或拉博埃西。"
+      "note": "欧洲文人版画像蚀刻，作为十六世纪法国读书人世界的同地域器物参照；版画人物并非蒙田或拉博埃西。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "黄少政，《刘三姐歌谣英译与演唱》，桂林：广西师范大学出版社，2021；译本研究见 'On the English Translation of Liu Sanjie's Folk Songs'",
       "url": "https://www.hillpublisher.com/UpFile/202510/20251013154006.pdf",
-      "note": "双语译唱本与译本研究是主要文本层；论文讨论‘以唱代译’、韵脚与即兴对歌的难点。中文正文为编辑性重述，不逐字引用歌辞。"
+      "note": "双语译唱本与译本研究是主要文本层；论文讨论‘以唱代译’、韵脚与即兴对歌的难点。中文正文为编辑性重述，不逐字引用歌辞。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "《光明日报》，'山歌好比春江水'，2018 年 8 月 3 日",
       "url": "https://epaper.gmw.cn/gmrb/html/2018-08/03/nw.D110000gmrb_20180803_1-16.htm",
-      "note": "用于核对最早文献记载为南宋王象之《舆地纪胜》‘三妹山’条、广东阳春铜石岩 915 年‘刘仙三姐歌台’刻字，以及刘三妹/刘三姐名称的多地异文。"
+      "note": "用于核对最早文献记载为南宋王象之《舆地纪胜》‘三妹山’条、广东阳春铜石岩 915 年‘刘仙三姐歌台’刻字，以及刘三妹/刘三姐名称的多地异文。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "China Culture, 'San Yue San Song Festival of the Zhuang People'",
       "url": "http://en.chinaculture.org/focus/2006-09/27/content_87488_3.htm",
-      "note": "用于核对壮族三月三歌圩、对歌与抛绣球等习俗；不把旅游表演等同于全部歌圩传统。"
+      "note": "用于核对壮族三月三歌圩、对歌与抛绣球等习俗；不把旅游表演等同于全部歌圩传统。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Wikimedia Commons, 'Liu Sanjie memorial statue', photograph by Emily Khine, CC BY-SA 4.0",
       "url": "https://commons.wikimedia.org/wiki/File:Liu_Sanjie_memorial_statue.jpg",
-      "note": "柳州鱼峰山下的刘三姐纪念雕像，2019 年拍摄；是当代纪念物，不是历史人物像。"
+      "note": "柳州鱼峰山下的刘三姐纪念雕像，2019 年拍摄；是当代纪念物，不是历史人物像。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Wikimedia Commons, 'Expo 2010 Guangxi Exhibit, Zhuang Bronze Drum, Early Tang Dynasty', photograph by Gary Lee Todd, CC0",
       "url": "https://commons.wikimedia.org/wiki/File:Expo_2010_Guangxi_Exhibit%2C_China_Pavilion_-_Zhuang_Bronze_Drum%2C_Early_Tang_Dynasty.jpg",
-      "note": "2010 年上海世博会广西馆展出的壮族铜鼓（展签称初唐）；作为壮族铜鼓与歌圩物质文化的语境，不是刘三姐遗物。"
+      "note": "2010 年上海世博会广西馆展出的壮族铜鼓（展签称初唐）；作为壮族铜鼓与歌圩物质文化的语境，不是刘三姐遗物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

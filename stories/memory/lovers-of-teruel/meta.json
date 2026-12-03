@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Fundación Amantes de Teruel, \"Mausoleum of the Amantes\"（地方传统记录）",
       "url": "https://amantesdeteruel.es/en/what-to-see/mausoleum-of-the-amantes/",
-      "note": "官方基金会条目记两人姓名、五年期限、出征、返回时伊莎贝尔已嫁阿萨拉格拉、卧房求吻被拒、次日圣佩德罗教堂棺前回吻而亡；本文人物关系与结局依此核对。"
+      "note": "官方基金会条目记两人姓名、五年期限、出征、返回时伊莎贝尔已嫁阿萨拉格拉、卧房求吻被拒、次日圣佩德罗教堂棺前回吻而亡；本文人物关系与结局依此核对。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Hartzenbusch study of the Teruel legend, digitized book, Library of Congress (amantesdeteruel00hart)",
       "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/amantesdeteruel00hart/amantesdeteruel00hart.text.txt",
-      "note": "校勘 1837 年 Hartzenbusch 戏剧改编与口传母题的异同；用于区分舞台增饰台词与地方口传骨架，不把戏剧场次当作十三世纪事实。"
+      "note": "校勘 1837 年 Hartzenbusch 戏剧改编与口传母题的异同；用于区分舞台增饰台词与地方口传骨架，不把戏剧场次当作十三世纪事实。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Columbarium Tomb Plaque with the Monogram of Christ, Cleveland Museum of Art (117499)",
       "url": "https://clevelandart.org/art/1938.160",
-      "note": "晚期古代陶质墓碑饰板，作为欧洲墓葬石刻氛围参照；不充当特鲁埃尔石棺原貌。"
+      "note": "晚期古代陶质墓碑饰板，作为欧洲墓葬石刻氛围参照；不充当特鲁埃尔石棺原貌。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Angel from a Tomb, Cleveland Museum of Art (107365)",
       "url": "https://clevelandart.org/art/1925.1343",
-      "note": "1330—1350 年大理石墓天使雕像，与陵园石棺题材同圈；非本篇人物形象。"
+      "note": "1330—1350 年大理石墓天使雕像，与陵园石棺题材同圈；非本篇人物形象。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

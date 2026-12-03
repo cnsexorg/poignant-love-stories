@@ -26,28 +26,32 @@
       "primary": true,
       "citation": "Grimms' Fairy Tales, No. 1 The Frog King; or, The Iron Henry, Project Gutenberg",
       "url": "https://www.gutenberg.org/ebooks/5314",
-      "note": "金球落井、青蛙以守约为酬劳、国王责令践诺、三夜同床、王子解除咒语、忠仆亨利心口三道铁环崩裂的情节依此格林童话初译文本。"
+      "note": "金球落井、青蛙以守约为酬劳、国王责令践诺、三夜同床、王子解除咒语、忠仆亨利心口三道铁环崩裂的情节依此格林童话初译文本。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Grimm Stories, KHM 1 Der Froschkönig",
       "url": "https://www.grimmstories.com/language.php?grimm=001&l=en&r=zh",
-      "note": "对照井边许诺、宫门求见与马车途中铁环裂开一段的叙述差异。"
+      "note": "对照井边许诺、宫门求见与马车途中铁环裂开一段的叙述差异。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Coffret with Woodcut, The Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2020.228",
-      "note": "中世纪木雕匣，用作王宫器物语境的图像参照。"
+      "note": "中世纪木雕匣，用作王宫器物语境的图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Pyramus and Thisbe, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/360210",
-      "note": "欧洲古典爱情题材藏画，用作婚宴与启程段落的背景参照。"
+      "note": "欧洲古典爱情题材藏画，用作婚宴与启程段落的背景参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

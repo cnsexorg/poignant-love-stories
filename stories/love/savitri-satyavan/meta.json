@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "The Mahabharata, Vana Parva (Book of the Forest), Savitri episodes, Kisari Mohan Ganguli translation, IntraText Digital Library",
       "url": "https://www.intratext.com/IXT/ENG0175/_P12.HTM",
-      "note": "莎维德丽出游择婿、选定萨谛梵、那罗陀预言一年之限、拒改婚约、林居奉养、随死神阎摩前行、逐层求得恩典并换回丈夫性命等情节，依《森林篇》马克遮德耶讲述的这一段核对；人物关系与结局以史诗文本为准。"
+      "note": "莎维德丽出游择婿、选定萨谛梵、那罗陀预言一年之限、拒改婚约、林居奉养、随死神阎摩前行、逐层求得恩典并换回丈夫性命等情节，依《森林篇》马克遮德耶讲述的这一段核对；人物关系与结局以史诗文本为准。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Rama's brothers Bharata and Shatrughna set out from Ayodhya to find Rama and Lakshmana in the forest, from a Ramayana (Rama's Journey), Cleveland Museum of Art (314378)",
       "url": "https://clevelandart.org/art/2018.119",
-      "note": "十八世纪印度细密画，林中远行的人物与车马，作为森林行旅环境的南亚视觉参照；画中为《罗摩衍那》情节，不临莎维德丽场景。"
+      "note": "十八世纪印度细密画，林中远行的人物与车马，作为森林行旅环境的南亚视觉参照；画中为《罗摩衍那》情节，不临莎维德丽场景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "A woman mistakes a cow for the Angel of Death, from a Lights of Canopus (Anwar-i Suhaili) of Kashifi, Cleveland Museum of Art (344611)",
       "url": "https://clevelandart.org/art/2019.81",
-      "note": "十六世纪波斯—印度寓言细密画，女子与死亡使者相遇的母题，作为莎维德丽尾随死神一段的图像参照；画作并非同一故事。"
+      "note": "十六世纪波斯—印度寓言细密画，女子与死亡使者相遇的母题，作为莎维德丽尾随死神一段的图像参照；画作并非同一故事。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "The Mahabharata, Vana Parva, Section CCLXLV (Story of Savitri and Satyavan), Wisdom Library chapter summary",
       "url": "https://www.wisdomlib.org/hinduism/book/mahabharata-english-summary/d/doc1345682.html",
-      "note": "核对尾随死神阎摩前行、逐层求得恩典、换回萨谛梵性命一节；史诗原文与人物关系以既有 IntraText Ganguli 译本为准。"
+      "note": "核对尾随死神阎摩前行、逐层求得恩典、换回萨谛梵性命一节；史诗原文与人物关系以既有 IntraText Ganguli 译本为准。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     }
   ],
   "image_ids": [

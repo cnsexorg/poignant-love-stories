@@ -24,27 +24,31 @@
       "primary": true,
       "citation": "Sophocles, Antigone, trans. Richard C. Jebb, Perseus Digital Library",
       "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0175",
-      "note": "安提戈涅在宫门外与伊斯墨涅对话、两次葬兄、被押入墓室、海蒙与欧律狄刻自尽等情节，依此剧；正文对白为概述，不逐字照录。"
+      "note": "安提戈涅在宫门外与伊斯墨涅对话、两次葬兄、被押入墓室、海蒙与欧律狄刻自尽等情节，依此剧；正文对白为概述，不逐字照录。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Mark Griffith, Sophocles: Antigone (Cambridge University Press, 1999)",
-      "note": "用于核对城邦法、神法、葬礼义务与雅典演剧背景；不把安提戈涅读成现代意义上的个人主义殉道者。"
+      "note": "用于核对城邦法、神法、葬礼义务与雅典演剧背景；不把安提戈涅读成现代意义上的个人主义殉道者。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Red-Figure Calyx-Krater with Medea in Chariot (1991.1)",
       "url": "https://www.clevelandart.org/art/1991.1",
-      "note": "南意大利红绘陶器，作希腊悲剧在陶器图像中的呈现参照；画面是美狄亚，不是安提戈涅，不能当作剧本插图。"
+      "note": "南意大利红绘陶器，作希腊悲剧在陶器图像中的呈现参照；画面是美狄亚，不是安提戈涅，不能当作剧本插图。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Oedipus at Colonus (2002.3)",
       "url": "https://www.clevelandart.org/art/collection/search?search=Oedipus%20at%20Colonus",
-      "note": "1798 年法国油画，作俄狄浦斯家族在后世艺术中的形象参照；与《安提戈涅》的舞台现场无直接对应。"
+      "note": "1798 年法国油画，作俄狄浦斯家族在后世艺术中的形象参照；与《安提戈涅》的舞台现场无直接对应。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -24,33 +24,38 @@
       "primary": true,
       "citation": "Cicero, De Officiis III.45, Perseus Digital Library",
       "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.03.0017",
-      "note": "达蒙为皮西厄斯作保、狄奥尼修斯设定期限、皮西厄斯归来一节，依此段；正文对白为概述，不逐字照录。"
+      "note": "达蒙为皮西厄斯作保、狄奥尼修斯设定期限、皮西厄斯归来一节，依此段；正文对白为概述，不逐字照录。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Valerius Maximus, Memorable Deeds and Sayings IV.7.ext.1, trans. D. R. Shackleton Bailey (Loeb Classical Library, 2000)",
-      "note": "用于核对故事在罗马例证传统中的版本与结局差异；不同作家对国王是否释放二人说法不一。"
+      "note": "用于核对故事在罗马例证传统中的版本与结局差异；不同作家对国王是否释放二人说法不一。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "David Konstan, Friendship in the Classical World (Cambridge University Press, 1997)",
-      "note": "用于核对古希腊罗马友谊观念、毕达哥拉斯学派同门关系与“以命作保”的伦理语境。"
+      "note": "用于核对古希腊罗马友谊观念、毕达哥拉斯学派同门关系与“以命作保”的伦理语境。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Tetradrachm of Syracuse (1916.976)",
       "url": "https://www.clevelandart.org/art/1916.976",
-      "note": "叙拉古银币，作城邦与狄奥尼修斯时代物质背景参照；币面为四马战车与阿瑞图萨，不是达蒙与皮西厄斯肖像。"
+      "note": "叙拉古银币，作城邦与狄奥尼修斯时代物质背景参照；币面为四马战车与阿瑞图萨，不是达蒙与皮西厄斯肖像。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Mosaic Glass Inlay with Theatre Mask (2026.16)",
       "url": "https://www.clevelandart.org/art/2026.16",
-      "note": "罗马时期玻璃戏剧面具镶嵌，作古代剧场与表演文化的参照；与本故事无直接图像对应。"
+      "note": "罗马时期玻璃戏剧面具镶嵌，作古代剧场与表演文化的参照；与本故事无直接图像对应。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

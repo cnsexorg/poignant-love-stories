@@ -24,42 +24,48 @@
       "primary": true,
       "citation": "Encyclopaedia Iranica, 'Furugh Farroḵzād'",
       "url": "https://poets.iranicaonline.org/article/furugh-farrukhzad/",
-      "note": "学术传记条目，汇录生平、书信与诗集年表；支持 1950 年婚姻、1952 年生子、1954–55 年分居离婚、抚养权安排，以及《囚徒》《重生》等作品的出版经过。"
+      "note": "学术传记条目，汇录生平、书信与诗集年表；支持 1950 年婚姻、1952 年生子、1954–55 年分居离婚、抚养权安排，以及《囚徒》《重生》等作品的出版经过。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Forough Farrokhzad, lifetime chronology (forughfarrokhzad.org)",
       "url": "https://www.forughfarrokhzad.org/lifetime.htm",
-      "note": "核对生卒日期、迁居阿瓦士、儿子卡米亚的抚养归属，以及诊所治疗、拍片与车祸去世的年表顺序。"
+      "note": "核对生卒日期、迁居阿瓦士、儿子卡米亚的抚养归属，以及诊所治疗、拍片与车祸去世的年表顺序。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Kayhan Life, profile of Forough Farrokhzad",
       "url": "https://www.poetryfoundation.org/poets/forough-farrokhzad",
-      "note": "核对她在文艺圈子中的活动、《黑屋》短片与后期诗歌的评价，以及作品在伊朗之外的译介流传。"
+      "note": "核对她在文艺圈子中的活动、《黑屋》短片与后期诗歌的评价，以及作品在伊朗之外的译介流传。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Episode from Khamsa of Nizami, 1550s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1947.500",
-      "note": "波斯细密画手抄本页；对应波斯诗歌与手抄本传统的文化语境，画面不绘当事人。"
+      "note": "波斯细密画手抄本页；对应波斯诗歌与手抄本传统的文化语境，画面不绘当事人。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Floral striped silk on a golden ground, 17th–18th century, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2003.96",
-      "note": "波斯织锦；同文化器物参照。"
+      "note": "波斯织锦；同文化器物参照。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Jug, 10th–12th century, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1915.525",
-      "note": "波斯釉陶壶；同文化日用器物参照。"
+      "note": "波斯釉陶壶；同文化日用器物参照。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

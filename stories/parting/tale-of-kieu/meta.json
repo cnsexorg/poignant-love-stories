@@ -25,28 +25,32 @@
       "primary": true,
       "citation": "Nguyễn Du, Truyện Kiều (Đoạn Trường Tân Thanh), Vietnamese text in chữ Nôm, 3,254 lines",
       "url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u",
-      "note": "越南语原文/转写文本，用于核对人物、情节次序与关键意象；本文不逐行翻译，只作编辑性重述。"
+      "note": "越南语原文/转写文本，用于核对人物、情节次序与关键意象；本文不逐行翻译，只作编辑性重述。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Huỳnh Sanh Thông, The Tale of Kieu, bilingual edition, Yale University Press, 1983",
       "url": "https://search.worldcat.org/search?q=The+Tale+of+Kieu+Huynh+Sanh+Thong",
-      "note": "英越双语译本，用于核对英文人名、地名与段落划分；其译文风格不代表唯一解释。"
+      "note": "英越双语译本，用于核对英文人名、地名与段落划分；其译文风格不代表唯一解释。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"The Tale of Kieu\"",
       "url": "https://www.britannica.com/topic/The-Tale-of-Kieu",
-      "note": "工具书条目，用于核对阮攸生平、成书年代、喃字/六八体与作品在越南文学史中的位置。"
+      "note": "工具书条目，用于核对阮攸生平、成书年代、喃字/六八体与作品在越南文学史中的位置。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Nguyễn Du official site, summary and textual history of Truyện Kiều",
       "url": "https://nguyendu.com.vn/",
-      "note": "阮攸纪念站点的作品提要，用于交叉核对情节与人物关系；不将其现代概括当作原始文本。"
+      "note": "阮攸纪念站点的作品提要，用于交叉核对情节与人物关系；不将其现代概括当作原始文本。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -25,35 +25,40 @@
       "primary": true,
       "citation": "Thomas Mofolo, Chaka (historical romance drawing on Zulu oral tradition), English translation, Open Library work record",
       "url": "https://openlibrary.org/works/OL4386869W/Chaka",
-      "note": "沙卡出身、母亲南迪、军制改革与晚年遭弑的情节框架依此书所记的祖鲁口传线索核对；人物称谓与年代在此基础上与正史条目互参。"
+      "note": "沙卡出身、母亲南迪、军制改革与晚年遭弑的情节框架依此书所记的祖鲁口传线索核对；人物称谓与年代在此基础上与正史条目互参。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Shaka: Zulu chieftain'",
       "url": "https://www.britannica.com/biography/Shaka-Zulu-chieftain",
-      "note": "核对沙卡继位时间、短矛与兵团制度、母亲丧期的政令，以及 1828 年在杜库扎被异母兄弟刺杀、丁冈继位等史实节点。"
+      "note": "核对沙卡继位时间、短矛与兵团制度、母亲丧期的政令，以及 1828 年在杜库扎被异母兄弟刺杀、丁冈继位等史实节点。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Necklace (amazipho), Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2010.231",
-      "note": "祖鲁串珠饰物，作为王家庄寨珠饰与身份佩带的器物参照。"
+      "note": "祖鲁串珠饰物，作为王家庄寨珠饰与身份佩带的器物参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Royal ceremonial beadwork: breast cover (incebetha), Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2022.49.b",
-      "note": "南部非洲王室珠饰，用于宫中仪仗与近身侍从装束的图像参照。"
+      "note": "南部非洲王室珠饰，用于宫中仪仗与近身侍从装束的图像参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mother-and-Child Figure, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1931.426",
-      "note": "母与子造像，对应沙卡与母亲南迪早年相依流亡段落的文化参照。"
+      "note": "母与子造像，对应沙卡与母亲南迪早年相依流亡段落的文化参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

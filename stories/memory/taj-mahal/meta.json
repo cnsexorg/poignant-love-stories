@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "UNESCO World Heritage List, No. 252, Taj Mahal (1983 inscription, monument record and description)",
       "url": "https://whc.unesco.org/en/list/252/",
-      "note": "墓园位置、亚穆纳河右岸、四分园格局、白色大理石与建造年代依该世界遗产记录；本文空间与器物描写以此为据。"
+      "note": "墓园位置、亚穆纳河右岸、四分园格局、白色大理石与建造年代依该世界遗产记录；本文空间与器物描写以此为据。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, \"Taj Mahal\"",
       "url": "https://www.britannica.com/place/Taj-Mahal",
-      "note": "交叉核对沙贾汗为穆姆塔兹·玛哈尔下令建陵、1658 年被软禁及死后合葬等基本史实。"
+      "note": "交叉核对沙贾汗为穆姆塔兹·玛哈尔下令建陵、1658 年被软禁及死后合葬等基本史实。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Ministry of Culture, Government of India, \"Taj Mahal\"",
       "url": "https://culture.gov.in/taj-mahal",
-      "note": "核对建造时段 1631–1648 主体工程、pietra dura 镶嵌工艺与亚穆纳河河岸背景。"
+      "note": "核对建造时段 1631–1648 主体工程、pietra dura 镶嵌工艺与亚穆纳河河岸背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "A Creeper in the Peradeniya Gardens, Ceylon, Cleveland Museum of Art (311761)",
       "url": "https://clevelandart.org/art/2018.37",
-      "note": "配图为同期南亚园林植物题材；图片池内无莫卧儿陵墓绘画，仅作同文化圈语境参照。"
+      "note": "配图为同期南亚园林植物题材；图片池内无莫卧儿陵墓绘画，仅作同文化圈语境参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

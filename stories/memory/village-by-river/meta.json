@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "Mukhopadhyay, Sumallya, “Transcending Borders through Oral History,” The 1947 Partition Archive (blog, 11 June 2025), recording the 2018 interview with Anil Kumar Kundu",
       "url": "https://www.1947partitionarchive.org/transcending-borders-through-oral-history/",
-      "note": "具名口述者 Anil Kumar Kundu：1947 年约十三岁，1950 年跨过边界到西孟加拉；1952 年印度—巴基斯坦特别护照（编号 B 049295）；祖地在马达里布尔分区；因家庭安顿责任始终未返回。采访由 Sumallya Mukhopadhyay 于 2018 年记录。"
+      "note": "具名口述者 Anil Kumar Kundu：1947 年约十三岁，1950 年跨过边界到西孟加拉；1952 年印度—巴基斯坦特别护照（编号 B 049295）；祖地在马达里布尔分区；因家庭安顿责任始终未返回。采访由 Sumallya Mukhopadhyay 于 2018 年记录。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Modern Asian Studies, “Jogendra's properties in Noakhali: Displacement and the death of hope,” Cambridge Core",
       "url": "https://resolve.cambridge.org/core/journals/modern-asian-studies/article/jogendras-properties-in-noakhali-displacement-and-the-death-of-hope/F3D35B0BCF87E216F554BF829F7EB48F",
-      "note": "交叉核对孟加拉边境村庄离散、返乡希望在 1950 年代落空的过程；河网、边境管制与村落背景以此类研究为据。"
+      "note": "交叉核对孟加拉边境村庄离散、返乡希望在 1950 年代落空的过程；河网、边境管制与村落背景以此类研究为据。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Two-Part Panorama with View of the Narmada River at Omkareshwar, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2024.82",
-      "note": "印度河滨风光老照片，作同文化圈图像参照；并非本篇村庄实景。"
+      "note": "印度河滨风光老照片，作同文化圈图像参照；并非本篇村庄实景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Krishna Ferrying Radha Across the Yamuna River, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2003.129",
-      "note": "印度渡河题材细密画，舟楫与河水气氛参照。"
+      "note": "印度渡河题材细密画，舟楫与河水气氛参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

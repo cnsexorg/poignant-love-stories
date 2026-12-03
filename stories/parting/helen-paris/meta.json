@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Homer, Iliad, Book III, Theoi Classical Texts Library (Murray translation)",
       "url": "https://www.theoi.com/Text/HomerIliad3.html",
-      "note": "伊利亚特第三卷海伦在城楼、被女神引至帕里斯房间、海伦当面责备帕里斯一场，本文宫廷相见与对话态度依此核对。"
+      "note": "伊利亚特第三卷海伦在城楼、被女神引至帕里斯房间、海伦当面责备帕里斯一场，本文宫廷相见与对话态度依此核对。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Pseudo-Apollodorus, The Library, Epitome 3, English translation (Thanos Apollo edition)",
       "url": "https://bebliotheca.thanosapollo.org/en/epitome--apollodorus.html",
-      "note": "核对帕里斯访斯巴达、劝海伦同走、携财物渡海往特洛伊，及墨涅拉奥斯聚兵远征的情节走向；传说异文在正文中标注。"
+      "note": "核对帕里斯访斯巴达、劝海伦同走、携财物渡海往特洛伊，及墨涅拉奥斯聚兵远征的情节走向；传说异文在正文中标注。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Box Mirror with Head of Athena, Greek, Cleveland Museum of Art (147041)",
       "url": "https://clevelandart.org/art/1972.66",
-      "note": "希腊古典时期铜镜，作斯巴达宫室妆奁器物的同文化圈参照；画面不绘海伦本人。"
+      "note": "希腊古典时期铜镜，作斯巴达宫室妆奁器物的同文化圈参照；画面不绘海伦本人。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     }
   ],
   "image_ids": [

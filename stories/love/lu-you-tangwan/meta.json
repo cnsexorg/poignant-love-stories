@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "周密《齐东野语》卷一「放翁钟情前室」",
       "url": "https://gj.zdic.net/zibu/391/10555.html",
-      "note": "初娶唐氏、不为姑所出、别馆往还被掩、改嫁赵士程、禹迹寺南沈园重逢、唐遣酒肴、题词壁间、晚岁登寺眺望，人名地点与情节依此卷；绍兴乙亥之年亦据此。"
+      "note": "初娶唐氏、不为姑所出、别馆往还被掩、改嫁赵士程、禹迹寺南沈园重逢、唐遣酒肴、题词壁间、晚岁登寺眺望，人名地点与情节依此卷；绍兴乙亥之年亦据此。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "陆游《钗头凤·红酥手》文本及龙榆生选注",
       "url": "https://longyusheng.org/ci/luyou/4.html",
-      "note": "词作文本与字句校读；正文所引「红酥手，黄縢酒」一阕字句以此为准。"
+      "note": "词作文本与字句校读；正文所引「红酥手，黄縢酒」一阕字句以此为准。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden (151033)",
       "url": "https://clevelandart.org/art/1982.68.6",
-      "note": "江南庭院人物题材册页，作场景视觉参照；画作本身并非沈园实景。"
+      "note": "江南庭院人物题材册页，作场景视觉参照；画作本身并非沈园实景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Drinking Wine in Autumn, Chanting Poems in Winter (679106)",
       "url": "https://clevelandart.org/art/2025.78",
-      "note": "饮酒赋诗题材版画，与园壁题诗一幕互参；不据此考订器物。"
+      "note": "饮酒赋诗题材版画，与园壁题诗一幕互参；不据此考订器物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

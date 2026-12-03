@@ -26,42 +26,48 @@
       "primary": true,
       "citation": "Jean Rhys, Wide Sargasso Sea (1966; Penguin Classics, ed. Angela Smith, 2000)",
       "url": "https://www.penguin.co.uk/books/35625/wide-sargasso-sea-by-rhys-jean/9780141182858",
-      "note": "小说本身；本文为研究性重述，情节与人物依 1966 年文本，不复制长段原文。嫁妆三万英镑、改名贝尔塔、Granbois、克里斯托芬与丹尼尔·科斯韦的信等细节均出自小说。"
+      "note": "小说本身；本文为研究性重述，情节与人物依 1966 年文本，不复制长段原文。嫁妆三万英镑、改名贝尔塔、Granbois、克里斯托芬与丹尼尔·科斯韦的信等细节均出自小说。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Sydney Review of Books, 'Wide Sargasso Sea: Fifty Years On', 2016",
       "url": "https://sydneyreviewofbooks.com/essay/wide-sargasso-sea-fifty-years-on/",
-      "note": "用于核对小说第二部的叙事视角、Granbois 的位置、殖民暴力与克里斯托芬的细节。"
+      "note": "用于核对小说第二部的叙事视角、Granbois 的位置、殖民暴力与克里斯托芬的细节。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Gayatri Chakravorty Spivak, 'Three Women's Texts and a Critique of Imperialism', Critical Inquiry 12:1 (1985), 243–261",
       "url": "https://doi.org/10.1086/448328",
-      "note": "后殖民与女性主义批评的经典讨论；用于‘殖民地妇女’与英国小说爱情结构的关系，不把小说读成简单的受害者传记。"
+      "note": "后殖民与女性主义批评的经典讨论；用于‘殖民地妇女’与英国小说爱情结构的关系，不把小说读成简单的受害者传记。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cambridge Companion to Jean Rhys, ed. Elaine Savory (Cambridge University Press, 2007)",
       "url": "https://www.cambridge.org/core/books/jean-rhys/DC5F64AEAA56DC3575C79CD0BC74249A",
-      "note": "用于 Rhys 的白人克里奥尔背景、多米尼克成长经历与小说出版史。"
+      "note": "用于 Rhys 的白人克里奥尔背景、多米尼克成长经历与小说出版史。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Untitled (West Indian Women Being Measured) (2019.70), c. 1860s",
       "url": "https://clevelandart.org/art/2019.70",
-      "note": "19 世纪殖民人类学测量照片；作为殖民分类暴力的批判性对象，不是小说插图，也不是牙买加妇女的‘代表形象’。"
+      "note": "19 世纪殖民人类学测量照片；作为殖民分类暴力的批判性对象，不是小说插图，也不是牙买加妇女的‘代表形象’。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Portrait of Sandford Peacocke (1942.1159), 1801",
       "url": "https://clevelandart.org/art/1942.1159",
-      "note": "1801 年英国男子肖像细密画；作为‘英国绅士’视觉类型的参照，不是罗切斯特，也不证明小说人物。"
+      "note": "1801 年英国男子肖像细密画；作为‘英国绅士’视觉类型的参照，不是罗切斯特，也不证明小说人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

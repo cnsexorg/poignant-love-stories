@@ -24,35 +24,40 @@
       "primary": true,
       "citation": "Kalidasa, Abhijnanashakuntalam (Sanskrit text with English translation), Wisdom Library",
       "url": "https://www.wisdomlib.org/hinduism/book/abhijnana-shakuntalam-sanskrit-and-english",
-      "note": "净舍相识、干闼婆结合、临别指环、潭水滑脱、鱼腹得环、殿上不认与环归相认，情节次序依此剧作；诅咒一节为剧中设定。"
+      "note": "净舍相识、干闼婆结合、临别指环、潭水滑脱、鱼腹得环、殿上不认与环归相认，情节次序依此剧作；诅咒一节为剧中设定。",
+      "note_en": "Primary literary text: plot, names, and quoted passages follow this edition."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Women enjoying the river at the forest's edge (170890)",
       "url": "https://clevelandart.org/art/2013.351",
-      "note": "林缘河畔女性场景印度细密画，作森林与水潭环境的视觉参照；画中人物并非莎恭达拉一行。"
+      "note": "林缘河畔女性场景印度细密画，作森林与水潭环境的视觉参照；画中人物并非莎恭达拉一行。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Metropolitan Museum of Art, View of a Hermitage in the Forest (37955)",
       "url": "https://www.metmuseum.org/art/collection/search/37955",
-      "note": "林中净舍山水页，与修道人林居场景互参；题材为罗摩故事，不据此考订人物。"
+      "note": "林中净舍山水页，与修道人林居场景互参；题材为罗摩故事，不据此考订人物。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Pair of Bangles, gilt bronze (147562)",
       "url": "https://clevelandart.org/art/1973.64",
-      "note": "古代印度臂钏金工，作指环一类随身信物的工艺参照；佩戴部位与戒指不同。"
+      "note": "古代印度臂钏金工，作指环一类随身信物的工艺参照；佩戴部位与戒指不同。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Kalidasa, Abhijnanashakuntala, trans. Sir William Jones (1789), e-text, Columbia University, Institute for Advanced Studies on Asia",
       "url": "http://www.columbia.edu/itc/mealac/pritchett/00litlinks/shakuntala_jones/",
-      "note": "与 WisdomLib 梵英对照本互参，核对指环滑脱落水、殿上不认、渔夫献环与环归相认的情节次序。"
+      "note": "与 WisdomLib 梵英对照本互参，核对指环滑脱落水、殿上不认、渔夫献环与环归相认的情节次序。",
+      "note_en": "Secondary literary scholarship used for context and cross-checking."
     }
   ],
   "image_ids": [

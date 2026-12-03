@@ -24,42 +24,48 @@
       "primary": true,
       "citation": "Letters and Papers, Foreign and Domestic, of the Reign of Henry VIII, Vol. 6, Preface, British History Online",
       "url": "https://www.british-history.ac.uk/letters-papers-hen8/vol6/i-xli",
-      "note": "王室档案汇编；支持 1533 年 5 月克兰默在邓斯坦伯勒开庭、凯瑟琳拒不到庭、5 月 23 日宣判婚姻无效的经过，以及安妮·博林秘密成婚的背景。"
+      "note": "王室档案汇编；支持 1533 年 5 月克兰默在邓斯坦伯勒开庭、凯瑟琳拒不到庭、5 月 23 日宣判婚姻无效的经过，以及安妮·博林秘密成婚的背景。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The National Archives, 'Reformation on the Record: Suzannah Lipscomb on Henry VIII and the Break with Rome'",
       "url": "https://media.nationalarchives.gov.uk/index.php/reformation-record-suzannah-lipscomb-henry-viii-break-rome/",
-      "note": "核对离婚诉求的《利未记》依据、教皇迟滞的政治原因，以及克兰默、克伦威尔在其中的角色与英国与罗马决裂的背景。"
+      "note": "核对离婚诉求的《利未记》依据、教皇迟滞的政治原因，以及克兰默、克伦威尔在其中的角色与英国与罗马决裂的背景。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, 'Catherine of Aragon'",
       "url": "https://www.britannica.com/biography/Catherine-of-Aragon",
-      "note": "核对两次婚姻经过、六次生育仅玛丽存活、1531 年分居及晚年被隔离于公开生活之外的事实。"
+      "note": "核对两次婚姻经过、六次生育仅玛丽存活、1531 年分居及晚年被隔离于公开生活之外的事实。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Portrait of Philip II, King of Spain, mid-1550s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2012.53",
-      "note": "十六世纪欧洲王室人物肖像（黄水晶金珐琅挂坠）；作为王权与宫廷语境的器物图像参照，画面不绘亨利八世。"
+      "note": "十六世纪欧洲王室人物肖像（黄水晶金珐琅挂坠）；作为王权与宫廷语境的器物图像参照，画面不绘亨利八世。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Pope Pius VI Descending the Throne to Take Leave of the Doge in the Hall of Saints Giovanni e Paolo, 1782, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1949.187",
-      "note": "教会与世俗政权厅堂仪式场景；对应故事中教会法庭与王国文书往来的语境。"
+      "note": "教会与世俗政权厅堂仪式场景；对应故事中教会法庭与王国文书往来的语境。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Marriage Beaker, late 1400s, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1955.70",
-      "note": "晚期中世纪欧洲珐琅玻璃婚用杯；作为婚姻信物与仪节器物的参照。"
+      "note": "晚期中世纪欧洲珐琅玻璃婚用杯；作为婚姻信物与仪节器物的参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

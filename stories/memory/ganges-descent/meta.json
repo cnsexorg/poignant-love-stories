@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Valmiki Ramayana, Bala Kanda, Sarga 43（Bhagiratha 苦行与恒河降临）",
       "url": "https://www.valmikiramayan.net/utf8/baala/sarga43/balasans43.htm.orig",
-      "note": "史诗原文：跋吉罗陀修苦行一年、湿婆接河于发髻、水分七汇入宾杜萨罗瓦湖、净渡萨加拉子孙；本文人物、数目与水程依此 sarga 核对。"
+      "note": "史诗原文：跋吉罗陀修苦行一年、湿婆接河于发髻、水分七汇入宾杜萨罗瓦湖、净渡萨加拉子孙；本文人物、数目与水程依此 sarga 核对。",
+      "note_en": "Primary mythic text: the retelling follows this version's names and sequence of episodes."
     },
     {
       "type": "myth",
       "primary": false,
       "citation": "Ramayana, Bala Kanda, Sarga 43, hindbiswas 译本",
       "url": "https://www.valmikiramayan.net/utf8/baala/sarga43/balasans43.htm",
-      "note": "另一译本平行核对七水分流与地下界净渡一节；用于交叉确认史诗骨架，不引入译本以外的异文。"
+      "note": "另一译本平行核对七水分流与地下界净渡一节；用于交叉确认史诗骨架，不引入译本以外的异文。",
+      "note_en": "Secondary myth scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Descent of the Ganges (Gangavataran), Cleveland Museum of Art (314247)",
       "url": "https://clevelandart.org/art/2018.111",
-      "note": "17 世纪印度恒河女神石雕，作为河坛与女神信仰环境的同圈器物参照；不充当史诗现场。"
+      "note": "17 世纪印度恒河女神石雕，作为河坛与女神信仰环境的同圈器物参照；不充当史诗现场。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

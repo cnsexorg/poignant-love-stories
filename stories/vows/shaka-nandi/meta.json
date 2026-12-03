@@ -24,28 +24,32 @@
       "primary": true,
       "citation": "\"Queen Nandi ka Bhebhe: the forgotten mother of the Zulu nation\", Central African Journal of Humanities, Vol. 23 No. 4 (2025)",
       "url": "https://www.ingentaconnect.com/content/routledg/cafi/2025/00000023/00000004/art00026",
-      "note": "依据祖鲁口述记述整理的研究：恩南迪出身朗根尼、与桑赞加科纳结合、沙卡幼年母子受排挤、流亡姆特瓦、后来为太后、1827年去世；本文母子流亡与居家骨架依此核对，诗化细节不作信史断言。"
+      "note": "依据祖鲁口述记述整理的研究：恩南迪出身朗根尼、与桑赞加科纳结合、沙卡幼年母子受排挤、流亡姆特瓦、后来为太后、1827年去世；本文母子流亡与居家骨架依此核对，诗化细节不作信史断言。",
+      "note_en": "Primary historical or material-culture source; used for context, with the caveats stated in the text."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mother and Child Figure, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1931.426",
-      "note": "非洲母子造像，作为母亲背负、抚育幼子这一动作的器物参照；造像族群与祖鲁不同，仅作母职意象。"
+      "note": "非洲母子造像，作为母亲背负、抚育幼子这一动作的器物参照；造像族群与祖鲁不同，仅作母职意象。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Necklace (Amazipho), Zulu beadwork, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/2010.231",
-      "note": "祖鲁编珠颈饰，作为文中珠串与编珠日常的器物参照；作品年代晚于故事时期，仅作工艺与材质参照。"
+      "note": "祖鲁编珠颈饰，作为文中珠串与编珠日常的器物参照；作品年代晚于故事时期，仅作工艺与材质参照。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica, “Shaka”",
       "url": "https://www.britannica.com/biography/Shaka-Zulu-chief",
-      "note": "核对沙卡为祖鲁酋长桑赞加科纳与朗根尼氏族公主恩南迪之子、幼年因结合不合族规受排挤、母子被逐后投奔姆特瓦部落、受丁吉斯瓦约征召入伍，以及一八二七年恩南迪去世后沙卡下令的重丧禁令（一年不耕、不用奶）。"
+      "note": "核对沙卡为祖鲁酋长桑赞加科纳与朗根尼氏族公主恩南迪之子、幼年因结合不合族规受排挤、母子被逐后投奔姆特瓦部落、受丁吉斯瓦约征召入伍，以及一八二七年恩南迪去世后沙卡下令的重丧禁令（一年不耕、不用奶）。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -26,21 +26,24 @@
       "primary": true,
       "citation": "Medical Historical Library, Cushing/Whitney Medical Library, Yale University: Kristaps J. Keggi Vietnam War service papers, Ms Coll 29, Series 1 Correspondence — letters between Kristaps J. Keggi and Julia Q. Keggi, 1965–1966",
       "url": "https://hdl.handle.net/10079/fa/med.ms.0029",
-      "note": "耶鲁医学史图书馆藏品目录；凯吉上尉在边和第三机动外科医院期间与妻子朱莉娅往返书信、家庭照片与后方记录以该档案为依据。"
+      "note": "耶鲁医学史图书馆藏品目录；凯吉上尉在边和第三机动外科医院期间与妻子朱莉娅往返书信、家庭照片与后方记录以该档案为依据。",
+      "note_en": "Primary memoir or eyewitness account; treated as a situated recollection, not a neutral record."
     },
     {
       "type": "memoir",
       "primary": false,
       "citation": "Yale Alumni Magazine, In Memoriam: Kristaps J. Keggi ’55, ’59MD",
       "url": "https://www.yalealumnimagazine.com/obituaries/6048-kristaps-j-keggi-55-59md",
-      "note": "校刊讣闻，核对其 1965–1966 年任第三 MASH 骨科主任、归国后回耶鲁行医等生平时间线。"
+      "note": "校刊讣闻，核对其 1965–1966 年任第三 MASH 骨科主任、归国后回耶鲁行医等生平时间线。",
+      "note_en": "Secondary memoir scholarship or contextual source."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Encyclopaedia Britannica: Vietnam War",
       "url": "https://www.britannica.com/event/Vietnam-War",
-      "note": "工具书条目，核对 1965–1966 年美军驻越规模、战争年代与后方家庭处境等背景史实。"
+      "note": "工具书条目，核对 1965–1966 年美军驻越规模、战争年代与后方家庭处境等背景史实。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [

@@ -24,21 +24,24 @@
       "primary": true,
       "citation": "Sunjata: A West African Epic of the Mande Peoples, recorded, edited and translated by David C. Conrad, narrated by Djanka Tassey Condé, NYPL Research Catalog record b22152319",
       "url": "https://www.nypl.org/research/research-catalog/bib/b22152319",
-      "note": "口述史诗的整理记录：索戈隆、王家预言、松贾塔幼年、异母兄弟相争、流亡与归来等章节；本文母子流亡、铁杖立地与归家争业的骨架依此记录。"
+      "note": "口述史诗的整理记录：索戈隆、王家预言、松贾塔幼年、异母兄弟相争、流亡与归来等章节；本文母子流亡、铁杖立地与归家争业的骨架依此记录。",
+      "note_en": "Primary oral-tradition record; the retelling keeps to the version's own sequence and caveats."
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Columbia University World Epics, \"Epic of Sun-Jata\"",
       "url": "https://edblogs.columbia.edu/worldepics/project/epic-of-sundiata/",
-      "note": "大学世界史诗项目对曼德口头传统流传与核心情节的概述；用于核对族群、地区与史诗口传性质，不把诗中异禀细节写成信史。"
+      "note": "大学世界史诗项目对曼德口头传统流传与核心情节的概述；用于核对族群、地区与史诗口传性质，不把诗中异禀细节写成信史。",
+      "note_en": "Secondary oral-tradition collection or scholarship used for context and comparison."
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Nursing Woman with Child, Cleveland Museum of Art",
       "url": "https://clevelandart.org/art/1961.198",
-      "note": "非洲哺乳母子造像，作为母亲背负、喂养孩子这一日常动作的器物参照；造像所属族群与曼登不同，仅作母职意象。"
+      "note": "非洲哺乳母子造像，作为母亲背负、喂养孩子这一日常动作的器物参照；造像所属族群与曼登不同，仅作母职意象。",
+      "note_en": "Historical or material-culture reference used for context; not treated as an illustration of the narrative."
     }
   ],
   "image_ids": [
