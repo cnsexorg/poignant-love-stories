@@ -16,13 +16,7 @@
       "vows-wedding-baoyu-baochai-wedding",
       "vows-family-qian-zhongshu-yangjiang"
     ],
-    "links": [
-      {
-        "labelZh": "Pew：美国在线约会研究（方法参照）",
-        "labelEn": "Pew: online dating in the US (methodological reference)",
-        "url": "https://www.pewresearch.org/internet/2023/02/02/from-looking-for-love-to-swiping-for-hookups-online-dating-in-the-u-s/"
-      }
-    ]
+    "links": []
   },
   {
     "slug": "remote-intimacy",
@@ -41,13 +35,7 @@
       "parting-war-vera-roland-letters",
       "parting-migration-syrian-refugee"
     ],
-    "links": [
-      {
-        "labelZh": "Pew：数字时代的远距离关系（背景）",
-        "labelEn": "Pew: relationships in the digital age (background)",
-        "url": "https://www.pewresearch.org/internet/2020/02/06/americans-views-of-technology-companies/"
-      }
-    ]
+    "links": []
   },
   {
     "slug": "digital-relics",
@@ -66,12 +54,6 @@
       "memory-mourning-widower-letters",
       "memory-relics-pocahontas-locket"
     ],
-    "links": [
-      {
-        "labelZh": "Pew：数字遗产与哀悼（背景）",
-        "labelEn": "Pew: digital legacy and mourning (background)",
-        "url": "https://www.pewresearch.org/internet/2011/02/17/digital-graves/"
-      }
-    ]
+    "links": []
   }
 ]

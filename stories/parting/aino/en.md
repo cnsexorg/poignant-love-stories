@@ -1,17 +1,17 @@
 # Aino beneath the Water
 
 In the third rune of the Kalevala, young Joukahainen rides out with a bow and meets the old singer Väinämöinen. He boasts of his youth and challenges the old man to a contest of songs. They sing each other into swamps, cliffs, and storms. Joukahainen loses and is sung into a bog, sinking deeper. He begs for mercy and offers his horse, then his bow; the old man refuses. At last he offers his sister Aino, and Väinämöinen releases him.
-  
+
   Aino hears the news while sewing at home. She weeps; her mother weeps too, but tells her that marriage to a famous old man will bring a good life. Aino’s answer is hard: she will not give herself to a man she has never seen in order to save the family’s face. She cuts her hair, takes off her ornaments, and walks to the lake. She means to drown herself, but at the last moment she sees her reflection and stops.
-  
+
   She goes on. She meets Väinämöinen, who tells her not to dress for others but to wear a cross and ribbons for him. Aino tears the cross from her neck and throws it into the bushes. She returns home. Her father asks why she is crying; she says she has been promised to an old man. Her father does not cancel the bargain. She goes to her mother, who still urges her to accept. She walks to the lake behind the storehouse, and this time she does not stop.
-  
+
   The water takes her. When the news reaches Väinämöinen, he comes to the lake and searches with hook and net. He catches a strange fish and prepares to cut it open; the fish turns into Aino in his hands and mocks him: “Did you think that because I was a fish, you could hold me?” Then she slips back into the water. The old man sits on the shore and speaks of his loneliness for the first time. What he has lost is not a “bride” but a person who could have met him as an equal.
-  
+
   The story is not Lönnrot’s invention. It comes from several oral runes collected in Karelia and eastern Finland, and singers changed the details: in some versions Aino drowns herself; in others she disappears before the wedding; in others the fish is more clearly a water spirit. Lönnrot fixed the episode in the 1835 and 1849 Kalevala and placed a regional marriage tragedy inside a national epic. Aino becomes both “the Finnish maiden” and a girl who refuses to be exchanged.
-  
+
   It is easy to read the episode as a love-suicide, but it is closer to a record of a failed transaction. Aino loves no one. She refuses to become the stake her brother lost. She drowns without a monologue and leaves no message for Väinämöinen; her silence is the loudest thing in the story. When the old man catches her and loses her again, the water has not returned her to anyone. It has only removed her from a marriage.
-  
+
   In Finnish public memory, Aino’s name was later used for ships, societies, and schools. The more she became a symbol, the further she moved from the girl taking off her ornaments at the lake. In the text she is simply someone who will not be promised away. Her last act is to take her body out of the bargain.
 
 <!-- v1.0-editorial-backmatter -->
