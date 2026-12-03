@@ -13,3 +13,21 @@
   《库尔威奇与奥尔温》通常被定在 11 至 12 世纪，现存于《白书》（约 1350）和《红书》（约 1400）。它常被称为“最早的亚瑟故事”，但亚瑟在这里不是圆桌骑士的首领，而是一个分配任务、调动资源的王。爱情被写成一套法律与荣誉的程序：一个青年求一个恩赐，一个王答应，一个巨人开价，整个国家付账。
   
   故事里最现代的细节，是奥尔温几乎没有台词。她被父亲当作筹码，被英雄当作目标，被婚礼当作结局。但文本又让她每次出现都带着白色三叶草，像一条无法被清单收编的线。库尔威奇得到她，靠的不是深情，而是把不可能的任务一项项做完。这也是中古威尔士叙事对“承诺”的理解：承诺不是心里的话，是你能让多少人、多少动物、多少远方的路，替你把话兑现。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Culhwch and Olwen, tr. Sioned Davies, The Mabinogion, Oxford University Press, 2007 重述，并参照 Culhwch and Olwen: A translation of the oldest Arthurian tale, culhwch.info、Rachel Bromwich and D. Simon Evans (eds.), Culhwch and Olwen: An Edition and Study of the Oldest Arthurian Tale, University of Wales Press, 1992 核对人物、地名、年代与流传。文本主要见于《白书》（约 1350）与《红书》（约 1400）；本文以 Sioned Davies 的现代译本为阅读底本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Culhwch and Olwen, tr. Sioned Davies, The Mabinogion, Oxford University Press, 2007
+- Culhwch and Olwen: A translation of the oldest Arthurian tale, culhwch.info
+- Rachel Bromwich and D. Simon Evans (eds.), Culhwch and Olwen: An Edition and Study of the Oldest Arthurian Tale, University of Wales Press, 1992
+- The White Book of Rhydderch (c. 1350) and The Red Book of Hergest (c. 1400), National Library of Wales
+

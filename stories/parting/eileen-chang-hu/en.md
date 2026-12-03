@@ -19,3 +19,23 @@ It read: I do not like you anymore. You stopped liking me long ago. This decisio
 After the letter was sent, Hu wrote again, asking Yan Ying to mediate, but there was no reply. Later he sent his own writing to Shanghai, trying to rebuild the connection; the letters and manuscript came back to him as though never opened. The two never met again.
 
 Chang left Shanghai in 1952, going to Hong Kong and later to the United States, where she settled in California and kept writing; she died in Los Angeles in 1995. She said little about the marriage to outsiders, leaving scattered fragments only in her later writing. The marriage paper, the registered letter, and the check that went with it were later dispersed among different hands; with the years passing, no one could say which piece remained where it had been.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows 《环球人物》：张爱玲与胡兰成，人民日报海外版 and is checked against 中国新闻网：一本书与一段缘——张爱玲与胡兰成对情的态度; 澎湃新闻：真相｜张爱玲给了胡兰成 30 万分手费？ for names, dates, and transmission. The primary source anchors the narrative: 《环球人物》：张爱玲与胡兰成，人民日报海外版. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- 《环球人物》：张爱玲与胡兰成，人民日报海外版
+- 中国新闻网：一本书与一段缘——张爱玲与胡兰成对情的态度
+- 澎湃新闻：真相｜张爱玲给了胡兰成 30 万分手费？
+- Story of the Western Chamber — The Delivery of the Love Letter, 1700–1800, Cleveland Museum of Art
+- Zhao Mengfu Writing the Heart Sutra in Exchange for Tea, 1300s, Cleveland Museum of Art
+- River Landscape, 1644–1911, Cleveland Museum of Art
+

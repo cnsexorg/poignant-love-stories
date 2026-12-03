@@ -11,3 +11,26 @@
     这个故事在波多黎各常被浪漫化：美丽的泰诺公主爱上勇敢的西班牙人。但“浪漫”遮住了暴力：索托马约尔是征服者，瓜尼娜的哥哥是被他杀死的。瓜尼娜的选择不是“爱情战胜仇恨”，而是一个人在两种不可能之间选了第三种：她谁也不跟，留下来埋人。
     
     今天，Guanina 是波多黎各民间故事里的名字，也是酒、酒店和旅游叙事里的名字。故事里的她几乎没有台词，只有几次选择：去报信、去收尸、拒绝离开。她不是征服者的奖品，也不是族人的圣女；她是一个在帝国交界处尽量不撒谎的人。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Guanina and Sotomayor, Puerto Rican legend, in Ramón Pané, Relación acerca de las antigüedades de los indios, 1498, and later chronicles 重述，并参照 Bartolomé de las Casas, Historia de las Indias, 16th century、Francisco Moscoso, “Guanina”, in Puerto Rican folklore collections 核对人物、地名、年代与流传。故事以波多黎各口传与 19–20 世纪文学改写流传；Guanina 与 Sotomayor 的历史真实性无法完全核实。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Guanina and Sotomayor, Puerto Rican legend, in Ramón Pané, Relación acerca de las antigüedades de los indios, 1498, and later chronicles
+- Bartolomé de las Casas, Historia de las Indias, 16th century
+- Francisco Moscoso, “Guanina”, in Puerto Rican folklore collections
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属加勒比档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《阿纳卡奥娜与卡奥纳博》讲泰诺女王阿纳卡奥娜嫁给酋长卡奥纳博；西班牙人抓走丈夫，她在岛上继续抵抗，最后被诱骗、绞死。《拉·迪亚布莱斯》讲一个穿长裙、戴大帽子的美女在夜里引诱男人走进森林；她的裙下只有一只脚，另一只是牛蹄。《英克尔与亚里科》讲英国商人英克尔在美洲被俘，印第安女子亚里科救了他；他答应带她回英国，却把她卖到巴巴多斯的奴隶市场。《埃尔祖莉与奥古》讲爱之女神埃尔祖莉爱上战争之神奥古；一个要拥抱，一个要拔刀，他们的结合像海地的历史：温柔和暴力住在同一间屋子。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

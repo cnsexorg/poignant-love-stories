@@ -17,3 +17,22 @@ Jonathan’s bow did not stay with David. It fell with Saul’s weapons on the f
 Later readers often ask whether this was love. The Hebrew text uses “love” (ahav) and “soul bound,” and it also uses “covenant” (berit). In ancient Israel a covenant could bind king and subject, father and son, friend and friend, or tribe and tribe; it did not necessarily imply sex. The telling here does not decide for the reader. It sets out what the text does: the robe, the covenant, the plea before Saul, the arrow signal, the last meeting, the lament. What can be shown is that Jonathan put David before his own claim to the throne. What cannot be shown is the physical detail of their relation. The text does not supply it, and later readers should not invent it.
 
 Today visitors in the City of David are shown the remains of what guides call David’s palace; in museums David appears as a boy with a harp or a warrior with the giant’s head, and Jonathan rarely appears alone. The mound of Gibeah remains, and the wind still comes over the ridge of Benjamin. The field where the two made their covenant has no marker, only the lines in 1 Samuel and a song taught to the people of Judah.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows 1 Samuel 18–20, New Revised Standard Version Updated Edition, Bible Gateway and is checked against 2 Samuel 1, New Revised Standard Version Updated Edition, Bible Gateway; Robert Alter, The David Story: A Translation with Commentary of 1 and 2 Samuel (W. W. Norton, 1999) for names, dates, and transmission. The primary source anchors the narrative: 1 Samuel 18–20, New Revised Standard Version Updated Edition, Bible Gateway. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- 1 Samuel 18–20, New Revised Standard Version Updated Edition, Bible Gateway
+- 2 Samuel 1, New Revised Standard Version Updated Edition, Bible Gateway
+- Robert Alter, The David Story: A Translation with Commentary of 1 and 2 Samuel (W. W. Norton, 1999)
+- Cleveland Museum of Art, David Triumphant over Goliath (1992.131)
+- Cleveland Museum of Art, David Victorious over Goliath (1966.126)
+

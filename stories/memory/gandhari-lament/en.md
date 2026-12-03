@@ -21,3 +21,20 @@ She turned to Krishna, who stood near, and spoke word by word: these hundred son
 Wind blew in from the far end of the plain and lifted her veil. She stood among the heaps of the dead, one hand pressing the band across her eyes, her knuckles against the cloth. The cries of mourning on the field, the cries of vultures, the sound of broken standards mixed together. She did not tear the veil away.
 
 The epic records afterward that Gandhari, in her indignation, laid a curse upon Krishna. After the war she left Hastinapura with Dhritarashtra and entered the forest to live out her years. Over the long years that land of Kurukshetra grew back over with grass; the marks of the old battlefield layered beneath the soil.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows The Mahabharata, Stri Parva (Book 11), Kisari Mohan Ganguly translation, plain-text mirror and is checked against Encyclopaedia Britannica, "Mahabharata"; Kamakandala dies on hearing the news of Madhava's death, folio 19 from a Madhavanala-Kamakandala, Cleveland Museum of Art (314221) for names, dates, and transmission. The primary source anchors the narrative: The Mahabharata, Stri Parva (Book 11), Kisari Mohan Ganguly translation, plain-text mirror. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- The Mahabharata, Stri Parva (Book 11), Kisari Mohan Ganguly translation, plain-text mirror
+- Encyclopaedia Britannica, "Mahabharata"
+- Kamakandala dies on hearing the news of Madhava's death, folio 19 from a Madhavanala-Kamakandala, Cleveland Museum of Art (314221)
+

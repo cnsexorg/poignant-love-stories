@@ -17,3 +17,23 @@ She later made a short film about a leper colony, The House Is Black, completed 
 On February 13, 1967, she died in a car crash on the road back from her work, and was buried in the Zahir od-Dowleh cemetery in Tehran, aged thirty-two. Word of the accident reached literary circles, and fellow writers wrote in tribute one after another. The funeral was held in Tehran, with fellow poets and acquaintances seeing her off.
 
 Her son Kamyar was raised in his father's household and, when grown, read the poems and diary his mother had left behind. Her collections were printed one after another and translated into several languages beyond Iran; readers of these lines recognized the narrow road she had walked between marriage and family, and the choice she had made at the cost of seeing her son grow up.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Encyclopaedia Iranica, 'Furugh Farroḵzād' and is checked against Forough Farrokhzad, lifetime chronology (forughfarrokhzad.org); Kayhan Life, profile of Forough Farrokhzad for names, dates, and transmission. The primary source anchors the narrative: Encyclopaedia Iranica, 'Furugh Farroḵzād'. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Encyclopaedia Iranica, 'Furugh Farroḵzād'
+- Forough Farrokhzad, lifetime chronology (forughfarrokhzad.org)
+- Kayhan Life, profile of Forough Farrokhzad
+- Episode from Khamsa of Nizami, 1550s, Cleveland Museum of Art
+- Floral striped silk on a golden ground, 17th–18th century, Cleveland Museum of Art
+- Jug, 10th–12th century, Cleveland Museum of Art
+

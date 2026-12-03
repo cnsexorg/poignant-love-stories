@@ -11,3 +11,26 @@
     这个转写很值得警惕：玫瑰厅的财富来自甘蔗和奴隶劳动，真正的暴力是制度性的，不是某一个女人的巫术。把历史归咎于“白女巫”，会让游客忘记田地里的尸体。安妮·帕尔默的鬼魂越出名，奴隶制的账就越容易被忘记。
     
     今天，玫瑰厅是旅游景点，晚上有“鬼屋”导览。讲解员讲安妮，也讲奴隶；讲鬼，也讲糖。游客拍照，买纪念品。故事里的安妮不是英雄，也不是单纯的受害者；她是一个被传说利用的形象。真正该记住的，是那座大宅底下的人，他们没有名字，也没有鬼故事。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Annie Palmer, White Witch of Rose Hall, Jamaican legend, in collected folklore and local histories 重述，并参照 Jamaica National Heritage Trust, Rose Hall Great House, heritage record、Edward Long, The History of Jamaica, 1774 核对人物、地名、年代与流传。Annie Palmer 的故事以牙买加口传、旅游叙事与 20 世纪小说流传；历史档案中的 Rose Hall 女主人与传说中的“白女巫”并不完全对应。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Annie Palmer, White Witch of Rose Hall, Jamaican legend, in collected folklore and local histories
+- Jamaica National Heritage Trust, Rose Hall Great House, heritage record
+- Edward Long, The History of Jamaica, 1774
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属加勒比档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《英克尔与亚里科》讲英国商人英克尔在美洲被俘，印第安女子亚里科救了他；他答应带她回英国，却把她卖到巴巴多斯的奴隶市场。《埃尔祖莉与奥古》讲爱之女神埃尔祖莉爱上战争之神奥古；一个要拥抱，一个要拔刀，他们的结合像海地的历史：温柔和暴力住在同一间屋子。《瓜尼娜与索托马约尔》讲泰诺公主瓜尼娜爱上西班牙征服者索托马约尔；她的族人起兵，他去迎战，她在两种忠诚之间只能选一个。《拉·迪亚布莱斯》讲一个穿长裙、戴大帽子的美女在夜里引诱男人走进森林；她的裙下只有一只脚，另一只是牛蹄。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

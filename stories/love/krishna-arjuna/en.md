@@ -21,3 +21,20 @@ Toward the end the knot in Arjuna loosened. He admitted that grief had clouded h
 ＊
 
 What followed the battle was carried through the lands by the men who sing the deeds of kings. The stretch when that chariot stood in the middle of the field survives in the Bhagavad Gita: the bow laid down and taken up again, the reins held the whole while by the same hands. Arjuna won many a feat in the fighting afterward; Krishna still did not raise a weapon on the field. The roads the two had walked together in their youth were never walked again. Kurukshetra today is plain farmland, planted in season; the plow turns up no trace of the old wheel tracks.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Bhagavad Gita, chapter 2 (Arjuna's despair and Krishna's counsel), Bhagavad-Gita.org full-text verse page and is checked against Encyclopaedia Britannica, Bhagavadgita; Jatayu hinders Ravana's chariot trying to prevent Sita's abduction (recto), Kalighat album, Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Bhagavad Gita, chapter 2 (Arjuna's despair and Krishna's counsel), Bhagavad-Gita.org full-text verse page. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Bhagavad Gita, chapter 2 (Arjuna's despair and Krishna's counsel), Bhagavad-Gita.org full-text verse page
+- Encyclopaedia Britannica, Bhagavadgita
+- Jatayu hinders Ravana's chariot trying to prevent Sita's abduction (recto), Kalighat album, Cleveland Museum of Art
+

@@ -29,3 +29,22 @@
 后来她年纪大了，把葫芦交给家里下一辈的女儿。交接那天，她领着新人去河边，讲石头上的苔、磕裂的石棱，讲洗完脚合上眼的那一刻。新人捧着葫芦，指腹顺着壳缝摸了一遍。交接时没有别的器物，只把葫芦交到她手里，嘱咐一句：清早先洗葫芦，再挤奶。新人点头，把这句话记下。
 
 新棚屋的梁比旧屋低，葫芦挂上去，口沿正好齐着人的眉。头一个清早，新接手的人照着老人教的次序做：先取水，再洗壳，最后才挤奶。她做完，把葫芦挂回梁下，手指在壳缝上停了一下；那道细棱还在，像一条没有说完的话。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Ursula Nafula, "Khayanga and her Gourd", African Storybook (Storybooks Saide, 0345) 重述，并参照 East Carolina University Library, African Art Database, L0159: Maasai gourd vessel（民族志整理条目，Wilson 访谈记录 1995-12-30）、Mandolin (wood, calabash, rawhide, string), Cleveland Museum of Art (98692) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Ursula Nafula, "Khayanga and her Gourd", African Storybook (Storybooks Saide, 0345)。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Ursula Nafula, "Khayanga and her Gourd", African Storybook (Storybooks Saide, 0345)
+- East Carolina University Library, African Art Database, L0159: Maasai gourd vessel（民族志整理条目，Wilson 访谈记录 1995-12-30）
+- Mandolin (wood, calabash, rawhide, string), Cleveland Museum of Art (98692)
+- Kora (gourd, wood, leather, string), Cleveland Museum of Art (98653)
+- Male Figure of a Pair, 19th century, Cleveland Museum of Art (168758)
+

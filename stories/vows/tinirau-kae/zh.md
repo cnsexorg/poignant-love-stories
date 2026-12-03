@@ -11,3 +11,26 @@
     这个故事在毛利传统里不只是复仇，它讲“识别”：背叛者不会自己承认，你要靠一个细节把他认出来。蒂尼劳用舞蹈和鸟，而不是刀，因为刀会让整个村子变成敌人；他只要一个人。识别之后，惩罚才是精确的。
     
     今天，Tinirau and Kae 仍在新西兰的毛利会堂里被讲述，舞蹈和歌曲是故事的一部分。它提醒听者：借来的东西要还，吃了别人的兄弟要付账；也提醒主人：不要因为愤怒就杀错人。蒂尼劳的耐心，比他的武力更可怕。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Tinirau and Kae, Māori tradition, in George Grey, Polynesian Mythology, 1855 重述，并参照 Margaret Orbell, The Illustrated Encyclopedia of Māori Myth and Legend, 1995、Te Ara: The Encyclopedia of New Zealand, “Tinirau and Kae” 核对人物、地名、年代与流传。故事以毛利口传与 19 世纪记录本流传；Kae 的所作所为与复仇方式在不同 iwi（部落）版本中不同。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Tinirau and Kae, Māori tradition, in George Grey, Polynesian Mythology, 1855
+- Margaret Orbell, The Illustrated Encyclopedia of Māori Myth and Legend, 1995
+- Te Ara: The Encyclopedia of New Zealand, “Tinirau and Kae”
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属太平洋档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《佩莱与希伊阿卡》讲火山女神佩莱派妹妹希伊阿卡去接一个男人；妹妹在路上爱上他，姐姐在火山口等她回来，嫉妒把三个人都烧成了传说。《佩莱与卡马普阿阿》讲猪神卡马普阿阿爱上火山女神佩莱；雨水和岩浆无法住在同一张床上，他们试过，最后把岛分成两半。《西娜与鳗鱼》讲一条鳗鱼爱上萨摩亚女孩西娜，追着她从河边到海边；它被杀后，头埋进土里，长出了第一棵椰子树。《毛伊与罗赫》讲毛伊娶了罗赫，却因为害怕死亡，试图从她身上偷走永生的秘密；罗赫回到月亮，留下他一个人在夜里。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

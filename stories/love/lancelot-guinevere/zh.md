@@ -27,3 +27,21 @@
 桂内维尔被判上火刑堆。行刑那天，兰斯洛特带人冲进刑场，把王后抢了出来，带走藏在自己的领地。亚瑟被迫起兵，去追这位从前的挚友。他把王国和王后都托付给莫德雷德看守，莫德雷德却趁他不在，夺了权，还想把桂内维尔占为己有。
 
 圆桌的秩序就此散了。兰斯洛特与亚瑟两厢开战，王国在这场分裂里耗尽，边境的城堡一座座易手。桂内维尔进了阿梅斯伯里修道院，在院里终老；她晚年诵经的窗对着一片菜地，窗外的树一年比一年高。兰斯洛特脱下铠甲，做了隐士，死后葬在自己的领地上；他那面磨旧的盾牌挂在小教堂的墙上，盾面的漆裂了纹，再没有人来取。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Sir Thomas Malory, Le Morte d'Arthur, Volume 1, Project Gutenberg Etext #1251 重述，并参照 World History Encyclopedia, Guinevere、Studies in the Lancelot Legend, monograph PDF (Meliagant abduction, blood-stained linen trial) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Sir Thomas Malory, Le Morte d'Arthur, Volume 1, Project Gutenberg Etext #1251。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Sir Thomas Malory, Le Morte d'Arthur, Volume 1, Project Gutenberg Etext #1251
+- World History Encyclopedia, Guinevere
+- Studies in the Lancelot Legend, monograph PDF (Meliagant abduction, blood-stained linen trial)
+- Benjamin West, Hector taking leave of Andromache: the Fright of Astyanax, 1766, The Metropolitan Museum of Art
+

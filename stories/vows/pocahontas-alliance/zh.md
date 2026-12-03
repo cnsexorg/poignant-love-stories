@@ -15,3 +15,20 @@
 后世的族裔和记载里，有人把这桩婚事写成两个世界的善意结合，也有人指出它是殖民扩张里的一环：土地、烟草和盟约都压在这桩婚姻上头。文书留下来的只是谈判的几条条件，她本人在议事厅、在种植园、在伦敦的病榻上各自想了什么，档案没有记下。
 
 她的后代留在弗吉尼亚的族谱里。托马斯·罗尔夫一支后裔在殖民地繁衍生息，名字记进了当地的家族名册；后来有些家族把她当作血脉里的先祖写进家世。詹姆斯敦的木屋后来翻修又废弃，河边的烟草田换过一茬又一茬；当年那张写着婚姻与盟约的纸，连同信件和登记簿，被收进图书馆的卷宗，按年份排好。河风依旧吹过芦苇，议事厅里谈过的土地和价钱，在后来的地界划分里一步步落了下来。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 John Rolfe, "Letter to Sir Thomas Dale" (1614), Encyclopedia Virginia (reproducing the original letter) 重述，并参照 Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), Library of Congress digitized record gdcmassbookdig.truediscourseofp00hamo、Minnesota State University Pressbooks, "The Tale of Pocahontas (1614)" 核对人物、地名、年代与流传。以首要来源为主要文本锚点：John Rolfe, "Letter to Sir Thomas Dale" (1614), Encyclopedia Virginia (reproducing the original letter)。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- John Rolfe, "Letter to Sir Thomas Dale" (1614), Encyclopedia Virginia (reproducing the original letter)
+- Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), Library of Congress digitized record gdcmassbookdig.truediscourseofp00hamo
+- Minnesota State University Pressbooks, "The Tale of Pocahontas (1614)"
+

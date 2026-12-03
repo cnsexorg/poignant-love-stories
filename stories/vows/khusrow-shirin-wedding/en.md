@@ -15,3 +15,23 @@ After the wedding the two moved between palace and country residence; Khusrow de
 Years later Khusrow was murdered by his son Shiruya; Shirin reached his tomb and died there. This is given only as the outline of events, without staging the manner of their deaths. After his death, authority at court passed to the new king; Shirin's last years were spent at the tomb and in prayer.
 
 The five-part romance was copied into manuscripts again and again, pictures added to the text. Today the Metropolitan Museum of Art holds a folio from 1524–25 depicting the wedding of Khusrow and Shirin: the couple seated together, courtiers around them, old collectors' notes and fold marks in the margins. The paper has yellowed, the colors faded one layer, and the golden cup in the painting still rests between the two of them. Thread holes from former binding remain on the back of the folio, where it had once sat in another volume; today it lies flat in a display case, lit from above.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Nizami Ganjavi, Khusrow and Shirin (Khamsa, second poem); Thomas J. Watson Library digital collection, Metropolitan Museum of Art and is checked against The Marriage of Khusrau and Shirin, folio from a Khamsa (Quintet) of Nizami, 1524–25, The Metropolitan Museum of Art; The Poet Nizami Reading a Fragment from His Khamsa, 1600s, Persian miniature, Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Nizami Ganjavi, Khusrow and Shirin (Khamsa, second poem); Thomas J. Watson Library digital collection, Metropolitan Museum of Art. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Nizami Ganjavi, Khusrow and Shirin (Khamsa, second poem); Thomas J. Watson Library digital collection, Metropolitan Museum of Art
+- The Marriage of Khusrau and Shirin, folio from a Khamsa (Quintet) of Nizami, 1524–25, The Metropolitan Museum of Art
+- The Poet Nizami Reading a Fragment from His Khamsa, 1600s, Persian miniature, Cleveland Museum of Art
+- Velvet Fragment with Khusrau Sees Shirin Bathing, 1600s, silk and metal thread, Cleveland Museum of Art
+- Beaker with Seated Princes, 1180–1220, Mina'i ware, Cleveland Museum of Art
+- Encyclopaedia Britannica, “Neẓāmī”
+

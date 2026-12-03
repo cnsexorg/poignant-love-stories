@@ -19,3 +19,21 @@ He walked the garden until the sun slanted west. A few local scholars entered du
 At the gate the keeper pulled the door open for him. He looked back once: wall, well, bridge, old willow all stood in the slant of sun, in positions that matched his memory, though every object had aged another round. Year by year, the keeper said, people came looking for this wall and asked about the characters on it; most who asked were not people who had known the place in its own time.
 
 He came again a few years later. Spring had returned to the southern lane; plum blossoms were open in the garden, but the person who had come with him was no longer alive. Ink marks on the wall were locked in dust, and the well rope still hung on the windlass. Long afterward, the garden was repaired again and again: the old wall was taken down and rebuilt, the ancient well stayed where it was, the bridge stayed over the pool, the willow still put out branches. Visitors today follow the path to the wall first, read the carved characters on stone, then go around to the well and lean down; the coping has been rounded by generations of hands, the water remains clear, reflecting the new face bent to look.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows 陆游《沈园二首》，古诗文网录文 and is checked against 《名篇探妙录·陆游：沈园二首》，光明日报 1999-12-30; Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman's Buff in a Garden, Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: 陆游《沈园二首》，古诗文网录文. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- 陆游《沈园二首》，古诗文网录文
+- 《名篇探妙录·陆游：沈园二首》，光明日报 1999-12-30
+- Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman's Buff in a Garden, Cleveland Museum of Art
+- Happy Birds in a Spring Garden, Cleveland Museum of Art
+

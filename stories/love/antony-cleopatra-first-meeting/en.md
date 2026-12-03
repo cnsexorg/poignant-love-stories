@@ -17,3 +17,20 @@ Incense was lit on deck, carpets laid to the ship's side. Cleopatra sat on a cus
 The business on the bank was put off that day. The attendants waited a long time at the wharf; the raised seat stayed empty, one lamp after another lit aboard the large vessel, a layer of gold floating on the river. Some among the onlookers said the queen kept a great display but spoke with good sense; others said Antony had always been generous in manner, and this time he might be caught by wine and women.
 
 Years later the bank at Tarsus still stood where it had, and the Cydnus still ran past the city. The markets had turned over several times, the storehouses pulled down and rebuilt; only when old people told the tale did anyone speak again of that ship with its purple sail and gilded stern, and the person who had arrived ahead of her own fragrance.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Plutarch, Life of Antony, ch. 25–27, Thayer translation, University of Chicago Penelope Web and is checked against Encyclopaedia Britannica, "Mark Antony"; Cleopatra, 1515–50, engraving, Cleveland Museum of Art (124945) for names, dates, and transmission. The primary source anchors the narrative: Plutarch, Life of Antony, ch. 25–27, Thayer translation, University of Chicago Penelope Web. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Plutarch, Life of Antony, ch. 25–27, Thayer translation, University of Chicago Penelope Web
+- Encyclopaedia Britannica, "Mark Antony"
+- Cleopatra, 1515–50, engraving, Cleveland Museum of Art (124945)
+

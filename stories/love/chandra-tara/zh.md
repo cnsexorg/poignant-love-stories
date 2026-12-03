@@ -11,3 +11,26 @@
     这个故事在印度传统里不只是八卦，它解释天文现象：月亮靠近木星，然后离开，众神战争是行星的冲突。它也在讨论“欲望与秩序”：钱德拉代表欲望，布里哈斯帕蒂代表规则，塔拉代表被争夺的对象。她不是被动的，她的选择让战争结束。
     
     今天，Chandra and Tara 在天文神话和占星传统里仍被提起。它提醒人们：有些爱情故事不是关于两个人，而是关于整个宇宙如何恢复平衡。塔拉回到丈夫身边，不是“屈服”，是她知道天空不能一直打下去。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Chandra and Tara, Puranic tradition, in Wendy Doniger, The Hindus: An Alternative History, 2009 重述，并参照 J. A. B. van Buitenen, The Bhagavata Purana, 1983、Cornelia Dimmitt and J. A. B. van Buitenen, Classical Hindu Mythology, 1978 核对人物、地名、年代与流传。故事以往世书与史诗传统流传，不同文本对 Chandra、Tara 与 Brihaspati 的关系有不同说法；本文依最常见的“偷情—生子—归还”版本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Chandra and Tara, Puranic tradition, in Wendy Doniger, The Hindus: An Alternative History, 2009
+- J. A. B. van Buitenen, The Bhagavata Purana, 1983
+- Cornelia Dimmitt and J. A. B. van Buitenen, Classical Hindu Mythology, 1978
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属南亚档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《乌莎与阿尼鲁达》讲公主乌莎梦见一个男人，醒来后一定要找到他；女友画遍三界，终于认出克里希纳的孙子阿尼鲁达，于是把他从梦中偷到现实。《拉蒂与伽摩》讲爱神伽摩被湿婆的第三只眼烧成灰，妻子拉蒂抱着灰烬哭；春天来了，他被复活，但只作为“无形的欲望”存在。《恒河与山塔努》讲恒河女神答应嫁给山塔努，条件是他永远不能问她为什么把孩子扔进河里；他问了，她走了，留下一个儿子和一条河。《安巴与毗湿摩》讲毗湿摩为弟弟抢亲，抢来的安巴已经爱上别人；她被退婚后无处可去，发誓要杀死毗湿摩，最后转世为战士，在战场上站在他对面。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

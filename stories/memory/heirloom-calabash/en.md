@@ -27,3 +27,22 @@ For many years after, the gourd's place was not moved. People were added to the 
 When she grew old, she gave the gourd to the next daughter in the family. On the day of the handover she led the young woman to the river, told her of the moss on the stones, the stone edge that had cracked the shell, and the moment when she washed her feet and closed her eyes. The young woman held the gourd and ran a finger along the seam once. There was no other object in the handover; the gourd was placed in her hands with one instruction: wash the gourd in the morning before milking. The young woman nodded and kept the words.
 
 The beam in the new hut was lower than the old one; hung there, the gourd's rim came level with a person's brow. On the first morning the new keeper followed the order the old woman had taught: fetch water, wash the shell, and only then milk. When she had finished, she hung the gourd back under the beam and let her fingers rest on the seam; the fine ridge was still there, like a sentence not yet finished.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Ursula Nafula, "Khayanga and her Gourd", African Storybook (Storybooks Saide, 0345) and is checked against East Carolina University Library, African Art Database, L0159: Maasai gourd vessel（民族志整理条目，Wilson 访谈记录 1995-12-30）; Mandolin (wood, calabash, rawhide, string), Cleveland Museum of Art (98692) for names, dates, and transmission. The primary source anchors the narrative: Ursula Nafula, "Khayanga and her Gourd", African Storybook (Storybooks Saide, 0345). See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Ursula Nafula, "Khayanga and her Gourd", African Storybook (Storybooks Saide, 0345)
+- East Carolina University Library, African Art Database, L0159: Maasai gourd vessel（民族志整理条目，Wilson 访谈记录 1995-12-30）
+- Mandolin (wood, calabash, rawhide, string), Cleveland Museum of Art (98692)
+- Kora (gourd, wood, leather, string), Cleveland Museum of Art (98653)
+- Male Figure of a Pair, 19th century, Cleveland Museum of Art (168758)
+

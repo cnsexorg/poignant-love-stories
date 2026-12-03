@@ -21,3 +21,20 @@ The clock in the ward kept moving. She set the receiver down and sat on her own 
 After that she kept on with hospital work. First in London, then posted to Malta, and later to a casualty station on the French coast, nursing the wounded brought back from the front, some with leg wounds, others burning with fever. Her brother Edward was killed in the war as well. Most of that cohort of young men who had come out of schools and colleges did not return.
 
 Years later she gathered her wartime diaries and letters into Testament of Youth, and later scholars compiled the correspondence among herself, Roland, Edward, and the others into a published collection. The stack of old letters in the drawer stopped at a date before December 1915. The sentences she had read between hospital shifts stayed on the page, line after line.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Vera Brittain, Testament of Youth: An Autobiographical Study of the Years 1900–1925 (1933), OpenLibrary work record and is checked against Western Front Association, “23 December 1915: Roland A Leighton”; Oxford War Collections, “Intro to WW1 Poetry: Vera Brittain” for names, dates, and transmission. The primary source anchors the narrative: Vera Brittain, Testament of Youth: An Autobiographical Study of the Years 1900–1925 (1933), OpenLibrary work record. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Vera Brittain, Testament of Youth: An Autobiographical Study of the Years 1900–1925 (1933), OpenLibrary work record
+- Western Front Association, “23 December 1915: Roland A Leighton”
+- Oxford War Collections, “Intro to WW1 Poetry: Vera Brittain”
+

@@ -25,3 +25,21 @@ The last box she could not resist opening herself. She lifted the lid a crack, a
 Once the wound on Cupid's shoulder healed, he flew out of his mother's chamber and found Psyche where she lay. He gathered the sleep back into the box, roused her with a light prick of his arrow, led her up to heaven, and appealed to Jupiter. Jupiter gave her a cup of the drink that makes one immortal, and she became a goddess; the two were married before the assembled gods.
 
 In time they had a daughter, whom they named Pleasure. No drawing of the palace has survived, and the small lamp was never found again in any mountain.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Apuleius, Metamorphoses (The Golden Ass), Book IV.28–VI.24, Cupid and Psyche and is checked against Apuleius, Metamorphoses, Loeb Classical Library reader; Psyche Throwing Herself into the River, The Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Apuleius, Metamorphoses (The Golden Ass), Book IV.28–VI.24, Cupid and Psyche. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Apuleius, Metamorphoses (The Golden Ass), Book IV.28–VI.24, Cupid and Psyche
+- Apuleius, Metamorphoses, Loeb Classical Library reader
+- Psyche Throwing Herself into the River, The Cleveland Museum of Art
+- Aphrodite, The Cleveland Museum of Art
+

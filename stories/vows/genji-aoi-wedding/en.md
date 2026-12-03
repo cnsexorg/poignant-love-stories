@@ -21,3 +21,22 @@ After Aoi died, Genji took Yugiri into his own household to raise. As the boy gr
 When Yugiri came of age, he married and entered court service. At palace entertainments someone mentioned that his mother had been the eldest daughter of the Minister of the Left. He could not remember her face; he only heard from an old nurse about the wedding furnishings of that day: the screens, the ink-stone box, the folded cloths, each registered in a book, carried in and out on shoulders.
 
 Every year on Aoi's death anniversary, Yugiri sent someone with offerings to the street where the old minister's mansion had stood, asking after any former servants still along the row. The maple leaves on that street turned red and fell again each autumn, and the leaves were still swept to the veranda at the appointed times.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Murasaki Shikibu, The Tale of Genji, chapter 9 "Aoi" (modern-Japanese translation by Yosano Akiko, source: Aozora Bunko); Gifu University graded-reader edition and is checked against Encyclopaedia Britannica, 'The Tale of Genji'; Writing Box (Suzuribako) with the "First Song" (Hatsune) Chapter from the Tale of Genji, early 1900s, Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Murasaki Shikibu, The Tale of Genji, chapter 9 "Aoi" (modern-Japanese translation by Yosano Akiko, source: Aozora Bunko); Gifu University graded-reader edition. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Murasaki Shikibu, The Tale of Genji, chapter 9 "Aoi" (modern-Japanese translation by Yosano Akiko, source: Aozora Bunko); Gifu University graded-reader edition
+- Encyclopaedia Britannica, 'The Tale of Genji'
+- Writing Box (Suzuribako) with the "First Song" (Hatsune) Chapter from the Tale of Genji, early 1900s, Cleveland Museum of Art
+- Writing Box (Suzuribako) with the "First Song" (Hatsune) Chapter from the Tale of Genji (lid), early 1900s, Cleveland Museum of Art
+- Minamoto no Nakakuni Visits Lady Kogō, late 1600s, triptych of hanging scrolls, Cleveland Museum of Art
+

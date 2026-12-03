@@ -11,3 +11,22 @@
 阿诗玛的反抗，因此不是一句“我不嫁”。她在媒人面前不说话，在阿支家不吃饭，在洪水来的时候也没有求饶。她的拒绝是沉默的、身体性的、不合作的。长诗没有给她一场胜利，只给了她一个不能被打包带走的名字。石头是这个拒绝的最后形态：你们可以把我指认为风景，可以摸我，可以拍照，但你们不能把我带回你们家。
 
 石林里的那块石头被栏杆围住，游客排队摸它。石头不会回答；回声是导游的扩音器。真正的回声在撒尼人的歌里，在那些没有整理进汉文本的异文里，在阿着底的老妇人还记得的调子里。阿诗玛不是一座石像的名字；她是一个被反复讲述的“不愿意”。只要还有人用撒尼话唱她，石头就只是石头，名字才是活的。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 《阿诗玛》，黄铁、杨知勇、刘绮、公刘整理，北京：人民文学出版社，1955；英文版 Ashima, trans. Gladys Yang, Beijing: Foreign Languages Press, 1957/1981 重述，并参照 Xiaoxia Cui, 'A Study on English Translations of Ashima', 2018; cited in 'A Study on the English Translation of Ashima from the Perspective of Translation Aesthetics', Open Access Library Journal, 2021、中国非物质文化遗产网，'阿诗玛'，第一批国家级非物质文化遗产名录，2006 核对人物、地名、年代与流传。以 1955 年黄铁等汉文整理本与 Gladys Yang 1957/1981 英译本为主要文本锚点；另见 1986 年李缵绪《阿诗玛原始资料集》二十份原始资料本、2006 年国家级非遗名录与石林撒尼社区的口传。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- 《阿诗玛》，黄铁、杨知勇、刘绮、公刘整理，北京：人民文学出版社，1955；英文版 Ashima, trans. Gladys Yang, Beijing: Foreign Languages Press, 1957/1981
+- Xiaoxia Cui, 'A Study on English Translations of Ashima', 2018; cited in 'A Study on the English Translation of Ashima from the Perspective of Translation Aesthetics', Open Access Library Journal, 2021
+- 中国非物质文化遗产网，'阿诗玛'，第一批国家级非物质文化遗产名录，2006
+- Wikimedia Commons, 'Ashima rock 1', photograph by LHOON, CC BY-SA 2.0
+- Wikimedia Commons, 'Yi bimo wizard costume, Yunnan Nationalities Museum', photograph by Daderot, public domain
+

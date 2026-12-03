@@ -21,3 +21,21 @@ Her standing in the palace was secure, not only because she had borne the heir. 
 In later popular usage this Amber princess was called Jodha Bai; the court histories and the Akbarnama more often name her Mariam-uz-Zamani. The two names belong to the same person; only the name Jodha Bai came into wide circulation in later romances and plays. She lived out her years in the harem; after Salim succeeded to the throne she was honored as the emperor's mother.
 
 Akbar died in 1605, and Salim took the throne. The palace city was later abandoned for a time, the red sandstone baking in the northern sun for centuries. Few of the dowry goods carried into the inner court at the alliance, few of the wedding furnishings, have survived intact; the plan of the Sikri palace remains, columns, water tanks, and audience hall still standing in their original arrangement. In local stories her name remained tied to Sikri long after the court moved away. Travellers in later centuries walked the empty courtyards and were told that a Rajput princess had lived in one of them; the story outlasted the dynasty that built the city.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Encyclopaedia Britannica, “Akbar” and is checked against Marriage of Pradyumna and Rukmavati, from a Bhagavata Purana, Cleveland Museum of Art (148767); A King Gives His Daughter in Marriage, from a Tuti-nama, Cleveland Museum of Art (137864) for names, dates, and transmission. The primary source anchors the narrative: Encyclopaedia Britannica, “Akbar”. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Encyclopaedia Britannica, “Akbar”
+- Marriage of Pradyumna and Rukmavati, from a Bhagavata Purana, Cleveland Museum of Art (148767)
+- A King Gives His Daughter in Marriage, from a Tuti-nama, Cleveland Museum of Art (137864)
+- Encyclopaedia Britannica, “Jahangir”
+

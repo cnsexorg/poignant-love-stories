@@ -11,3 +11,26 @@ Sultan Mahmud Shah of Malacca hears that a princess lives on Mount Ledang. She i
   It is easy to read the story as “a clever woman gets rid of a suitor with impossible tasks,” but there is a political layer. In the fifteenth century the Malacca Sultanate was the most important trading port in Southeast Asia. The Sultan’s power reached the sea routes but only weakly into the interior highlands. The princess’s refusal is a symbolic resistance of the interior to port power: you may have ships, cannon, and a treasury, but you cannot put what is on the mountain on your inventory.
   
   In Malaysia today the princess remains a pop-culture figure: opera, television, tourism all use her. Her story is simplified into “a beautiful princess and clever conditions,” or a warning against greed. In the earliest versions she has almost no lines, only conditions. Her power is not what she says but that she makes a king stop where he stands. The gold bridge was never built, nor the silver one. The mountain is still there.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Sejarah Melayu (Malay Annals), ed. W. G. Shellabear, 1896; English tr. C. C. Brown, Journal of the Malayan Branch of the Royal Asiatic Society, 1952 and is checked against Barbara Watson Andaya and Leonard Y. Andaya, A History of Malaysia, 2nd ed., University of Hawaii Press, 2001; C. C. Brown, “The Princess of Mount Ophir”, Journal of the Malayan Branch of the Royal Asiatic Society, 1952 for names, dates, and transmission. The Sejarah Melayu survives in several manuscripts; the full “impossible conditions” of the princess belong mainly to later oral and literary versions, not the annalistic core.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Sejarah Melayu (Malay Annals), ed. W. G. Shellabear, 1896; English tr. C. C. Brown, Journal of the Malayan Branch of the Royal Asiatic Society, 1952
+- Barbara Watson Andaya and Leonard Y. Andaya, A History of Malaysia, 2nd ed., University of Hawaii Press, 2001
+- C. C. Brown, “The Princess of Mount Ophir”, Journal of the Malayan Branch of the Royal Asiatic Society, 1952
+
+<!-- v1.0-comparative-reading -->
+
+## Comparative reading
+
+Several stories in Southeast Asia share motifs with this one while driving them toward different endings. In Sovann Maccha in the Reamker, Hanuman sees a golden fish in the sea and chases her until he catches her; she becomes a woman, his wife, and a freedom he can never fully possess. In Phra Aphai Mani, Prince Phra Aphai Mani refuses a throne and sails with a flute; captured by a sea ogress, loved by a mermaid and a princess, he finally sees his choices in his sons’ war. In Roro Jonggrang and the Thousand Temples, Bandung Bondowoso builds a thousand temples in one night; Roro Jonggrang makes every rooster crow early, and at dawn he turns her into the thousandth statue. In Malim Deman, Malim Deman steals a heavenly nymph’s scarf and marries her, then loses his kingdom through gambling; she returns to heaven, and he follows, discovering that what he chases is not his wife but his lost luck. Set side by side, what matters is not the similarity of plot but the different weight given to “mountain” as a motif in different periods, languages, and genres: it can be a crack in the social order, an excuse for war, or the last shape memory can keep.
+

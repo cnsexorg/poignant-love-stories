@@ -17,3 +17,23 @@ The separation did not last long. In December 1940 they remarried in San Francis
 After the remarriage, a passage was built between their adjacent houses, linking their studios. On fine days Frida crossed from her side to Diego's workshop and watched him paint his large murals on the wall; he came over to hers as well, looking through the small paintings on her table. The passage boards were worn bright by footsteps; coarse water jars stood on both windowsills, the water changed often. She kept her small easel, brushes, and old plaster casts in the house; when illness kept her to bed, the board was set up beside her and she painted whenever her hand could hold a brush.
 
 Frida died in 1954, and Diego in 1957. In his autobiography he wrote that the day she died was the most tragic of his life, and that he had understood too late that the best part of his life had been his love for her.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Frida Kahlo Foundation, detailed biography (frida-kahlo.org) and is checked against Encyclopaedia Britannica, 'Frida Kahlo'; Encyclopaedia Britannica, 'Diego Rivera' for names, dates, and transmission. The primary source anchors the narrative: Frida Kahlo Foundation, detailed biography (frida-kahlo.org). See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Frida Kahlo Foundation, detailed biography (frida-kahlo.org)
+- Encyclopaedia Britannica, 'Frida Kahlo'
+- Encyclopaedia Britannica, 'Diego Rivera'
+- The Artist's Studio, 19th–20th century, Cleveland Museum of Art
+- Water Jar (Olla), probably 19th century, Cleveland Museum of Art
+- Mural Fragment with Elite Male and Maguey Cactus Leaves, 15th–16th century, Cleveland Museum of Art
+

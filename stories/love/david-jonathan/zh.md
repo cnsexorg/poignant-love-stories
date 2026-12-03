@@ -17,3 +17,22 @@
 后世的读者常问，这到底是不是爱情。希伯来文本用的是“爱”（ahav）和“心相契”，也用了“盟约”（berit）。在古代以色列，盟约可以连接君臣、父子、朋友和部族；它不必然指性关系。正文不替读者判定，只把文本里的动作摆出来：赠衣、立约、代求、报信、最后一次见面、哀歌。能证明的是，约拿单把大卫放在自己的王位之前；不能证明的，是他们之间身体关系的细节。文本没有写，后世也不该替它补写。
 
 今天在耶路撒冷的大卫城，导游会指给游客看“大卫宫”的遗址；在博物馆里，大卫的形象多是一个拿竖琴的少年或一个割下歌利亚头颅的战士，约拿单很少单独出现。基比亚的土丘还在，风从便雅悯的山脊上吹过。两个人立约的那片田野没有标记，只有《撒母耳记》里的几行字，和一首被教给犹大人的歌。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 1 Samuel 18–20, New Revised Standard Version Updated Edition, Bible Gateway 重述，并参照 2 Samuel 1, New Revised Standard Version Updated Edition, Bible Gateway、Robert Alter, The David Story: A Translation with Commentary of 1 and 2 Samuel (W. W. Norton, 1999) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：1 Samuel 18–20, New Revised Standard Version Updated Edition, Bible Gateway。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- 1 Samuel 18–20, New Revised Standard Version Updated Edition, Bible Gateway
+- 2 Samuel 1, New Revised Standard Version Updated Edition, Bible Gateway
+- Robert Alter, The David Story: A Translation with Commentary of 1 and 2 Samuel (W. W. Norton, 1999)
+- Cleveland Museum of Art, David Triumphant over Goliath (1992.131)
+- Cleveland Museum of Art, David Victorious over Goliath (1966.126)
+

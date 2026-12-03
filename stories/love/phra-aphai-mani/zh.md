@@ -13,3 +13,20 @@
   长诗没有完成。顺通蒲写到后半段就停了，留下许多线索。后来的作家续写、改编，把它变成泰国最受欢迎的古典作品之一。学校教它，电影拍它，歌曲唱它。帕阿派玛尼成了一个文化符号：一个不愿当王的王子，一个用笛子对抗世界的男人。
   
   今天读它，最现代的部分是“逃离”的代价。帕阿派玛尼离开王宫，以为自己可以自由；他确实自由了一阵，但每一次爱情都把他绑得更紧，每一个儿子都把他拉回他不想面对的责任。他不是英雄，也不是负心汉；他是一个在自由与责任之间反复搬家的人。长诗没有给他一个干净的结局，因为顺通蒲知道，这种人不会有。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Sunthorn Phu, Phra Aphai Mani, 1820s–1840s; selected episodes tr. Prince Prem Purachatra, Thai Literature, 1960s 重述，并参照 Klaus Wenk, Thai Literature: An Introduction, Kodansha, 1995、David K. Wyatt, Thailand: A Short History, 2nd ed., Yale University Press, 2003 核对人物、地名、年代与流传。Sunthorn Phu 生前未完成全本；现存约三万行，抄本与印本在章节顺序和结尾上不同。本文依常见泰文校本与英译选段。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Sunthorn Phu, Phra Aphai Mani, 1820s–1840s; selected episodes tr. Prince Prem Purachatra, Thai Literature, 1960s
+- Klaus Wenk, Thai Literature: An Introduction, Kodansha, 1995
+- David K. Wyatt, Thailand: A Short History, 2nd ed., Yale University Press, 2003
+

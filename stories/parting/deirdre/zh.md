@@ -13,3 +13,21 @@
   《Longes mac nUislenn》通常被定在 9 世纪前后，现存最重要的写本是 12 世纪的《伦斯特之书》。它不是“凯尔特爱情故事”的原始版本，而是中世纪修道士与职业讲故事人共同保存下来的叙事。后来的爱尔兰作家——从 Synge 到 Yeats——不断重写 Deirdre，把她变成民族、女性、或“爱战胜权力”的象征。但最早文本里的她更硬：她提出要求，逼男人立誓，最后自己决定怎么死。
   
   今天在阿尔斯特的地图上，Emain Macha（Navan Fort）仍是一圈草坡。考古学家在那里找到过铁器时代的大型木构建筑，却找不到 Deirdre 的墓。故事留下的不是遗址，而是一个反复被使用的句式：一个女孩被预言，一个王占有她，一个男人为她违约，最后所有人都为承诺付账。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Longes mac nUislenn (The Exile of the Sons of Uisliu), tr. Vernam Hull, Modern Language Association, 1949; Irish text in CELT, University College Cork, T301012 重述，并参照 Jeffrey Gantz (tr.), Early Irish Myths and Sagas, Penguin Classics, 1981、James MacKillop, A Dictionary of Celtic Mythology, Oxford University Press, 2004, s.v. “Deirdre”, “Longes mac nUislenn” 核对人物、地名、年代与流传。首要文本为《Longes mac nUislenn》，现存于《伦斯特之书》等中古写本；本文以 Vernam Hull 校译本与 CELT 原文对照。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Longes mac nUislenn (The Exile of the Sons of Uisliu), tr. Vernam Hull, Modern Language Association, 1949; Irish text in CELT, University College Cork, T301012
+- Jeffrey Gantz (tr.), Early Irish Myths and Sagas, Penguin Classics, 1981
+- James MacKillop, A Dictionary of Celtic Mythology, Oxford University Press, 2004, s.v. “Deirdre”, “Longes mac nUislenn”
+- The Book of Leinster, Trinity College Dublin, MS 1339 (c. 1160), digitised by ISOS
+

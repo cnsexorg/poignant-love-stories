@@ -19,3 +19,20 @@ The Book of Dede Korkut is not a “collection of Turkish love stories.” It is
 The “minstrel returns” episode is often simplified in modern children’s versions into “the prince disguises himself as a poor man and the princess recognises him.” In the original, recognition is not by face but by music, ring, and shared experience; Beyrek does not play just any song—he sings their past. Music here is an identity card and a contract. Whoever remembers the contest still has the right to say “I am I.”
 
 Today the story circulates in different versions in Turkey, Azerbaijan, Turkmenistan, Kazakhstan, and beyond; in 2018 UNESCO inscribed the “Dede Korkut epic culture” on its Intangible Cultural Heritage list. It is still used at weddings, festivals, in classrooms, and on screen. When reading it, put “love” back into the camp: in a world held together by oath, war merit, and tribal alliance, two people recognising each other is already a small victory.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows The Book of Dede Korkut, Dresden manuscript (16th century), English translation by Geoffrey Lewis, Penguin Classics, 1974 and is checked against UNESCO Intangible Cultural Heritage, "Dede Korkut epic culture"; Encyclopaedia Britannica, "Book of Dede Korkut" for names, dates, and transmission. The primary source anchors the narrative: The Book of Dede Korkut, Dresden manuscript (16th century), English translation by Geoffrey Lewis, Penguin Classics, 1974. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- The Book of Dede Korkut, Dresden manuscript (16th century), English translation by Geoffrey Lewis, Penguin Classics, 1974
+- UNESCO Intangible Cultural Heritage, "Dede Korkut epic culture"
+- Encyclopaedia Britannica, "Book of Dede Korkut"
+

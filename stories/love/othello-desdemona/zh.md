@@ -13,3 +13,21 @@
 疑心在奥赛罗心里长成怒火，一点一点压过旧日的情意。他回想她在威尼斯听他讲经历时的眼神，又听进旁人编的话，认定她变心。她几次唤他，把话说到嘴边，他都避开，不肯听她解释。夜里他回到卧室，扼死了躺在床上的苔丝狄蒙娜。侍女艾米莉亚随后赶到，说出手帕的来历与伊阿古的算计，一件件对到口供上。奥赛罗明白过来，拔剑刺伤伊阿古，自己也在卧室里结束了性命。
 
 那方手帕事后留在塞浦路斯的卧室中，一角折在枕畔，是整场婚事唯一留下的随身物。威尼斯的灯烛、议事厅的对质、船上的风浪，都随人一道散了；手帕上的绣花被泪水和露水浸过，褶子再也展不平。营舍里后来换过几任驻军，谁也说不清这方旧物的来历，只当是从前房主落下的零碎，搁在木箱角落，再没有人打开来看。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 William Shakespeare, Othello, Project Gutenberg eBook 1531 重述，并参照 Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight, Cleveland Museum of Art (167673)、View of the Doge's Palace, Venice, Cleveland Museum of Art (152765) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：William Shakespeare, Othello, Project Gutenberg eBook 1531。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- William Shakespeare, Othello, Project Gutenberg eBook 1531
+- Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight, Cleveland Museum of Art (167673)
+- View of the Doge's Palace, Venice, Cleveland Museum of Art (152765)
+- William Shakespeare, Othello, MIT Classics (The Internet Classics Archive) scene index and full play
+

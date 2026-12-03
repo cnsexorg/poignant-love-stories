@@ -11,3 +11,26 @@
     这个故事不是“爱情战胜死亡”，是“爱情让死亡有序”。项羽知道自己要死，虞姬也知道；她先死，是为了让他没有牵挂。她的自杀不是软弱，是那个时代唯一能替他把“后事”做完的方式。她不能打仗，不能谈判，只能死在他前面。
     
     今天，虞姬和项羽在京剧《霸王别姬》、电影、流行歌里反复出现。梅兰芳演的虞姬，剑舞成了经典。故事里的爱情没有拥抱，没有告白，只有一首歌和一把剑。她最后的话不是“我爱你”，是“你走吧”。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Sima Qian, Shiji, “Basic Annals of Xiang Yu”, c. 94 BCE 重述，并参照 Burton Watson, Records of the Grand Historian: Han Dynasty I, Columbia University Press, 1993、Wai-yee Li, The Readability of the Past in Early Chinese Historiography, Harvard University Press, 2007 核对人物、地名、年代与流传。故事见于《史记·项羽本纪》；虞姬在正史中没有独立传记，她的名字与《垓下歌》的对应是后世戏曲、诗歌补充的。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Sima Qian, Shiji, “Basic Annals of Xiang Yu”, c. 94 BCE
+- Burton Watson, Records of the Grand Historian: Han Dynasty I, Columbia University Press, 1993
+- Wai-yee Li, The Readability of the Past in Early Chinese Historiography, Harvard University Press, 2007
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属中国档案的几篇故事与本篇共享“剑”这一母题，却把结局推向不同方向。《陈圆圆与吴三桂》讲陈圆圆是苏州名妓，被送入北京，又被李自成的部下掠走；吴三桂在山海关听说后，引清兵入关，改写了中国历史。《甄宓与曹植》讲甄宓先嫁袁熙，后被曹丕纳为妻；传说曹植爱她，写下《洛神赋》；她后来被赐死，赋里的女神成了她的影子。《苏小小与阮郁》讲南齐钱塘名妓苏小小在西湖边遇见阮郁，两人相爱；阮郁被父亲叫回建康，再也没有回来，她等了一生，死后葬在西湖。《越人歌》从另一条路径处理同一母题。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

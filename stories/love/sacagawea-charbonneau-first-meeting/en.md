@@ -23,3 +23,20 @@ The party traveled west along the river, the water widening, woodland alternatin
 Later in the western mountains she met her brother Cameahwait, by then a chief of the Shoshone. The journals record the scene of their recognition; as for her first meeting with Charbonneau in the village, only the outline of being bought and taken away has remained.
 
 Afterward the Missouri still ran along the edge of the grassland, and the villages at the Knife River mouth had long since become earthen mounds. Some of the mountain tracks the expedition followed were later made into roads; others kept only the prints of cattle. The roots and river bends she pointed out along the way left their names in the lines of the journals.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Journals of the Lewis and Clark Expedition, Appendix: A Note on Sacagawea, University of Nebraska Lincoln Digital Archive and is checked against Encyclopaedia Britannica, "Sacagawea"; Jar-shaped Basket, c. 1900–10, willow, bulrush, and yucca root, Cleveland Museum of Art (97857) for names, dates, and transmission. The primary source anchors the narrative: Journals of the Lewis and Clark Expedition, Appendix: A Note on Sacagawea, University of Nebraska Lincoln Digital Archive. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Journals of the Lewis and Clark Expedition, Appendix: A Note on Sacagawea, University of Nebraska Lincoln Digital Archive
+- Encyclopaedia Britannica, "Sacagawea"
+- Jar-shaped Basket, c. 1900–10, willow, bulrush, and yucca root, Cleveland Museum of Art (97857)
+

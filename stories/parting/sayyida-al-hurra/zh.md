@@ -11,3 +11,26 @@
     这个故事在摩洛哥是“抵抗”的象征，在西方是“巴巴里海盗”的一部分。她不是“爱情故事”的主角；她的“伴侣”是船、港口和联盟。她嫁给苏丹，是政治，不是浪漫；她让苏丹来见她，是权力，不是撒娇。
     
     今天，得土安的老城还有她的遗迹，摩洛哥的教科书把她写成“抵抗伊比利亚入侵的女英雄”。故事里的“爱”不是男女之情，是对被驱逐的故乡的记忆。她打了一辈子仗，不是为了抢钱，是为了让格拉纳达的难民有地方住。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Sayyida al-Hurra, governor of Tétouan, in Moroccan chronicles and Spanish captivity records, 16th century 重述，并参照 Fatima Mernissi, The Forgotten Queens of Islam, University of Minnesota Press, 1993、Nabil Matar, Europe Through Arab Eyes, 1578–1727, Columbia University Press, 2009 核对人物、地名、年代与流传。赛义达是 16 世纪得土安总督，见于摩洛哥编年史与西班牙俘虏记录；她的海盗活动与婚姻细节有传说成分。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Sayyida al-Hurra, governor of Tétouan, in Moroccan chronicles and Spanish captivity records, 16th century
+- Fatima Mernissi, The Forgotten Queens of Islam, University of Minnesota Press, 1993
+- Nabil Matar, Europe Through Arab Eyes, 1578–1727, Columbia University Press, 2009
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属中东与波斯档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《米赫里马赫与鲁斯坦》讲苏莱曼的女儿米赫里马赫嫁给大维齐尔鲁斯坦；他比她大很多，是政治婚姻，但她守寡后没有再嫁，用财产建了两座清真寺。《以斯帖与亚哈随鲁》讲犹太孤女以斯帖被选入波斯王宫，成为王后；她隐藏身份，在宰相哈曼要灭绝犹太人时站出来，救了族人。《许蕾姆与苏莱曼》讲乌克兰女孩被卖进奥斯曼后宫，成为苏莱曼的宠妃，后来正式结婚；她不再只是“妃子”，而是苏丹的政治伙伴。《柯塞姆与艾哈迈德一世》讲希腊女孩被卖进奥斯曼后宫，成为苏丹艾哈迈德的宠妃；他早死，她作为太后摄政几十年，最后被政敌勒死。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

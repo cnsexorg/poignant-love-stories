@@ -15,3 +15,20 @@
 厅堂里的人围拢过来。鲍西娅看着画像被取出来，心里悬了多日的那口气才放下来。她把自己的一份产业和这处宅邸的名分一并托付给他，又把一只戒指作为定情之物交到他手里，叮嘱他戴着，别把这只戒指弄丢，也别让旁人夺去。先前两位亲王押上的是行程与名声，都输在了外表；这一位押上了所有的念想，才走进铅匣里的那间屋子。她父亲当年留下这份匣子的安排，赌的正是不肯被金玉打动的人。
 
 三只匣子依旧排在案上。金匣和银匣里的愚人头像、傻子画像被取了出来，匣子盖没有再合上；铅匣留在原处，匣底还铺着那幅画像衬过的丝绒，丝绒边角被画像的框子压出了浅痕。厅堂安静下来，先前起过誓的人各自上路，没有谁把匣中的题辞念给外人听。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 William Shakespeare, The Merchant of Venice, Project Gutenberg eBook #1515 重述，并参照 University of Pennsylvania Libraries, Online Books Page: The Merchant of Venice, lookup olbp28213、Boncompagni-Ludovisi-Ottoboni Marriage Casket, c. 1610, Cleveland Museum of Art (147991) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：William Shakespeare, The Merchant of Venice, Project Gutenberg eBook #1515。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- William Shakespeare, The Merchant of Venice, Project Gutenberg eBook #1515
+- University of Pennsylvania Libraries, Online Books Page: The Merchant of Venice, lookup olbp28213
+- Boncompagni-Ludovisi-Ottoboni Marriage Casket, c. 1610, Cleveland Museum of Art (147991)
+

@@ -9,3 +9,26 @@
     乌莎和阿尼鲁达结婚。故事没有解释“偷人”是否正当，它把爱情写成一场跨越三界的寻找：一个女孩在梦里看见一个人，醒来后不肯接受“那只是梦”。Chitralekha 是故事里最有趣的角色：她不是新娘，也不是战士，她是那个把梦变成现实的人。
     
     今天，Usha-Aniruddha 在印度东北部和阿萨姆的舞蹈、戏剧里仍有演出。它提醒人们：爱情故事不一定从相遇开始，也可以从梦开始；但梦要变成现实，需要有人飞、有人画、有人承担后果。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Bhagavata Purana, Book 10, Usha and Aniruddha episode 重述，并参照 Wendy Doniger, The Hindus: An Alternative History, Penguin, 2009、J. A. B. van Buitenen, The Bhagavata Purana, Princeton University Press, 1983 核对人物、地名、年代与流传。故事见于《薄伽梵往世书》与后世往世书传统；Usha 的梦境与 Chitralekha 的帮助是核心母题。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Bhagavata Purana, Book 10, Usha and Aniruddha episode
+- Wendy Doniger, The Hindus: An Alternative History, Penguin, 2009
+- J. A. B. van Buitenen, The Bhagavata Purana, Princeton University Press, 1983
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属南亚档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《安巴与毗湿摩》讲毗湿摩为弟弟抢亲，抢来的安巴已经爱上别人；她被退婚后无处可去，发誓要杀死毗湿摩，最后转世为战士，在战场上站在他对面。《钱德拉与塔拉》讲月神钱德拉爱上老师布里哈斯帕蒂的妻子塔拉，把她带走；一场大战后，塔拉回到丈夫身边，生下的儿子布达成了月亮的王朝祖先。《拉蒂与伽摩》讲爱神伽摩被湿婆的第三只眼烧成灰，妻子拉蒂抱着灰烬哭；春天来了，他被复活，但只作为“无形的欲望”存在。《恒河与山塔努》讲恒河女神答应嫁给山塔努，条件是他永远不能问她为什么把孩子扔进河里；他问了，她走了，留下一个儿子和一条河。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

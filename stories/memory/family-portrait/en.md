@@ -23,3 +23,22 @@ On the canvas the mother does not face the viewer directly, the line of her prof
 Today the painting hangs in an American collection gallery, the label naming the two sitters: Elizabeth Shewell West and her son Raphael. The label also notes that the eldest son was named for the painter Raphael whom West admired, and that the double portrait's composition follows the Madonna della Sedia. A visitor standing before the picture need not consult a biography to know who the child in the arm was.
 
 West himself does not appear in the painting. What that day in the studio left behind was the wife and the child; the painter stepped outside the canvas, his trace kept only in the brushwork and the name he gave the boy.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows The Art Story, “Benjamin West Paintings, Bio, Ideas”: marriage to Elizabeth Shewell at St Martin-in-the-Fields (1765), eldest son named after Raphael, Madonna della Sedia pose and is checked against W. C. Monkhouse, “West, Benjamin (1738–1820)”, Oxford Dictionary of National Biography（条目含 Raphael Lamar West 子条）; Pennsylvania Center for the Book, “Benjamin West”（宾州州立大学图书馆传记条目） for names, dates, and transmission. The primary source anchors the narrative: The Art Story, “Benjamin West Paintings, Bio, Ideas”: marriage to Elizabeth Shewell at St Martin-in-the-Fields (1765), eldest son named after Raphael, Madonna della Sedia pose. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- The Art Story, “Benjamin West Paintings, Bio, Ideas”: marriage to Elizabeth Shewell at St Martin-in-the-Fields (1765), eldest son named after Raphael, Madonna della Sedia pose
+- W. C. Monkhouse, “West, Benjamin (1738–1820)”, Oxford Dictionary of National Biography（条目含 Raphael Lamar West 子条）
+- Pennsylvania Center for the Book, “Benjamin West”（宾州州立大学图书馆传记条目）
+- Benjamin West, Elizabeth Shewell West and Her Son, Raphael, c.1770, oil on canvas, Cleveland Museum of Art (1927.393)
+- Portrait of Lisa Colt Curtis, Cleveland Museum of Art (160289)
+

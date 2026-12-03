@@ -15,3 +15,21 @@
   这个发现并没有让信变得“假”。它让我们看见另一种真实：一个十七世纪法国男人，能够把被抛弃的女人的声音写得如此具体，说明这种声音在当时已经被广泛想象。信出版后大受欢迎，影响了后来的书信体小说；卢梭、司汤达都读过它。它也被用来教女人“如何爱”，又被女权主义批评用来展示“女性声音”如何被男性作者制造。
   
   无论作者是谁，信里的那个“我”仍然成立：她爱一个不该爱的人，知道这段关系没有未来，仍然要把它说出来。她的力量不在于她最终放弃，而在于她拒绝让沉默替她结束。五封信没有挽回任何东西，却让“被留下的那个人”第一次在文学里占了这么大的篇幅。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Lettres portugaises, Paris, 1669; ed. Frédéric Deloffre and Jacques Rougeot, Geneva, 1962 重述，并参照 Frédéric Deloffre, “La véritable histoire des Lettres portugaises”, Revue d’Histoire Littéraire de la France, 1967、Katharine Ann Jensen, Writing Love: Letters, Women, and the Novel in France, 1605–1776, Southern Illinois University Press, 1995 核对人物、地名、年代与流传。1669 年巴黎首版收五封信，书名声称是葡萄牙修女写给法国军官的法文译本；原葡语手稿从未被发现，作者归属至今有争议。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Lettres portugaises, Paris, 1669; ed. Frédéric Deloffre and Jacques Rougeot, Geneva, 1962
+- Frédéric Deloffre, “La véritable histoire des Lettres portugaises”, Revue d’Histoire Littéraire de la France, 1967
+- Katharine Ann Jensen, Writing Love: Letters, Women, and the Novel in France, 1605–1776, Southern Illinois University Press, 1995
+- Jean Chapelain to Jean-Baptiste Colbert, 1669, correspondence on the Lettres portugaises
+

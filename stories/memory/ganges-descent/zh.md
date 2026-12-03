@@ -19,3 +19,20 @@
 河坛上下指得出几处旧迹：沙上七道水岔的位置，坡头一处山泉，传说河水从发间放出后先在那一带汇聚。山泉如今细，旱季只剩石缝渗水；年长的人仍蹲在泉边接水洗手。城边的寺里供着湿婆的像，发髻盘起；山下的人家只记得发辫这一节，寺里的名号留给祭司们念。
 
 每日清晨，河坛石阶上下满了人。信徒下河沐浴，舀水灌满铜罐，捧起一掬淋在额上；水从罐沿淌进沙里，沙道被踩出深浅。铜罐碰着石阶，叮当作响；有人把供花搁在水边，花瓣顺着水岔飘下去。这一桩事日复一日做下来：水从上游下来，人在坛边接住，再送一掬回河里。太阳越过对岸林梢，石阶上的湿痕一层盖一层，昨夜的水痕干成浅色的印子；铜罐递来递去，罐口擦得发亮。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Valmiki Ramayana, Bala Kanda, Sarga 43（Bhagiratha 苦行与恒河降临） 重述，并参照 Ramayana, Bala Kanda, Sarga 43, hindbiswas 译本、Descent of the Ganges (Gangavataran), Cleveland Museum of Art (314247) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Valmiki Ramayana, Bala Kanda, Sarga 43（Bhagiratha 苦行与恒河降临）。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Valmiki Ramayana, Bala Kanda, Sarga 43（Bhagiratha 苦行与恒河降临）
+- Ramayana, Bala Kanda, Sarga 43, hindbiswas 译本
+- Descent of the Ganges (Gangavataran), Cleveland Museum of Art (314247)
+

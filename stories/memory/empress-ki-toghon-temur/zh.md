@@ -11,3 +11,26 @@
     这个故事在韩国被拍成电视剧《奇皇后》，在中国被写进元史，在蒙古史料里被当作“末代皇后”。三个国家讲她，重点不同：韩国讲“高丽女儿在元朝”，中国讲“红颜祸水”，蒙古讲“帝国衰落”。她本人没有留下日记，只有史书里的几行。
     
     今天，奇皇后的故事仍在东亚流行。她不是“爱情”的象征，是“权力”的象征：一个外国女人，在异国宫廷里活下来，爬到最高，最后跟着帝国一起消失。她与顺帝的关系不是“浪漫”，是“共生”：他需要她，她需要他，两个人都没有退路。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 History of Yuan (Yuanshi), “Biography of Empress Ki”, 14th century 重述，并参照 David M. Robinson, Empire’s Twilight: Northeast Asia under the Mongols, Harvard University Press, 2009、Morris Rossabi, Khubilai Khan: His Life and Times, University of California Press, 1988 核对人物、地名、年代与流传。奇氏的生平见于《元史》与高丽史料；她从贡女到皇后的经历有明确记载，但与顺帝的感情细节多来自后世叙述。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- History of Yuan (Yuanshi), “Biography of Empress Ki”, 14th century
+- David M. Robinson, Empire’s Twilight: Northeast Asia under the Mongols, Harvard University Press, 2009
+- Morris Rossabi, Khubilai Khan: His Life and Times, University of California Press, 1988
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属东亚档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《小野小町与深草少将》讲平安女诗人小野小町对深草少将说：你连续一百个夜晚来见我，我就答应你；他走了九十九夜，最后一夜冻死在路上。《黄真伊与徐长可》讲朝鲜名妓黄真伊爱上书生徐长可，跟他走了一段路；他要去赶考，她留在原地，写诗送他，此后一生没有再相见。《明石的月》从另一条路径处理同一母题。《与谢野晶子与铁干》讲大阪商人之女与谢野晶子爱上已婚诗人铁干，写信、私奔、结婚；她一边生孩子、开助产院，一边写短歌，成了日本现代诗歌的代表。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

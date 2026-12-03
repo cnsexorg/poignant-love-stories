@@ -11,3 +11,26 @@
     这个故事在伊斯兰世界是“友谊”的典范，在西方被读成“灵魂伴侣”。它不是一个“爱情故事”，虽然语言很像爱情：分离、思念、寻找、合一。鲁米和沙姆斯的关系是苏菲的“mirror”：在另一个人身上看见神。
     
     今天，鲁米的诗是美国最畅销的诗集之一，科尼亚的梅夫拉维博物馆每年有旋转舞表演。故事里的“爱”不是占有，是“被看见”：沙姆斯看见鲁米，鲁米看见自己。沙姆斯消失后，鲁米把“看见”变成了诗。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Rumi, Divan-i Shams-i Tabrizi and Masnavi, 13th century 重述，并参照 Annemarie Schimmel, The Triumphal Sun: A Study of the Works of Jalaloddin Rumi, State University of New York Press, 1993、Coleman Barks, The Essential Rumi, HarperSanFrancisco, 1995 核对人物、地名、年代与流传。鲁米与沙姆斯的交往见于苏菲传记与鲁米自己的诗；两人的关系是精神友谊，后世有“同性爱”解读，但 13 世纪语境更接近苏菲师徒/朋友。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Rumi, Divan-i Shams-i Tabrizi and Masnavi, 13th century
+- Annemarie Schimmel, The Triumphal Sun: A Study of the Works of Jalaloddin Rumi, State University of New York Press, 1993
+- Coleman Barks, The Essential Rumi, HarperSanFrancisco, 1995
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属中东与波斯档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《哈伦·拉希德与祖拜达》讲阿拔斯哈里发哈伦娶了表妹祖拜达，两个人是夫妻也是政治盟友；她修路、挖井、建水库，他打仗、听诗、微服私访。《卡马拉尔扎曼与巴杜拉》讲王子卡马拉尔扎曼和公主巴杜拉在各自梦里见过对方；一个精灵把他们的画像互换，他们在现实里找梦里的脸，最后在海岛上重逢。《比詹与玛尼杰》讲波斯英雄比詹误入敌国花园，爱上公主玛尼杰；他被扔进井里，公主每天给他送饭，直到伊朗军队来救。《巴赫拉姆·古尔与七位公主》讲萨珊国王巴赫拉姆建了七座彩色的穹顶，每个穹顶住一位来自不同地方的公主；他每晚去一座，听一个故事，七天一轮。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

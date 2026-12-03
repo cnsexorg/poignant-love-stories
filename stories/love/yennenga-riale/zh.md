@@ -9,3 +9,26 @@
     这个故事在布基纳法索是建国神话。延嫩加不是“私奔的公主”，她是“带兵出走的女将军”；她不是“为爱放弃一切”，她是“为要一个孩子放弃王位”。里亚莱不是“王子”，他是猎人；他的权力来自森林，不是血统。
     
     今天，延嫩加的名字在布基纳法索到处都是：国家体育场叫“延嫩加体育场”，雕像在瓦加杜古，她是“国家母亲”。故事里的爱情不是“浪漫”，是“选择”：她选择离开父亲，选择猎人，选择做母亲。她没有回来求原谅，她让儿子回来要账。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Yennenga and Rialé, Mossi founding legend, in oral tradition and Burkinabè national narrative 重述，并参照 Michel Izard, Le Yatenga précolonial, Karthala, 1985、Mahir Şaul and Patrick Royer, West African Challenge to Empire, Ohio University Press, 2001 核对人物、地名、年代与流传。延嫩加是莫西王国的建国传说人物，故事以口传与布基纳法索国家叙事流传；她与里亚莱的相遇、儿子的名字在不同版本中有差异。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Yennenga and Rialé, Mossi founding legend, in oral tradition and Burkinabè national narrative
+- Michel Izard, Le Yatenga précolonial, Karthala, 1985
+- Mahir Şaul and Patrick Royer, West African Challenge to Empire, Ohio University Press, 2001
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属非洲档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《扎扎乌的阿米娜》讲扎扎乌女王阿米娜骑马打仗，扩建城墙，征服周边城邦；她拒绝结婚，说她的丈夫是战争。《耶嫩加的逃亡》从另一条路径处理同一母题。《奥雅与尚戈》讲风暴女神奥雅爱上雷神尚戈；一个管闪电，一个管旋风，他们的婚姻像暴风雨，猛烈、短暂、无法分开。《奥顺与奥贡》讲河神奥顺爱上铁神奥贡；他进森林打猎，她在河边等他，等到河水改道，他还没有回来。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

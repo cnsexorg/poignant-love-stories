@@ -13,3 +13,21 @@ Desdemona went with her husband to the island. His lieutenant Cassio and his ens
 The suspicion grew into anger in Othello's heart. He recalled her eyes in Venice as she listened to his stories, and took in the invented words, deciding she had turned from him. She called to him several times, the words at her lips, and he turned away, refusing to hear her explanation. That night he returned to the bedchamber and strangled Desdemona where she lay in the bed. The maid Emilia arrived afterward and told the truth about the handkerchief and Iago's scheme, each point matched against the account. Othello understood, wounded Iago with his sword, and ended his own life in the bedchamber.
 
 The handkerchief was left afterward in the Cyprus bedchamber, one corner folded by the pillow, the only personal object the marriage had left behind. Venice's candles, the council confrontation, the storms on the crossing, all dispersed with the people. The embroidery on the cloth had soaked up tears and dew, and the folds would not smooth flat again. Successive garrisons occupied the camp; no one could say where the old thing had come from, and it was put away in a wooden box as a leftover from a former occupant, never opened again.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows William Shakespeare, Othello, Project Gutenberg eBook 1531 and is checked against Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight, Cleveland Museum of Art (167673); View of the Doge's Palace, Venice, Cleveland Museum of Art (152765) for names, dates, and transmission. The primary source anchors the narrative: William Shakespeare, Othello, Project Gutenberg eBook 1531. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- William Shakespeare, Othello, Project Gutenberg eBook 1531
+- Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight, Cleveland Museum of Art (167673)
+- View of the Doge's Palace, Venice, Cleveland Museum of Art (152765)
+- William Shakespeare, Othello, MIT Classics (The Internet Classics Archive) scene index and full play
+

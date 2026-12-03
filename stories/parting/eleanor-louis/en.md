@@ -19,3 +19,23 @@ The formalities were then complete. Eleanor left Beaugency and traveled south to
 There she was betrothed to Henry, duke of Normandy and count of Anjou, and they were married on Whit Sunday, May 18, 1152. The second marriage came only eight weeks after the first was annulled. In 1154 Henry took the English throne, and Eleanor became queen once more. Their sons Richard and John were born afterward, the future Richard Lionheart and John Lackland. In the Poitiers years she brought the customs of the southern court back to her own domain; poets, musicians, and knights came and went, and she arranged her own marriage and her territories among them.
 
 Her two daughters by Louis were raised at the French court. Marie later married the count of Champagne, and Alix the count of Blois. The sons she had with Henry took up broad domains in England and France. Several royal lines, through this one woman, came to be joined across the thrones of Europe. She lived until 1204, spending her later years at Fontevraud Abbey in Anjou, where she was buried beside Henry II. The abbey's effigies of the couple were carved not long after their deaths.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Ralph Diceto, Chronica; Ralph of Coggeshall, Chronicon Anglicanum, 21 March 1152 annals entry, reproduced on All About History and is checked against Encyclopaedia Britannica, 'Eleanor of Aquitaine'; Spartacus Educational, 'Eleanor of Aquitaine' for names, dates, and transmission. The primary source anchors the narrative: Ralph Diceto, Chronica; Ralph of Coggeshall, Chronicon Anglicanum, 21 March 1152 annals entry, reproduced on All About History. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Ralph Diceto, Chronica; Ralph of Coggeshall, Chronicon Anglicanum, 21 March 1152 annals entry, reproduced on All About History
+- Encyclopaedia Britannica, 'Eleanor of Aquitaine'
+- Spartacus Educational, 'Eleanor of Aquitaine'
+- Portrait of a Woman, c. 1748, Cleveland Museum of Art
+- The Queen of Sheba, 1911, Cleveland Museum of Art
+- Belt for a Lady's Dress, Cleveland Museum of Art
+

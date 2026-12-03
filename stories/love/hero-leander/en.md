@@ -19,3 +19,21 @@ What passed between the two is preserved in Letters XVIII and XIX of Ovid's Hero
 On windy nights afterward, people along the shore watched whether the tower lamp held. Ferrymen crossing the water knew that a night voyage cannot rely on the stars alone; the current carries a vessel off course, and a fixed light on land is needed. In storm weather the ferry stayed in harbor rather than risk the middle of the strait.
 
 The strait still runs between the two ends of Eurasia today, Sestos and Abydos facing each other across the water. Visitors standing on the bank can make out the opposite shoreline. At night the lighthouse light draws a long strip on the water. In high wind that light sways with the waves, but it does not go out.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Ovid, Heroides XVIII–XIX (Leander to Hero; Hero to Leander), Perseus Digital Library and is checked against Commentary on the Heroides of Ovid, Perseus Digital Library; Cleveland Museum of Art, Landscape with Tower at Seashore (132114) for names, dates, and transmission. The primary source anchors the narrative: Ovid, Heroides XVIII–XIX (Leander to Hero; Hero to Leander), Perseus Digital Library. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Ovid, Heroides XVIII–XIX (Leander to Hero; Hero to Leander), Perseus Digital Library
+- Commentary on the Heroides of Ovid, Perseus Digital Library
+- Cleveland Museum of Art, Landscape with Tower at Seashore (132114)
+- Cleveland Museum of Art, The Submersion of Pharaoh's Army in the Red Sea (129875)
+

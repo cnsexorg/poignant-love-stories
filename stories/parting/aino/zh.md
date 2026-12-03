@@ -13,3 +13,20 @@
   这个故事最容易被读成“为爱殉情”，但它更像一场关于交易失败的记录。Aino 没有爱上任何人，她只是拒绝成为哥哥输掉的赌注。她投水时没有独白，没有给 Väinämöinen 留话；她的沉默是故事里最响的部分。老人后来钓到她又失去她，说明水没有把她还给任何人，只是把她从一桩婚姻里拿走。
   
   在芬兰的民间记忆里，Aino 的名字后来被民族运动用来命名船只、协会和学校。她成了一个象征，象征的东西越多，那个在湖边脱下首饰的女孩就越远。回到文本，她只是一个不愿意被许配的人；她最后的动作，是把身体从交换里抽走。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Elias Lönnrot, The Kalevala, tr. John Martin Crawford, Rune III–V, Standard Ebooks 重述，并参照 Keith Bosley (tr.), The Kalevala, Oxford World’s Classics, 1989、Finnish Literature Society (SKS), Kalevala and the oral poetry archive 核对人物、地名、年代与流传。Aino 的故事见于《卡勒瓦拉》第 3–5 章；Lönnrot 依据多首口传 rune 编纂，不同地区版本在细节上并不一致。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Elias Lönnrot, The Kalevala, tr. John Martin Crawford, Rune III–V, Standard Ebooks
+- Keith Bosley (tr.), The Kalevala, Oxford World’s Classics, 1989
+- Finnish Literature Society (SKS), Kalevala and the oral poetry archive
+

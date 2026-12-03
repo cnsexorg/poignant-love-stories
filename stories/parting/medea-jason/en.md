@@ -19,3 +19,22 @@ Medea mounted the dragon chariot, and it rose from the roof. Jason looked up fro
 She went on to Athens afterward, where King Aegeus gave her shelter. The children's bodies went up with her in the chariot and were not left to the Corinthians. Different manuscripts record these details in different ways, and the accounts that survive to this day do not fully agree.
 
 Jason stood below the walls until the sky turned gray. The chariot's noise had long since died away, yet he still held the purse he had never handed over. The last words left between the two of them were spoken by neither.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Euripides, Medea, translated by E. P. Coleridge, Internet Classics Archive and is checked against Encyclopaedia Britannica, 'Medea', Greek mythology; Paulus Bor, The Disillusioned Medea, ca. 1640, The Metropolitan Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Euripides, Medea, translated by E. P. Coleridge, Internet Classics Archive. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Euripides, Medea, translated by E. P. Coleridge, Internet Classics Archive
+- Encyclopaedia Britannica, 'Medea', Greek mythology
+- Paulus Bor, The Disillusioned Medea, ca. 1640, The Metropolitan Museum of Art
+- René Boyvin, Medea Embarks with Jason, 1563, The Metropolitan Museum of Art
+- René Boyvin, Medea Flees from Jason, 1563, The Metropolitan Museum of Art
+

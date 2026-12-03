@@ -13,3 +13,20 @@
   这个故事最容易被读成“男人征服女人”，但柬埔寨版本的重心在“土地”。蛇王没有被打败，他主动喝干海水，把土地交给女儿和女婿。王子没有带军队，他带的是船和婚约。权力通过婚姻转移，而不是通过战争。这个说法对一个小国很重要：它把自己的起源写成“协商”，而不是“征服”。
   
   今天，湄公河三角洲大部分属于越南，Kok Thlok 的具体位置仍有争议。柬埔寨人仍把 Neang Neak 当作国家象征，把蛇族当作王室的保护者。故事里的海水早已退去，但那个画面还在：一个女孩从蛇宫走出来，一个王子站在船上，蛇王在后面看着。他们的婚姻不是爱情的结局，是一个国家的开始。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Cambodian founding legend of Preah Thong and Neang Neak, as summarized in David Chandler, A History of Cambodia, 4th ed., Westview Press, 2008 重述，并参照 Zhou Daguan, The Customs of Cambodia (1296–1297), tr. Michael Smithies, Siam Society, 2001、Michael Vickery, Society, Economics, and Politics in Pre-Angkor Cambodia: The 7th–8th Centuries, Centre for East Asian Cultural Studies, 1998 核对人物、地名、年代与流传。故事以柬埔寨口传、宫廷谱系与碑铭记忆流传；中国《梁书》等记载的“混填—柳叶”版本与之相似但不完全相同。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Cambodian founding legend of Preah Thong and Neang Neak, as summarized in David Chandler, A History of Cambodia, 4th ed., Westview Press, 2008
+- Zhou Daguan, The Customs of Cambodia (1296–1297), tr. Michael Smithies, Siam Society, 2001
+- Michael Vickery, Society, Economics, and Politics in Pre-Angkor Cambodia: The 7th–8th Centuries, Centre for East Asian Cultural Studies, 1998
+

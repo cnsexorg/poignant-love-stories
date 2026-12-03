@@ -19,3 +19,22 @@ The two were recognized again later. The son she bore was named Bharata. The rin
 This account follows Kalidasa's drama Shakuntala. The forest life, the union, the ring, the pool, the fish's belly, the denial in the hall, and the return of the ring with recognition all follow the play's plot. The curse is a device of the drama, not a historical record. The meaning of the dialogue is relayed in outline here, not put forward as the original words.
 
 Paintings and sculptures on the theme of the forest woman and the ring can still be found in India today. Hermitage-like woodland sites survive in the hills; streams run over stone beaches. The pebbles by the pool are worn smooth by the water, with no mark left of a ring sinking to the bottom.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Kalidasa, Abhijnanashakuntalam (Sanskrit text with English translation), Wisdom Library and is checked against Cleveland Museum of Art, Women enjoying the river at the forest's edge (170890); The Metropolitan Museum of Art, View of a Hermitage in the Forest (37955) for names, dates, and transmission. The primary source anchors the narrative: Kalidasa, Abhijnanashakuntalam (Sanskrit text with English translation), Wisdom Library. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Kalidasa, Abhijnanashakuntalam (Sanskrit text with English translation), Wisdom Library
+- Cleveland Museum of Art, Women enjoying the river at the forest's edge (170890)
+- The Metropolitan Museum of Art, View of a Hermitage in the Forest (37955)
+- Cleveland Museum of Art, Pair of Bangles, gilt bronze (147562)
+- Kalidasa, Abhijnanashakuntala, trans. Sir William Jones (1789), e-text, Columbia University, Institute for Advanced Studies on Asia
+

@@ -16,3 +16,22 @@
 
 今天，罗托鲁瓦仍有希内莫阿的游泳比赛，博物馆和图书馆仍在讲她；她的后代住在罗托鲁瓦。故事没有停在“他们幸福地生活在一起”，它继续被用来谈族群联盟、性别、归还和谁有权讲述。六个葫芦漂在湖上，带过去的不是一句“我爱你”，而是一个女人对家族安排说“不”的方式，以及两个族群重新安排彼此关系的机会。
 
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Wiremu Maihi Te Rangikāheke, manuscript account of Hinemoa and Tūtānekai (1849); English in George Grey, Polynesian Mythology (1855), chapter 15 重述，并参照 Rosemary Du Plessis, 'Māori love stories', Te Ara: The Encyclopedia of New Zealand, 2011、Ani Sharland, 'Hinemoa & Tūtānekai - a love story', Rotorua Library, 2020 核对人物、地名、年代与流传。前殖民时期口传；1849 年 Te Rangikāheke 毛利语手稿；1855 年 Grey 英文译本；20 世纪以来的社区与博物馆整理本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Wiremu Maihi Te Rangikāheke, manuscript account of Hinemoa and Tūtānekai (1849); English in George Grey, Polynesian Mythology (1855), chapter 15
+- Rosemary Du Plessis, 'Māori love stories', Te Ara: The Encyclopedia of New Zealand, 2011
+- Ani Sharland, 'Hinemoa & Tūtānekai - a love story', Rotorua Library, 2020
+- Rotorua Museum education resource, 'Hinemoa rāua ko Tutanekai'
+- Cleveland Museum of Art, Neck Pendant (Hei-tiki) (1969.107)
+- Cleveland Museum of Art, Treasure Box (Wakahuia) (1961.405)
+

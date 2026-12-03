@@ -17,3 +17,23 @@
 今天在罗马，人民广场旁边立着一座方尖碑，碑上刻着安提诺斯的名字和埃及的祭祀文字。碑是从埃及运来的，原本立在哈德良为安提诺斯建的神庙附近。游客从碑下走过，多半不知道碑上写的是谁。尼罗河畔的安提诺波利斯已成废墟，剧场和浴场的石头散在沙里。哈德良的陵墓在台伯河边，后来成了教皇的城堡；他建的万神殿还在，穹顶上的圆洞照进来的光，每天在墙上走一圈。
 
 安提诺斯没有留下自己的文字。他的形象是别人刻的，他的神性是别人封的，他的死因是别人猜的。正文能做的，只是把这些“别人”留下的东西摆出来：一座城、一批雕像、一座方尖碑、几行古代作家的记载。至于他和哈德良之间是什么关系，古代文本用的是“宠臣”“所爱”“悲痛”这些词；后世的读者把它读成同性爱，也有读者强调罗马皇帝的性关系与权力不对等。正文不替他们补写细节，只把权力和悲伤放在同一张桌面上。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Historia Augusta, Life of Hadrian 14.5–7, LacusCurtius 重述，并参照 Cassius Dio, Roman History 69.11, LacusCurtius、Royston Lambert, Beloved and God: The Story of Hadrian and Antinous (Viking, 1984) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Historia Augusta, Life of Hadrian 14.5–7, LacusCurtius。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Historia Augusta, Life of Hadrian 14.5–7, LacusCurtius
+- Cassius Dio, Roman History 69.11, LacusCurtius
+- Royston Lambert, Beloved and God: The Story of Hadrian and Antinous (Viking, 1984)
+- Thorsten Opper, Hadrian: Empire and Conflict (British Museum Press, 2008)
+- Cleveland Museum of Art, Interior of the Pantheon, Rome (1974.39)
+- Cleveland Museum of Art, Portrait Head of a Youth (1947.188)
+

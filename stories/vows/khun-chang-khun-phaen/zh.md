@@ -17,3 +17,21 @@
 长诗的口传传统至少可以追溯到阿瑜陀耶时期，全文超过两万联；1872 年首次印刷，1917–1918 年出现标准版。它不是某一个作者的作品，而是许多说书人、僧侣、宫廷文人、印刷商共同累积的文本。Chris Baker 和 Pasuk Phongpaichit 在 2010 年出版了完整的英文散文译本，把这个故事从泰语韵文带入英语阅读。不同版本对婉通的主动性、坤平的法术、坤昌的结局处理不同；读的时候，先问“这是哪一个版本”，比问“真实发生过吗”更有用。
 
 在泰国，坤平的名字后来变成了“花花公子”的俚语，也变成一种护身符的名字；坤昌则成了“有钱但丑陋”的笑柄。婉通的名字被用来指“摇摆不定的女人”。这些现代用法说明，故事仍然在塑造性别想象：男人可以被原谅为“英雄”或“痴情”，女人却要为“选择不了”而死。重述这个故事，不是为了给婉通补一个现代结局，而是为了看清那个法庭：谁有权力要求她选，谁有权力判她死，谁在事后哭她。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Chris Baker and Pasuk Phongpaichit, The Tale of Khun Chang Khun Phaen: Siam’s Great Folk Epic of Love and War, Silkworm Books, 2010 重述，并参照 Khun Chang Khun Phaen, Wachirayan Library standard edition, 1917–1918、Encyclopaedia Britannica, "Khun Chang Khun Phaen" 核对人物、地名、年代与流传。阿瑜陀耶时期口传传统；1872 年首次印刷；1917–1918 年 Wachirayan 图书馆标准版；2010 年 Chris Baker 与 Pasuk Phongpaichit 英文全译本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Chris Baker and Pasuk Phongpaichit, The Tale of Khun Chang Khun Phaen: Siam’s Great Folk Epic of Love and War, Silkworm Books, 2010
+- Khun Chang Khun Phaen, Wachirayan Library standard edition, 1917–1918
+- Encyclopaedia Britannica, "Khun Chang Khun Phaen"
+- National Library of Thailand, Thai literary manuscripts and printed collections
+

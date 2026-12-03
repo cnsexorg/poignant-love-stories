@@ -13,3 +13,26 @@ Malim Deman is a prince in Minangkabau story. His parents die early, his family 
   The story is widespread in Minangkabau and the Malay world. It is often told as a moral tale about gambling destroying a family, or as a fairy tale about a heavenly bride. Its core is the condition inside a marriage: the nymph is not a prize; she has terms. Malim Deman is not defeated by magic; he is defeated by his own bad habits. She leaves not because she stops loving him but because he breaks the agreement first.
   
   In Sumatra today Minangkabau people still tell the story. In a matrilineal society where women’s status and inheritance are central, the nymph carrying away “luck” can be read as a warning to irresponsible men. But the nymph has few lines; she is more like a test: if you are given something that does not belong to you, can you deserve it? Malim Deman fails. The story gives him no easy reunion, because reunion would require him to become a person who keeps his word.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Hikayat Malim Deman, ed. R. O. Winstedt, Journal of the Malayan Branch of the Royal Asiatic Society, 1920s; Malay text and summary and is checked against Vladimir Braginsky, The Heritage of Traditional Malay Literature: A Historical Survey of Genres, Writings and Literary Views, KITLV Press, 2004; Taufik Abdullah, “Minangkabau: A Preliminary Sketch”, Indonesia, 1966 for names, dates, and transmission. The story circulated in Minangkabau oral tradition and Malay manuscripts; Winstedt’s 1920s edition is a common text but not the only version.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Hikayat Malim Deman, ed. R. O. Winstedt, Journal of the Malayan Branch of the Royal Asiatic Society, 1920s; Malay text and summary
+- Vladimir Braginsky, The Heritage of Traditional Malay Literature: A Historical Survey of Genres, Writings and Literary Views, KITLV Press, 2004
+- Taufik Abdullah, “Minangkabau: A Preliminary Sketch”, Indonesia, 1966
+
+<!-- v1.0-comparative-reading -->
+
+## Comparative reading
+
+Several stories in Southeast Asia share motifs with this one while driving them toward different endings. In Radin Mas, the Javanese princess Radin Mas grows up in Singapore with her exiled father; her stepmother plots against her, and she dies shielding her father from a kris, buried at the foot of Mount Faber. In Shin-Mway-Loon and Min-Nanda, Princess Shin-Mway-Loon is born in a cemetery; Prince Min-Nanda rides a crocodile across the river to meet her. A test of sleeping on his right arm leads crocodile, prince, and princess to death. In Sovann Maccha in the Reamker, Hanuman sees a golden fish in the sea and chases her until he catches her; she becomes a woman, his wife, and a freedom he can never fully possess. In The Princess of Mount Ledang, the Sultan of Malacca wants to marry the princess of Mount Ledang; she names a series of impossible conditions, and halfway there he understands: this is not an invitation but a refusal. Set side by side, what matters is not the similarity of plot but the different weight given to “heavenly nymph” as a motif in different periods, languages, and genres: it can be a crack in the social order, an excuse for war, or the last shape memory can keep.
+

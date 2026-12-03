@@ -11,3 +11,22 @@ That layering is not a defect. It is how Naxi literature exists. Dongba pictogra
 There is a harder question. Love-death in Naxi society was not a romantic tradition. It was a historical phenomenon bound up with marriage rules, family property, gender division of labour, and contact with Han legal norms. Before the mid-twentieth century, young women in the Lijiang area bore a particularly heavy share of arranged-marriage pressure. Love-death was not an abstract choice “for love”; it was an exit forced out of a structure that offered almost no other exit. The poem does not beautify that exit. It separates the two dead and settles them in different places, so that the living can go on. Its mercy is ritual, not encouragement.
 
 Today the Lijiang Dongba Culture Research Institute still teaches young people to read the manuscripts, but a complete Wind Sacrifice is not easy to see. Museums display the books, the wooden tablets, and the dough figures, with labels reading “Naxi Dongba culture”; the glass throws the visitor's face back over the pictographs. The scans in the library have no wind in them. The wind is in the ritual. The names remain, the paper remains: that is survival at its minimum. Whether the two young people are together somewhere invisible, the poem does not say. It is responsible only for letting the living keep calling their names.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows 《鲁般鲁饶》，牛相奎、赵净修据三位东巴口诵整理，昆明：云南人民出版社，2009，ISBN 978-7-2220-5835-4 and is checked against 陈艳萍，《血色情殇：纳西族、拉祜族的殉情自杀遗风》，《吉首大学学报（社会科学版）》，2011; Library of Congress, Naxi pictographic manuscripts, NZD185, 'Romance and Love-related Ceremonies' for names, dates, and transmission. The 2009 Chinese edition compiled by Niu Xiangkui and Zhao Jingxiu from three dongba oral recitations is the main textual anchor; Library of Congress NZD185 and UNESCO Memory of the World provide manuscript and ritual context.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- 《鲁般鲁饶》，牛相奎、赵净修据三位东巴口诵整理，昆明：云南人民出版社，2009，ISBN 978-7-2220-5835-4
+- 陈艳萍，《血色情殇：纳西族、拉祜族的殉情自杀遗风》，《吉首大学学报（社会科学版）》，2011
+- Library of Congress, Naxi pictographic manuscripts, NZD185, 'Romance and Love-related Ceremonies'
+- UNESCO Memory of the World, 'Ancient Naxi Dongba Literature Manuscripts', inscribed 2003
+- Wikimedia Commons, 'Naxi Dongba scripture, Yunnan Provincial Museum' and 'Manuscripts in the Yunnan Nationalities Museum', photographs by Daderot, public domain
+

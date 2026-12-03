@@ -17,3 +17,21 @@ Khun Chang Khun Phaen is not a “love epic,” although it is often introduced 
 The oral tradition reaches back at least to the Ayutthaya period; the full poem runs to more than twenty thousand couplets. It was first printed in 1872, with a standard edition in 1917–18. It is not the work of one author but an accumulation of storytellers, monks, court writers, and printers. Chris Baker and Pasuk Phongpaichit published a complete English prose translation in 2010, bringing the story from Thai verse into English reading. Versions differ in Wanthong’s agency, Khun Phaen’s magic, and Khun Chang’s ending; when reading, ask “which version is this?” before asking “did it really happen?”
 
 In Thailand, Khun Phaen’s name has become slang for a womaniser and the name of a famous amulet; Khun Chang is a byword for “rich but ugly”; Wanthong’s name is used for a “fickle woman.” These modern uses show that the story still shapes gender imagination: men can be forgiven as “heroes” or “devoted lovers,” while a woman must die for being unable to choose. Retelling the story is not about giving Wanthong a modern ending; it is about seeing the court: who has the power to demand a choice, who has the power to condemn, and who weeps afterward.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Chris Baker and Pasuk Phongpaichit, The Tale of Khun Chang Khun Phaen: Siam’s Great Folk Epic of Love and War, Silkworm Books, 2010 and is checked against Khun Chang Khun Phaen, Wachirayan Library standard edition, 1917–1918; Encyclopaedia Britannica, "Khun Chang Khun Phaen" for names, dates, and transmission. The primary source anchors the narrative: Chris Baker and Pasuk Phongpaichit, The Tale of Khun Chang Khun Phaen: Siam’s Great Folk Epic of Love and War, Silkworm Books, 2010. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Chris Baker and Pasuk Phongpaichit, The Tale of Khun Chang Khun Phaen: Siam’s Great Folk Epic of Love and War, Silkworm Books, 2010
+- Khun Chang Khun Phaen, Wachirayan Library standard edition, 1917–1918
+- Encyclopaedia Britannica, "Khun Chang Khun Phaen"
+- National Library of Thailand, Thai literary manuscripts and printed collections
+

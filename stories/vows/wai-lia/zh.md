@@ -15,3 +15,20 @@
   今天，Wai Lia 仍在包考老城边流。祭祀一年一次，在和平年代叫 ria hie；长者们向水洞的神灵献牲，求水、求收成。有些地方是 lulik，神圣不可进入。游客看见的是一池清水，包考人看见的是祖先的路、两个村子的婚约、以及一段被占领和污染切断又重新接上的记忆。
   
   这个故事没有“爱情冲突”，它讲的是婚姻如何成为基础设施。一个男人从水洞里出来，一个姑娘用织布把他裹住，两个村子从此互相称呼“亲家”。在没有文字档案的地方，水就是档案：它记得谁从哪里来，谁和谁成了一家人。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Jose da Costa, “Sacred Water”, Inside Indonesia 162, October–December 2025 重述，并参照 Jose da Costa, The Boy from the East, autobiography, extract published 2025、Vannessa Hearman, “Baucau’s Water”, Inside Indonesia 162, 2025 核对人物、地名、年代与流传。故事以包考 Waima’a 社区口传流传，2025 年由何塞·达科斯塔以英文记录；不存在早期写本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Jose da Costa, “Sacred Water”, Inside Indonesia 162, October–December 2025
+- Jose da Costa, The Boy from the East, autobiography, extract published 2025
+- Vannessa Hearman, “Baucau’s Water”, Inside Indonesia 162, 2025
+

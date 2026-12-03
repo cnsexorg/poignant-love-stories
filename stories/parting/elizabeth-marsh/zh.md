@@ -9,3 +9,26 @@
     这个故事在 18 世纪是“巴巴里海盗”叙事的一种，但它与男俘叙事不同：马什写的是“一个女人在男人之间被转手”。她没有选择被俘，没有选择嫁给谁，也没有选择改宗；她能选择的，是怎么讲这个故事。
     
     今天，Linda Colley 的《伊丽莎白·马什的磨难》把她写成“世界史中的女人”：她的命运被帝国、贸易、战争推着走。故事里的爱情不是“浪漫”，是“生存”：她嫁给克里斯普，是因为在异国他乡，一个认识的人就是家。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Elizabeth Marsh, The Female Captive: A Narrative of Facts, Which Happened in Barbary, 1769 重述，并参照 Linda Colley, The Ordeal of Elizabeth Marsh: A Woman in World History, Pantheon, 2007、Nabil Matar, Britain and Barbary, 1589–1689, University Press of Florida, 2005 核对人物、地名、年代与流传。故事主要来自马什本人的《女俘记》（1769）与琳达·科利的档案研究；她的婚姻、改宗与返回英国的细节有不同说法。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Elizabeth Marsh, The Female Captive: A Narrative of Facts, Which Happened in Barbary, 1769
+- Linda Colley, The Ordeal of Elizabeth Marsh: A Woman in World History, Pantheon, 2007
+- Nabil Matar, Britain and Barbary, 1589–1689, University Press of Florida, 2005
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属欧洲档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《葡萄牙修女书信》讲一位贝雅修女写给离开葡萄牙的法国军官的五封信，把被遗弃的爱写成了一种不肯闭嘴的控诉；但“修女”可能是文学史上最成功的虚构之一。《塞莱斯蒂娜》讲卡利斯托爱上梅利贝娅，老鸨塞莱斯蒂娜替他们牵线；金钱、欲望和阶级把一场私情推成三具尸体。《礁石上的帕尼亚》讲海精灵帕尼亚爱上岸上的青年，答应只要他不问她的来处就留下；他问了，她回到礁石，只留下海浪的声音。《黛尔德丽的哀歌》讲阿尔斯特王 Conchobar 把预言中“将带来灾祸”的女孩 Deirdre 养在身边，她却与 Naoise 私奔；王的承诺与报复把这段关系变成一场流亡。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

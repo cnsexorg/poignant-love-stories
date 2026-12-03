@@ -11,3 +11,26 @@
     这个故事在《列王纪》里不是最长的一段，却是最受欢迎的爱情插曲。它的核心不是“英雄救美”，而是“公主救英雄”：玛尼杰每天搬石头，比任何刀都危险。她没有军队，只有一篮子饭；她没有权力，只有一口井的位置。
     
     今天，Bijan and Manijeh 在伊朗被改编成电影、电视剧和儿童读物。它提醒人们：在史诗里，爱情不是战争的暂停，是战争的另一种形式。比詹进了花园，就进了敌国；玛尼杰爱上他，就背叛了父亲。两个人都在井里，只是一个在井下，一个在井上。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Abolqasem Ferdowsi, Shahnameh, tr. Dick Davis, Penguin Classics, 2006 重述，并参照 Olga M. Davidson, Poet and Hero in the Persian Book of Kings, Cornell University Press, 1994、Ehsan Yarshater, “Bijan and Manijeh”, Encyclopaedia Iranica 核对人物、地名、年代与流传。故事见于菲尔多西《列王纪》，属于伊朗民族史诗中的爱情插曲；不同抄本在细节上有差异。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Abolqasem Ferdowsi, Shahnameh, tr. Dick Davis, Penguin Classics, 2006
+- Olga M. Davidson, Poet and Hero in the Persian Book of Kings, Cornell University Press, 1994
+- Ehsan Yarshater, “Bijan and Manijeh”, Encyclopaedia Iranica
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属中东与波斯档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《米赫里马赫与鲁斯坦》讲苏莱曼的女儿米赫里马赫嫁给大维齐尔鲁斯坦；他比她大很多，是政治婚姻，但她守寡后没有再嫁，用财产建了两座清真寺。《卡马拉尔扎曼与巴杜拉》讲王子卡马拉尔扎曼和公主巴杜拉在各自梦里见过对方；一个精灵把他们的画像互换，他们在现实里找梦里的脸，最后在海岛上重逢。《巴赫拉姆·古尔与七位公主》讲萨珊国王巴赫拉姆建了七座彩色的穹顶，每个穹顶住一位来自不同地方的公主；他每晚去一座，听一个故事，七天一轮。《伊本·宰敦与瓦拉达》讲科尔多瓦诗人伊本·宰敦与公主瓦拉达相爱，写诗、写信、互相赞美；分手后，两个人用诗互相攻击，成了安达卢斯最著名的文学官司。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

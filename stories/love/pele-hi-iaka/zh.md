@@ -11,3 +11,26 @@
     故事的结局有不同版本：有的说希伊阿卡把 Lohiau 的灵魂带回考艾岛，让他复活；有的说她留在火山口，和佩莱和解；有的说她变成一种花，开在熔岩裂缝里。共同点是，她没有赢回爱人，也没有输掉自己。她仍然是那个走长路的人。
     
     这个故事在夏威夷常被表演成 hula（草裙舞）叙事：舞者的手是路，脚是熔岩，眼睛是海。佩莱不是单纯的恶人，她是火山本身：创造土地，也毁灭土地。希伊阿卡也不是单纯的受害者，她明知姐姐的脾气，还是选择回去。爱情在这里不是两个人的事，是一个家庭、一座岛和一座火山的事。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 The Pele and Hi‘iaka cycle, in Nathaniel B. Emerson, Unwritten Literature of Hawaii, 1909 重述，并参照 Martha Beckwith, Hawaiian Mythology, Yale University Press, 1940、Margaret Orbell, The Illustrated Encyclopedia of Māori Myth and Legend, 1995 核对人物、地名、年代与流传。故事以夏威夷口传与 19 世纪记录本流传；Pele 与 Hi‘iaka 的关系在不同版本中有姐妹、女神与行者等不同侧重。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- The Pele and Hi‘iaka cycle, in Nathaniel B. Emerson, Unwritten Literature of Hawaii, 1909
+- Martha Beckwith, Hawaiian Mythology, Yale University Press, 1940
+- Margaret Orbell, The Illustrated Encyclopedia of Māori Myth and Legend, 1995
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属太平洋档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《佩莱与卡马普阿阿》讲猪神卡马普阿阿爱上火山女神佩莱；雨水和岩浆无法住在同一张床上，他们试过，最后把岛分成两半。《西娜与鳗鱼》讲一条鳗鱼爱上萨摩亚女孩西娜，追着她从河边到海边；它被杀后，头埋进土里，长出了第一棵椰子树。《毛伊与罗赫》讲毛伊娶了罗赫，却因为害怕死亡，试图从她身上偷走永生的秘密；罗赫回到月亮，留下他一个人在夜里。《礁石上的帕尼亚》讲海精灵帕尼亚爱上岸上的青年，答应只要他不问她的来处就留下；他问了，她回到礁石，只留下海浪的声音。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

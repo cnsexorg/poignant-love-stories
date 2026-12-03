@@ -15,3 +15,23 @@
 多年以后，霍斯陆被儿子 Shiruya 谋害；希琳赶到他的陵墓，在那里离世。这一节只作脉络交代，不展开死状。他离世后，宫中权柄落到新王手中；希琳的晚年在陵墓与祷念中度过。祷念的经文每日由寺中侍奉的女子诵读一遍。
 
 那部五卷诗后来被一次次誊写成册，配上图画。今天大都会艺术博物馆藏着一页 1524—25 年的《霍斯陆与希琳》成婚画页：新人并坐，朝臣环立，画页边角留着旧藏家的题跋与折痕。纸色发黄，颜色褪了一层，画上的金杯还留在两人之间。画页背后还留着装订的线孔，曾经夹在另一部书中；今天它被平放在展柜里，灯光从上方照下来。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Nizami Ganjavi, Khusrow and Shirin (Khamsa, second poem); Thomas J. Watson Library digital collection, Metropolitan Museum of Art 重述，并参照 The Marriage of Khusrau and Shirin, folio from a Khamsa (Quintet) of Nizami, 1524–25, The Metropolitan Museum of Art、The Poet Nizami Reading a Fragment from His Khamsa, 1600s, Persian miniature, Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Nizami Ganjavi, Khusrow and Shirin (Khamsa, second poem); Thomas J. Watson Library digital collection, Metropolitan Museum of Art。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Nizami Ganjavi, Khusrow and Shirin (Khamsa, second poem); Thomas J. Watson Library digital collection, Metropolitan Museum of Art
+- The Marriage of Khusrau and Shirin, folio from a Khamsa (Quintet) of Nizami, 1524–25, The Metropolitan Museum of Art
+- The Poet Nizami Reading a Fragment from His Khamsa, 1600s, Persian miniature, Cleveland Museum of Art
+- Velvet Fragment with Khusrau Sees Shirin Bathing, 1600s, silk and metal thread, Cleveland Museum of Art
+- Beaker with Seated Princes, 1180–1220, Mina'i ware, Cleveland Museum of Art
+- Encyclopaedia Britannica, “Neẓāmī”
+

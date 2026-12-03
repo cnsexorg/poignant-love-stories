@@ -15,3 +15,20 @@ Rolfe was a tobacco planter. He tended the plants in his plantation, bound the l
 Later family memory and written accounts have presented the match in two ways: some as a kindly joining of two worlds, others as a link in colonial expansion, with land, tobacco, and the covenant all resting on this marriage. What the documents preserve are the terms of the negotiation; what she herself thought in the council house, on the plantation, or on her sickbed in London is not recorded.
 
 Her descendants stayed in the Virginia pedigrees. The line of Thomas Rolfe spread through the colony, its names entered in local family rolls, and later some houses wrote her in as an ancestor in their lineage. The Jamestown huts were repaired and then abandoned; the tobacco fields along the river were planted over and over again. The paper carrying the marriage and the covenant, together with the letters and parish register, was filed away in library archives, shelved by year. River wind still moved through the reeds; the land and the price talked over in the council house were settled step by step into later boundary lines.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows John Rolfe, "Letter to Sir Thomas Dale" (1614), Encyclopedia Virginia (reproducing the original letter) and is checked against Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), Library of Congress digitized record gdcmassbookdig.truediscourseofp00hamo; Minnesota State University Pressbooks, "The Tale of Pocahontas (1614)" for names, dates, and transmission. The primary source anchors the narrative: John Rolfe, "Letter to Sir Thomas Dale" (1614), Encyclopedia Virginia (reproducing the original letter). See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- John Rolfe, "Letter to Sir Thomas Dale" (1614), Encyclopedia Virginia (reproducing the original letter)
+- Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), Library of Congress digitized record gdcmassbookdig.truediscourseofp00hamo
+- Minnesota State University Pressbooks, "The Tale of Pocahontas (1614)"
+

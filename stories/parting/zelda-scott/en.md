@@ -17,3 +17,23 @@ They never obtained a legal divorce. The formalities of ending the marriage were
 On March 10, 1948, a fire at Highland Hospital took Zelda's life. The second novel she left behind was never finished. Its pages were kept in separate fascicles, margins marked with corrections and retyping; some chapters had only a beginning and could not be joined to what followed.
 
 These unbound manuscript pages went afterward into the archive of their letters and papers, kept with the correspondence written before and after the marriage. The paper has yellowed, the words remain as they were typed; no one ever mended the places where her text broke off.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Estate of F. Scott and Zelda Fitzgerald, timeline and recorded correspondence and is checked against Encyclopaedia Britannica, 'Zelda Fitzgerald'; Encyclopaedia Britannica, 'F. Scott Fitzgerald' for names, dates, and transmission. The primary source anchors the narrative: Estate of F. Scott and Zelda Fitzgerald, timeline and recorded correspondence. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Estate of F. Scott and Zelda Fitzgerald, timeline and recorded correspondence
+- Encyclopaedia Britannica, 'Zelda Fitzgerald'
+- Encyclopaedia Britannica, 'F. Scott Fitzgerald'
+- Family Party Playing at Fox and Geese, 1640s, Cleveland Museum of Art
+- Poppy Filigree Table Lamp, 1906–12, Cleveland Museum of Art
+- Locket, 19th century, Cleveland Museum of Art
+

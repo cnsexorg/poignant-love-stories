@@ -21,3 +21,20 @@
 此后他回到耶鲁-纽黑文医院继续骨科行医，又在医学院任教。两人一九六五至一九六六年间往返的书信，连同照片和伤口处理草图，后来一并入藏耶鲁医学史图书馆，编为第二十九号手稿藏品，系列一就是两人的通信。
 
 晚年他整理旧物，把那批信又翻出来看过一遍。信封按日期排好，有的边角磨毛，邮票边缘卷起；当年在帐篷里没有写完的句子，回家之后也始终没有补上。他走后，朱莉娅把两人的照片并排放回书架；信在哪一页停住，纸上的字就停在哪一页，没有说出口的部分留在沉默里，书架上的照片对着屋子另一头，再没有人动身去取。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Medical Historical Library, Cushing/Whitney Medical Library, Yale University: Kristaps J. Keggi Vietnam War service papers, Ms Coll 29, Series 1 Correspondence — letters between Kristaps J. Keggi and Julia Q. Keggi, 1965–1966 重述，并参照 Yale Alumni Magazine, In Memoriam: Kristaps J. Keggi ’55, ’59MD、Encyclopaedia Britannica: Vietnam War 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Medical Historical Library, Cushing/Whitney Medical Library, Yale University: Kristaps J. Keggi Vietnam War service papers, Ms Coll 29, Series 1 Correspondence — letters between Kristaps J. Keggi and Julia Q. Keggi, 1965–1966。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Medical Historical Library, Cushing/Whitney Medical Library, Yale University: Kristaps J. Keggi Vietnam War service papers, Ms Coll 29, Series 1 Correspondence — letters between Kristaps J. Keggi and Julia Q. Keggi, 1965–1966
+- Yale Alumni Magazine, In Memoriam: Kristaps J. Keggi ’55, ’59MD
+- Encyclopaedia Britannica: Vietnam War
+

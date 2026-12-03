@@ -21,3 +21,21 @@
 弧那头的营地里，先到的人已经生起火。火光隔着路能看见，温温的一片，炊烟细细一道升上去。靴子留在活人的营地里，摆在他原先睡的铺位旁边，皮面慢慢发硬。
 
 草原上每逢雨停出虹，族里老人就指给孩子看：弧光搭起来的时候，是路上的人在碰头。老人说，活着的人记着过世的人，路上的人就走得安稳；要是活人把名字都忘了，弧那头的篝火就淡一些。孩子们仰头看，手指点着弧的两头。没有人量过那道弧有多长，也没有人说过弧上的人后来怎样。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Cheyenne afterlife tradition, spirit journey along the Milky Way to the ancestors' camp, World History Encyclopedia 重述，并参照 Land of the Grandparents: Pathway of the Dead, North American tribal afterlife records、View of Schroon Mountain After a Storm, The Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Cheyenne afterlife tradition, spirit journey along the Milky Way to the ancestors' camp, World History Encyclopedia。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Cheyenne afterlife tradition, spirit journey along the Milky Way to the ancestors' camp, World History Encyclopedia
+- Land of the Grandparents: Pathway of the Dead, North American tribal afterlife records
+- View of Schroon Mountain After a Storm, The Cleveland Museum of Art
+- Water Jar (Olla) with Rainbird, The Cleveland Museum of Art
+

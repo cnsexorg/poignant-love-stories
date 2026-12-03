@@ -25,3 +25,21 @@
 这一段的骨架见于古罗马诗人卡图卢斯第六十四首与奥维德《变形记》第八卷。贡品、迷宫、线团、杀怪与出通道，依奥维德一卷；岸上被弃、醒来呼告，依卡图卢斯一首。诗中对白的意思在正文里只作转述。
 
 今天纳克索斯仍是爱琴海上的一座岛，沙滩迎着急浪。游人在岸边能看见群山与海岸的轮廓；迷宫只留在图像与文字里，线团的比喻被后来的人用在迷路与回路的场合。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Catullus, Carmen 64 (Peleus and Thetis; Ariadne on Naxos), Perseus Digital Library 重述，并参照 Ovid, Metamorphoses Book VIII, MIT Classics、Cleveland Museum of Art, Piping and Dancing Satyr (124395) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Catullus, Carmen 64 (Peleus and Thetis; Ariadne on Naxos), Perseus Digital Library。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Catullus, Carmen 64 (Peleus and Thetis; Ariadne on Naxos), Perseus Digital Library
+- Ovid, Metamorphoses Book VIII, MIT Classics
+- Cleveland Museum of Art, Piping and Dancing Satyr (124395)
+- Cleveland Museum of Art, Stemless Kylix (149013)
+

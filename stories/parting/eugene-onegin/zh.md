@@ -15,3 +15,20 @@
   塔季扬娜的拒绝常被读成“道德胜利”，也可能是另一种悲剧：她选择了婚姻的秩序，而不是她真正爱的人。普希金没有让我们看见她婚后的生活，只让我们看见她站在客厅里，平静地说不。奥涅金的痛苦是真实的，但他痛苦的不是失去塔季扬娜，而是发现自己终于想要一样东西时，已经太晚。
   
   这部作品最狠的地方，是它让“拒绝”成为一面镜子。奥涅金当年拒绝塔季扬娜，用的是礼貌；塔季扬娜后来拒绝他，用的是责任。两种拒绝都体面，都伤人。普希金没有判谁对谁错，他只写时间：一个人在错的时间爱，另一个人在错的时间才明白。雪地上的连斯基、舞会上的塔季扬娜、跪在地上的奥涅金，都是同一个问题的不同答案——我们能不能在还来得及的时候，认出自己真正想要的东西。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Alexander Pushkin, Eugene Onegin, tr. James E. Falen, Oxford World’s Classics, 1995 重述，并参照 Vladimir Nabokov, Eugene Onegin: A Commentary, 4 vols., Princeton University Press, 1964、Yuri Lotman, Pushkin, tr. A. I. Cook, Indiana University Press, 1995 核对人物、地名、年代与流传。普希金 1823–1831 年间写作，1833 年出完整本；连载体与定本在章节顺序和结尾上有差异。本文依 Falen 译本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Alexander Pushkin, Eugene Onegin, tr. James E. Falen, Oxford World’s Classics, 1995
+- Vladimir Nabokov, Eugene Onegin: A Commentary, 4 vols., Princeton University Press, 1964
+- Yuri Lotman, Pushkin, tr. A. I. Cook, Indiana University Press, 1995
+

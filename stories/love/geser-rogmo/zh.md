@@ -11,3 +11,23 @@
 这就是《格斯尔》第一章里的爱情。它不写内心独白，不写月下私语；它写一个被叫作“鼻涕虫”的孩子怎样在众人面前证明自己，写一个高贵的女子怎样在规则、厌恶和好奇之间移动，写一场婚姻怎样同时是体育、政治和家族交易。把这段故事读成“英雄抱得美人归”，会漏掉罗格莫转过脸去的那个瞬间；把它读成“女性完全被动”，也会漏掉她设题、选择、骑马出走的那些动作。
 
 1716年的北京刻本只是这部活态史诗的一次落地。联合国教科文组织的申报材料说，藏族、蒙古族和土族歌手把《格斯尔》唱成“串珠”一样的散韵交替；孩子出生时要唱格斯尔降生的段落，婚礼、赛马和节庆里也唱。青海果洛的牧民至今在村里教孩子唱，冬季假期有孩子聚在一起学。我们今天读到的第一章，是众多版本中的一个；蒙古文刻本把藏地故事变成了蒙古语的英雄叙事，而草原上的歌手仍在用各自的口音、乐器和记忆继续改写它。罗格莫和约罗的赛马，因此不是一段封存的“古代爱情”，而是一颗还在被串起来的珠子。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Igor de Rachewiltz and Li Narangoa, trans., Joro's Youth: The First Part of the Mongolian Epic of Geser Khan (ANU Press, 2017), Chapter One 重述，并参照 UNESCO Intangible Cultural Heritage, 'Gesar epic tradition' (Nomination 00204, inscribed 2009)、China Intangible Cultural Heritage Network, 'Gesar (Geser)' 核对人物、地名、年代与流传。藏语口传传统；1716 年北京蒙古文刻本；2017 年 ANU Press 英译第一章。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Igor de Rachewiltz and Li Narangoa, trans., Joro's Youth: The First Part of the Mongolian Epic of Geser Khan (ANU Press, 2017), Chapter One
+- UNESCO Intangible Cultural Heritage, 'Gesar epic tradition' (Nomination 00204, inscribed 2009)
+- China Intangible Cultural Heritage Network, 'Gesar (Geser)'
+- Xinhua, 'Plateau village preserves oral tradition of Tibetan epic', 2 April 2019
+- Cleveland Museum of Art, Horse (1955.295), Tang dynasty
+- Cleveland Museum of Art, Green Tara (1970.156), Central Tibet, c. 1260s
+

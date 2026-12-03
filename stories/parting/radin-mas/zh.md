@@ -15,3 +15,20 @@
   这个故事不是“爱情悲剧”，它的核心是父女。拉登玛斯两次被女人嫉妒：一次是母亲的婚姻被国王嫉妒，一次是她自己被继母嫉妒。她最后的动作不是等待救援，而是用身体挡住刺向父亲的刀。她的死让“金色公主”这个名字变成了地名：Radin Mas 区、Radin Mas 小学、Radin Mas 地铁站，都来自她。
   
   今天，花芭山脚的祠还在，黄布裹着墓碑，香炉里有未烧完的香。游客来求平安，马来社区把它当作 keramat，即圣者之墓。故事的真实性无法核实，但它记录了一个移民家庭的路径：爪哇—新加坡—直落布兰雅，以及一个女孩在家庭政治里唯一能做的选择。她不是为爱情死的，她是为父亲死的；这一点，比任何浪漫化都更值得记住。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Marsita Omar, “Keramat Radin Mas”, Singapore Infopedia, National Library Board Singapore, valid as of May 2023 重述，并参照 Pugalenthi Sr., Myths and Legends: Singapore, VJ Times, 2002, pp. 89–100、National Heritage Board, “The Legend of Radin Mas Ayu”, Roots, 2023 核对人物、地名、年代与流传。故事以马来世界口传与新加坡地方记忆流传，没有单一的早期写本；现存版本多为 19–20 世纪采集与报刊转述。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Marsita Omar, “Keramat Radin Mas”, Singapore Infopedia, National Library Board Singapore, valid as of May 2023
+- Pugalenthi Sr., Myths and Legends: Singapore, VJ Times, 2002, pp. 89–100
+- National Heritage Board, “The Legend of Radin Mas Ayu”, Roots, 2023
+

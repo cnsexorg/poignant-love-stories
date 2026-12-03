@@ -15,3 +15,21 @@
   今天读它，最现代的部分是塞莱斯蒂娜本人。她是一个被社会边缘化的老女人，靠嘴和药草生存；她比贵族更懂欲望，也比贵族更懂贫穷。她被杀死，是因为她不肯把金币分给两个年轻男人；她的死不是“恶有恶报”，而是底层人之间为一点钱互相撕咬。卡利斯托和梅利贝娅的爱情被写得极美，但维持这段爱情的，是一个老妇人的劳动和两个仆人的命。
   
   故事发生在萨拉曼卡，一座大学城，也是十六世纪西班牙宗教与阶层焦虑的缩影。Rojas 让一个 converso 家庭出身的作家，写一群被欲望和金钱驱动的人，最后用道德警告收尾。但警告挡不住文本的力量：读者记住的不是“不要私通”，而是塞莱斯蒂娜在巷口讨价还价的声音，和梅利贝娅跳塔前那句“我的父亲，你知道我为什么死”。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Fernando de Rojas, Comedia de Calisto y Melibea, 1499; Tragicomedia de Calisto y Melibea, 1502, ed. Peter E. Russell, Clásicos Castalia, 1991 重述，并参照 Stephen Gilman, The Spain of Fernando de Rojas: The Intellectual and Social Landscape of La Celestina, Princeton University Press, 1972、Dorothy S. Severin, Tragicomedy and Novelistic Discourse in Celestina, Cambridge University Press, 1989 核对人物、地名、年代与流传。1499 年《Comedia》为十六幕，1502 年《Tragicomedia》扩为二十一幕；早期版本众多，本文以 Russell 校勘本为准。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Fernando de Rojas, Comedia de Calisto y Melibea, 1499; Tragicomedia de Calisto y Melibea, 1502, ed. Peter E. Russell, Clásicos Castalia, 1991
+- Stephen Gilman, The Spain of Fernando de Rojas: The Intellectual and Social Landscape of La Celestina, Princeton University Press, 1972
+- Dorothy S. Severin, Tragicomedy and Novelistic Discourse in Celestina, Cambridge University Press, 1989
+- Biblioteca Virtual Miguel de Cervantes, Comedia de Calisto y Melibea, digital edition
+

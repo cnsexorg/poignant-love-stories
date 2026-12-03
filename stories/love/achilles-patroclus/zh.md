@@ -19,3 +19,20 @@
 竞技散场以后，金瓮暂存阿喀琉斯帐中，他每天仍要打开看一回，再用紫布盖好。部队继续围城，他回到阵前，话比从前更少，同伴来报战况，他听完只点点头。他把帕特洛克罗斯生前用过的枪和盾留在自己帐边，没有另配一副。盾皮上还留着旧主人扶过的磨痕，他不许旁人挪动，也不许旁人拿去擦兵器，自己每天亲手擦拭一遍。
 
 特洛伊平原靠海的一侧，隆起一座土坟，瓮里的骨殖就埋在下面。多年以后行船经过赫勒斯滂的人，还能望见那道长垄。阿喀琉斯后来也死在城下，两座坟隔着一段平原相望。同帐的两个人，再没有并肩守夜；河边竞技散去的尘土，一年年被海风吹散。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Homer, Iliad, Perseus Digital Library (Tufts University), Greek text with English translation 重述，并参照 Encyclopaedia Britannica, Achilles、"Hector lying on his funeral pyre", marble relief, The Metropolitan Museum of Art (20.90.62) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Homer, Iliad, Perseus Digital Library (Tufts University), Greek text with English translation。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Homer, Iliad, Perseus Digital Library (Tufts University), Greek text with English translation
+- Encyclopaedia Britannica, Achilles
+- "Hector lying on his funeral pyre", marble relief, The Metropolitan Museum of Art (20.90.62)
+

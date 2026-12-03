@@ -11,3 +11,26 @@
     在仪式里，被埃尔祖莉“骑”的人会哭、会撒娇、会要求香水；被奥古“骑”的人会挺直背、说话像命令。当两个 lwa 同时出现，鼓点会变，空气会紧。人们说，那是他们在对话，不是在吵架。对话的内容，只有当事人知道。
     
     这个故事没有结局，因为 lwa 不会死。他们继续在仪式里相遇、争吵、和好。埃尔祖莉的白裙和奥古的红刀，成了海地人理解爱的一种方式：爱不是把对方变成自己，是知道对方有刀，还愿意递水。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Erzulie and Ogou, Vodou lwa tradition, in Maya Deren, Divine Horsemen: The Living Gods of Haiti, 1953 重述，并参照 Zora Neale Hurston, Tell My Horse, 1938、Karen McCarthy Brown, Mama Lola: A Vodou Priestess in Brooklyn, University of California Press, 1991 核对人物、地名、年代与流传。故事以海地伏都教口传与 20 世纪民族志记录流传；lwa 不是“神”，而是人与神圣之间的中介，形象随仪式与家庭不同。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Erzulie and Ogou, Vodou lwa tradition, in Maya Deren, Divine Horsemen: The Living Gods of Haiti, 1953
+- Zora Neale Hurston, Tell My Horse, 1938
+- Karen McCarthy Brown, Mama Lola: A Vodou Priestess in Brooklyn, University of California Press, 1991
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属加勒比档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《英克尔与亚里科》讲英国商人英克尔在美洲被俘，印第安女子亚里科救了他；他答应带她回英国，却把她卖到巴巴多斯的奴隶市场。《瓜尼娜与索托马约尔》讲泰诺公主瓜尼娜爱上西班牙征服者索托马约尔；她的族人起兵，他去迎战，她在两种忠诚之间只能选一个。《拉·迪亚布莱斯》讲一个穿长裙、戴大帽子的美女在夜里引诱男人走进森林；她的裙下只有一只脚，另一只是牛蹄。《阿纳卡奥娜与卡奥纳博》讲泰诺女王阿纳卡奥娜嫁给酋长卡奥纳博；西班牙人抓走丈夫，她在岛上继续抵抗，最后被诱骗、绞死。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

@@ -11,3 +11,23 @@ The decisive scene is the horse race. Joro's uncle Chotong announces a race of t
 This is the love of the first chapter of Geser. It has no interior monologue and no moonlight vow. It has a boy called Snotty proving himself before a crowd, a high-born woman moving between rule, disgust, and curiosity, and a marriage that is simultaneously sport, politics, and family transaction. To read it as "the hero wins the beauty" misses the moment Rogmo turns her face away. To read it as "the woman is entirely passive" misses the questions she sets, the choices she makes, and the ride she takes.
 
 The 1716 Beijing print is only one landing of a living epic. UNESCO's nomination describes Tibetan, Mongolian, and Tu singers performing Geser as "beads on a string," alternating prose and verse; passages about Geser's descent are sung when a child is born, and performances accompany weddings, horse races, and festivals. Herders in Golog, Qinghai, still teach children to sing the epic; during winter holidays, groups of children gather to learn. The chapter we read is one version among many. The Mongolian print turned a Tibetan story into a Mongolian hero narrative, and singers on the grassland continue to change it with their own accents, instruments, and memories. The race between Joro and Rogmo is therefore not a sealed "ancient love story" but a bead still being strung.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Igor de Rachewiltz and Li Narangoa, trans., Joro's Youth: The First Part of the Mongolian Epic of Geser Khan (ANU Press, 2017), Chapter One and is checked against UNESCO Intangible Cultural Heritage, 'Gesar epic tradition' (Nomination 00204, inscribed 2009); China Intangible Cultural Heritage Network, 'Gesar (Geser)' for names, dates, and transmission. The primary source anchors the narrative: Igor de Rachewiltz and Li Narangoa, trans., Joro's Youth: The First Part of the Mongolian Epic of Geser Khan (ANU Press, 2017), Chapter One. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Igor de Rachewiltz and Li Narangoa, trans., Joro's Youth: The First Part of the Mongolian Epic of Geser Khan (ANU Press, 2017), Chapter One
+- UNESCO Intangible Cultural Heritage, 'Gesar epic tradition' (Nomination 00204, inscribed 2009)
+- China Intangible Cultural Heritage Network, 'Gesar (Geser)'
+- Xinhua, 'Plateau village preserves oral tradition of Tibetan epic', 2 April 2019
+- Cleveland Museum of Art, Horse (1955.295), Tang dynasty
+- Cleveland Museum of Art, Green Tara (1970.156), Central Tibet, c. 1260s
+

@@ -21,3 +21,21 @@ In memory, he still walked that road: first to the ferry landing, waiting for th
 After he left, he did not cross back. Who now held the old house, whether the neighbors would recognize him, how many crews of boatmen had turned at the crossing—he had no way to check. The river stayed where it was, the village stayed where it was, but those people and he ended up on two sides, with no later meeting between them.
 
 The special passport remained in the cabinet, kept with family letters and old documents. Its pages were preserved neatly, without a single border entry stamp. The wish to go back and look once at his ancestral land settled on this booklet and never turned into an actual crossing. The sound of the river bend stayed in his testimony, preserved in the archive.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Mukhopadhyay, Sumallya, “Transcending Borders through Oral History,” The 1947 Partition Archive (blog, 11 June 2025), recording the 2018 interview with Anil Kumar Kundu and is checked against Modern Asian Studies, “Jogendra's properties in Noakhali: Displacement and the death of hope,” Cambridge Core; Two-Part Panorama with View of the Narmada River at Omkareshwar, Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Mukhopadhyay, Sumallya, “Transcending Borders through Oral History,” The 1947 Partition Archive (blog, 11 June 2025), recording the 2018 interview with Anil Kumar Kundu. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Mukhopadhyay, Sumallya, “Transcending Borders through Oral History,” The 1947 Partition Archive (blog, 11 June 2025), recording the 2018 interview with Anil Kumar Kundu
+- Modern Asian Studies, “Jogendra's properties in Noakhali: Displacement and the death of hope,” Cambridge Core
+- Two-Part Panorama with View of the Narmada River at Omkareshwar, Cleveland Museum of Art
+- Krishna Ferrying Radha Across the Yamuna River, Cleveland Museum of Art
+

@@ -21,3 +21,21 @@
 传说里，扎尔攀城用的究竟是发辫还是套索，各本记述不一。能确定的是那一夜城楼与营地之间，先有几条消息走过，再有一根绳索垂下来。
 
 喀布尔的城墙至今还在，山上的风照旧夜里穿过隘口。城楼下的营地早换了不知多少茬人，神鸟那根羽毛也不知落在了哪座库房里；罗斯坦的名字，却一直在吟游艺人的唱段里传，进城赶集的人也能哼上几句。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Ferdowsi, Shahnameh (Book of Kings), Zal and Rudabeh, Warner and Warner translation 重述，并参照 Ferdowsi, The Shah Nameh, Internet Classics Archive、King Luhrasp Ascends the Throne, from a Shahnama of Firdausi, The Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Ferdowsi, Shahnameh (Book of Kings), Zal and Rudabeh, Warner and Warner translation。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Ferdowsi, Shahnameh (Book of Kings), Zal and Rudabeh, Warner and Warner translation
+- Ferdowsi, The Shah Nameh, Internet Classics Archive
+- King Luhrasp Ascends the Throne, from a Shahnama of Firdausi, The Cleveland Museum of Art
+- Princess with Wine Bottle and Cup (recto), The Cleveland Museum of Art
+

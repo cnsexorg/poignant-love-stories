@@ -25,3 +25,20 @@ When the year's additions were done, the priest refolded the leaves, wound the c
 Over the long years the album did not stay whole in one place. The register split and cracked, some leaves preserved elsewhere; the surviving main album runs to thirty folios, gold on blue paper, silk inset paintings fixed between the folds as they had been. The separated leaves were numbered so they matched the same register. Posthumous names, death dates, and family relations could be checked across the leaves, and a few characters copied wrong were corrected back against the older folios.
 
 This kakocho now belongs to the Chester Beatty Library in Dublin, catalogued J 1049.5; the separated folios are J 1049.1–4 and J 1049.29–48. In the Europeana digital record the thirty folios can be turned one by one, gold script lining up on the blue paper, the colors of the silk insets still visible.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Death register (kakocho), Jōdo Shinshū tradition, Japan, 17th–18th century, gold on blue-dyed paper with silk inset paintings, Chester Beatty Library CBL J 1049.5 (separated folios 1049.1–4; 29–48), Europeana record 1100/6522 and is checked against The Shūmon Aratame Chō: Japan's Population Registers, Journal of Family History (Sage Journals, DOI 10.1177/036319908601100401); The Family Record, 1875, wood engraving, Cleveland Museum of Art (121582) for names, dates, and transmission. The primary source anchors the narrative: Death register (kakocho), Jōdo Shinshū tradition, Japan, 17th–18th century, gold on blue-dyed paper with silk inset paintings, Chester Beatty Library CBL J 1049.5 (separated folios 1049.1–4; 29–48), Europeana record 1100/6522. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Death register (kakocho), Jōdo Shinshū tradition, Japan, 17th–18th century, gold on blue-dyed paper with silk inset paintings, Chester Beatty Library CBL J 1049.5 (separated folios 1049.1–4; 29–48), Europeana record 1100/6522
+- The Shūmon Aratame Chō: Japan's Population Registers, Journal of Family History (Sage Journals, DOI 10.1177/036319908601100401)
+- The Family Record, 1875, wood engraving, Cleveland Museum of Art (121582)
+

@@ -13,3 +13,26 @@
     这个故事在波斯文学里属于“贞洁爱情”传统：爱人不见面，不触碰，只通过歌声和目光交流。它的核心不是“得到”，是“保持”：保持距离，保持忠诚，保持秘密。瓦米克放弃王位，不是为了抢她，是为了离她近一点。阿兹拉绝食，不是为了私奔，是为了让父亲允许她见一面。
     
     今天，Wamiq and Azra 在伊朗文学史里被当作“纯爱”的原型。它提醒人们：有些爱情故事的力量不在于团圆，而在于两个人如何在不可能里保持自己的样子。树缠在一起，不是因为他们在生前得到彼此，而是因为他们都没有先放弃。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Wamiq and Azra, Persian romance, in Persian narrative poetry collections, 11th century 重述，并参照 Dick Davis, Epic and Sedition: The Case of Ferdowsi’s Shahnameh, 1992、Ehsan Yarshater, “Persian Literature”, Encyclopaedia Iranica 核对人物、地名、年代与流传。故事以 11 世纪波斯叙事诗与后世改写流传；原作与改写之间的关系复杂，本文依常见波斯传奇版本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Wamiq and Azra, Persian romance, in Persian narrative poetry collections, 11th century
+- Dick Davis, Epic and Sedition: The Case of Ferdowsi’s Shahnameh, 1992
+- Ehsan Yarshater, “Persian Literature”, Encyclopaedia Iranica
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属中东与波斯档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《苏赫拉布与塔赫米娜》讲塔赫米娜在夜里向罗斯塔姆求婚，条件是若怀孕，孩子归她；她生下苏赫拉布，儿子长大后与父亲在战场上相遇，谁也不知道对方是谁。《以斯帖与亚哈随鲁》讲犹太孤女以斯帖被选入波斯王宫，成为王后；她隐藏身份，在宰相哈曼要灭绝犹太人时站出来，救了族人。《卡马拉尔扎曼与巴杜拉》讲王子卡马拉尔扎曼和公主巴杜拉在各自梦里见过对方；一个精灵把他们的画像互换，他们在现实里找梦里的脸，最后在海岛上重逢。《比詹与玛尼杰》讲波斯英雄比詹误入敌国花园，爱上公主玛尼杰；他被扔进井里，公主每天给他送饭，直到伊朗军队来救。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

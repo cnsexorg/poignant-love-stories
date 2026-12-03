@@ -21,3 +21,22 @@
 夕雾成年后娶妻入仕。宫中宴集，有人提起他母亲原是左大臣家的长女。他记不得母亲的模样，只听老乳母讲起当年婚礼的陈设：几帐、砚箱、叠好的衣料，一样样登记在账上，抬进抬出。夕雾问起母亲留下的字迹，乳母只取出一方旧砚台，说是当年陪嫁里的物件，砚池边沿磨得发亮。
 
 每年葵之上的忌日，夕雾都打发人备一份供品，送到左大臣旧邸所在的那条街，沿门问一问当年的旧仆从。那条街的枫叶秋天红了又落，落叶依旧有人按时扫去廊下。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Murasaki Shikibu, The Tale of Genji, chapter 9 "Aoi" (modern-Japanese translation by Yosano Akiko, source: Aozora Bunko); Gifu University graded-reader edition 重述，并参照 Encyclopaedia Britannica, 'The Tale of Genji'、Writing Box (Suzuribako) with the "First Song" (Hatsune) Chapter from the Tale of Genji, early 1900s, Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Murasaki Shikibu, The Tale of Genji, chapter 9 "Aoi" (modern-Japanese translation by Yosano Akiko, source: Aozora Bunko); Gifu University graded-reader edition。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Murasaki Shikibu, The Tale of Genji, chapter 9 "Aoi" (modern-Japanese translation by Yosano Akiko, source: Aozora Bunko); Gifu University graded-reader edition
+- Encyclopaedia Britannica, 'The Tale of Genji'
+- Writing Box (Suzuribako) with the "First Song" (Hatsune) Chapter from the Tale of Genji, early 1900s, Cleveland Museum of Art
+- Writing Box (Suzuribako) with the "First Song" (Hatsune) Chapter from the Tale of Genji (lid), early 1900s, Cleveland Museum of Art
+- Minamoto no Nakakuni Visits Lady Kogō, late 1600s, triptych of hanging scrolls, Cleveland Museum of Art
+

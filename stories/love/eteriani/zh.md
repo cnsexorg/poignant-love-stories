@@ -11,3 +11,26 @@
     这个故事在格鲁吉亚常被比作“高加索的罗密欧与朱丽叶”，但它的阶级冲突更硬：王子可以爱平民，却不能娶她；谋士可以娶她，却不能让她爱他。埃特里几乎没有选择，她的身体是宫廷联盟的筹码。她唯一能决定的是最后一支歌怎么唱。
     
     今天，Eteriani 仍是格鲁吉亚民歌和歌剧的题材。山地里的人会唱片段，城市里的合唱团会唱全本。故事里的塔有真实的地名，游客去看，发现它只是一座普通的石塔。但歌一响，塔就变成那个关过人的地方。埃特里的声音从窗口传出来，比任何刀都久。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Eteriani, Georgian epic, in Donald Rayfield, The Literature of Georgia: A History, 2000 重述，并参照 John Colarusso, Nart Sagas from the Caucasus, Princeton University Press, 2002、Georgian National Academy of Sciences, Kartuli poema, 1960s 核对人物、地名、年代与流传。Eteriani 以格鲁吉亚山地口传与 19 世纪记录本流传；结局在不同版本中从殉情变为复仇。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Eteriani, Georgian epic, in Donald Rayfield, The Literature of Georgia: A History, 2000
+- John Colarusso, Nart Sagas from the Caucasus, Princeton University Press, 2002
+- Georgian National Academy of Sciences, Kartuli poema, 1960s
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属高加索与中亚档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《艾曼与绍尔潘》讲艾曼爱上绍尔潘，绍尔潘却被许配给他的哥哥；兄弟之间的荣誉与嫉妒把三个人推上马背，最后只剩一首哀歌。《塔希尔与祖赫雷》讲两个学生在同一间经学院相爱，阶级与家族把他们拆开；塔希尔一路弹琴寻找祖赫雷，最后死在找到她的那一刻。《阿尔祖与坎贝尔》讲阿尔祖与坎贝尔从小一起长大，家族把坎贝尔流放；他回来时，阿尔祖已经被迫出嫁，两人只隔着一场婚礼的距离。《阿拉与塞米拉米斯》讲亚述女王塞米拉米斯听说亚美尼亚王阿拉美丽，出兵要他做情人；阿拉战死，女王试图让他复活，最后把他变成山。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

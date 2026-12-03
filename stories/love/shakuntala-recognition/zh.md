@@ -21,3 +21,22 @@
 这一篇依据迦梨陀娑的戏剧《沙恭达罗》写成。林居、结合、指环、潭水、鱼腹、殿上不认、环归而识，都依剧作情节；诅咒一节是剧作里的设定，不是史实。剧中对白的意思在正文里只作转述，不冒充原话。
 
 今天印度仍能见到以林居女子与指环为题的绘画与雕刻。净舍一类的林泉场景在山间保留下来，溪水绕着石滩流；水潭边的卵石被水冲得圆滑，再没有戒指沉底的痕迹。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Kalidasa, Abhijnanashakuntalam (Sanskrit text with English translation), Wisdom Library 重述，并参照 Cleveland Museum of Art, Women enjoying the river at the forest's edge (170890)、The Metropolitan Museum of Art, View of a Hermitage in the Forest (37955) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Kalidasa, Abhijnanashakuntalam (Sanskrit text with English translation), Wisdom Library。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Kalidasa, Abhijnanashakuntalam (Sanskrit text with English translation), Wisdom Library
+- Cleveland Museum of Art, Women enjoying the river at the forest's edge (170890)
+- The Metropolitan Museum of Art, View of a Hermitage in the Forest (37955)
+- Cleveland Museum of Art, Pair of Bangles, gilt bronze (147562)
+- Kalidasa, Abhijnanashakuntala, trans. Sir William Jones (1789), e-text, Columbia University, Institute for Advanced Studies on Asia
+

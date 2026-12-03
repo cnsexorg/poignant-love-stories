@@ -11,3 +11,26 @@
     这个故事在 Pueblo 传统里常被讲成“不要嫁给不是人的东西”，但它也可以读成“家比奇迹重要”。女孩在天上拥有一切，却想要地上的土；她不是不知足，她是人。月亮不是坏丈夫，他让她走，还每晚来看她。
     
     今天，Acoma 的女孩们仍听这个故事。它教她们：远方很亮，但家是土；爱情可以跨过天空，却不能代替地面。月亮每晚都来，女孩每晚都看，这就是他们的婚姻：一个在窗里，一个在窗外。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 The Girl Who Married the Moon, Acoma Pueblo story, in Pueblo oral tradition collections 重述，并参照 Elsie Clews Parsons, Pueblo Indian Religion, University of Chicago Press, 1939、Paula Gunn Allen, The Sacred Hoop, Beacon Press, 1986 核对人物、地名、年代与流传。故事以阿科马 Pueblo 口传与 20 世纪民族志记录流传；不同 Pueblo 有不同版本，月亮常是男性神。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- The Girl Who Married the Moon, Acoma Pueblo story, in Pueblo oral tradition collections
+- Elsie Clews Parsons, Pueblo Indian Religion, University of Chicago Press, 1939
+- Paula Gunn Allen, The Sacred Hoop, Beacon Press, 1986
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属美洲档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《伊希切尔与伊察姆纳》讲月亮女神伊希切尔与太阳神伊察姆纳是夫妻，也是同事；她管医药、织布和生育，他管文字、时间和雨，两个人在天上各忙各的。《血姑娘与英雄双生子》讲冥界领主的女儿血姑娘在葫芦树下遇见一颗头骨，因此怀孕，被父亲判处献祭；她靠说话活下来，生下后来打败冥界的双生子。《奥扬泰与科伊柳尔》讲印加将军奥扬泰爱上印加王帕查库特克的女儿科伊柳尔；因为门第不合，他起兵反抗，最终在新王面前受审，也得到不同的结局。《索尔·胡安娜的夜与信》讲新西班牙最博学的女人在修女院里写情诗、写神学、替女人争受教育的权利；她爱的对象始终没有名字，权力却知道她在爱。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

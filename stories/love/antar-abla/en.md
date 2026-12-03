@@ -23,3 +23,22 @@ Battle prowess won him freedom and rank, but it did not win him the woman in the
 As for how things ended between the two, a long folk romance, the Romance of Antar, spreads his origins, his battles, and his love adventure layer by layer, adding expeditions, duels, and a reunion. The marriages and exploits of that romance are branches added by later storytellers; the ode hung at the Kaaba itself writes only of the forbidden ewe, the old camp, and the battle line, and no outcome.
 
 He died later in a fight against the Tay tribe. The Najd wind still walks back and forth over the old camp site, and the long ode came down stanza by stanza. The camel-hoof prints, the black warhorse, the forbidden ewe of the poem all remain in the rhyme; whether he ever saw Abla again, the ode does not answer.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Antarah ibn Shaddād, The Muʿallaqa, Arabic text and English translation, The Arabic Poetry and is checked against Encyclopaedia Britannica, 'ʿAntarah ibn Shaddād'; Mirror Case with Lid, 1000s, Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Antarah ibn Shaddād, The Muʿallaqa, Arabic text and English translation, The Arabic Poetry. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Antarah ibn Shaddād, The Muʿallaqa, Arabic text and English translation, The Arabic Poetry
+- Encyclopaedia Britannica, 'ʿAntarah ibn Shaddād'
+- Mirror Case with Lid, 1000s, Cleveland Museum of Art
+- Lampas fragment with blossoms in ogival lattice, 1200s, Cleveland Museum of Art
+- Nishapur Figural Bowl, 900s, Cleveland Museum of Art
+

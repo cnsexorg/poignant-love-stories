@@ -19,3 +19,23 @@
 在普瓦捷，她与诺曼底公爵、安茹伯爵亨利结下婚约，1152 年 5 月 18 日圣灵周日成婚。这段婚姻比上一段解除只晚了八周。1154 年亨利登上英格兰王位，埃莉诺再次成为王后，两人后来生下理查和约翰，也就是日后的狮心王理查与无地王约翰。在普瓦捷的那段日子，她把南方宫廷的习惯带回自己的领地，诗人、乐师和武士往来不断，她在其中安排自己的婚事与属地。
 
 她与路易的两个女儿留在法国宫廷长大。玛丽后来嫁给香槟伯爵，阿莉克斯嫁给布卢瓦伯爵；她与亨利所生的儿子们，又先后接过英格兰与法兰西的大片领地。几条王室血脉经由她这个女人，在欧洲各国的王座之间串了起来。她活到 1204 年，晚年退居丰泰夫罗修道院，死后葬在亨利二世身旁。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Ralph Diceto, Chronica; Ralph of Coggeshall, Chronicon Anglicanum, 21 March 1152 annals entry, reproduced on All About History 重述，并参照 Encyclopaedia Britannica, 'Eleanor of Aquitaine'、Spartacus Educational, 'Eleanor of Aquitaine' 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Ralph Diceto, Chronica; Ralph of Coggeshall, Chronicon Anglicanum, 21 March 1152 annals entry, reproduced on All About History。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Ralph Diceto, Chronica; Ralph of Coggeshall, Chronicon Anglicanum, 21 March 1152 annals entry, reproduced on All About History
+- Encyclopaedia Britannica, 'Eleanor of Aquitaine'
+- Spartacus Educational, 'Eleanor of Aquitaine'
+- Portrait of a Woman, c. 1748, Cleveland Museum of Art
+- The Queen of Sheba, 1911, Cleveland Museum of Art
+- Belt for a Lady's Dress, Cleveland Museum of Art
+

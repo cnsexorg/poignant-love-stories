@@ -11,3 +11,22 @@ The layer most easily missed is the taking. Azhi does not simply steal her. He s
 Ashima's refusal is therefore not a single line, “I will not marry him.” She is silent before the matchmaker. She will not eat in Azhi's house. When the flood comes, she does not beg. Her refusal is silent, bodily, uncooperative. The poem does not give her a victory. It gives her a name that cannot be packed up and carried away. The stone is the last form of that refusal: you may point at me, touch me, photograph me, but you may not take me home.
 
 At the Stone Forest the stone is fenced off and tourists queue to touch it. The stone does not answer. The echo is the guide's speaker. The real echo is in the Sani songs, in the variants that never entered the Chinese compilation, in the tunes that old women in Azhudi still remember. Ashima is not the name of a statue. She is a “will not” that keeps being told. As long as someone sings her in Sani, the stone is only stone, and the name is alive.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows 《阿诗玛》，黄铁、杨知勇、刘绮、公刘整理，北京：人民文学出版社，1955；英文版 Ashima, trans. Gladys Yang, Beijing: Foreign Languages Press, 1957/1981 and is checked against Xiaoxia Cui, 'A Study on English Translations of Ashima', 2018; cited in 'A Study on the English Translation of Ashima from the Perspective of Translation Aesthetics', Open Access Library Journal, 2021; 中国非物质文化遗产网，'阿诗玛'，第一批国家级非物质文化遗产名录，2006 for names, dates, and transmission. The 1953 Chinese collection by Huang Tie, Yang Zhiyong, Liu Qi, and Gong Liu, the 1955 People's Literature edition, and Gladys Yang's English translations are the textual layer; Li Zuanxu's 1986 collection of twenty source texts provides the variant record.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- 《阿诗玛》，黄铁、杨知勇、刘绮、公刘整理，北京：人民文学出版社，1955；英文版 Ashima, trans. Gladys Yang, Beijing: Foreign Languages Press, 1957/1981
+- Xiaoxia Cui, 'A Study on English Translations of Ashima', 2018; cited in 'A Study on the English Translation of Ashima from the Perspective of Translation Aesthetics', Open Access Library Journal, 2021
+- 中国非物质文化遗产网，'阿诗玛'，第一批国家级非物质文化遗产名录，2006
+- Wikimedia Commons, 'Ashima rock 1', photograph by LHOON, CC BY-SA 2.0
+- Wikimedia Commons, 'Yi bimo wizard costume, Yunnan Nationalities Museum', photograph by Daderot, public domain
+

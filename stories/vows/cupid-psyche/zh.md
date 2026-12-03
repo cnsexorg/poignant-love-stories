@@ -25,3 +25,21 @@
 丘比特肩上的伤养好之后，飞出母亲的卧房，找到倒在地上的普绪刻。他把睡眠收回盒子里，用箭头轻轻刺醒她，又牵她上天，求朱庇特做主。朱庇特给她一杯不死的饮酿，让她成了神，两人在众神面前成婚。
 
 后来他们生了一个女儿，名叫快乐。宫殿的图样没有留下来，那盏小灯也不知落在了哪座山里。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Apuleius, Metamorphoses (The Golden Ass), Book IV.28–VI.24, Cupid and Psyche 重述，并参照 Apuleius, Metamorphoses, Loeb Classical Library reader、Psyche Throwing Herself into the River, The Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Apuleius, Metamorphoses (The Golden Ass), Book IV.28–VI.24, Cupid and Psyche。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Apuleius, Metamorphoses (The Golden Ass), Book IV.28–VI.24, Cupid and Psyche
+- Apuleius, Metamorphoses, Loeb Classical Library reader
+- Psyche Throwing Herself into the River, The Cleveland Museum of Art
+- Aphrodite, The Cleveland Museum of Art
+

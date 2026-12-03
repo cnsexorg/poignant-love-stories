@@ -15,3 +15,21 @@ This opening says what kind of poem the Darangen is. It does not begin with “I
 That is why the happy ending of the Singkil cannot be read too lightly. The princess is rescued, but she goes from being the daughter of one kingdom to the wife of another. The man who rescues her is not the man she chose; the story chooses for her. The dance lets the audience applaud her feet, but it does not let the audience ask whether she wanted to go. The sung text at least keeps her name, her city, and the terms of her wedding in view; the dance presses them into a few minutes of suspense. Both versions are true. One remembers politics; the other remembers the beat.
 
 Today kulintang music is still played at weddings in Marawi, Lanao del Sur, and Lanao del Norte. A set also sits in a museum, the gongs hung on a wooden frame, the label saying “twentieth century,” the light turning the bronze a dull gold. The gongs in the glass case do not sound. The ones by the lake do, their edges bright from being struck. As long as someone remembers how the first line begins, the Darangen is not a text. It is law being performed. The clap of the bamboo poles is the page of that law most easily heard.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Darangen: In Original Maranao Verse with English Translation, Volume One, trans. Ma. Delia Coronel et al., Maranao text transcribed by Hadji Lawa Cali (Marawi: Mindanao State University Folklore Division, 1986) and is checked against UNESCO Intangible Cultural Heritage, 'Darangen epic of the Maranao people of Lake Lanao', inscribed 2008; Wikimedia Commons, 'Lumad Kulintang (Philippines)', photograph by Obsidian Soul, CC0 for names, dates, and transmission. The 1986 English verse translation of Volume I (Maranao text transcribed by Hadji Lawa Cali from kirim manuscripts, English translation led by Ma. Delia Coronel) is the main textual anchor; UNESCO ICH 00159 provides the living-tradition context.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Darangen: In Original Maranao Verse with English Translation, Volume One, trans. Ma. Delia Coronel et al., Maranao text transcribed by Hadji Lawa Cali (Marawi: Mindanao State University Folklore Division, 1986)
+- UNESCO Intangible Cultural Heritage, 'Darangen epic of the Maranao people of Lake Lanao', inscribed 2008
+- Wikimedia Commons, 'Lumad Kulintang (Philippines)', photograph by Obsidian Soul, CC0
+- Cleveland Museum of Art, Sword (Kalis or Sundang) (1916.744), Philippines, Mindanao, before 1916
+

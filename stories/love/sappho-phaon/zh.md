@@ -21,3 +21,22 @@
 她在信末等他回信。她说，自己的祈祷究竟有没有用，他那颗心会不会被打动，她不知道；风把她写下的话吹走，正如吹走那些徒劳的字句。他若打算回来，就趁早解缆；他若执意离开她，至少请写一封狠心的信来告诉她，她也好到琉卡斯的浪里去找自己的命运。
 
 传说里，萨福后来真的从琉卡斯悬崖跃下，坠入海中。这一跳不见于她自己的残诗，是数百年后一层一层添加上去的附会。那封信送去之后有没有回音，法翁有没有解缆回头，附会的传说里也没有写。海崖的风还在吹，琴搁在廊下，弦上落了一层薄尘。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Ovid, Heroides XV, Sappho to Phaon, English translation, Theoi Classical Texts Library 重述，并参照 Encyclopaedia Britannica, 'Sappho'、Head of a Woman, 300–200 BCE, Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Ovid, Heroides XV, Sappho to Phaon, English translation, Theoi Classical Texts Library。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Ovid, Heroides XV, Sappho to Phaon, English translation, Theoi Classical Texts Library
+- Encyclopaedia Britannica, 'Sappho'
+- Head of a Woman, 300–200 BCE, Cleveland Museum of Art
+- Red-Figure Kylix: Dionysos and Satyr, c. 480 BCE, Cleveland Museum of Art
+- Phiale (Libation Dish), 500–400 BCE, Cleveland Museum of Art
+

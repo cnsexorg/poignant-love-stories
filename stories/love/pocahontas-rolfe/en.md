@@ -13,3 +13,20 @@ Governor Dale read the letter and approved the marriage. In April 1614 the two w
 In 1616 the Rolfes sailed for England with their child. The sea crossing took more than two months, and London was already cool when they arrived. At court she was presented in a wool gown, learning European manners and how to curtsy; English onlookers crowded round to watch her, treating her as a guest from the New World, asking about the forests and river bays of her homeland. When the family prepared to sail back to Virginia the following spring, she fell ill at Gravesend, coughing badly. The ship could not go on; she stayed in the town to recover and never left it again. She died there, about twenty-one years old, and was buried in the local church, the grave site unmarked.
 
 Rolfe stayed in the colony to manage tobacco affairs and married again; he died within a few years. Their son Thomas grew up, returned to Virginia, married, raised a family, and settled there, descendants spreading through several plantations on the eastern shore. She left no letters in her own hand, no childhood songs; what people remember of her comes from a few passages in the colonists' records, and that long letter Rolfe wrote to Dale, weighing his own feelings again and again. A memorial marker stands in the churchyard at Gravesend, Thames barges passing the town; the tobacco fields in the Virginia river bays green over year after year, and the line of this bloodline has kept the cross-ocean marriage in its memory.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows John Rolfe to Sir Thomas Dale, 1614, transcribed letter, Encyclopedia Virginia and is checked against Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), Library of Congress reproduction; Bandolier (Shoulder) Bag, Cleveland Museum of Art (151017) for names, dates, and transmission. The primary source anchors the narrative: John Rolfe to Sir Thomas Dale, 1614, transcribed letter, Encyclopedia Virginia. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- John Rolfe to Sir Thomas Dale, 1614, transcribed letter, Encyclopedia Virginia
+- Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), Library of Congress reproduction
+- Bandolier (Shoulder) Bag, Cleveland Museum of Art (151017)
+

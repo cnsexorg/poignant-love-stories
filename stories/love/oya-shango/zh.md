@@ -11,3 +11,26 @@
     这个故事不是“家暴”的辩护，也不是“浪漫”的赞歌。它把两种自然力量写成夫妻：闪电和旋风本来就不能分开，也不能和平共处。奥雅不是“悍妇”，她是风暴本身；尚戈不是“暴君”，他是雷本身。他们的孩子是雨，是丰收，也是洪水。
     
     今天，Oya 和 Shango 在约鲁巴兰、巴西、古巴的 orisa 传统里都被供奉。Oya 的祭品是九样东西，Shango 的是公羊和山药。他们的故事提醒人们：有些关系不是用来“幸福”的，是用来解释世界的。风暴和雷不能离婚，只能继续说话。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Oya and Shango, Yoruba orisa tradition, in John S. Mbiti, African Religions and Philosophy, 1969 重述，并参照 Jacob Olupona, City of 201 Gods: Ilé-Ifè in Time, Space, and the Imagination, University of California Press, 2011、Oyekan Owomoyela, Yoruba Proverbs, University of Nebraska Press, 2005 核对人物、地名、年代与流传。故事以约鲁巴口传、 praise poetry 与 19–20 世纪记录流传；Oya 与 Shango 的关系在不同城邦中有不同版本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Oya and Shango, Yoruba orisa tradition, in John S. Mbiti, African Religions and Philosophy, 1969
+- Jacob Olupona, City of 201 Gods: Ilé-Ifè in Time, Space, and the Imagination, University of California Press, 2011
+- Oyekan Owomoyela, Yoruba Proverbs, University of Nebraska Press, 2005
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属非洲档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《奥顺与奥贡》讲河神奥顺爱上铁神奥贡；他进森林打猎，她在河边等他，等到河水改道，他还没有回来。《延嫩加与里亚莱》讲莫西公主延嫩加是骑马的战士，父亲不让她结婚；她逃出王宫，遇见猎人里亚莱，生下儿子乌埃德拉奥戈，成了莫西王国的祖先。《玛米·瓦塔与渔夫》讲渔夫在海边捡到一把梳子，还给水中的女人玛米·瓦塔；她给他财富，也要求他守约，他违背了，财富消失，他也被带回水里。《奥鲁诺科与伊莫因达》讲科拉曼廷王子奥鲁诺科与将军之女伊莫因达相爱，被国王卖为奴隶；他们在苏里南重逢，逃跑失败，他杀死她，然后自己被处死。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

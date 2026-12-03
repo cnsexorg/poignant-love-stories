@@ -21,3 +21,21 @@
 自那一回之后，卢卢见了蛇就恨。他在林中走，遇见蛇便举杖打下去，不分有毒无毒。林子里的人都知道他这股狠劲，远远望见他过来，就把自己养的牲畜赶开。又一日，他在岩石上看见一条"蛇"，举杖要打，那"蛇"开口说话，问他为何见蛇就下杀手。原来那不是蛇，是一只蜥蜴。卢卢听它说完缘由，放下了杖。
 
 后来他常对林中人说，蛇是他失去过一回妻子的缘由；可举起杖之前，总要先看清楚，石上盘着的究竟是哪一种生灵。那只被他放下的蜥蜴，后来常在岩石上晒太阳，见他走过，也不躲。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 The Mahabharata, Adi Parva, Pauloma Parva (Ruru and Pramadvara) 重述，并参照 Vyasa Mahabharata, Pauloma Parva summary、Krishna Quells the Serpent Kaliya, from a Bhagavata Purana, The Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：The Mahabharata, Adi Parva, Pauloma Parva (Ruru and Pramadvara)。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- The Mahabharata, Adi Parva, Pauloma Parva (Ruru and Pramadvara)
+- Vyasa Mahabharata, Pauloma Parva summary
+- Krishna Quells the Serpent Kaliya, from a Bhagavata Purana, The Cleveland Museum of Art
+- Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja, The Metropolitan Museum of Art
+

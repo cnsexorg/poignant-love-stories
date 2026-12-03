@@ -13,3 +13,27 @@ Ollantay is one of the ablest generals of the Inca Pachacuti. He lives in Cusco,
   Apu Ollantay is often called an “Inca drama,” but its surviving form is a Quechua manuscript; the best-known copy dates from the eighteenth century, was first printed by Tschudi in 1853, and was translated into English by Markham in 1871. Is it a pre-Columbian court play, or a colonial Quechua work using old material? The argument has run since the nineteenth century. What is certain is that the play layers Inca political institutions, marriage rules, and colonial textual mediation on top of one another.
   
   In Cusco today Ollantay is treated as a local hero, and theatres and festivals restage his story. But the core of the play is not “love defeating class.” It is a man who cannot find a place inside the system and drags the system into war. Ollantay’s tragedy is not that he loves the wrong person. It is that he believes military service can be exchanged for a marriage. The Inca tells him no. He asks again with a sword, and the answer is still no.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Apu Ollantay: An Ancient Ynca Drama, tr. Clements R. Markham, London, 1871, Project Gutenberg eBook 9068 and is checked against Clements R. Markham, “The Ollanta Drama”, in Apu Ollantay, London, 1871, introduction; Bartolomé Mitre, Ollantay: Estudio sobre el drama quechua, Buenos Aires, 1881 for names, dates, and transmission. The play is in Quechua; its principal surviving witnesses are eighteenth-century manuscripts and nineteenth-century transcriptions and translations by Markham, Tschudi, and others. Its pre-Columbian form cannot be established.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Apu Ollantay: An Ancient Ynca Drama, tr. Clements R. Markham, London, 1871, Project Gutenberg eBook 9068
+- Clements R. Markham, “The Ollanta Drama”, in Apu Ollantay, London, 1871, introduction
+- Bartolomé Mitre, Ollantay: Estudio sobre el drama quechua, Buenos Aires, 1881
+- Inca Garcilaso de la Vega, Comentarios Reales de los Incas, Lisbon, 1609, Book VI
+
+<!-- v1.0-comparative-reading -->
+
+## Comparative reading
+
+Several stories in the Americas share motifs with this one while driving them toward different endings. In Popocatépetl and Iztaccíhuatl, the warrior Popocatépetl promises to return and marry Iztaccíhuatl; believing him dead, she starves herself, and he returns to carry her body into the mountains, where two volcanoes face each other. In Sor Juana’s Night and Letters, the most learned woman in New Spain writes love poems, theology, and a defence of women’s education from her convent; the beloved is never named, but power knows she loves. In Lady Blood and the Hero Twins, Lady Blood, daughter of a lord of the underworld, meets a skull under a calabash tree and conceives; sentenced to sacrifice, she talks her way out and gives birth to the twins who defeat the underworld. In The Girl Who Married the Moon, an Acoma girl loves the Moon and goes to live with him in the sky; she has everything but begins to miss home, returns to earth, and the Moon visits her every night. Set side by side, what matters is not the similarity of plot but the different weight given to “mountain” as a motif in different periods, languages, and genres: it can be a crack in the social order, an excuse for war, or the last shape memory can keep.
+

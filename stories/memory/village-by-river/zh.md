@@ -25,3 +25,21 @@
 离开之后，他没有再渡回去。旧屋如今在谁手里，邻人还认不认得他，村里的渡口换了几拨船，他无从核对。河还在原处，村子还在原处，只是那些人与他隔在两边，没有再见面的一回。
 
 那本特别护照收在柜中，和家书、旧证件放在一起。纸页保存得整齐，没有盖过过境的章。一个想回祖地看一看的愿望，落在这本证件上，一直没有变成一次真正的渡河；河湾的水声留在他的口述里，被收进档案保存下来。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Mukhopadhyay, Sumallya, “Transcending Borders through Oral History,” The 1947 Partition Archive (blog, 11 June 2025), recording the 2018 interview with Anil Kumar Kundu 重述，并参照 Modern Asian Studies, “Jogendra's properties in Noakhali: Displacement and the death of hope,” Cambridge Core、Two-Part Panorama with View of the Narmada River at Omkareshwar, Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Mukhopadhyay, Sumallya, “Transcending Borders through Oral History,” The 1947 Partition Archive (blog, 11 June 2025), recording the 2018 interview with Anil Kumar Kundu。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Mukhopadhyay, Sumallya, “Transcending Borders through Oral History,” The 1947 Partition Archive (blog, 11 June 2025), recording the 2018 interview with Anil Kumar Kundu
+- Modern Asian Studies, “Jogendra's properties in Noakhali: Displacement and the death of hope,” Cambridge Core
+- Two-Part Panorama with View of the Narmada River at Omkareshwar, Cleveland Museum of Art
+- Krishna Ferrying Radha Across the Yamuna River, Cleveland Museum of Art
+

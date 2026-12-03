@@ -23,3 +23,20 @@ After that, some moved house and the address was lost; some had children, and th
 Lusha kept all these letters. She tied them into small bundles by year, laid at the bottom of the chest; the ink on the envelopes had faded, the paper edges brittle. Later the friends were scattered in every direction, and some were never met again. What remained were these sheets, one after another, recording the thoughts, the arguments, the promises of their early twenties.
 
 The sea wind blows year after year, and old friends are scattered everywhere. Opening those old letters, the lamp shadow in the dormitory, the white smoke on the platform, the sound of sleeves brushing as they walked all return to the page.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows 中国作家网，庐隐作者专页（《海滨故人》1925 年商务印书馆初版记录） and is checked against 福州市人民政府门户网站，庐隐生平与家世记述; Cleveland Museum of Art, Two Women with Needlework in a Garden, 1800s for names, dates, and transmission. The primary source anchors the narrative: 中国作家网，庐隐作者专页（《海滨故人》1925 年商务印书馆初版记录）. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- 中国作家网，庐隐作者专页（《海滨故人》1925 年商务印书馆初版记录）
+- 福州市人民政府门户网站，庐隐生平与家世记述
+- Cleveland Museum of Art, Two Women with Needlework in a Garden, 1800s
+

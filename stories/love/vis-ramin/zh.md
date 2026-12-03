@@ -25,3 +25,21 @@
 莫巴德领兵出城迎战，两军还没接阵，他在林中被一头野猪所伤，死在阵前。消息传回营地，拉明接过兄长留下的王位，维斯做了王后。两人在伊朗统治了八十一年，生了两个儿子，境内太平，市集兴旺，商队往来的路上再没有拦路的强人。
 
 拉明当年收下的那束紫罗兰，后来收在王库的匣子里；干花的颜色褪尽，花茎还压在册子的两页之间。每到春日，宫里的侍女把匣子取出来晒一晒，风从窗缝进来，册子翻到夹花的那一页，谁也不先开口。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Fakhr al-Dīn Asʿad Gorgānī, Vīs o Rāmīn, Persian full text, Ganjur (ganjoor.net) 重述，并参照 J. T. P. de Bruijn, "Vīs and Rāmīn: an anomaly among Iranian courtly romances", Journal of the Royal Asiatic Society, Cambridge Core、Fragment of Silk Taffeta with "Rose and Nightingale" Motif, Safavid Iran, Cleveland Museum of Art (1943.91) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Fakhr al-Dīn Asʿad Gorgānī, Vīs o Rāmīn, Persian full text, Ganjur (ganjoor.net)。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Fakhr al-Dīn Asʿad Gorgānī, Vīs o Rāmīn, Persian full text, Ganjur (ganjoor.net)
+- J. T. P. de Bruijn, "Vīs and Rāmīn: an anomaly among Iranian courtly romances", Journal of the Royal Asiatic Society, Cambridge Core
+- Fragment of Silk Taffeta with "Rose and Nightingale" Motif, Safavid Iran, Cleveland Museum of Art (1943.91)
+- Luster Dish with Seated Prince, 1170–1220, Kashan, Seljuq Iran, Cleveland Museum of Art (1951.289)
+

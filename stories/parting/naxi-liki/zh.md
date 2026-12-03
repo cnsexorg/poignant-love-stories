@@ -12,4 +12,21 @@
 
 今天，丽江市东巴文化研究院还在教年轻人读经，但完整的祭风仪式已不容易见到。博物馆里摆着经书、木牌和面偶，标签写着“纳西族东巴文化”；玻璃反光，把参观者的脸叠在图画符号上。书库里的扫描件没有风；风在仪式里。名字还在，纸还在，这是最低限度的幸存。至于那两个年轻人有没有在某个看不见的地方重新在一起，长诗没有回答；它只负责让活着的人可以继续叫他们的名字。
 
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 《鲁般鲁饶》，牛相奎、赵净修据三位东巴口诵整理，昆明：云南人民出版社，2009，ISBN 978-7-2220-5835-4 重述，并参照 陈艳萍，《血色情殇：纳西族、拉祜族的殉情自杀遗风》，《吉首大学学报（社会科学版）》，2011、Library of Congress, Naxi pictographic manuscripts, NZD185, 'Romance and Love-related Ceremonies' 核对人物、地名、年代与流传。以 2009 年牛相奎、赵净修据三位东巴口诵整理的汉文《鲁般鲁饶》为主要文本锚点；另见美国国会图书馆 NZD185 写本、2003 年 UNESCO 世界记忆名录与丽江东巴文化研究院的仪式传统。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- 《鲁般鲁饶》，牛相奎、赵净修据三位东巴口诵整理，昆明：云南人民出版社，2009，ISBN 978-7-2220-5835-4
+- 陈艳萍，《血色情殇：纳西族、拉祜族的殉情自杀遗风》，《吉首大学学报（社会科学版）》，2011
+- Library of Congress, Naxi pictographic manuscripts, NZD185, 'Romance and Love-related Ceremonies'
+- UNESCO Memory of the World, 'Ancient Naxi Dongba Literature Manuscripts', inscribed 2003
+- Wikimedia Commons, 'Naxi Dongba scripture, Yunnan Provincial Museum' and 'Manuscripts in the Yunnan Nationalities Museum', photographs by Daderot, public domain
 

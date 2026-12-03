@@ -13,3 +13,20 @@
   在柬埔寨古典舞蹈里，Sovann Maccha 是一个重要的角色。舞者用手臂模仿鱼尾，用缓慢的转身表现水；哈努曼的动作更快、更碎，像一只不肯停的猴子。舞蹈把“追”与“被追”变成两种身体语言：一个是欲望，一个是自由。观众知道他们最后会分开，但仍然愿意看下去。
   
   这个故事最动人的地方，是它没有把金鱼写成“奖品”。她有自己的元素、自己的领土、自己的儿子。哈努曼可以抓住她一次，不能抓住她每一次。Reamker 用一条鱼提醒我们：爱一个人，不等于把她从她的水里捞出来，放在自己的岸上。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Reamker, Khmer version of the Ramayana, episodes in S. Singaravelu, “The Reamker”, Asian Variations in Ramayana, ed. K. R. Srinivasan, 1983 重述，并参照 Toni Samantha Phim and Ashley Thompson, Cambodian Dance: Celebration of the Gods, River Books, 2006、David Chandler, A History of Cambodia, 4th ed., Westview Press, 2008 核对人物、地名、年代与流传。Reamker 以高棉语抄本与宫廷舞蹈脚本流传，现存版本众多；Sovann Maccha 插曲在不同抄本中细节有差异。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Reamker, Khmer version of the Ramayana, episodes in S. Singaravelu, “The Reamker”, Asian Variations in Ramayana, ed. K. R. Srinivasan, 1983
+- Toni Samantha Phim and Ashley Thompson, Cambodian Dance: Celebration of the Gods, River Books, 2006
+- David Chandler, A History of Cambodia, 4th ed., Westview Press, 2008
+

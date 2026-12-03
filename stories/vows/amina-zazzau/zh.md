@@ -11,3 +11,26 @@
     这个故事在豪萨传统里是“女王”的典范，在英国殖民时期的写作里被弱化为“传说”。她不是“爱情故事”的主角，她的“伴侣”是马、城墙和军队。她没有丈夫，但她有一个国家；她没有孩子，但她有一个王朝。
     
     今天，Amina 在尼日利亚被当作女性领导力的象征。故事里的“爱情”不是男女之情，是对土地的责任。她说“我的丈夫是战争”，不是拒绝爱，是拒绝让婚姻成为她的限制。她把自己嫁给了扎扎乌。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Amina of Zazzau, Hausa oral tradition and the Kano Chronicle 重述，并参照 Michael Crowder, The Story of Nigeria, Faber & Faber, 1962、Toyin Falola and Matthew M. Heaton, A History of Nigeria, Cambridge University Press, 2008 核对人物、地名、年代与流传。阿米娜是 16 世纪扎扎乌（今尼日利亚扎里亚）的传奇女王，见于豪萨口传与《卡诺编年史》；她的生平细节与征战范围有传说成分。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Amina of Zazzau, Hausa oral tradition and the Kano Chronicle
+- Michael Crowder, The Story of Nigeria, Faber & Faber, 1962
+- Toyin Falola and Matthew M. Heaton, A History of Nigeria, Cambridge University Press, 2008
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属非洲档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《延嫩加与里亚莱》讲莫西公主延嫩加是骑马的战士，父亲不让她结婚；她逃出王宫，遇见猎人里亚莱，生下儿子乌埃德拉奥戈，成了莫西王国的祖先。《恩津加女王》讲恩东戈女王恩津加与葡萄牙人谈判、打仗、结盟；她拒绝为婚姻放弃王位，把“伴侣”变成外交工具。《卡希娜女王》讲柏柏尔女王卡希娜抵抗阿拉伯军队，打了多年游击；她被击败后，儿子们改宗，她的名字成了山里的回声。《穆姆比与吉库尤》讲神 Ngai 把吉库尤带到肯尼亚高地的花园，给他一个妻子穆姆比；他们生了九个女儿，女儿们的后代成了基库尤的九个氏族。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

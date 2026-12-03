@@ -11,3 +11,26 @@
     这个故事在哈萨克、吉尔吉斯和卡拉卡尔帕克都有版本。它的核心不是“坏人拆散恋人”，而是“婚约”的重量：两个父亲用一句承诺把孩子的未来绑在一起，孩子们长大后真的把它当成命。科济不是被爱情杀死的，他是被“去履行婚约”这件事杀死的；巴彦苏鲁也不是为爱情死的，她是为了不让哥哥把她的身体再卖一次。
     
     今天，Kozy Korpesh and Bayan Sulu 是哈萨克斯坦最著名的爱情史诗之一，有歌剧、芭蕾和纪念邮票。故事里的湖和马都有地名。人们记住的不是 Kodar 的箭，而是巴彦苏鲁在墓前唱歌的样子：她知道唱完就要死，还是把每一个字唱清楚。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Kozy Korpesh and Bayan Sulu, Kazakh epic, in Thomas G. Winner, The Oral Art and Literature of the Kazakhs, 1958 重述，并参照 H. B. Paksoy, Alpamysh: Central Asian Identity under Russian Rule, 1989、Daniel Prior, The Semetey of Kenje Kara, 2006 核对人物、地名、年代与流传。史诗以哈萨克口传与 19 世纪记录本流传；结局在不同歌手中从殉情变成复仇。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Kozy Korpesh and Bayan Sulu, Kazakh epic, in Thomas G. Winner, The Oral Art and Literature of the Kazakhs, 1958
+- H. B. Paksoy, Alpamysh: Central Asian Identity under Russian Rule, 1989
+- Daniel Prior, The Semetey of Kenje Kara, 2006
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属高加索与中亚档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《阿尔帕米什与巴尔钦》讲阿尔帕米什在赛马中赢得巴尔钦，却在婚礼前被俘；七年囚禁后他回到故乡，发现妻子正被逼改嫁。《玛纳斯与卡妮凯》讲玛纳斯的妻子卡妮凯不是等待英雄归来的女人；她管营地、劝丈夫、养儿子，在史诗的战争之间维持一个可以回去的家。《艾曼与绍尔潘》讲艾曼爱上绍尔潘，绍尔潘却被许配给他的哥哥；兄弟之间的荣誉与嫉妒把三个人推上马背，最后只剩一首哀歌。《阿尔祖与坎贝尔》讲阿尔祖与坎贝尔从小一起长大，家族把坎贝尔流放；他回来时，阿尔祖已经被迫出嫁，两人只隔着一场婚礼的距离。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

@@ -15,3 +15,22 @@
 回到宫中，她头一阵头痛发作，按日记里的说法，躺下歇了一阵。婚后年月，阿尔伯特协助她处理国事，整顿宫务，两人在温莎与伦敦之间往来，议会文书与家信一同在案头摞起。他为她安排书房的陈设，也过问王室账目与出访礼节。他还为她拟定出访路线，整理往来文书，把宫务上的杂事从她案头分走一半。两人常一同骑马外出，在温莎的林道上走一圈，回来再处理文书。
 
 1861 年阿尔伯特先她离世。维多利亚此后把他的书房与卧房按他生前的样子保留，衣物、文具与书册都不动；每年 2 月 10 日，她命人在他的像前摆一束白花，像当年女傧相手里的橙花一样，白得干净。他的书桌保持着原样：墨水瓶、笔架、摊开的笔记本，都按他最后一日的位置摆着。台座上的肖像仍然年轻，像片边缘镶着细钻；灵堂里的黑幔每年只在忌日落下。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Royal Archives, Queen Victoria's Journals, entry of 10 February 1840, Royal Collection Trust record 重述，并参照 Historic Royal Palaces, 'Queen Victoria' (Kensington Palace history and stories)、Wedding Cup, before 1949, lacquer, Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Royal Archives, Queen Victoria's Journals, entry of 10 February 1840, Royal Collection Trust record。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Royal Archives, Queen Victoria's Journals, entry of 10 February 1840, Royal Collection Trust record
+- Historic Royal Palaces, 'Queen Victoria' (Kensington Palace history and stories)
+- Wedding Cup, before 1949, lacquer, Cleveland Museum of Art
+- Portrait of Constantine Phipps, 1770, watercolor on ivory in a later gold and woven hair bracelet, Cleveland Museum of Art
+- The Botanical Magazine: White Cape-Coast Lily, 1806, hand-colored engraving, Cleveland Museum of Art
+

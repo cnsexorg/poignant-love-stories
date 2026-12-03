@@ -11,3 +11,26 @@
     恩津加不是“爱情故事”的主角。她的“伴侣”是盟约、军队和贸易路线。她拒绝为婚姻放弃权力，也拒绝为权力放弃尊严。欧洲人把她写成“非洲的亚马逊女王”，非洲人把她写成“不肯低头的祖母”。两种形象都在说她同一件事：她不让别人替她决定她坐在哪里。
     
     今天，恩津加是安哥拉的民族象征，有一尊持弓的雕像在罗安达。她的故事提醒人们：在殖民战争里，婚姻可以是外交，身体可以是领土，但一个人仍然可以保留自己的名字。她没有留下情书，只留下条约和战场。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Linda Heywood, Njinga of Angola: Africa’s Warrior Queen, Harvard University Press, 2017 重述，并参照 John K. Thornton, The Kingdom of Kongo: Civil War and Transition, 1648–1718, University of Wisconsin Press, 1983、Joseph C. Miller, Kings and Kinsmen: Early Mbundu States in Angola, Clarendon Press, 1976 核对人物、地名、年代与流传。Njinga 的生平见于葡萄牙殖民档案、传教士记录与非洲口传；她的婚姻与联盟常被欧洲叙述性化，本文只取政治关系。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Linda Heywood, Njinga of Angola: Africa’s Warrior Queen, Harvard University Press, 2017
+- John K. Thornton, The Kingdom of Kongo: Civil War and Transition, 1648–1718, University of Wisconsin Press, 1983
+- Joseph C. Miller, Kings and Kinsmen: Early Mbundu States in Angola, Clarendon Press, 1976
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属非洲档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《卡希娜女王》讲柏柏尔女王卡希娜抵抗阿拉伯军队，打了多年游击；她被击败后，儿子们改宗，她的名字成了山里的回声。《扎扎乌的阿米娜》讲扎扎乌女王阿米娜骑马打仗，扩建城墙，征服周边城邦；她拒绝结婚，说她的丈夫是战争。《姆瓦娜·库波娜给女儿的诗》讲拉穆女诗人姆瓦娜·库波娜在生命末期写下长诗，教女儿如何面对婚姻、家务、宗教与一个并不总是温柔的世界。《玛米·瓦塔与渔夫》讲渔夫在海边捡到一把梳子，还给水中的女人玛米·瓦塔；她给他财富，也要求他守约，他违背了，财富消失，他也被带回水里。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

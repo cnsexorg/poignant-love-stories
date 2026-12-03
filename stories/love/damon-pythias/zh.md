@@ -19,3 +19,22 @@
 这个故事在西方被反复讲述。蒙田在随笔里提到它，说真正的朋友不分彼此；席勒写过叙事诗，把这两人写成友谊的典范；现代的友谊手册也常拿它当例子。它也被用来讨论“朋友是否应该替朋友作保”这种伦理问题。古典文本没有把两人写成恋人；它用的是“朋友”“同门”“信”这些词。后世有读者把这种忠诚读成同性爱，也有读者坚持它只是友谊。正文不替他们补写身体关系，只把“以命作保”这件事摆出来。
 
 叙拉古的剧场遗址还在，石头看台面向大海。游客站在最高一排，能看见港口的轮廓。达蒙和皮西厄斯的故事没有留下牢房，也没有留下刑场；留下的是一枚叙拉古银币上的四马战车，和剧场里那些演过暴君与朋友的石头座位。银币不能证明这两个人真的存在，剧场也不能证明那一天围观的人有多少。能证明的是，这个故事在两千年前就被讲，而且一直被讲到现在。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Cicero, De Officiis III.45, Perseus Digital Library 重述，并参照 Valerius Maximus, Memorable Deeds and Sayings IV.7.ext.1, trans. D. R. Shackleton Bailey (Loeb Classical Library, 2000)、David Konstan, Friendship in the Classical World (Cambridge University Press, 1997) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Cicero, De Officiis III.45, Perseus Digital Library。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Cicero, De Officiis III.45, Perseus Digital Library
+- Valerius Maximus, Memorable Deeds and Sayings IV.7.ext.1, trans. D. R. Shackleton Bailey (Loeb Classical Library, 2000)
+- David Konstan, Friendship in the Classical World (Cambridge University Press, 1997)
+- Cleveland Museum of Art, Tetradrachm of Syracuse (1916.976)
+- Cleveland Museum of Art, Mosaic Glass Inlay with Theatre Mask (2026.16)
+

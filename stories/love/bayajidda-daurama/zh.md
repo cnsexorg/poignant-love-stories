@@ -25,3 +25,21 @@
 这一篇是豪萨口传传说，没有同时的纪年可核。旅人东来的路线、大蛇守井的细节、联姻与子嗣，都依口传记录；井名、蛇名、人名按通行转写。井边的对话只取大意，不冒充原话。
 
 今天道拉仍有 Kusugu 井的遗迹，井台留在镇中，石块被常年的绳与水磨出凹痕。过往的人在井边驻足，能看见旧石与井绳的痕迹；当地人指认井台的位置，讲蛇被斩的那一回。七城的谱系在豪萨地区的口述里一代代延续，水井是这一段世系最先被记住的地方。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 M. Hiskett, The Bayajida Legend in Hausa Folklore, Journal of African History (Cambridge Core) 重述，并参照 Historical Nigeria, Bayajida and the Making of the Hausa States、Cleveland Museum of Art, Female Figure of a Pair (168759) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：M. Hiskett, The Bayajida Legend in Hausa Folklore, Journal of African History (Cambridge Core)。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- M. Hiskett, The Bayajida Legend in Hausa Folklore, Journal of African History (Cambridge Core)
+- Historical Nigeria, Bayajida and the Making of the Hausa States
+- Cleveland Museum of Art, Female Figure of a Pair (168759)
+- Cleveland Museum of Art, Woman's Shawl or Head Covering (674614)
+

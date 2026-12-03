@@ -21,3 +21,20 @@
 从那以后，她继续在医院里干活。先是在伦敦，后来被派到马耳他，再后来到法国海边的救护站，照护从前线撤下来的伤员，有的伤在腿上，有的发着高热。马耳他的病房里海风穿堂而过，床单带着盐味；法国海边的营地夜里能听见近海的炮声远远滚过来。她弟弟爱德华也在战争中阵亡；当年那一茬从学校和学院里出来的年轻人，大半没有回来。
 
 多年以后，她把战时的日记与书信整理成《青春的遗嘱》，又有学者把她和罗兰、爱德华等人往来的信编成集子印行。抽屉里那一沓旧信，信封上的日期停在一九一五年十二月之前；她在病房换班的间隙读过的字句，后来一行一行留在了纸上。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Vera Brittain, Testament of Youth: An Autobiographical Study of the Years 1900–1925 (1933), OpenLibrary work record 重述，并参照 Western Front Association, “23 December 1915: Roland A Leighton”、Oxford War Collections, “Intro to WW1 Poetry: Vera Brittain” 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Vera Brittain, Testament of Youth: An Autobiographical Study of the Years 1900–1925 (1933), OpenLibrary work record。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Vera Brittain, Testament of Youth: An Autobiographical Study of the Years 1900–1925 (1933), OpenLibrary work record
+- Western Front Association, “23 December 1915: Roland A Leighton”
+- Oxford War Collections, “Intro to WW1 Poetry: Vera Brittain”
+

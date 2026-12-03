@@ -21,3 +21,21 @@ The wedding was held in Kabul. Tents ran from the palace out to the open country
 In the tradition, accounts differ on whether Zal climbed by the braid or by the lariat. What is certain is that between tower and camp those nights, several messages passed first, and then a rope was let down.
 
 The walls of Kabul still stand, and the mountain wind still passes through the pass at night. The camp below the tower has changed hands many times over; the bird's feather was long ago lost to some storeroom. The name of Rostam, however, has stayed alive in the singers' verses.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Ferdowsi, Shahnameh (Book of Kings), Zal and Rudabeh, Warner and Warner translation and is checked against Ferdowsi, The Shah Nameh, Internet Classics Archive; King Luhrasp Ascends the Throne, from a Shahnama of Firdausi, The Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Ferdowsi, Shahnameh (Book of Kings), Zal and Rudabeh, Warner and Warner translation. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Ferdowsi, Shahnameh (Book of Kings), Zal and Rudabeh, Warner and Warner translation
+- Ferdowsi, The Shah Nameh, Internet Classics Archive
+- King Luhrasp Ascends the Throne, from a Shahnama of Firdausi, The Cleveland Museum of Art
+- Princess with Wine Bottle and Cup (recto), The Cleveland Museum of Art
+

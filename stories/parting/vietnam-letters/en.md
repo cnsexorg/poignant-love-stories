@@ -19,3 +19,20 @@ In June 1966 his tour ended, and he flew home from Vietnam. When he arrived at t
 Afterward he returned to Yale-New Haven Hospital to practice orthopaedic surgery and taught at the medical school. The letters that had passed between him and Julia in 1965 and 1966, together with photographs and wound-management drawings, were later deposited in the Medical Historical Library at Yale as manuscript collection number twenty-nine; Series 1 holds the correspondence between the two of them.
 
 In his later years, sorting through old things, he took that stack of letters out and read through them once more. The sentences he had left unfinished in the tent were never completed after he came home. After he was gone, Julia placed the two portrait photographs side by side back on the shelf. Where a letter had stopped, the words stopped on that page; the part that was never spoken stayed in silence.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Medical Historical Library, Cushing/Whitney Medical Library, Yale University: Kristaps J. Keggi Vietnam War service papers, Ms Coll 29, Series 1 Correspondence — letters between Kristaps J. Keggi and Julia Q. Keggi, 1965–1966 and is checked against Yale Alumni Magazine, In Memoriam: Kristaps J. Keggi ’55, ’59MD; Encyclopaedia Britannica: Vietnam War for names, dates, and transmission. The primary source anchors the narrative: Medical Historical Library, Cushing/Whitney Medical Library, Yale University: Kristaps J. Keggi Vietnam War service papers, Ms Coll 29, Series 1 Correspondence — letters between Kristaps J. Keggi and Julia Q. Keggi, 1965–1966. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Medical Historical Library, Cushing/Whitney Medical Library, Yale University: Kristaps J. Keggi Vietnam War service papers, Ms Coll 29, Series 1 Correspondence — letters between Kristaps J. Keggi and Julia Q. Keggi, 1965–1966
+- Yale Alumni Magazine, In Memoriam: Kristaps J. Keggi ’55, ’59MD
+- Encyclopaedia Britannica: Vietnam War
+

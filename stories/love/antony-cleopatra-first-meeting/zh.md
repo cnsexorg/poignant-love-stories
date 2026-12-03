@@ -19,3 +19,20 @@
 那一天岸边的公事推后了。随从们在码头等了许久，看见高座一直空着，大船上的灯一盏一盏点起来，河面上浮着一层金光。有人议论说，这位女王排场虽大，话却说得在理；也有人说，安东尼向来豪爽，这一回怕是要被酒色绊住。
 
 多年以后，塔尔苏斯的堤岸还在原处，基德纳斯河照旧从城边流过。集市换了几轮，仓栈拆了又建，只有老人讲故事时，还会说起河上驶来的那艘紫帆金尾的大船，和船上先于香气抵达的那个人。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Plutarch, Life of Antony, ch. 25–27, Thayer translation, University of Chicago Penelope Web 重述，并参照 Encyclopaedia Britannica, "Mark Antony"、Cleopatra, 1515–50, engraving, Cleveland Museum of Art (124945) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Plutarch, Life of Antony, ch. 25–27, Thayer translation, University of Chicago Penelope Web。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Plutarch, Life of Antony, ch. 25–27, Thayer translation, University of Chicago Penelope Web
+- Encyclopaedia Britannica, "Mark Antony"
+- Cleopatra, 1515–50, engraving, Cleveland Museum of Art (124945)
+

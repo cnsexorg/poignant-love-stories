@@ -13,3 +13,20 @@
   姆瓦娜·库波娜大约在 1860 年前后去世。诗以抄本形式在拉穆、帕泰和桑给巴尔流传，二十世纪被学者收集、转写、翻译。它常被当作“斯瓦希里女性文学”的开端，也被当作伊斯兰婚姻伦理的教材。两种读法都对，但都不完整。它同时是一份母亲留给女儿的遗产，和一份社会交给女人的脚本。
   
   今天读这首诗，最动人的不是它多么“进步”，而是它多么具体。一个将死的女人，没有力气再替女儿挡什么，只能把经验写成一行行诗：你要早起，你要洁净，你要敬神，你要在别人看不见的地方保住自己的尊严。她没有能力改变规则，但她把规则拆开，让女儿看见每一条背后的代价。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Mwana Kupona, Utendi wa Mwana Kupona, c. 1858, tr. Jan Knappert, in Swahili Islamic Poetry, Brill, 1971 重述，并参照 Lyndon Harries, Swahili Poetry, Oxford University Press, 1962、Patricia Romero, “Mwana Kupona”, in African Writers, ed. C. Brian Cox, Scribner’s, 1997 核对人物、地名、年代与流传。诗作以斯瓦希里语阿拉伯字母抄本流传，现存多份东非沿海抄本；本文依 Knappert 的校译本，不把口头演唱当作唯一形态。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Mwana Kupona, Utendi wa Mwana Kupona, c. 1858, tr. Jan Knappert, in Swahili Islamic Poetry, Brill, 1971
+- Lyndon Harries, Swahili Poetry, Oxford University Press, 1962
+- Patricia Romero, “Mwana Kupona”, in African Writers, ed. C. Brian Cox, Scribner’s, 1997
+

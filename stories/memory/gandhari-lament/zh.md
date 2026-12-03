@@ -25,3 +25,20 @@
 她从尸体间走过，听见儿媳们认出哪一具是自己的丈夫。有人把死者的手合在胸前，替他理好散乱的发髻；有人跪在泥里，把丈夫脸上的血污一点点擦去。甘陀利站着，蒙纱后面的眼睛看不见这些，耳边的声音却一桩桩都收进去。
 
 史诗往后记下，甘陀利在悲愤中对克里希那发出诅咒；战后她随持国离开象城，到森林里修行。那片俱卢之野的土地，年深日久长回青草，旧战场的痕迹一层层埋进土下。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 The Mahabharata, Stri Parva (Book 11), Kisari Mohan Ganguly translation, plain-text mirror 重述，并参照 Encyclopaedia Britannica, "Mahabharata"、Kamakandala dies on hearing the news of Madhava's death, folio 19 from a Madhavanala-Kamakandala, Cleveland Museum of Art (314221) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：The Mahabharata, Stri Parva (Book 11), Kisari Mohan Ganguly translation, plain-text mirror。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- The Mahabharata, Stri Parva (Book 11), Kisari Mohan Ganguly translation, plain-text mirror
+- Encyclopaedia Britannica, "Mahabharata"
+- Kamakandala dies on hearing the news of Madhava's death, folio 19 from a Madhavanala-Kamakandala, Cleveland Museum of Art (314221)
+

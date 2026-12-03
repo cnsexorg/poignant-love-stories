@@ -21,3 +21,22 @@ At this point the letter turns. She says she will go to seek the cliff the naiad
 At the end of the letter she waits for his answer. She does not know whether her prayers avail at all, whether his cold heart will be moved; the wind carries her words away as it carries idle falling speech. If he means to return, let him weigh anchor without delay; if he means to fly from her, then at least let a cruel letter tell her, so that she may seek her fate in the Leucadian wave.
 
 In the later legend, Sappho did leap from the Leucadian cliff and fall into the sea. That leap appears nowhere in her own surviving fragments; it was added layer by layer in the centuries after. Whether the letter reached him, whether Phaon ever weighed anchor and turned back, the legend does not say. The wind still blows on the headland; the lyre stands in the colonnade, a thin layer of dust on its strings.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Ovid, Heroides XV, Sappho to Phaon, English translation, Theoi Classical Texts Library and is checked against Encyclopaedia Britannica, 'Sappho'; Head of a Woman, 300–200 BCE, Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Ovid, Heroides XV, Sappho to Phaon, English translation, Theoi Classical Texts Library. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Ovid, Heroides XV, Sappho to Phaon, English translation, Theoi Classical Texts Library
+- Encyclopaedia Britannica, 'Sappho'
+- Head of a Woman, 300–200 BCE, Cleveland Museum of Art
+- Red-Figure Kylix: Dionysos and Satyr, c. 480 BCE, Cleveland Museum of Art
+- Phiale (Libation Dish), 500–400 BCE, Cleveland Museum of Art
+

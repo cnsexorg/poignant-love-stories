@@ -15,3 +15,20 @@
 贡蒂一直没有把河里漂走的那个孩子讲出来。那个被竹篮带走的儿子在另一边被人收养，取名迦尔纳，长大之后成了俱卢族一边的勇士。林舍里的五个兄弟与他后来在战场上相见，彼此仍不知道这层血亲。贡蒂夜里独坐，想起篮子入水时的声响，也想起怀中这几个幼子的呼吸。她把这两件事搁在一处，谁来问都没有提。
 
 竹篮的事在史诗里没有补上结局。河水把篮子送过了多少道湾，岸边谁先听见篮中哭声，传说里各有各的说法。贡蒂留在哈斯提纳普尔的王统之间，看五个儿子一天天长成，把那段咒语、那道诅咒和漂走的篮子一起带在身上。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 The Mahabharata, Adi Parva, Section CXII (Kunti's childhood, Durvasa's mantra, Karna's birth and the basket), Ganguli translation, ibiblio 重述，并参照 Wisdom Library, The Mahabharata (M. N. Dutt translation), Adi Parva chapter index、Marriage of Pradyumna and Rukmavati, page from a Bhagavata Purana, Cleveland Museum of Art (148767) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：The Mahabharata, Adi Parva, Section CXII (Kunti's childhood, Durvasa's mantra, Karna's birth and the basket), Ganguli translation, ibiblio。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- The Mahabharata, Adi Parva, Section CXII (Kunti's childhood, Durvasa's mantra, Karna's birth and the basket), Ganguli translation, ibiblio
+- Wisdom Library, The Mahabharata (M. N. Dutt translation), Adi Parva chapter index
+- Marriage of Pradyumna and Rukmavati, page from a Bhagavata Purana, Cleveland Museum of Art (148767)
+

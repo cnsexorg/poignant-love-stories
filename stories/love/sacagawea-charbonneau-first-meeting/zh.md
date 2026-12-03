@@ -27,3 +27,20 @@
 一路上她认得的风物比队里任何人都多：哪段河岸有驼鹿，哪片山口刮冷风，哪条溪里有可食的贝。她不说自己想家，只在宿营时往西边的山影看一眼。
 
 后来密苏里河照旧在草原边上流，刀河口的村寨早成了土丘。探险队走过的山路，有的修成了道，有的只剩牛蹄印。她一路指过的那些根茎河湾，名字留在行纪的字行里。同行的人后来写起这段路，常提起那位背着孩子、认得草木水路的印第安妇人。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Journals of the Lewis and Clark Expedition, Appendix: A Note on Sacagawea, University of Nebraska Lincoln Digital Archive 重述，并参照 Encyclopaedia Britannica, "Sacagawea"、Jar-shaped Basket, c. 1900–10, willow, bulrush, and yucca root, Cleveland Museum of Art (97857) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Journals of the Lewis and Clark Expedition, Appendix: A Note on Sacagawea, University of Nebraska Lincoln Digital Archive。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Journals of the Lewis and Clark Expedition, Appendix: A Note on Sacagawea, University of Nebraska Lincoln Digital Archive
+- Encyclopaedia Britannica, "Sacagawea"
+- Jar-shaped Basket, c. 1900–10, willow, bulrush, and yucca root, Cleveland Museum of Art (97857)
+

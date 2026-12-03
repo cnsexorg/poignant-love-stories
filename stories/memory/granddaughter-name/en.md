@@ -27,3 +27,20 @@ The recorder on the table kept running. The tree shadow moved across the wall ou
 When the interview ended, the recording and the transcript were filed in the online archive of the Ann Arbor District Library's Legacies Project. The entry recorded the interview year 2022, the interviewee's full name Nancy Cornelia Wheeler, birth date October 4, 1944, birthplace Ann Arbor. In the transcript the two names' origins stood in two sections: the ancestor Nancy, and the godmother Alice with the compromise name Cornelia.
 
 Turned to the record years later, the two names still sit side by side: one moved down from a freed ancestor, the other chosen after her mother set aside the godmother's wish. At the end of the interview Wheeler said she liked Cornelia; the name stayed in the transcript, spelled as she had spelled it that day.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Legacies Project Oral History: Nancy Cornelia Wheeler, interviewed 2022, Ann Arbor District Library (transcript, AADL node 610164) and is checked against Born in Slavery: Slave Narratives from the Federal Writers' Project, 1936–1938, About this Collection, Library of Congress; Crowell Children at Avondale, 1885–1890, platinum print, Cleveland Museum of Art (162316) for names, dates, and transmission. The primary source anchors the narrative: Legacies Project Oral History: Nancy Cornelia Wheeler, interviewed 2022, Ann Arbor District Library (transcript, AADL node 610164). See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Legacies Project Oral History: Nancy Cornelia Wheeler, interviewed 2022, Ann Arbor District Library (transcript, AADL node 610164)
+- Born in Slavery: Slave Narratives from the Federal Writers' Project, 1936–1938, About this Collection, Library of Congress
+- Crowell Children at Avondale, 1885–1890, platinum print, Cleveland Museum of Art (162316)
+

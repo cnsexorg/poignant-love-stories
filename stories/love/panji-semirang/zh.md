@@ -13,3 +13,22 @@
 今天在日惹、巴厘和吉兰丹，Panji 还以面具舞、wayang 和宫廷舞剧的形式演出。很多现代改编把性别暧昧删掉：公主一开始就是公主，只是穿了男装，王子一眼就认出来。这样的改法让故事更顺，也更安全，却把最要紧的“认不出”改没了。塞米兰之所以能立寨，不是因为她的衣服，而是因为没有人相信一个公主会做这种事。她的权力来自别人的误认；她的爱情也来自别人的误认。把误认删掉，故事就只剩下一个王子找到未婚妻。
 
 博物馆里那张爪哇 Panji 面具，木质，彩绘剥落，眼睛被挖空。灯光从后面打过来，脸才成立。塞米兰的假王子也是这样：没有那层男装，她的脸在宫廷里根本不被允许出现。面具的嘴角是笑的，但那是雕刻师给的笑，不是她的。她真正的表情在后台，在油灯照不到的地方。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Hikayat Panji Semirang, MS Br. 126, National Library of Indonesia, Jakarta; Malay text discussed in 'The Sexual Orientation of Panji: Cultural Construction in Intermediation', Lekesan: Interdisciplinary Journal of Asia Pacific Arts, 2020 重述，并参照 UNESCO Memory of the World, 'Panji Tales Manuscripts', inscribed 2017、Leiden University Libraries, 'Panji Tales Manuscripts' digital collection 核对人物、地名、年代与流传。以 Br. 126 马来语抄本为主要文本锚点；另见莱顿大学图书馆与印度尼西亚国家图书馆的 Panji 抄本群，以及 2017 年 UNESCO 记忆遗产提名文件。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Hikayat Panji Semirang, MS Br. 126, National Library of Indonesia, Jakarta; Malay text discussed in 'The Sexual Orientation of Panji: Cultural Construction in Intermediation', Lekesan: Interdisciplinary Journal of Asia Pacific Arts, 2020
+- UNESCO Memory of the World, 'Panji Tales Manuscripts', inscribed 2017
+- Leiden University Libraries, 'Panji Tales Manuscripts' digital collection
+- Museum Rietberg, Zurich, Mask of Panji (RIN 204), Java, c. 1850; photograph by Andreas Praefcke, public domain
+- Cleveland Museum of Art, Sarong (1917.26), Java, north coast, mid-19th century
+

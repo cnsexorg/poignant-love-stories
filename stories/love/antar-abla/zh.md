@@ -23,3 +23,22 @@
 关于两人后来的结局，还有一部长篇民间传奇《安塔拉传奇》，把他的身世、战功与情事一层层铺展开来，加入远征、比武与团圆。传奇里的婚姻与冒险，是后世说书人添上去的枝叶；悬挂在克尔白的那首悬诗本身，只写到禁物、旧营地和战阵，没有写下结果。
 
 他后来在与泰伊部落的交战中死去。内志的风还在旧营址上来回走，那首长诗一节一节传下来。诗里提到的驼蹄印、黑战马和被禁的母羊，都留在韵脚里；他有没有再见过阿布拉，悬诗没有回答。营地上的桩坑早被风沙填平，只有这一节一节的韵脚，还记着那个被禁的名字。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Antarah ibn Shaddād, The Muʿallaqa, Arabic text and English translation, The Arabic Poetry 重述，并参照 Encyclopaedia Britannica, 'ʿAntarah ibn Shaddād'、Mirror Case with Lid, 1000s, Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Antarah ibn Shaddād, The Muʿallaqa, Arabic text and English translation, The Arabic Poetry。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Antarah ibn Shaddād, The Muʿallaqa, Arabic text and English translation, The Arabic Poetry
+- Encyclopaedia Britannica, 'ʿAntarah ibn Shaddād'
+- Mirror Case with Lid, 1000s, Cleveland Museum of Art
+- Lampas fragment with blossoms in ogival lattice, 1200s, Cleveland Museum of Art
+- Nishapur Figural Bowl, 900s, Cleveland Museum of Art
+

@@ -11,3 +11,26 @@
     这个故事在印度教里解释“欲望”的地位：它不是最高的，也不是可以消灭的。湿婆可以烧掉爱神的身体，却不能烧掉爱本身；拉蒂可以失去丈夫，却不能失去对他的记忆。春天每年回来，伽摩每年复活，拉蒂每年再爱一次。
     
     今天，Rati 和 Kamadeva 在印度艺术、舞蹈和婚礼仪式里仍有痕迹。花箭、甘蔗弓、春天，都是他们的符号。故事提醒人们：爱不是神，是一种被神惩罚过、又被允许以无形方式继续存在的东西。你看不见它，但它一直在射箭。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Rati and Kamadeva, Puranic tradition, in Cornelia Dimmitt and J. A. B. van Buitenen, Classical Hindu Mythology, 1978 重述，并参照 Wendy Doniger, The Hindus, 2009、David Kinsley, Hindu Goddesses, University of California Press, 1986 核对人物、地名、年代与流传。故事以往世书与史诗传统流传；Kamadeva 被烧成灰、Rati 的哀悼与他的复活在不同文本中有不同版本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Rati and Kamadeva, Puranic tradition, in Cornelia Dimmitt and J. A. B. van Buitenen, Classical Hindu Mythology, 1978
+- Wendy Doniger, The Hindus, 2009
+- David Kinsley, Hindu Goddesses, University of California Press, 1986
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属南亚档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《钱德拉与塔拉》讲月神钱德拉爱上老师布里哈斯帕蒂的妻子塔拉，把她带走；一场大战后，塔拉回到丈夫身边，生下的儿子布达成了月亮的王朝祖先。《恒河与山塔努》讲恒河女神答应嫁给山塔努，条件是他永远不能问她为什么把孩子扔进河里；他问了，她走了，留下一个儿子和一条河。《安巴与毗湿摩》讲毗湿摩为弟弟抢亲，抢来的安巴已经爱上别人；她被退婚后无处可去，发誓要杀死毗湿摩，最后转世为战士，在战场上站在他对面。《萨蒂亚瓦蒂与山塔努》讲渔家女萨蒂亚瓦蒂要求国王山塔努答应她的儿子继承王位才肯嫁；这个条件让恒河之子毗湿摩发誓终身不婚。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

@@ -19,3 +19,23 @@
 她留在马尔迈松的日子里，园子修过几轮，玫瑰丛一垄一垄挨着温室。1814 年 5 月 29 日，她在马尔迈松城堡去世。她留下的首饰、衣物与书信，按遗嘱分赠给身边的人。
 
 那份签过字的会议记录后来收进帝国档案，卷宗里仍留着两人的签名。马尔迈松的玫瑰园保留了下来，她生前培植的玫瑰，一年一年照旧开花，剪下来插在城堡的厅堂里。城堡门口的来客名单上，她仍以皇后的名义接待旧友，只是国宴的席位早已换了旁人。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Société Historique de Rueil-Malmaison, Joséphine de Beauharnais (1763–1814) 重述，并参照 History Today, 'Napoleon divorces Josephine' (Richard Cavendish)、Empire Napoléon, 'Divorce de Joséphine — 15 décembre 1809' 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Société Historique de Rueil-Malmaison, Joséphine de Beauharnais (1763–1814)。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Société Historique de Rueil-Malmaison, Joséphine de Beauharnais (1763–1814)
+- History Today, 'Napoleon divorces Josephine' (Richard Cavendish)
+- Empire Napoléon, 'Divorce de Joséphine — 15 décembre 1809'
+- Sleepless Night, 1893, Cleveland Museum of Art
+- Before the Race, c. 1887–89, Cleveland Museum of Art
+- Wedding Cup, before 1949, Cleveland Museum of Art
+

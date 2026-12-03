@@ -11,3 +11,26 @@
     这个故事在传统史书里是“牝鸡司晨”的警告，在现代女性主义阅读里是“女人也能当皇帝”的证据。武则天不是靠美貌上位的，她靠的是记忆力、判断力和耐力；她活了八十二岁，当了十五年皇帝，最后把江山还给李家。
     
     今天，乾陵的无字碑还在。碑上没有字，有人说她骄傲，有人说她谦虚，有人说她不知道该写什么。她和高宗合葬在那里，两个皇帝，一个碑。故事里的“伴侣”不是并肩散步，是并肩批奏章。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Liu Xu et al., Jiu Tang Shu, “Biography of Empress Wu”, 945 重述，并参照 Denis Twitchett and John K. Fairbank, The Cambridge History of China, Vol. 3, Cambridge University Press, 1979、N. Harry Rothschild, Wu Zhao: China’s Only Woman Emperor, Pearson, 2008 核对人物、地名、年代与流传。武则天与高宗的 relationship 见于两《唐书》《资治通鉴》；她先为太宗才人、后为高宗皇后的经历有明确记载，但“杀死亲生女儿”等细节存疑。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Liu Xu et al., Jiu Tang Shu, “Biography of Empress Wu”, 945
+- Denis Twitchett and John K. Fairbank, The Cambridge History of China, Vol. 3, Cambridge University Press, 1979
+- N. Harry Rothschild, Wu Zhao: China’s Only Woman Emperor, Pearson, 2008
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属中国档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《甄宓与曹植》讲甄宓先嫁袁熙，后被曹丕纳为妻；传说曹植爱她，写下《洛神赋》；她后来被赐死，赋里的女神成了她的影子。《苏小小与阮郁》讲南齐钱塘名妓苏小小在西湖边遇见阮郁，两人相爱；阮郁被父亲叫回建康，再也没有回来，她等了一生，死后葬在西湖。《杨贵妃与唐玄宗》讲唐玄宗爱上儿媳杨玉环，把她封为贵妃；安史之乱爆发，逃到马嵬坡时禁军逼他赐死她，他照做了，此后余生都在想她。《莺莺传》从另一条路径处理同一母题。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

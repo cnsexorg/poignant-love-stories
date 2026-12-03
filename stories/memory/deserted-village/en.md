@@ -21,3 +21,21 @@ Maher was born in Rama and grew up there; he had memories of the place and some 
 He was not the only one who returned to Iqrit regularly. At Easter and Christmas, descendants came back to the church for services and to tend the graves in the cemetery; the village children returned in summer for a camp where they learned the history of the place. Aouni Sbeit, a poet of Iqrit, once told a reporter at a demonstration outside the prime minister's office that if you put your ear to the belly of an Iqrit woman with child, you could hear the child say: We shall return.
 
 After the graveside visit, the two drove down the winding path. The car backed slowly out between the rubble piles, the church bell tower left on the slope, the high grass bending and rising again in the wind. Maher spoke of the years of advocacy that followed: many articles had been written, much material had circulated, yet they had not been able to go back to their own houses. The church, the cemetery, and the names on the stone remained on the slope, the unbroken link between this family and the village site.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Jiryis, Fida, “Non voglio riaprire le mie ferite…,” testimonianza di Maher Daoud di Iqrit, Amicizia Italo-Palestinese dossier and is checked against Iqrit Village Association, A Historical Overview of Iqrit; Palestine Chronicle, “We Shall Return: The Story of Iqrit” for names, dates, and transmission. The primary source anchors the narrative: Jiryis, Fida, “Non voglio riaprire le mie ferite…,” testimonianza di Maher Daoud di Iqrit, Amicizia Italo-Palestinese dossier. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Jiryis, Fida, “Non voglio riaprire le mie ferite…,” testimonianza di Maher Daoud di Iqrit, Amicizia Italo-Palestinese dossier
+- Iqrit Village Association, A Historical Overview of Iqrit
+- Palestine Chronicle, “We Shall Return: The Story of Iqrit”
+- Overview of Palestinian Oral Testimonies and Archives, International University College, Israel
+

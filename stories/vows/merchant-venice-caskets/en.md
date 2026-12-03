@@ -15,3 +15,20 @@ Bassanio, the suitor from Venice, stood in the hall a while. First he looked at 
 The people in the hall gathered round. When the portrait was taken out, Portia let go the breath she had held for so many days. She entrusted him with her estate and the standing of this house, and gave him a ring as pledge, asking him to wear it and neither lose the ring nor let another take it. The two earlier princes had staked their journey and their name, and both had lost to outward show; this one had staked all his longing before he stepped into the room inside the lead casket. What her father had gambled for when he left this casket arrangement was a man who would not be moved by gold and silver.
 
 The three caskets still stood on the table. The fool's head from the gold casket and the idiot's likeness from the silver had been taken out, their lids left open; the lead casket stayed where it was, its bottom still lined with the velvet that had held the portrait, a shallow press mark from the portrait frame along its edge. The hall quietened. The men who had sworn their oath took to the road, and no one read the scrolls inside aloud to outsiders.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows William Shakespeare, The Merchant of Venice, Project Gutenberg eBook #1515 and is checked against University of Pennsylvania Libraries, Online Books Page: The Merchant of Venice, lookup olbp28213; Boncompagni-Ludovisi-Ottoboni Marriage Casket, c. 1610, Cleveland Museum of Art (147991) for names, dates, and transmission. The primary source anchors the narrative: William Shakespeare, The Merchant of Venice, Project Gutenberg eBook #1515. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- William Shakespeare, The Merchant of Venice, Project Gutenberg eBook #1515
+- University of Pennsylvania Libraries, Online Books Page: The Merchant of Venice, lookup olbp28213
+- Boncompagni-Ludovisi-Ottoboni Marriage Casket, c. 1610, Cleveland Museum of Art (147991)
+

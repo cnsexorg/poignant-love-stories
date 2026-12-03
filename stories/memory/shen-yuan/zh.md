@@ -23,3 +23,21 @@
 出园的时候，老人替他拉开门。他回头望了一眼，墙、井、桥、老柳都在斜阳里，位置和记忆里对得上，只是物都旧了一轮。老人在身后说，园里年年有人来寻这面墙，问壁上的字；问的人多半不是当年认得这里的人。
 
 几年后他又来过一次，城南小陌逢春，园里梅花开着，同来的人已经不在。壁间墨痕锁着尘，井绳照旧挂在辘轳上。再后来，园子几经修葺，旧墙拆了又砌，古井留在原处，桥在池上，老柳还发枝。今天进园的人沿小路走到墙前，先看石上刻字，再绕到井边俯下身；井栏被一代代人摸圆，井水仍旧清，映出低头看水的那张新脸。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 陆游《沈园二首》，古诗文网录文 重述，并参照 《名篇探妙录·陆游：沈园二首》，光明日报 1999-12-30、Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman's Buff in a Garden, Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：陆游《沈园二首》，古诗文网录文。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- 陆游《沈园二首》，古诗文网录文
+- 《名篇探妙录·陆游：沈园二首》，光明日报 1999-12-30
+- Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman's Buff in a Garden, Cleveland Museum of Art
+- Happy Birds in a Spring Garden, Cleveland Museum of Art
+

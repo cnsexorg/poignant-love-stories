@@ -15,3 +15,26 @@ In the old town of Baucau, Timor-Leste, there is a spring called Wai Lia. In Wai
   Wai Lia still flows at the edge of Baucau old town. The ritual is held once a year, in peacetime called ria hie; elders offer animals to the spirits of the waterhole for rain and harvest. Some places are lulik, sacred and forbidden. Visitors see a pool of clear water; Baucau people see the ancestors’ road, a marriage between two villages, and a memory cut by occupation and pollution and then reconnected.
   
   This is not a story of romantic conflict. It is about marriage as infrastructure. A man comes out of a waterhole, a woman wraps him in woven cloth, and two villages begin calling each other kin. Where there is no written archive, water is the archive: it remembers who came from where, and who became family with whom.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Jose da Costa, “Sacred Water”, Inside Indonesia 162, October–December 2025 and is checked against Jose da Costa, The Boy from the East, autobiography, extract published 2025; Vannessa Hearman, “Baucau’s Water”, Inside Indonesia 162, 2025 for names, dates, and transmission. The story circulates orally in the Waima’a community of Baucau and was recorded in English by Jose da Costa in 2025; there is no early manuscript.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Jose da Costa, “Sacred Water”, Inside Indonesia 162, October–December 2025
+- Jose da Costa, The Boy from the East, autobiography, extract published 2025
+- Vannessa Hearman, “Baucau’s Water”, Inside Indonesia 162, 2025
+
+<!-- v1.0-comparative-reading -->
+
+## Comparative reading
+
+Several stories in Southeast Asia share motifs with this one while driving them toward different endings. In Preah Thong and Neang Neak, an exiled Indian prince drifts to the Mekong Delta, meets the naga king’s daughter Neang Neak; the naga king drinks the sea, gives up land, and their marriage founds the first kingdom of Funan. In Sovann Maccha in the Reamker, Hanuman sees a golden fish in the sea and chases her until he catches her; she becomes a woman, his wife, and a freedom he can never fully possess. In Phra Aphai Mani, Prince Phra Aphai Mani refuses a throne and sails with a flute; captured by a sea ogress, loved by a mermaid and a princess, he finally sees his choices in his sons’ war. In The Princess of Mount Ledang, the Sultan of Malacca wants to marry the princess of Mount Ledang; she names a series of impossible conditions, and halfway there he understands: this is not an invitation but a refusal. Set side by side, what matters is not the similarity of plot but the different weight given to “spring” as a motif in different periods, languages, and genres: it can be a crack in the social order, an excuse for war, or the last shape memory can keep.
+

@@ -19,3 +19,20 @@
 两人在猎人的营地住下。里亚莱给她搭了棚屋，砍来茅草铺顶，两人一同打猎、晒干肉，夜里围着篝火分食猎物。营地边上种了一小块谷子，水泉引来的水浇着田。日子久了，营地成了两个人的家，出牧、修弓、晒皮，各有各的活计。传说里讲，他们后来生了一个儿子，取名韦德拉奥果，名字的意思是“公马”，纪念母亲出逃时骑的那匹马。这个孩子长大以后，回达贡巴拜见了祖父；他的后裔一代代繁衍，成了后来的莫西人。
 
 耶嫩加没有再回父王的王庭。她在北边的土地上安了家，枪和马留在棚屋旁边，子孙在这片原野上放牧、耕嫁。直到今天，布基纳法索一带还把她当作莫西人的母亲，村口的老人把她的故事讲给围坐的孩子听；那匹驮她穿过荒地的公马，名字留在了最常见的姓氏里。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Mossi oral tradition: legend of Princess Yennenga, DBpedia legend record 重述，并参照 Joseph Ki-Zerbo, The Oral Tradition as a Source of African History, Cambridge University Press、Head of a Hobbyhorse (korèdugaso), late 1800s–early 1900s, wood and iron, Cleveland Museum of Art (115160) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Mossi oral tradition: legend of Princess Yennenga, DBpedia legend record。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Mossi oral tradition: legend of Princess Yennenga, DBpedia legend record
+- Joseph Ki-Zerbo, The Oral Tradition as a Source of African History, Cambridge University Press
+- Head of a Hobbyhorse (korèdugaso), late 1800s–early 1900s, wood and iron, Cleveland Museum of Art (115160)
+

@@ -21,3 +21,20 @@ After the empress's visit she could no longer rise without help. She ate less an
 Genji kept watch in the room that had gone quiet. Her prayer beads lay by the pillow, the clothing chests closed, the cherry and plum still standing in the garden. He remembered the years they had watched flowers from the veranda together, and the poem she had made in her illness: white though the spring blossoms are, only dying together is the deepest grief. He did not take another wife, nor did he change the furnishings of the mansion.
 
 A year later Genji withdrew from the noise of the world and entered monastic life. The Nijō garden remained in the chapters of the tale: cherry and plum blooming and falling with the seasons, the sutra scrolls and prayer beads still recorded where they had been in her lifetime.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows 紫式部《源氏物语》御法卷（与谢野晶子译，青空文库 #5056） and is checked against Encyclopaedia Britannica, “The Tale of Genji”; Album of Illustrations for the Tale of Genji, Cleveland Museum of Art (136664) for names, dates, and transmission. The primary source anchors the narrative: 紫式部《源氏物语》御法卷（与谢野晶子译，青空文库 #5056）. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- 紫式部《源氏物语》御法卷（与谢野晶子译，青空文库 #5056）
+- Encyclopaedia Britannica, “The Tale of Genji”
+- Album of Illustrations for the Tale of Genji, Cleveland Museum of Art (136664)
+

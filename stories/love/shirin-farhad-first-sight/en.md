@@ -21,3 +21,20 @@ When the channel was nearly cut through, Khusrau sent a man up the mountain. The
 The account says he cast himself from the mountaintop. The narration stops there; the fall itself is not described.
 
 Years later the rock face of Mount Bisitun still stands. The channel he carved remains in the stone, rainwater running along its marks, thin grass growing out of the crevices. Passersby point it out to those who come later: this is the mountain a mason cut out chisel by chisel. As for those eyes in the painted frame, and that short meeting on the slope, they remain in the creases of a long narrative poem.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Nizami Ganjavi, Khusrau and Shirin, Farhad episode, translated prose excerpt, Zoroastrian Centre (UK) archive and is checked against Encyclopaedia Britannica, "Khosrow and Shirin"; An Episode from the Khusrau and Shirin of Nizami, folio from a Khamsa, 1540–70, Cleveland Museum of Art (125573) for names, dates, and transmission. The primary source anchors the narrative: Nizami Ganjavi, Khusrau and Shirin, Farhad episode, translated prose excerpt, Zoroastrian Centre (UK) archive. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Nizami Ganjavi, Khusrau and Shirin, Farhad episode, translated prose excerpt, Zoroastrian Centre (UK) archive
+- Encyclopaedia Britannica, "Khosrow and Shirin"
+- An Episode from the Khusrau and Shirin of Nizami, folio from a Khamsa, 1540–70, Cleveland Museum of Art (125573)
+

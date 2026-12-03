@@ -17,3 +17,22 @@ The heart of the story is not “substitution” itself but how “credit” is 
 The story was told again and again in the West. Montaigne mentions it in his essay on friendship, saying that true friends hold all things in common; Schiller wrote a ballad making the two a model of friendship; modern handbooks of ethics use it to ask whether a friend should stand surety for a friend. The classical texts do not make the two lovers; they use the words “friend,” “fellow student,” and “faith.” Later readers have read the loyalty as same-sex love, and others have insisted it is friendship only. The telling here does not supply a physical relation; it sets out the act of standing surety with one’s life.
 
 The theater of Syracuse still stands, its stone seats facing the sea. From the top row visitors can see the outline of the harbor. The story of Damon and Pythias left no cell and no execution ground; what remains is a Syracusan silver coin with a four-horse chariot, and the stone seats where tyrants and friends were played. The coin cannot prove that the two men existed, and the theater cannot prove how many people watched that day. What can be shown is that the story was told two thousand years ago and has been told ever since.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Cicero, De Officiis III.45, Perseus Digital Library and is checked against Valerius Maximus, Memorable Deeds and Sayings IV.7.ext.1, trans. D. R. Shackleton Bailey (Loeb Classical Library, 2000); David Konstan, Friendship in the Classical World (Cambridge University Press, 1997) for names, dates, and transmission. The primary source anchors the narrative: Cicero, De Officiis III.45, Perseus Digital Library. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Cicero, De Officiis III.45, Perseus Digital Library
+- Valerius Maximus, Memorable Deeds and Sayings IV.7.ext.1, trans. D. R. Shackleton Bailey (Loeb Classical Library, 2000)
+- David Konstan, Friendship in the Classical World (Cambridge University Press, 1997)
+- Cleveland Museum of Art, Tetradrachm of Syracuse (1916.976)
+- Cleveland Museum of Art, Mosaic Glass Inlay with Theatre Mask (2026.16)
+

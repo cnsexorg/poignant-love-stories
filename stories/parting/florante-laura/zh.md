@@ -13,3 +13,20 @@
   作品前面有一篇著名的献词《Kay Selya》，写给“Selya”，据说是 Balagtas 的爱人 María Asunción Rivera。他在诗里说，他把自己的痛苦和爱都放进这本书，希望她读到时能想起他。这段献词让《Florante at Laura》不只是一部政治寓言，也是一封很长、很公开的情书。
   
   今天，这部作品是菲律宾中学的必读书。学生背“Florante at Laura”的句子，像中国学生背唐诗。它被改编成歌剧、电影、漫画。最动人的部分不是战斗，而是森林里的对话：一个基督徒王子和一个穆斯林王子，在各自失去一切之后，发现对方的故事和自己的一样。Balagtas 没有把阿拉丁写成“异教徒”，他把他写成一个人。这个选择，比任何爱情场面都更勇敢。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Francisco Balagtas, Florante at Laura, 1838; critical ed. Bienvenido Lumbera, Ateneo de Manila University Press, 1973 重述，并参照 Bienvenido Lumbera, Tagalog Poetry 1570–1898: Tradition and Influences in Its Development, Ateneo de Manila University Press, 1986、Soledad S. Reyes, “Florante at Laura: The Text and Its Contexts”, Philippine Studies, 1988 核对人物、地名、年代与流传。1838 年初版以 awit 体印行；后世版本众多，部分段落被殖民审查删改。本文依 Lumbera 校勘本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Francisco Balagtas, Florante at Laura, 1838; critical ed. Bienvenido Lumbera, Ateneo de Manila University Press, 1973
+- Bienvenido Lumbera, Tagalog Poetry 1570–1898: Tradition and Influences in Its Development, Ateneo de Manila University Press, 1986
+- Soledad S. Reyes, “Florante at Laura: The Text and Its Contexts”, Philippine Studies, 1988
+

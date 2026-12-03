@@ -15,3 +15,20 @@
   今天的古螺城还有城墙、城门和一口据说是仲始跳下去的井。考古学家在那里找到过青铜箭镞、城壕和宫殿基址。历史学家说，Âu Lạc 与南越的战争大约发生在公元前 3 世纪末，但神弩、龟神和羽毛记号是后来加入的。传说把一个政治失败写成了一个家庭悲剧，让后人记住的不是谁赢了，而是谁被夹在中间。
   
   越南人常用“仲始与媚珠”来形容“引狼入室”或“爱情与忠诚的冲突”。但媚珠值得更公平的读法：她没有选择政治，她被政治选择。她撒羽毛时，想的是让爱人找到自己；她不知道，爱人找到她，意味着父亲死。她的一生只有很短的一段是自己决定的，而那段决定刚好毁了她。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Đại Việt sử ký toàn thư (Complete Annals of Đại Việt), 15th century, Đại Việt section on An Dương Vương 重述，并参照 Lĩnh Nam chích quái (Selected Tales of Lĩnh Nam), 14th–15th century, tale of An Dương Vương、Keith Weller Taylor, The Birth of Vietnam, University of California Press, 1983 核对人物、地名、年代与流传。故事见于《Lĩnh Nam chích quái》与《Đại Việt sử ký toàn thư》；本文区分 14–15 世纪文本的神话叙述与 archaeology 可见的 Cổ Loa 城址。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Đại Việt sử ký toàn thư (Complete Annals of Đại Việt), 15th century, Đại Việt section on An Dương Vương
+- Lĩnh Nam chích quái (Selected Tales of Lĩnh Nam), 14th–15th century, tale of An Dương Vương
+- Keith Weller Taylor, The Birth of Vietnam, University of California Press, 1983
+

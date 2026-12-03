@@ -11,3 +11,26 @@
     在布干达传统里，Nambi and Kintu 常在婚礼上被讲述。它告诉新娘：你从天上下来，带着自己的种子和兄弟；告诉新郎：你要通过测试，但测试不是为了证明你强，是为了证明你愿意为一个人弯腰。金图不是英雄，他是一个会种地的普通人；南比不是奖品，她是那个决定留下来的天女。
     
     今天，这个故事在乌干达的学校和历史书里被当作建国神话。它没有说“爱战胜一切”，它说“爱要带东西下来”：种子、牛、兄弟、死亡。南比没有把天上的一切留下，她把需要的东西装进篮子，带到地上。婚姻不是两个人私奔，是两个世界交换行李。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Nambi and Kintu, Buganda creation story, in John S. Mbiti, African Religions and Philosophy, 1969 重述，并参照 Jan Vansina, Oral Tradition as History, University of Wisconsin Press, 1985、Godfrey Mwakikagile, Uganda: A Nation in Transition, 2010 核对人物、地名、年代与流传。故事以布干达口传与 19–20 世纪记录流传；Nambi 的父亲 Ggulu 在不同版本中是天空之神或国王。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Nambi and Kintu, Buganda creation story, in John S. Mbiti, African Religions and Philosophy, 1969
+- Jan Vansina, Oral Tradition as History, University of Wisconsin Press, 1985
+- Godfrey Mwakikagile, Uganda: A Nation in Transition, 2010
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属非洲档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《万吉鲁》讲村庄干旱，占卜说需要一个小女孩献祭；万吉鲁被放进土里，雨水来了，她的爱人下去找她，把她带回来。《扎扎乌的阿米娜》讲扎扎乌女王阿米娜骑马打仗，扩建城墙，征服周边城邦；她拒绝结婚，说她的丈夫是战争。《穆姆比与吉库尤》讲神 Ngai 把吉库尤带到肯尼亚高地的花园，给他一个妻子穆姆比；他们生了九个女儿，女儿们的后代成了基库尤的九个氏族。《奥雅与尚戈》讲风暴女神奥雅爱上雷神尚戈；一个管闪电，一个管旋风，他们的婚姻像暴风雨，猛烈、短暂、无法分开。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

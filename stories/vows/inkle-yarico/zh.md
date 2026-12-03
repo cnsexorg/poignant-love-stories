@@ -11,3 +11,26 @@
     这个故事的力量在于“市场”这个场景：爱情在森林里可以是真的，到了港口就变成价格。英克尔不是天生的恶人，他是一个商人；当亚里科从“人”变成“商品”，他的道德也换了语言。亚里科掀起衣服的动作，是故事里最狠的一笔：她试图用身体证明关系，但市场只看见商品。
     
     今天，Inkle and Yarico 常被用来讨论殖民、种族与性别。亚里科没有留下自己的话，她的声音是 Richard Steele 代写的。但她的动作留下来了：一个怀孕的女人站在奴隶市场上，揭开衣服，让所有人看见她不是一件货。这个动作比任何爱情誓言都更真实。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Richard Steele, “Inkle and Yarico”, The Spectator, No. 11, 1711 重述，并参照 Frank Felsenstein, English Trader, Indian Maid: Representing Gender, Race, and Slavery in the New World, Johns Hopkins University Press, 1999、Bartolomé de las Casas, Historia de las Indias, 16th century 核对人物、地名、年代与流传。故事最早见于 1711 年《旁观者》，是文学化的“真实故事”；后世版本增加细节，Yarico 的形象随时代变化。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Richard Steele, “Inkle and Yarico”, The Spectator, No. 11, 1711
+- Frank Felsenstein, English Trader, Indian Maid: Representing Gender, Race, and Slavery in the New World, Johns Hopkins University Press, 1999
+- Bartolomé de las Casas, Historia de las Indias, 16th century
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属加勒比档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《埃尔祖莉与奥古》讲爱之女神埃尔祖莉爱上战争之神奥古；一个要拥抱，一个要拔刀，他们的结合像海地的历史：温柔和暴力住在同一间屋子。《瓜尼娜与索托马约尔》讲泰诺公主瓜尼娜爱上西班牙征服者索托马约尔；她的族人起兵，他去迎战，她在两种忠诚之间只能选一个。《拉·迪亚布莱斯》讲一个穿长裙、戴大帽子的美女在夜里引诱男人走进森林；她的裙下只有一只脚，另一只是牛蹄。《阿纳卡奥娜与卡奥纳博》讲泰诺女王阿纳卡奥娜嫁给酋长卡奥纳博；西班牙人抓走丈夫，她在岛上继续抵抗，最后被诱骗、绞死。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

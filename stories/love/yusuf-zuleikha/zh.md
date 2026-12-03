@@ -25,3 +25,21 @@
 在贾米的长篇叙事诗里，阿齐兹死后，祖莱卡守了多年寡，容颜憔悴，独居在旧宅里。优素福登门看她，两人在迟暮之年重新相见；诗里写她旧日的美貌回到身上，眼里又有了光，两人终成眷属。
 
 优素福留下的那件旧衬衫，后来叠在雅各枕畔的匣子里；仓储的粮仓年年开仓，迦南来的邻人领过粮，回去讲起埃及掌事的少年，讲他认得每一张旧日的脸。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Qur'an 12, Surah Yusuf, verses 21–35, 50–57, quran.com 重述，并参照 The Telos, "Yusuf u Zulaykha (یوسف و زلیخا) – Jami"、Religions (MDPI), "The Themes of Love and Beauty in the Sūrat Yūsuf and the Jāmī’s Leylā o Majnūn" 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Qur'an 12, Surah Yusuf, verses 21–35, 50–57, quran.com。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Qur'an 12, Surah Yusuf, verses 21–35, 50–57, quran.com
+- The Telos, "Yusuf u Zulaykha (یوسف و زلیخا) – Jami"
+- Religions (MDPI), "The Themes of Love and Beauty in the Sūrat Yūsuf and the Jāmī’s Leylā o Majnūn"
+- Folio: Khamsa of Nizami (verso) and Haft Awrang of Jami (recto), 1540–70, Shiraz, Cleveland Museum of Art
+

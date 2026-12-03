@@ -21,3 +21,21 @@
 后世的俗称里，这位琥珀公主被叫作乔达·拜；当朝的史书与《阿克巴本纪》多称她玛丽亚姆·乌兹·扎马尼。两个名字指的是同一人，只是“乔达·拜”这个叫法到后来的传奇与戏剧里才流行开来。她在后宫终老，萨利姆继位后尊她为太后。
 
 阿克巴一六〇五年去世，萨利姆接位。宫城后来一度被弃用，红砂岩在北方的日头下晒了几百年。当年联姻时抬进内院的嫁妆、婚仪上的陈设，没有多少原样存下来；西克里的宫室格局还在，廊柱、水池与谒见大殿仍按当年的布置留在原地。宫城废弃后，她的名字仍在地方故事里与西克里连在一起。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Encyclopaedia Britannica, “Akbar” 重述，并参照 Marriage of Pradyumna and Rukmavati, from a Bhagavata Purana, Cleveland Museum of Art (148767)、A King Gives His Daughter in Marriage, from a Tuti-nama, Cleveland Museum of Art (137864) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Encyclopaedia Britannica, “Akbar”。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Encyclopaedia Britannica, “Akbar”
+- Marriage of Pradyumna and Rukmavati, from a Bhagavata Purana, Cleveland Museum of Art (148767)
+- A King Gives His Daughter in Marriage, from a Tuti-nama, Cleveland Museum of Art (137864)
+- Encyclopaedia Britannica, “Jahangir”
+

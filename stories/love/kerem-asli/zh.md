@@ -11,3 +11,26 @@
     这个故事在土耳其、阿塞拜疆和亚美尼亚都有唱本。它的核心不是“障碍”，而是“唱”：凯雷姆每次失去阿斯勒，就把她唱进歌里；歌传得越远，她越安全。但歌不能代替婚姻，最后他还是要用身体去挡火。ashik 传统把诗人写成情人，把情人写成听众，听众越多，失去越公开。
     
     今天，Kerem and Aslı 仍是民歌和电视剧的素材。人们记得那件燃烧的披风，也记得凯雷姆在火里没有停唱。故事没有给爱情一个胜利，它给了一个声音：在火熄灭之后，歌还在。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Kerem and Aslı, Anatolian-Azerbaijani folk romance, in Pertev Naili Boratav, Folk Literature of Turkey 重述，并参照 Ilhan Başgöz, Turkish Folklore and Oral Literature, 1998、E. J. W. Gibb, A History of Ottoman Poetry, 1900 核对人物、地名、年代与流传。故事以安纳托利亚和高加索的 ashik 唱本流传；Kerem 的名字与“火焰”母题在不同版本中解释不同。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Kerem and Aslı, Anatolian-Azerbaijani folk romance, in Pertev Naili Boratav, Folk Literature of Turkey
+- Ilhan Başgöz, Turkish Folklore and Oral Literature, 1998
+- E. J. W. Gibb, A History of Ottoman Poetry, 1900
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属高加索与中亚档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《塔希尔与祖赫雷》讲两个学生在同一间经学院相爱，阶级与家族把他们拆开；塔希尔一路弹琴寻找祖赫雷，最后死在找到她的那一刻。《艾曼与绍尔潘》讲艾曼爱上绍尔潘，绍尔潘却被许配给他的哥哥；兄弟之间的荣誉与嫉妒把三个人推上马背，最后只剩一首哀歌。《阿尔祖与坎贝尔》讲阿尔祖与坎贝尔从小一起长大，家族把坎贝尔流放；他回来时，阿尔祖已经被迫出嫁，两人只隔着一场婚礼的距离。《埃特里亚尼》讲王子阿贝萨洛姆爱上平民女子埃特里，宫廷却把她许给他的谋士；一场狩猎、一座塔和一杯毒酒，把三个人都关进了故事。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

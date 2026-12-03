@@ -13,3 +13,26 @@ The temples of Prambanan stand on the plain of Central Java, not far from Yogyak
   Another reading treats it as a myth of construction: a thousand temples cannot be built in a night without supernatural labour, and the rooster’s crow represents natural time interrupting the time of the project. Javanese agricultural society used roosters to divide night from morning; the princess uses that signal to make the demons misread the hour. Her weapon is not a knife but the ordinary sounds of a village: rice-pounding, burning straw, roosters.
   
   Today Roro Jonggrang is one of Yogyakarta’s most famous legendary figures; ballet, television, and souvenirs all use her. Her story is romanticised and reduced to “princess and prince.” But the statue is still there, and the stone face has no expression. She was not conquered by love. She was frozen by rage. When the sunset hits the Shiva tower, tourists take photographs and guides tell the story, and she continues to stand in the numbering of the thousand temples.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Roro Jonggrang, Javanese oral legend, in Folk Tales from Indonesia, ed. Jan Knappert, 1980 and is checked against UNESCO World Heritage Centre, Prambanan Temple Compounds, no. 642; Roy E. Jordaan, “The Prambanan Temple Complex: A Reappraisal”, Bijdragen tot de Taal-, Land- en Volkenkunde, 1993 for names, dates, and transmission. The story circulated in Javanese oral tradition and later children’s and tourism literature; Prambanan’s inscriptions and archaeology do not contain the full Roro Jonggrang narrative.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Roro Jonggrang, Javanese oral legend, in Folk Tales from Indonesia, ed. Jan Knappert, 1980
+- UNESCO World Heritage Centre, Prambanan Temple Compounds, no. 642
+- Roy E. Jordaan, “The Prambanan Temple Complex: A Reappraisal”, Bijdragen tot de Taal-, Land- en Volkenkunde, 1993
+
+<!-- v1.0-comparative-reading -->
+
+## Comparative reading
+
+Several stories in Southeast Asia share motifs with this one while driving them toward different endings. In Sovann Maccha in the Reamker, Hanuman sees a golden fish in the sea and chases her until he catches her; she becomes a woman, his wife, and a freedom he can never fully possess. In Phra Aphai Mani, Prince Phra Aphai Mani refuses a throne and sails with a flute; captured by a sea ogress, loved by a mermaid and a princess, he finally sees his choices in his sons’ war. In The Princess of Mount Ledang, the Sultan of Malacca wants to marry the princess of Mount Ledang; she names a series of impossible conditions, and halfway there he understands: this is not an invitation but a refusal. In Phadaeng and Nang Ai, the human prince Phadaeng and a naga prince both love Nang Ai; a hunt, a war, and the Mekong turn all three into ghosts in local memory. Set side by side, what matters is not the similarity of plot but the different weight given to “temple” as a motif in different periods, languages, and genres: it can be a crack in the social order, an excuse for war, or the last shape memory can keep.
+

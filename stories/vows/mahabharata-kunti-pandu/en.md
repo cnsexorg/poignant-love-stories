@@ -17,3 +17,20 @@ After a long time in the forest, Pandu spoke to Kunti of continuing the lineage.
 Kunti never spoke of the child carried down the river. That son, taken in a bamboo basket, was raised elsewhere and named Karna; he grew to be a warrior on the side of the Kauravas. The five brothers in the hermitage later met him on the battlefield, and neither side knew the blood between them. At night Kunti sat alone, remembering the sound of the basket entering the water, and the breathing of these small children in her arms. She kept the two matters side by side, and did not mention either when anyone asked.
 
 What became of the basket is not closed in the epic. How many bends of the river it carried past, who first heard the crying child on the bank, the legend tells in different ways. Kunti stayed among the succession of Hastinapura, watching her five sons grow up, carrying the mantra, the curse, and the drifted basket all with her.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows The Mahabharata, Adi Parva, Section CXII (Kunti's childhood, Durvasa's mantra, Karna's birth and the basket), Ganguli translation, ibiblio and is checked against Wisdom Library, The Mahabharata (M. N. Dutt translation), Adi Parva chapter index; Marriage of Pradyumna and Rukmavati, page from a Bhagavata Purana, Cleveland Museum of Art (148767) for names, dates, and transmission. The primary source anchors the narrative: The Mahabharata, Adi Parva, Section CXII (Kunti's childhood, Durvasa's mantra, Karna's birth and the basket), Ganguli translation, ibiblio. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- The Mahabharata, Adi Parva, Section CXII (Kunti's childhood, Durvasa's mantra, Karna's birth and the basket), Ganguli translation, ibiblio
+- Wisdom Library, The Mahabharata (M. N. Dutt translation), Adi Parva chapter index
+- Marriage of Pradyumna and Rukmavati, page from a Bhagavata Purana, Cleveland Museum of Art (148767)
+

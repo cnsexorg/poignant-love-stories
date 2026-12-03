@@ -19,3 +19,20 @@
 故事里的“琴师回来”常被现代儿童版简化成“王子化妆成穷人，公主认出他”。但在原文本里，认出不是靠脸，是靠音乐、戒指和共同经历；贝雷克弹的不是随便一首歌，是把他们的过去唱出来。音乐在这里是身份证，也是契约。谁还记得那场比赛，谁就还有权说“我是我”。
 
 今天，这个故事在土耳其、阿塞拜疆、土库曼斯坦、哈萨克斯坦等地以不同版本流传；2018 年，联合国教科文组织把“德德·科尔库特史诗文化”列入非物质文化遗产。它仍然在婚礼、节庆、课堂和影视里被使用。读它的时候，不妨把“爱情”放回营地：在一个靠誓言、战功和部落联盟维持的世界里，两个人能认出彼此，已经是一种很小的胜利。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 The Book of Dede Korkut, Dresden manuscript (16th century), English translation by Geoffrey Lewis, Penguin Classics, 1974 重述，并参照 UNESCO Intangible Cultural Heritage, "Dede Korkut epic culture"、Encyclopaedia Britannica, "Book of Dede Korkut" 核对人物、地名、年代与流传。口传传统；现存 16 世纪德累斯顿本与梵蒂冈本，共 12 个故事；2018 年 UNESCO 非物质文化遗产。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- The Book of Dede Korkut, Dresden manuscript (16th century), English translation by Geoffrey Lewis, Penguin Classics, 1974
+- UNESCO Intangible Cultural Heritage, "Dede Korkut epic culture"
+- Encyclopaedia Britannica, "Book of Dede Korkut"
+

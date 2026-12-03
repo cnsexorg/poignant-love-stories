@@ -13,3 +13,21 @@
   今天读她的情诗，最动人的不是“她爱了谁”，而是她怎样在不能明说的环境里，把爱写成一种认识论：爱一个人，和爱知识、爱上帝，使用同一套语言；而渴望理解一个不可理解的对象，本身就是人的处境。她写夜、写影子、写追逐，写的其实是一个被关在房间里的女人，如何用句子把墙推开。
   
   她的修女院房间现在还在墨西哥城。游客进去，会看见一张桌子、一把椅子、一扇窗。窗外是教堂的钟楼。她当年就在那里写：“我不想要安静，我只想要一个可以思考的地方。”她得到了，又失去了。她的诗没有替她保住那个地方，但保住了那个声音。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Sor Juana Inés de la Cruz, Poems, Protest, and a Dream, tr. Margaret Sayers Peden, Penguin Classics, 1997 重述，并参照 Octavio Paz, Sor Juana: Or, the Traps of Faith, tr. Margaret Sayers Peden, Harvard University Press, 1988、Electa Arenal and Amanda Powell (eds.), The Answer / La Respuesta, Feminist Press, 1994 核对人物、地名、年代与流传。索尔·胡安娜生前刊行的作品包括《Inundación castálida》（1689）等；《答复》写于 1691 年，以抄本与刊本流传。本文依 Peden 译本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Sor Juana Inés de la Cruz, Poems, Protest, and a Dream, tr. Margaret Sayers Peden, Penguin Classics, 1997
+- Octavio Paz, Sor Juana: Or, the Traps of Faith, tr. Margaret Sayers Peden, Harvard University Press, 1988
+- Electa Arenal and Amanda Powell (eds.), The Answer / La Respuesta, Feminist Press, 1994
+- Biblioteca Virtual Miguel de Cervantes, Sor Juana Inés de la Cruz, obras digitales
+

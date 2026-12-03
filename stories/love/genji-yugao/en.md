@@ -21,3 +21,22 @@ The funeral was arranged quietly by Koremitsu. The pyre smoke rose into the sky 
 After she was buried, Genji fell ill with grief and kept to his bed for twenty days. While he was ill, Ukon told him in detail where she had come from, and of the daughter she had borne To-no-Chujo; only then did he understand whom he had met in that humble lodging. Later Ukon was placed in his Nijō residence; what became of the three-year-old daughter, the tale does not write further.
 
 Yugao is the evening-face flower. She left no real name in this tale, and the book calls her by the flower instead. The flower opens at dusk and closes before night deepens; the days he had with her were just as short. How many times that clump of white blossoms by the fence opened and faded afterward, and in whose hands the inscribed fan ended up, the tale does not say again.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Murasaki Shikibu, The Tale of Genji, 'Yugao' chapter, summary and embedded funeral waka (Helen McCullough translation), Willamette University and is checked against Columbia University, Asia for Educators: The Tale of Genji, Plot Outline and Analysis of 'Yûgao'; Scenes from the Tale of Genji, six-panel folding screen, Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Murasaki Shikibu, The Tale of Genji, 'Yugao' chapter, summary and embedded funeral waka (Helen McCullough translation), Willamette University. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Murasaki Shikibu, The Tale of Genji, 'Yugao' chapter, summary and embedded funeral waka (Helen McCullough translation), Willamette University
+- Columbia University, Asia for Educators: The Tale of Genji, Plot Outline and Analysis of 'Yûgao'
+- Scenes from the Tale of Genji, six-panel folding screen, Cleveland Museum of Art
+- Album of Illustrations for the Tale of Genji, 1600s, Cleveland Museum of Art
+- Letter Box, 1700s, Cleveland Museum of Art
+

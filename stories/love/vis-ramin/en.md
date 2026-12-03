@@ -21,3 +21,21 @@ For about eight years this went on. Ramin once tried to break away and married a
 Mobad rode out to meet them. Before the armies joined battle, he was gored by a wild boar in the forest and died before the ranks met. When the word reached the camp, Ramin took his brother's throne, and Vis became his queen. They ruled Iran for eighty-one years, had two sons, and left the land at peace, its markets busy, no strongman stopping the caravans along the road.
 
 The bunch of violets Ramin had taken that day was later kept in a chest in the royal treasury. The dried flower had lost its color, yet the stem still lay between two pages of the book. Each spring the palace maids took the chest out to air it. Wind came through the window crack, the book opened to the page where the flower was pressed, and no one spoke first.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Fakhr al-Dīn Asʿad Gorgānī, Vīs o Rāmīn, Persian full text, Ganjur (ganjoor.net) and is checked against J. T. P. de Bruijn, "Vīs and Rāmīn: an anomaly among Iranian courtly romances", Journal of the Royal Asiatic Society, Cambridge Core; Fragment of Silk Taffeta with "Rose and Nightingale" Motif, Safavid Iran, Cleveland Museum of Art (1943.91) for names, dates, and transmission. The primary source anchors the narrative: Fakhr al-Dīn Asʿad Gorgānī, Vīs o Rāmīn, Persian full text, Ganjur (ganjoor.net). See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Fakhr al-Dīn Asʿad Gorgānī, Vīs o Rāmīn, Persian full text, Ganjur (ganjoor.net)
+- J. T. P. de Bruijn, "Vīs and Rāmīn: an anomaly among Iranian courtly romances", Journal of the Royal Asiatic Society, Cambridge Core
+- Fragment of Silk Taffeta with "Rose and Nightingale" Motif, Safavid Iran, Cleveland Museum of Art (1943.91)
+- Luster Dish with Seated Prince, 1170–1220, Kashan, Seljuq Iran, Cleveland Museum of Art (1951.289)
+

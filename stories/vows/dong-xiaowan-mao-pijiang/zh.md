@@ -9,3 +9,26 @@
     这个故事在明末清初的“名妓嫁名士”故事里不算最浪漫，却是最具体。它没有“私奔”“殉情”，只有柴米油盐、逃难、生病。董小宛不是“红颜薄命”的符号，她是一个会做饭、会算账、会照顾人的女人。她在战乱里撑起一个家，最后被这个家累死。
     
     今天，如皋的冒辟疆故居还有董小宛的遗迹，南京的秦淮河还有她的传说。故事里的爱情不是“一见钟情”，是“一起过日子”。她嫁给他是为了离开妓院，但离开妓院不等于轻松；她换了一个地方，继续伺候人。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Mao Pijiang, Yingmei’an Yiyu (Recollections from the Shadow-Plum Studio), 17th century 重述，并参照 Dorothy Ko, Teachers of the Inner Chambers: Women and Culture in Seventeenth-Century China, Stanford University Press, 1994、Jonathan Spence, Return to Dragon Mountain, Viking, 2007 核对人物、地名、年代与流传。故事主要来自冒辟疆《影梅庵忆语》，是男性视角的悼亡回忆；董小宛的形象与事迹需与同时代笔记互证。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Mao Pijiang, Yingmei’an Yiyu (Recollections from the Shadow-Plum Studio), 17th century
+- Dorothy Ko, Teachers of the Inner Chambers: Women and Culture in Seventeenth-Century China, Stanford University Press, 1994
+- Jonathan Spence, Return to Dragon Mountain, Viking, 2007
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属中国档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《陈圆圆与吴三桂》讲陈圆圆是苏州名妓，被送入北京，又被李自成的部下掠走；吴三桂在山海关听说后，引清兵入关，改写了中国历史。《武则天与唐高宗》讲武则天从太宗的才人变成高宗的皇后，再与他并称“二圣”；高宗死后，她废了自己的儿子，自己做了皇帝。《甄宓与曹植》讲甄宓先嫁袁熙，后被曹丕纳为妻；传说曹植爱她，写下《洛神赋》；她后来被赐死，赋里的女神成了她的影子。《浮生六记》从另一条路径处理同一母题。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

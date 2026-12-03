@@ -13,3 +13,20 @@
   这个故事最容易被读成“处女受孕”的神话母题，但基切文本的重点不在“贞洁”，而在“连接”。Xquic 是冥界领主的女儿，却选择走到树下；她被判死，却用语言和猫头鹰谈判；她被婆婆怀疑，却用一株玉米证明自己。她的身体是通道：死者通过她进入未来，未来通过她打败死亡。
   
   今天在危地马拉的高地，玉米仍是生活的中心。Xquic 从一株玉米里变出一筐玉米的细节，比任何神学解释都更接地气：一个被死亡包围的女人，用最普通的粮食证明自己属于生者。她不是被动怀孕的容器，她是那个在葫芦树下伸出手、在猫头鹰面前开口、在婆婆的田里找到玉米的人。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Popol Vuh, tr. Dennis Tedlock, Simon & Schuster, 1985; revised ed. 1996 重述，并参照 Allen J. Christenson (tr.), Popol Vuh: The Sacred Book of the Maya, University of Oklahoma Press, 2003、Robert M. Carmack, The Quiché Mayas of Utatlán: The Evolution of a Highland Guatemala Kingdom, University of Oklahoma Press, 1981 核对人物、地名、年代与流传。《Popol Vuh》原以基切语字母文本记录于 16 世纪，18 世纪初被 Ximénez 抄录；原始插图本已失传。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Popol Vuh, tr. Dennis Tedlock, Simon & Schuster, 1985; revised ed. 1996
+- Allen J. Christenson (tr.), Popol Vuh: The Sacred Book of the Maya, University of Oklahoma Press, 2003
+- Robert M. Carmack, The Quiché Mayas of Utatlán: The Evolution of a Highland Guatemala Kingdom, University of Oklahoma Press, 1981
+

@@ -17,3 +17,22 @@
 归途风浪绕了远路，船只被风吹离航线，两人辗转多年才靠岸，沿途在海岛与城邦间停留。回到斯巴达，墨涅拉俄斯继续执掌国中事务，海伦仍为王后，宫中侍从按旧日礼节伺候两人起居。带回的礼物分赠亲友，旧臣重新归附；王宫中的陈设照旧，只是多年离乱之后，许多器皿已经换过。宫中的狗认得旧人，见了归来的主人摇尾相迎。
 
 此后每年婚礼纪念日，墨涅拉俄斯都闭门谢客，只与近侍在祭坛边坐一坐；他命人取出当年传过的那只金杯，在祭坛前斟一轮酒，先奠给神，再分给随侍的人。杯沿磨得发亮，杯壁上的彩绘褪了一层；他记得起誓那天谁站在左边、谁站在右边，也记得誓言出口时祭坛上的烟往哪一边斜。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Apollodorus, The Library, Book 3, tr. Sir James George Frazer, Theoi Classical Texts Library 重述，并参照 Encyclopaedia Britannica, 'Helen of Troy'、Box Mirror with Head of Athena (disk), 330–270 BCE, bronze partially gilt, Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Apollodorus, The Library, Book 3, tr. Sir James George Frazer, Theoi Classical Texts Library。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Apollodorus, The Library, Book 3, tr. Sir James George Frazer, Theoi Classical Texts Library
+- Encyclopaedia Britannica, 'Helen of Troy'
+- Box Mirror with Head of Athena (disk), 330–270 BCE, bronze partially gilt, Cleveland Museum of Art
+- Box Mirror with Head of Athena (lid), 330–270 BCE, bronze partially gilt, Cleveland Museum of Art
+- Dancing Eros, 300–200 BCE, terracotta, Cleveland Museum of Art
+

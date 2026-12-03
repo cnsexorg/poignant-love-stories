@@ -21,3 +21,21 @@ The two met in the middle of the arch. He looked as he had when he left; so did 
 In the camp beyond the arch, the people who had arrived first had already lit their fires. The glow could be seen across the road, a warm patch. The boots stayed in the living camp, set beside the sleeping place he had once used, the leather slowly hardening.
 
 On the grassland, whenever a rainbow appears after the rain, elders point it out to the children: when the arch goes up, that is people on the road meeting. No one has measured how long the arch runs, and no one says what became of those on it afterward.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Cheyenne afterlife tradition, spirit journey along the Milky Way to the ancestors' camp, World History Encyclopedia and is checked against Land of the Grandparents: Pathway of the Dead, North American tribal afterlife records; View of Schroon Mountain After a Storm, The Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Cheyenne afterlife tradition, spirit journey along the Milky Way to the ancestors' camp, World History Encyclopedia. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Cheyenne afterlife tradition, spirit journey along the Milky Way to the ancestors' camp, World History Encyclopedia
+- Land of the Grandparents: Pathway of the Dead, North American tribal afterlife records
+- View of Schroon Mountain After a Storm, The Cleveland Museum of Art
+- Water Jar (Olla) with Rainbird, The Cleveland Museum of Art
+

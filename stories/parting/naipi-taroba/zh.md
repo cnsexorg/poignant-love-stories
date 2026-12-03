@@ -11,3 +11,26 @@
     今天，伊瓜苏瀑布是世界遗产，每天有成千上万的游客。奈皮和塔罗巴的名字被用在观景台、酒店和纪念品上。故事里的两个人没有团圆，但他们的“分离”成了风景：水越大，彩虹越清楚；游客越鼓掌，蛇神越安静。
     
     这个故事提醒人们：自然景观需要解释，人就把爱情放进去。瀑布不是他们造的，但他们的故事让瀑布有了脸。奈皮不是“祭品”，她选择逃跑；塔罗巴不是“英雄”，他没能救她。两个人只是不想被安排，结果被水安排了。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Naipi and Tarobá, Guarani legend of Iguazu Falls, in oral tradition and Brazilian/Argentine collections 重述，并参照 Egon Schaden, Aspects fundamentais da cultura guarani, 1962、Pierre Clastres, Society Against the State, 1974 核对人物、地名、年代与流传。故事以瓜拉尼口传与 20 世纪旅游文学流传；Naipi 与 Tarobá 的名字和细节在不同版本中有差异。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Naipi and Tarobá, Guarani legend of Iguazu Falls, in oral tradition and Brazilian/Argentine collections
+- Egon Schaden, Aspects fundamentais da cultura guarani, 1962
+- Pierre Clastres, Society Against the State, 1974
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属美洲档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《血姑娘与英雄双生子》讲冥界领主的女儿血姑娘在葫芦树下遇见一颗头骨，因此怀孕，被父亲判处献祭；她靠说话活下来，生下后来打败冥界的双生子。《嫁给月亮的女孩》讲阿科马女孩爱上月亮，跟他住到天上；她得到一切，却开始想家，最后回到地面，月亮每晚来看她。《波波卡特佩特与伊斯特西瓦特尔》讲战士波波卡特佩特出征前答应回来娶伊斯特西瓦特尔；她以为他战死，绝食而死；他回来抱着她的身体走进雪山，两座火山从此相对。《伊希切尔与伊察姆纳》讲月亮女神伊希切尔与太阳神伊察姆纳是夫妻，也是同事；她管医药、织布和生育，他管文字、时间和雨，两个人在天上各忙各的。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

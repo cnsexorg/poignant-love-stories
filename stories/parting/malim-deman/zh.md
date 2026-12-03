@@ -13,3 +13,20 @@
   这个故事在米南加保和马来世界流传很广。它常被当作“赌博毁掉家庭”的道德故事，也被当作“天女下凡”的童话。但它的核心是婚姻里的条件：天女不是奖品，她有条件；马林·德曼不是被魔法打败，他是被自己的坏习惯打败。她离开，不是因为她不爱他，而是因为他先违背了约定。
   
   今天在苏门答腊，米南加保人仍然讲这个故事。母系社会里，女人的地位和财产继承是核心；天女带走“运气”，可以被读成对男人不负责任的警告。但天女本人没有太多台词，她更像一个测试：你得到一样不属于你的东西，能不能配得上它？马林·德曼没有通过。故事没有给他一个轻松的团圆，因为团圆需要他先变成一个守信的人。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Hikayat Malim Deman, ed. R. O. Winstedt, Journal of the Malayan Branch of the Royal Asiatic Society, 1920s; Malay text and summary 重述，并参照 Vladimir Braginsky, The Heritage of Traditional Malay Literature: A Historical Survey of Genres, Writings and Literary Views, KITLV Press, 2004、Taufik Abdullah, “Minangkabau: A Preliminary Sketch”, Indonesia, 1966 核对人物、地名、年代与流传。故事以米南加保口传与马来语写本流传；Winstedt 的 1920 年代整理本是常见文本，但不是唯一版本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Hikayat Malim Deman, ed. R. O. Winstedt, Journal of the Malayan Branch of the Royal Asiatic Society, 1920s; Malay text and summary
+- Vladimir Braginsky, The Heritage of Traditional Malay Literature: A Historical Survey of Genres, Writings and Literary Views, KITLV Press, 2004
+- Taufik Abdullah, “Minangkabau: A Preliminary Sketch”, Indonesia, 1966
+

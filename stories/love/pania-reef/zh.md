@@ -11,3 +11,26 @@
     今天，纳皮尔海边有一座帕尼亚的雕像，青铜的少女站在礁石上，面向大海。游客拍照，当地人讲她的故事。她不是“海妖”，也不是“忠贞的妻子”；她是一个有自己领土的人，答应了一个条件，条件被打破，她就回去。爱情没有让她放弃来处，来处也没有让她放弃爱情；她只是不能两者都要。
     
     这个故事常被读成“不要试探”，但它也可以读成“不要要求一个人放弃她的世界”。Karitoki 想把她变成岸上的人，帕尼亚想保留海里的自己。他们本可以找到办法，但他先破坏了约定。她走的时候没有恨，只有一种安静的决断：你问了，我就走。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Pania of the Reef, Māori tradition, in James Cowan, Fairy Folk Tales of the Maori, 1925 重述，并参照 Margaret Orbell, The Illustrated Encyclopedia of Māori Myth and Legend, 1995、Te Ara: The Encyclopedia of New Zealand, “Pania of the Reef” 核对人物、地名、年代与流传。故事以纳皮尔地区毛利口传与 19–20 世纪记录流传；Pania 的身份是海精灵，不是历史人物。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Pania of the Reef, Māori tradition, in James Cowan, Fairy Folk Tales of the Maori, 1925
+- Margaret Orbell, The Illustrated Encyclopedia of Māori Myth and Legend, 1995
+- Te Ara: The Encyclopedia of New Zealand, “Pania of the Reef”
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属太平洋档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《佩莱与希伊阿卡》讲火山女神佩莱派妹妹希伊阿卡去接一个男人；妹妹在路上爱上他，姐姐在火山口等她回来，嫉妒把三个人都烧成了传说。《佩莱与卡马普阿阿》讲猪神卡马普阿阿爱上火山女神佩莱；雨水和岩浆无法住在同一张床上，他们试过，最后把岛分成两半。《西娜与鳗鱼》讲一条鳗鱼爱上萨摩亚女孩西娜，追着她从河边到海边；它被杀后，头埋进土里，长出了第一棵椰子树。《毛伊与罗赫》讲毛伊娶了罗赫，却因为害怕死亡，试图从她身上偷走永生的秘密；罗赫回到月亮，留下他一个人在夜里。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

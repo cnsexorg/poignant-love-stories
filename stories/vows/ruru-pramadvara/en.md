@@ -21,3 +21,21 @@ She opened her eyes in the grass, her breath returned, and she was the same pers
 After that, Ruru hated snakes. Walking the forest, he would raise his staff and strike at any he met, venomous or not. The people of the wood knew this fierceness and drove their livestock aside when they saw him coming. One day he spotted what he took for a snake on a rock and lifted his staff to kill it. The creature spoke and asked why he struck down every snake he saw. It was no snake at all, but a lizard. Ruru heard its account and lowered his staff.
 
 He would say afterward that snakes were the reason he had once lost his wife; but before he raised the staff, he always looked closely to see what kind of creature lay coiled on the stone.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows The Mahabharata, Adi Parva, Pauloma Parva (Ruru and Pramadvara) and is checked against Vyasa Mahabharata, Pauloma Parva summary; Krishna Quells the Serpent Kaliya, from a Bhagavata Purana, The Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: The Mahabharata, Adi Parva, Pauloma Parva (Ruru and Pramadvara). See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- The Mahabharata, Adi Parva, Pauloma Parva (Ruru and Pramadvara)
+- Vyasa Mahabharata, Pauloma Parva summary
+- Krishna Quells the Serpent Kaliya, from a Bhagavata Purana, The Cleveland Museum of Art
+- Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja, The Metropolitan Museum of Art
+

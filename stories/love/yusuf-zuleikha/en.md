@@ -23,3 +23,21 @@ His prison work was grinding grain and carrying water. At night he huddled in th
 In Jami's long narrative poem, after al-Aziz died, Zulaykha remained a widow for many years, her beauty worn thin, living alone in the old house. Yusuf came to visit her, and the two met again in their later years. The poem writes that her old beauty returned to her, light coming back into her eyes, and the two were joined at last.
 
 The old shirt Yusuf had left behind was later folded into the chest beside Jacob's pillow. Year after year the granaries opened, and neighbors coming from Canaan took their grain back home, telling of the young man who governed in Egypt and recognized every old face.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Qur'an 12, Surah Yusuf, verses 21–35, 50–57, quran.com and is checked against The Telos, "Yusuf u Zulaykha (یوسف و زلیخا) – Jami"; Religions (MDPI), "The Themes of Love and Beauty in the Sūrat Yūsuf and the Jāmī’s Leylā o Majnūn" for names, dates, and transmission. The primary source anchors the narrative: Qur'an 12, Surah Yusuf, verses 21–35, 50–57, quran.com. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Qur'an 12, Surah Yusuf, verses 21–35, 50–57, quran.com
+- The Telos, "Yusuf u Zulaykha (یوسف و زلیخا) – Jami"
+- Religions (MDPI), "The Themes of Love and Beauty in the Sūrat Yūsuf and the Jāmī’s Leylā o Majnūn"
+- Folio: Khamsa of Nizami (verso) and Haft Awrang of Jami (recto), 1540–70, Shiraz, Cleveland Museum of Art
+

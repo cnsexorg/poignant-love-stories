@@ -37,3 +37,21 @@
 这只怀表在柜里摆了许多年。锈住的表针没有再动过，金壳上的麻点没有磨去；表壳里的锈没有清掉，留在原物上。三点零七分这个时辰，隔着玻璃仍看得清。
 
 登记册上的名字与年龄留在条目里。怀表本身不说话，只把三点零七分压在绒垫上，等来看的人自己读这段夜里的事。表链散在垫边，链环一节扣一节，没有锈断。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Royal Museums Greenwich, "The Titanic in our collection" (Robert Douglas Norman's pocket watch) 重述，并参照 National Maritime Museum, Titanic watch object record (shipwreck_objects3_titanic_watch.pdf)、Smithsonian Magazine, "Why the Titanic Still Fascinates Us" 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Royal Museums Greenwich, "The Titanic in our collection" (Robert Douglas Norman's pocket watch)。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Royal Museums Greenwich, "The Titanic in our collection" (Robert Douglas Norman's pocket watch)
+- National Maritime Museum, Titanic watch object record (shipwreck_objects3_titanic_watch.pdf)
+- Smithsonian Magazine, "Why the Titanic Still Fascinates Us"
+- Ship-Building, Gloucester Harbor, 1857–59, Cleveland Museum of Art (121461)
+

@@ -11,3 +11,26 @@
     这个故事在阿拔斯王朝里是“权力夫妻”的样本。他们不是“爱情传奇”，是“政治合作”：她需要他的地位，他需要她的家族和钱。两个人一起把巴格达变成世界之城，也一起埋下内战的种子。
     
     今天，祖拜达之路的遗迹在伊拉克、沙特还能找到；巴格达的祖拜达医院以她命名。故事里的爱情不是“甜”，是“重”：她修的路、挖的井、生的儿子，都比爱情重。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Al-Tabari, History of the Prophets and Kings, 9th–10th century, and the Arabian Nights tales of Harun 重述，并参照 Hugh Kennedy, When Baghdad Ruled the Muslim World, Da Capo Press, 2005、Nabia Abbott, Two Queens of Baghdad, University of Chicago Press, 1946 核对人物、地名、年代与流传。哈伦与祖拜达的婚姻见于塔巴里史书与《一千零一夜》故事；史书强调政治与继承，故事集强调宫廷生活与旅行。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Al-Tabari, History of the Prophets and Kings, 9th–10th century, and the Arabian Nights tales of Harun
+- Hugh Kennedy, When Baghdad Ruled the Muslim World, Da Capo Press, 2005
+- Nabia Abbott, Two Queens of Baghdad, University of Chicago Press, 1946
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属中东与波斯档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《伊本·宰敦与瓦拉达》讲科尔多瓦诗人伊本·宰敦与公主瓦拉达相爱，写诗、写信、互相赞美；分手后，两个人用诗互相攻击，成了安达卢斯最著名的文学官司。《许蕾姆与苏莱曼》讲乌克兰女孩被卖进奥斯曼后宫，成为苏莱曼的宠妃，后来正式结婚；她不再只是“妃子”，而是苏丹的政治伙伴。《萨菲耶与穆拉德三世》讲阿尔巴尼亚女孩萨菲耶被卖进奥斯曼后宫，成为穆拉德三世的宠妃；她跟婆婆努尔巴努争权，最后被儿子软禁。《鲁米与沙姆斯》讲苏菲诗人鲁米遇见流浪苦行僧沙姆斯，两个人形影不离；沙姆斯失踪后，鲁米把思念写成诗，旋转成了梅夫拉维教团的起点。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

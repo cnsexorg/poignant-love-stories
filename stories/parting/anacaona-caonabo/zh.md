@@ -11,3 +11,26 @@
     这个故事不是爱情故事，虽然它从婚姻开始。阿纳卡奥娜和卡奥纳博的关系是政治联盟：两个领地通过婚姻合并，共同面对入侵。丈夫死后，她继承了抵抗，而不是继承财产。她的死不是“为爱殉情”，是殖民战争里的处决。
     
     今天，Anacaona 的名字出现在海地的学校、歌曲和多米尼加的文学作品里。她提醒人们：加勒比的历史不是从“被发现”开始的，是从有人已经住在这里、并且选择抵抗开始的。她的诗没有留下来，她的舞也没有；留下来的，是西班牙人写的“她悔改了”，和加勒比人说的“她没有”。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Anacaona and Caonabo, in Bartolomé de las Casas, Historia de las Indias, 16th century 重述，并参照 Ramón Pané, Relación acerca de las antigüedades de los indios, 1498、Ida Altman, Life and Society in the Early Spanish Caribbean, University of Virginia Press, 2021 核对人物、地名、年代与流传。故事主要见于西班牙殖民者与传教士的记载，泰诺人自己的文字记录没有留存；Anacaona 的形象因此带有殖民叙述的过滤。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Anacaona and Caonabo, in Bartolomé de las Casas, Historia de las Indias, 16th century
+- Ramón Pané, Relación acerca de las antigüedades de los indios, 1498
+- Ida Altman, Life and Society in the Early Spanish Caribbean, University of Virginia Press, 2021
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属加勒比档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《瓜尼娜与索托马约尔》讲泰诺公主瓜尼娜爱上西班牙征服者索托马约尔；她的族人起兵，他去迎战，她在两种忠诚之间只能选一个。《拉·迪亚布莱斯》讲一个穿长裙、戴大帽子的美女在夜里引诱男人走进森林；她的裙下只有一只脚，另一只是牛蹄。《英克尔与亚里科》讲英国商人英克尔在美洲被俘，印第安女子亚里科救了他；他答应带她回英国，却把她卖到巴巴多斯的奴隶市场。《埃尔祖莉与奥古》讲爱之女神埃尔祖莉爱上战争之神奥古；一个要拥抱，一个要拔刀，他们的结合像海地的历史：温柔和暴力住在同一间屋子。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

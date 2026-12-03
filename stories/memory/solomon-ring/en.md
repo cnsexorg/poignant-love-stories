@@ -29,3 +29,21 @@ What became of the ring itself afterward, the legend leaves undecided. No one sa
 What survived was the seal: the six-pointed device carved on door leaves, tombstones, and amulets, copied over and over by craftsmen. The engraving on the gold face was traced onto bronze, iron, and stone, large and small in size, yet the seal form remained the same one mark.
 
 Whoever pressed that mark took up the ring's old work — sealing, commanding, bearing witness. Door leaves closed, tombstones were set up, amulets were tied around children's necks, and the seal mark stayed in each place.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows 1 Kings, King James Version, Wikisource and is checked against Babylonian Talmud, Gittin 68a, Sefaria; Encyclopaedia Britannica, Solomon for names, dates, and transmission. The primary source anchors the narrative: 1 Kings, King James Version, Wikisource. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- 1 Kings, King James Version, Wikisource
+- Babylonian Talmud, Gittin 68a, Sefaria
+- Encyclopaedia Britannica, Solomon
+- Finger Ring with Figure of Frog, 1353–1337 BCE, Cleveland Museum of Art (97012)
+

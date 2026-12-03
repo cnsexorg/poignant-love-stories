@@ -25,3 +25,21 @@ The thread is the object left by this account. Inside the Labyrinth it led him o
 The outline of this episode comes from the Roman poet Catullus, poem sixty-four, and Book VIII of Ovid's Metamorphoses. The tribute, the Labyrinth, the thread ball, the killing, and the way out follow Ovid's book; the abandonment on the shore and the waking lament follow Catullus. The meaning of the poem's dialogue is relayed in outline here.
 
 Naxos remains an island in the Aegean today, its beach meeting the open swell. Visitors on the shore can make out the mountains and the coastline. The Labyrinth survives only in images and writing; the thread-ball image has since been used for occasions of losing one's way and finding it again.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Catullus, Carmen 64 (Peleus and Thetis; Ariadne on Naxos), Perseus Digital Library and is checked against Ovid, Metamorphoses Book VIII, MIT Classics; Cleveland Museum of Art, Piping and Dancing Satyr (124395) for names, dates, and transmission. The primary source anchors the narrative: Catullus, Carmen 64 (Peleus and Thetis; Ariadne on Naxos), Perseus Digital Library. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Catullus, Carmen 64 (Peleus and Thetis; Ariadne on Naxos), Perseus Digital Library
+- Ovid, Metamorphoses Book VIII, MIT Classics
+- Cleveland Museum of Art, Piping and Dancing Satyr (124395)
+- Cleveland Museum of Art, Stemless Kylix (149013)
+

@@ -11,3 +11,26 @@
     这个故事在文学史上比在历史上重要。它给中国文学贡献了“洛神”这个形象：一个在水上走、看得见摸不着的女人。曹植写的不是爱情，是“不可能”：他是臣，她是嫂，他是诗人，她是皇后。所有的距离都写在赋里。
     
     今天，《洛神赋》被画成《洛神赋图》，顾恺之的摹本还在故宫和辽博。甄宓的名字出现在电视剧、小说和游戏里，多半是“三角恋”的角色。历史上的她可能没有爱过曹植，但文学需要她爱；没有这段“不可能”，《洛神赋》就只是一篇漂亮的赋。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Chen Shou, Sanguozhi, “Biography of Empress Zhen”, 3rd century 重述，并参照 Cao Zhi, “Luo Shen Fu” (Rhapsody on the Goddess of the Luo), 3rd century、Rafe de Crespigny, A Biographical Dictionary of Later Han to the Three Kingdoms, Brill, 2007 核对人物、地名、年代与流传。甄宓与曹植的“恋情”主要来自后世传说与《洛神赋》的附会；正史只记甄氏为曹丕之妻，赋的写作对象并无定论。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Chen Shou, Sanguozhi, “Biography of Empress Zhen”, 3rd century
+- Cao Zhi, “Luo Shen Fu” (Rhapsody on the Goddess of the Luo), 3rd century
+- Rafe de Crespigny, A Biographical Dictionary of Later Han to the Three Kingdoms, Brill, 2007
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属中国档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《陈圆圆与吴三桂》讲陈圆圆是苏州名妓，被送入北京，又被李自成的部下掠走；吴三桂在山海关听说后，引清兵入关，改写了中国历史。《苏小小与阮郁》讲南齐钱塘名妓苏小小在西湖边遇见阮郁，两人相爱；阮郁被父亲叫回建康，再也没有回来，她等了一生，死后葬在西湖。《对歌的第七天》从另一条路径处理同一母题。《西洲曲》从另一条路径处理同一母题。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

@@ -11,3 +11,26 @@
     这个故事在《一千零一夜》里属于“神奇爱情”类型：梦、精灵、画像、海难、女扮男装。它的核心不是“命运”，是“寻找”：两个人都没有等着对方来，他们各自出发，各自遇险，最后在一个谁也没想到的地方相遇。巴杜拉当国王的那段，是故事里最有趣的部分：她必须用男人的声音说话，用男人的方式判案，同时保留女人的记忆。
     
     今天，Camaralzaman and Badoura 常被改编成儿童剧和动画。它提醒人们：爱情故事里的“第一眼”不一定发生在现实里，也可能发生在梦里；但梦只是开始，真正的考验是醒来之后，你愿不愿意走那么远的路去找那张脸。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 “Camaralzaman and Badoura”, The Arabian Nights, tr. Husain Haddawy, W. W. Norton, 1990 重述，并参照 Robert Irwin, The Arabian Nights: A Companion, Penguin, 1994、Muhsin J. al-Musawi, The Islamic Context of The Thousand and One Nights, Columbia University Press, 2009 核对人物、地名、年代与流传。故事见于《一千零一夜》的多个抄本与布拉克/加尔各答印本，篇幅与插曲不同；本文依 Haddawy 的选译本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- “Camaralzaman and Badoura”, The Arabian Nights, tr. Husain Haddawy, W. W. Norton, 1990
+- Robert Irwin, The Arabian Nights: A Companion, Penguin, 1994
+- Muhsin J. al-Musawi, The Islamic Context of The Thousand and One Nights, Columbia University Press, 2009
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属中东与波斯档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《比詹与玛尼杰》讲波斯英雄比詹误入敌国花园，爱上公主玛尼杰；他被扔进井里，公主每天给他送饭，直到伊朗军队来救。《巴赫拉姆·古尔与七位公主》讲萨珊国王巴赫拉姆建了七座彩色的穹顶，每个穹顶住一位来自不同地方的公主；他每晚去一座，听一个故事，七天一轮。《伊本·宰敦与瓦拉达》讲科尔多瓦诗人伊本·宰敦与公主瓦拉达相爱，写诗、写信、互相赞美；分手后，两个人用诗互相攻击，成了安达卢斯最著名的文学官司。《苏赫拉布与塔赫米娜》讲塔赫米娜在夜里向罗斯塔姆求婚，条件是若怀孕，孩子归她；她生下苏赫拉布，儿子长大后与父亲在战场上相遇，谁也不知道对方是谁。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

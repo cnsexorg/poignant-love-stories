@@ -37,3 +37,21 @@ The gallery light is kept dim, the velvet pads all dark brown; beside each case 
 The watch has rested in the case for many years. The rusted hands have not moved again, the pits in the gold case have not been polished away; the hour three-seven is still legible through the glass.
 
 The name and age in the register stay beside the entry. The watch itself does not speak; it holds three-seven on the velvet pad, leaving the night to be read by whoever comes to look.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Royal Museums Greenwich, "The Titanic in our collection" (Robert Douglas Norman's pocket watch) and is checked against National Maritime Museum, Titanic watch object record (shipwreck_objects3_titanic_watch.pdf); Smithsonian Magazine, "Why the Titanic Still Fascinates Us" for names, dates, and transmission. The primary source anchors the narrative: Royal Museums Greenwich, "The Titanic in our collection" (Robert Douglas Norman's pocket watch). See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Royal Museums Greenwich, "The Titanic in our collection" (Robert Douglas Norman's pocket watch)
+- National Maritime Museum, Titanic watch object record (shipwreck_objects3_titanic_watch.pdf)
+- Smithsonian Magazine, "Why the Titanic Still Fascinates Us"
+- Ship-Building, Gloucester Harbor, 1857–59, Cleveland Museum of Art (121461)
+

@@ -19,3 +19,20 @@ On market day, women from the lower village hear the priest at the ghat, then te
 Above and below the ghat people point to old traces: the place of the seven channels in the sand, a spring on the hilltop where the river gathered after being released from the locks. The spring is thin now, seeping from stone cracks in the dry season; elders still bend there to wash hands. In the city temple Shiva stands with his locks coiled; households below the hill remember only the braids, leaving the temple titles for the priests to recite.
 
 Each early morning the ghat steps fill above and below. Believers bathe in the river, fill their copper pots, lift a handful to their foreheads; water runs from the pot rim into the sand, the paths worn deep. Copper pots knock against the steps; offerings of flowers are set by the water, petals drifting down the channels. This act passes down day after day: water comes from upstream, people receive it at the ghat, and send a handful back to the river. The sun crosses the wood across the bank; the wet marks on the steps lie one over another, last night's drying to a pale stain.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Valmiki Ramayana, Bala Kanda, Sarga 43（Bhagiratha 苦行与恒河降临） and is checked against Ramayana, Bala Kanda, Sarga 43, hindbiswas 译本; Descent of the Ganges (Gangavataran), Cleveland Museum of Art (314247) for names, dates, and transmission. The primary source anchors the narrative: Valmiki Ramayana, Bala Kanda, Sarga 43（Bhagiratha 苦行与恒河降临）. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Valmiki Ramayana, Bala Kanda, Sarga 43（Bhagiratha 苦行与恒河降临）
+- Ramayana, Bala Kanda, Sarga 43, hindbiswas 译本
+- Descent of the Ganges (Gangavataran), Cleveland Museum of Art (314247)
+

@@ -17,3 +17,23 @@
 1967 年 2 月 13 日，她在一场车祸中去世，葬在德黑兰的扎希尔·杜勒墓园，年纪三十二岁。车祸发生在从工作地点返回的路上，消息传回文艺圈子，同行陆续写文悼念；葬礼在德黑兰举行，诗友与相识的人到场送行，棺木入土时天阴着。
 
 儿子卡米亚在父亲家长大，长大以后读到母亲留下的诗与日记。她的诗集一本一本印行，在伊朗之外也被译成多种文字，读诗的人从这些句子里认出她当年在婚姻与家庭之间走过的那条窄路。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Encyclopaedia Iranica, 'Furugh Farroḵzād' 重述，并参照 Forough Farrokhzad, lifetime chronology (forughfarrokhzad.org)、Kayhan Life, profile of Forough Farrokhzad 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Encyclopaedia Iranica, 'Furugh Farroḵzād'。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Encyclopaedia Iranica, 'Furugh Farroḵzād'
+- Forough Farrokhzad, lifetime chronology (forughfarrokhzad.org)
+- Kayhan Life, profile of Forough Farrokhzad
+- Episode from Khamsa of Nizami, 1550s, Cleveland Museum of Art
+- Floral striped silk on a golden ground, 17th–18th century, Cleveland Museum of Art
+- Jug, 10th–12th century, Cleveland Museum of Art
+

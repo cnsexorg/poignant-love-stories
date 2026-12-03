@@ -15,3 +15,21 @@
 这也是为什么 Singkil 的快乐结局不能读得太轻松。公主被救出来了，但她从一个王国的女儿变成另一个王国的妻子；救她的人不是她选的人，是故事替她选的。舞蹈让观众为她的脚步鼓掌，却不让观众问她愿不愿意。唱本至少把她的名字、她的城邦和她的婚礼条件放在显眼的位置；舞蹈把这些压成了几分钟的惊险。两种讲法都真实，只是一个记得政治，一个记得节拍。
 
 今天在马拉维、南拉瑙和北拉瑙，kulintang 还在婚礼上响。博物馆里也有一套，铜锣挂在木架上，标签写着“20 世纪”，灯光把铜面照成暗金色。玻璃柜里的锣不会响；响的是湖边那套，被人敲得边缘发亮。只要还有人记得第一句怎么起，达兰根就不是“文本”，而是正在进行的法。竹竿合拢的声音，是这部法最容易被听见的一页。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Darangen: In Original Maranao Verse with English Translation, Volume One, trans. Ma. Delia Coronel et al., Maranao text transcribed by Hadji Lawa Cali (Marawi: Mindanao State University Folklore Division, 1986) 重述，并参照 UNESCO Intangible Cultural Heritage, 'Darangen epic of the Maranao people of Lake Lanao', inscribed 2008、Wikimedia Commons, 'Lumad Kulintang (Philippines)', photograph by Obsidian Soul, CC0 核对人物、地名、年代与流传。以棉兰老州立大学 1986 年第一卷为主要文本锚点：马拉瑙文本由 Hadji Lawa Cali 从 kirim 抄本转写，Ma. Delia Coronel 主持英文韵译；另见 UNESCO 2008 年名录文件与马拉瑙社区演唱传统。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Darangen: In Original Maranao Verse with English Translation, Volume One, trans. Ma. Delia Coronel et al., Maranao text transcribed by Hadji Lawa Cali (Marawi: Mindanao State University Folklore Division, 1986)
+- UNESCO Intangible Cultural Heritage, 'Darangen epic of the Maranao people of Lake Lanao', inscribed 2008
+- Wikimedia Commons, 'Lumad Kulintang (Philippines)', photograph by Obsidian Soul, CC0
+- Cleveland Museum of Art, Sword (Kalis or Sundang) (1916.744), Philippines, Mindanao, before 1916
+

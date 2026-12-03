@@ -15,3 +15,27 @@ Celestina opens with Calisto chasing a falcon into Melibea’s garden. He sees h
   What feels most modern now is Celestina herself. She is an old woman pushed to the margin, surviving by her mouth and her herbs; she understands desire better than the nobles do, and poverty better too. She is killed because she will not share the gold with two young men. Her death is not “evil punished” but the poor tearing at one another over a little money. The love of Calisto and Melibea is written beautifully, but what sustains it is an old woman’s labour and two servants’ lives.
   
   The story is set in Salamanca, a university city and a microcosm of sixteenth-century Spanish religious and class anxiety. Rojas, a writer from a converso family, gives us a group of people driven by desire and money, then closes with a moral warning. The warning cannot contain the text. Readers remember not “do not fornicate” but Celestina haggling in the lane, and Melibea on the tower saying to her father: now you know why I die.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Fernando de Rojas, Comedia de Calisto y Melibea, 1499; Tragicomedia de Calisto y Melibea, 1502, ed. Peter E. Russell, Clásicos Castalia, 1991 and is checked against Stephen Gilman, The Spain of Fernando de Rojas: The Intellectual and Social Landscape of La Celestina, Princeton University Press, 1972; Dorothy S. Severin, Tragicomedy and Novelistic Discourse in Celestina, Cambridge University Press, 1989 for names, dates, and transmission. The 1499 Comedia has sixteen acts; the 1502 Tragicomedia expands to twenty-one. Early editions vary, and this retelling follows Russell’s edition.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Fernando de Rojas, Comedia de Calisto y Melibea, 1499; Tragicomedia de Calisto y Melibea, 1502, ed. Peter E. Russell, Clásicos Castalia, 1991
+- Stephen Gilman, The Spain of Fernando de Rojas: The Intellectual and Social Landscape of La Celestina, Princeton University Press, 1972
+- Dorothy S. Severin, Tragicomedy and Novelistic Discourse in Celestina, Cambridge University Press, 1989
+- Biblioteca Virtual Miguel de Cervantes, Comedia de Calisto y Melibea, digital edition
+
+<!-- v1.0-comparative-reading -->
+
+## Comparative reading
+
+Several stories in Europe share motifs with this one while driving them toward different endings. In Pygmalion and Galatea, the Cypriot sculptor Pygmalion dislikes real women but falls in love with his ivory statue; he asks Venus for life, she grants it, and the statue warms under his kiss. In Heathcliff and Catherine, the foundling Heathcliff and the manor daughter Catherine grow up loving each other on the moors; she marries another, he leaves, makes a fortune, returns for revenge, and they are never together in life. In Elizabeth Marsh and James Crisp, the Englishwoman Elizabeth Marsh is captured at sea by Moroccan corsairs and sold in Salé; she marries a fellow English captive, converts, bears a child, and eventually returns to Britain. In The Letters of a Portuguese Nun, Five letters from a nun in Beja to a French officer who has left Portugal turn abandonment into an unquiet accusation; yet the “nun” may be one of literary history’s most successful fictions. Set side by side, what matters is not the similarity of plot but the different weight given to “go between” as a motif in different periods, languages, and genres: it can be a crack in the social order, an excuse for war, or the last shape memory can keep.
+

@@ -15,3 +15,23 @@ The flute itself has a history. A Rotorua Museum education resource says Tūtān
 The English version most readers know comes from George Grey's Polynesian Mythology (1855). Grey was a colonial governor; his material came largely from Maori writers such as Te Rangikāheke, whose contribution Grey did not fully acknowledge. This does not make Grey's version "fake". It makes it a colonial official's English compilation, not a transparent original. Read Hinemoa with three things in view: the six gourds on the lake, the 1849 Maori-language manuscript, and the 1855 English rewriting. The gaps between them are the story's real history.
 
 Today Rotorua still holds a Hinemoa swim; the museum and library still tell her; her descendants live in the region. The story does not stop at "they lived happily ever after". It continues to be used to talk about alliance, gender, return, and who has the right to tell. The six gourds carried across the water did not carry "I love you". They carried a woman's way of saying no to her family's arrangement, and a chance for two peoples to arrange their relations differently.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Wiremu Maihi Te Rangikāheke, manuscript account of Hinemoa and Tūtānekai (1849); English in George Grey, Polynesian Mythology (1855), chapter 15 and is checked against Rosemary Du Plessis, 'Māori love stories', Te Ara: The Encyclopedia of New Zealand, 2011; Ani Sharland, 'Hinemoa & Tūtānekai - a love story', Rotorua Library, 2020 for names, dates, and transmission. The primary source anchors the narrative: Wiremu Maihi Te Rangikāheke, manuscript account of Hinemoa and Tūtānekai (1849); English in George Grey, Polynesian Mythology (1855), chapter 15. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Wiremu Maihi Te Rangikāheke, manuscript account of Hinemoa and Tūtānekai (1849); English in George Grey, Polynesian Mythology (1855), chapter 15
+- Rosemary Du Plessis, 'Māori love stories', Te Ara: The Encyclopedia of New Zealand, 2011
+- Ani Sharland, 'Hinemoa & Tūtānekai - a love story', Rotorua Library, 2020
+- Rotorua Museum education resource, 'Hinemoa rāua ko Tutanekai'
+- Cleveland Museum of Art, Neck Pendant (Hei-tiki) (1969.107)
+- Cleveland Museum of Art, Treasure Box (Wakahuia) (1961.405)
+

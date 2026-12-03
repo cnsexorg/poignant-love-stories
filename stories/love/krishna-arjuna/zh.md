@@ -23,3 +23,20 @@
 ＊
 
 仗打完以后的事，由行吟的人在列国间传唱。那辆战车停在野地中央的一段，留在《薄伽梵歌》里：弓放下又拿起，缰绳始终握在同一个人手里。阿周那后来在阵前屡建战功，黑天仍旧不在战场上出手；两人年少时结伴走过的那些路，再没有一同重走。俱卢之野如今是一片平田，季节到时种下庄稼，犁铧翻不到当年的车辙。野地中央那个位置，历代凭吊者只听见风过田垄，听不见车中那段对话。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Bhagavad Gita, chapter 2 (Arjuna's despair and Krishna's counsel), Bhagavad-Gita.org full-text verse page 重述，并参照 Encyclopaedia Britannica, Bhagavadgita、Jatayu hinders Ravana's chariot trying to prevent Sita's abduction (recto), Kalighat album, Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Bhagavad Gita, chapter 2 (Arjuna's despair and Krishna's counsel), Bhagavad-Gita.org full-text verse page。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Bhagavad Gita, chapter 2 (Arjuna's despair and Krishna's counsel), Bhagavad-Gita.org full-text verse page
+- Encyclopaedia Britannica, Bhagavadgita
+- Jatayu hinders Ravana's chariot trying to prevent Sita's abduction (recto), Kalighat album, Cleveland Museum of Art
+

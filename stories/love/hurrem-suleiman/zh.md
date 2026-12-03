@@ -11,3 +11,26 @@
     1558 年她死，苏莱曼为她建了一座清真寺，葬在她旁边。他后来写诗：我是一条船，你是我的海。这个故事在奥斯曼史里是“爱情与权力”的极致：一个奴隶，成了苏丹的妻子、帝国的第二号人物。
     
     今天，许蕾姆在土耳其电视剧《辉煌世纪》里是主角，乌克兰和土耳其都把她当“文化桥梁”。故事里的爱情不是“纯洁”的，是“共谋”的：他们一起治理帝国，一起杀人，一起建清真寺。她不是“灰姑娘”，她是“从奴隶到女王”的政治动物。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Ottoman court chronicles and the letters of Hurrem Sultan, 16th century 重述，并参照 Leslie P. Peirce, The Imperial Harem, Oxford University Press, 1993、Galina Yermolenko, Roxolana in European Literature, History and Culture, Ashgate, 2010 核对人物、地名、年代与流传。许蕾姆是乌克兰裔，被鞑靼人掳卖入奥斯曼后宫；她与苏莱曼的婚姻、书信与慈善事业有史料依据，但“女巫”“干政”等说法多来自欧洲传闻。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Ottoman court chronicles and the letters of Hurrem Sultan, 16th century
+- Leslie P. Peirce, The Imperial Harem, Oxford University Press, 1993
+- Galina Yermolenko, Roxolana in European Literature, History and Culture, Ashgate, 2010
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属中东与波斯档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《萨菲耶与穆拉德三世》讲阿尔巴尼亚女孩萨菲耶被卖进奥斯曼后宫，成为穆拉德三世的宠妃；她跟婆婆努尔巴努争权，最后被儿子软禁。《柯塞姆与艾哈迈德一世》讲希腊女孩被卖进奥斯曼后宫，成为苏丹艾哈迈德的宠妃；他早死，她作为太后摄政几十年，最后被政敌勒死。《伊本·宰敦与瓦拉达》讲科尔多瓦诗人伊本·宰敦与公主瓦拉达相爱，写诗、写信、互相赞美；分手后，两个人用诗互相攻击，成了安达卢斯最著名的文学官司。《努尔巴努与塞利姆二世》讲威尼斯贵族女孩被卖进奥斯曼后宫，成为塞利姆二世的妻子；他死后，她作为太后摄政，跟威尼斯保持联系。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

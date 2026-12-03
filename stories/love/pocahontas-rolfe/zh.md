@@ -13,3 +13,20 @@
 一六一六年，罗尔菲夫妇带孩子乘船去英国。海路走了两个多月，到伦敦时天已转凉。她在伦敦被引见给宫廷，穿羊毛长袍，学欧洲人的礼节，行屈膝礼；英国人围着看她，把她当作新大陆来的客人，问她家乡的森林与河湾。来年开春，一家人准备返航弗吉尼亚，船到格雷夫森德，她染了病，咳得厉害，船不能再走，她留在镇上疗养，没能再上路，死在那里，年纪大约二十一岁，葬在当地教堂，墓位没有留下标记。
 
 罗尔菲后来留在殖民地处理烟草事务，照看种植园与烟苗，又娶过一房，没几年也过世。儿子托马斯长大成人，回到弗吉尼亚，娶妻生子，在当地落户，后代散在东岸几处种植园。她本人没有留下亲笔书信，也没有留下童年的歌谣；人们记得她，靠的是殖民者文书里的几段简短记录，和那封罗尔菲写给戴尔、反复掂量自己心意的长信。格雷夫森德教堂的墓园里立着纪念标记，泰晤士河的驳船从镇边驶过；弗吉尼亚的河湾烟草田一年年返青，这支血脉的后裔一直记着这桩跨海的婚姻。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 John Rolfe to Sir Thomas Dale, 1614, transcribed letter, Encyclopedia Virginia 重述，并参照 Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), Library of Congress reproduction、Bandolier (Shoulder) Bag, Cleveland Museum of Art (151017) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：John Rolfe to Sir Thomas Dale, 1614, transcribed letter, Encyclopedia Virginia。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- John Rolfe to Sir Thomas Dale, 1614, transcribed letter, Encyclopedia Virginia
+- Ralph Hamor, A True Discourse of the Present Estate of Virginia (1615), Library of Congress reproduction
+- Bandolier (Shoulder) Bag, Cleveland Museum of Art (151017)
+

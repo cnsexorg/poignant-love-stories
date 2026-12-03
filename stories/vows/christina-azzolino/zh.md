@@ -9,3 +9,26 @@
     这个故事在 17 世纪是“丑闻”，在今天常被读成“跨性别的爱”或“无性婚姻”。克里斯蒂娜穿男装，声音低，喜欢女人也喜欢男人；她与阿佐利诺的关系，可能是爱情，也可能是“灵魂伴侣”。史料没有定义，我们也不该替她定义。
     
     今天，克里斯蒂娜的信在罗马和斯德哥尔摩的档案馆里，阿佐利诺的名字只出现在她的传记里。故事里的爱情不是“占有”，是“陪伴”：他们不能住在一起，不能结婚，不能公开；他们只能写信、见面、一起听音乐。她死后，他活了一年，像把她的信读完才走。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Queen Christina of Sweden, letters to Cardinal Decio Azzolino, 17th century 重述，并参照 Veronica Buckley, Christina, Queen of Sweden: The Restless Life of a European Eccentric, Fourth Estate, 2004、Susanna Åkerman, Queen Christina of Sweden and Her Circle, Brill, 1991 核对人物、地名、年代与流传。克里斯蒂娜与阿佐利诺的通信存于意大利档案；两人的关系是亲密友谊/爱情，是否 consummated 无定论，本文不把猜测当事实。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Queen Christina of Sweden, letters to Cardinal Decio Azzolino, 17th century
+- Veronica Buckley, Christina, Queen of Sweden: The Restless Life of a European Eccentric, Fourth Estate, 2004
+- Susanna Åkerman, Queen Christina of Sweden and Her Circle, Brill, 1991
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属欧洲档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《塞莱斯蒂娜》讲卡利斯托爱上梅利贝娅，老鸨塞莱斯蒂娜替他们牵线；金钱、欲望和阶级把一场私情推成三具尸体。《伊丽莎白·马什与詹姆斯·克里斯普》讲英国女人伊丽莎白·马什在海上被摩洛哥海盗俘虏，卖给萨累的官员；她嫁给一个同被俘的英国人，改宗、生子，最后回到英国。《葡萄牙修女书信》讲一位贝雅修女写给离开葡萄牙的法国军官的五封信，把被遗弃的爱写成了一种不肯闭嘴的控诉；但“修女”可能是文学史上最成功的虚构之一。《简·爱与罗切斯特》讲家庭教师简·爱爱上庄园主罗切斯特，婚礼上发现他有疯妻；她离开，后来庄园失火，他失明，她回来嫁给他，两个人终于平等。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

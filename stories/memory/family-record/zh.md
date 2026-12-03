@@ -31,3 +31,20 @@
 年深日久，这部册子没能完整留在一处。册籍后来散裂，部分叶页分藏别处；存留的主册共三十叶，金书蓝纸，绢画夹页依原样嵌在折间。散出的叶页各编了号，与主册对得上同一部帐。戒名、卒日与亲属关系在叶页间可以互校，个别被誊错的字，靠旧叶订正回来。
 
 这部过去帐今藏都柏林切斯特·比蒂图书馆，编号 J 1049.5；别藏叶页为 J 1049.1–4 与 J 1049.29–48。欧洲尼亚的数字著录里，三十叶逐叶可翻，金书在蓝纸底上排成行，夹页绢画的颜色仍看得见。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Death register (kakocho), Jōdo Shinshū tradition, Japan, 17th–18th century, gold on blue-dyed paper with silk inset paintings, Chester Beatty Library CBL J 1049.5 (separated folios 1049.1–4; 29–48), Europeana record 1100/6522 重述，并参照 The Shūmon Aratame Chō: Japan's Population Registers, Journal of Family History (Sage Journals, DOI 10.1177/036319908601100401)、The Family Record, 1875, wood engraving, Cleveland Museum of Art (121582) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Death register (kakocho), Jōdo Shinshū tradition, Japan, 17th–18th century, gold on blue-dyed paper with silk inset paintings, Chester Beatty Library CBL J 1049.5 (separated folios 1049.1–4; 29–48), Europeana record 1100/6522。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Death register (kakocho), Jōdo Shinshū tradition, Japan, 17th–18th century, gold on blue-dyed paper with silk inset paintings, Chester Beatty Library CBL J 1049.5 (separated folios 1049.1–4; 29–48), Europeana record 1100/6522
+- The Shūmon Aratame Chō: Japan's Population Registers, Journal of Family History (Sage Journals, DOI 10.1177/036319908601100401)
+- The Family Record, 1875, wood engraving, Cleveland Museum of Art (121582)
+

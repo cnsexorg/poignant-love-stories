@@ -19,3 +19,23 @@ Napoleon married the Austrian archduchess Marie Louise by proxy in April 1810; a
 In the years she stayed at Malmaison, the grounds were worked over several times, the rose beds running in rows beside the greenhouse. She died at the château on May 29, 1814. Her jewelry, clothing, and letters were bequeathed in her will to the people around her.
 
 The signed record of the proceedings went afterward into the imperial archives, and both signatures remain on the file. The rose garden at Malmaison was kept on; the roses she had planted bloomed year after year, cut and arranged in the château's rooms.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Société Historique de Rueil-Malmaison, Joséphine de Beauharnais (1763–1814) and is checked against History Today, 'Napoleon divorces Josephine' (Richard Cavendish); Empire Napoléon, 'Divorce de Joséphine — 15 décembre 1809' for names, dates, and transmission. The primary source anchors the narrative: Société Historique de Rueil-Malmaison, Joséphine de Beauharnais (1763–1814). See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Société Historique de Rueil-Malmaison, Joséphine de Beauharnais (1763–1814)
+- History Today, 'Napoleon divorces Josephine' (Richard Cavendish)
+- Empire Napoléon, 'Divorce de Joséphine — 15 décembre 1809'
+- Sleepless Night, 1893, Cleveland Museum of Art
+- Before the Race, c. 1887–89, Cleveland Museum of Art
+- Wedding Cup, before 1949, Cleveland Museum of Art
+

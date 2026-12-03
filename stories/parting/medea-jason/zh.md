@@ -23,3 +23,22 @@
 她后来去了雅典，由国王埃勾斯收留。两个孩子的尸身被她带上车，没有留给科林斯人。不同写本在这些细节上记法不一，流传到今天，说法也有出入。
 
 伊阿宋在城下站到天色转灰。龙车的声音早听不见了，他手里还攥着那个没有递出去的钱袋。两个人之间剩下的最后一句话，谁也没有说出口。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Euripides, Medea, translated by E. P. Coleridge, Internet Classics Archive 重述，并参照 Encyclopaedia Britannica, 'Medea', Greek mythology、Paulus Bor, The Disillusioned Medea, ca. 1640, The Metropolitan Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Euripides, Medea, translated by E. P. Coleridge, Internet Classics Archive。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Euripides, Medea, translated by E. P. Coleridge, Internet Classics Archive
+- Encyclopaedia Britannica, 'Medea', Greek mythology
+- Paulus Bor, The Disillusioned Medea, ca. 1640, The Metropolitan Museum of Art
+- René Boyvin, Medea Embarks with Jason, 1563, The Metropolitan Museum of Art
+- René Boyvin, Medea Flees from Jason, 1563, The Metropolitan Museum of Art
+

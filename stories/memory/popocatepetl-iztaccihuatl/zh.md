@@ -11,3 +11,26 @@
     今天的墨西哥人看这两座山，会想到的不只是爱情，还有地震、火山灰和供水。波波卡特佩特仍然活跃，科学家监测它；伊斯特西瓦特尔是登山者的目标。故事里的“永远”不是浪漫的，是地质的：两座山确实会一直相对，直到其中一座消失。
     
     这个故事提醒人们：有些爱情被写进地貌，不是因为它们伟大，而是因为山比人活得久。伊斯特西瓦特尔没有等到他，波波卡特佩特没有救活她；他们变成风景，供后人观看。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Popocatépetl and Iztaccíhuatl, Nahua legend, in Mexican oral tradition and chronicles 重述，并参照 Miguel León-Portilla, The Broken Spears, Beacon Press, 1962、Camilla Townsend, Fifth Sun: A New History of the Aztecs, Oxford University Press, 2019 核对人物、地名、年代与流传。故事以墨西哥口传与 19–20 世纪文学改写流传；阿兹特克时期的原始文本没有完整保存，火山形象后被浪漫化。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Popocatépetl and Iztaccíhuatl, Nahua legend, in Mexican oral tradition and chronicles
+- Miguel León-Portilla, The Broken Spears, Beacon Press, 1962
+- Camilla Townsend, Fifth Sun: A New History of the Aztecs, Oxford University Press, 2019
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属美洲档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《奥扬泰与科伊柳尔》讲印加将军奥扬泰爱上印加王帕查库特克的女儿科伊柳尔；因为门第不合，他起兵反抗，最终在新王面前受审，也得到不同的结局。《血姑娘与英雄双生子》讲冥界领主的女儿血姑娘在葫芦树下遇见一颗头骨，因此怀孕，被父亲判处献祭；她靠说话活下来，生下后来打败冥界的双生子。《嫁给月亮的女孩》讲阿科马女孩爱上月亮，跟他住到天上；她得到一切，却开始想家，最后回到地面，月亮每晚来看她。《奈皮与塔罗巴》讲瓜拉尼女孩奈皮被许配给蛇神，她和恋人塔罗巴划独木舟逃走；蛇神把河床撕开，瀑布出现，两人被分开，一个在崖上，一个在崖下。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

@@ -13,3 +13,20 @@
   另一种读法把它看成建筑工程的神话：一千座神庙不可能一夜建成，除非有超自然力量；而“鸡鸣”代表自然时间对工程时间的打断。爪哇的农业社会用鸡鸣划分夜晚与清晨，公主利用这个信号，让鬼神误判时间。她的武器不是刀，是村庄的日常声音：舂米、烧草、鸡叫。
   
   今天，罗罗·琼格朗是日惹最著名的传说人物之一，芭蕾舞、电视剧、旅游纪念品都用她。她的故事被浪漫化，也被简化成“公主与王子”。但雕像还在那里，石头的脸没有表情。她不是被爱征服的，她是被愤怒凝固的。普兰巴南的日落照在湿婆塔上时，游客拍照，导游讲故事，而她继续站在那一千座神庙的编号里。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Roro Jonggrang, Javanese oral legend, in Folk Tales from Indonesia, ed. Jan Knappert, 1980 重述，并参照 UNESCO World Heritage Centre, Prambanan Temple Compounds, no. 642、Roy E. Jordaan, “The Prambanan Temple Complex: A Reappraisal”, Bijdragen tot de Taal-, Land- en Volkenkunde, 1993 核对人物、地名、年代与流传。故事以爪哇口传与后世儿童读物、旅游叙事流传；普兰巴南的碑铭与考古材料不含“罗罗·琼格朗”完整故事。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Roro Jonggrang, Javanese oral legend, in Folk Tales from Indonesia, ed. Jan Knappert, 1980
+- UNESCO World Heritage Centre, Prambanan Temple Compounds, no. 642
+- Roy E. Jordaan, “The Prambanan Temple Complex: A Reappraisal”, Bijdragen tot de Taal-, Land- en Volkenkunde, 1993
+

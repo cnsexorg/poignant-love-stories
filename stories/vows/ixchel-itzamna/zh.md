@@ -11,3 +11,26 @@
     今天，伊希切尔在墨西哥、危地马拉的玛雅社区里仍被尊敬。织布的女人会说，是伊希切尔教她们织的；助产士会说，是伊希切尔保佑孩子。伊察姆纳的名字更多出现在考古和碑铭里，但太阳每天还在。
     
     这个故事没有“爱情冲突”，它讲的是“合作”：两个神各有一套权力，谁也不吞并谁。伊希切尔不是太阳的附属，伊察姆纳也不是月亮的丈夫；他们是两个完整的神，选择住在一起。玛雅人看月亮和太阳，看见的不是浪漫，是秩序。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Ixchel and Itzamna, Maya tradition, in the Dresden Codex and colonial Yucatec sources 重述，并参照 Michael D. Coe, The Maya, Thames & Hudson, 2011、Merideth Paxton, The Cosmos of the Yucatec Maya, University of Oklahoma Press, 2001 核对人物、地名、年代与流传。Ixchel 与 Itzamna 的形象见于玛雅抄本、殖民时期尤卡坦文献与口传；两人的关系在不同城邦传统中不完全一致。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Ixchel and Itzamna, Maya tradition, in the Dresden Codex and colonial Yucatec sources
+- Michael D. Coe, The Maya, Thames & Hudson, 2011
+- Merideth Paxton, The Cosmos of the Yucatec Maya, University of Oklahoma Press, 2001
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属美洲档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《嫁给月亮的女孩》讲阿科马女孩爱上月亮，跟他住到天上；她得到一切，却开始想家，最后回到地面，月亮每晚来看她。《曼科·卡帕克与玛玛·奥克略》讲太阳神派儿子曼科·卡帕克和女儿玛玛·奥克略从的的喀喀湖出发，用金杖找到库斯科，教人建城、种地、织布。《血姑娘与英雄双生子》讲冥界领主的女儿血姑娘在葫芦树下遇见一颗头骨，因此怀孕，被父亲判处献祭；她靠说话活下来，生下后来打败冥界的双生子。《波波卡特佩特与伊斯特西瓦特尔》讲战士波波卡特佩特出征前答应回来娶伊斯特西瓦特尔；她以为他战死，绝食而死；他回来抱着她的身体走进雪山，两座火山从此相对。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

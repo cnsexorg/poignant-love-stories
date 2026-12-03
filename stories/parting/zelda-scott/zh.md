@@ -17,3 +17,23 @@
 1948 年 3 月 10 日，高地医院一场火灾，泽尔达在火中去世。她留下的第二部小说始终没有写完，稿纸分册收存，页边有涂改和重打的痕迹，有的章节只有开头，接不上后面。
 
 这些未装订的稿页后来归入两人的书信与文稿档案，和那些写于婚前婚后的信件放在一处。纸页发黄，字迹一式一式留着，没有人替她把断了的地方接上。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Estate of F. Scott and Zelda Fitzgerald, timeline and recorded correspondence 重述，并参照 Encyclopaedia Britannica, 'Zelda Fitzgerald'、Encyclopaedia Britannica, 'F. Scott Fitzgerald' 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Estate of F. Scott and Zelda Fitzgerald, timeline and recorded correspondence。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Estate of F. Scott and Zelda Fitzgerald, timeline and recorded correspondence
+- Encyclopaedia Britannica, 'Zelda Fitzgerald'
+- Encyclopaedia Britannica, 'F. Scott Fitzgerald'
+- Family Party Playing at Fox and Geese, 1640s, Cleveland Museum of Art
+- Poppy Filigree Table Lamp, 1906–12, Cleveland Museum of Art
+- Locket, 19th century, Cleveland Museum of Art
+

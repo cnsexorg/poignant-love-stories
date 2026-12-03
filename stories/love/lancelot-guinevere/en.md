@@ -23,3 +23,21 @@ In the end Agravaine and Mordred set a trap. They waited outside the queen's cha
 Guinevere was condemned to the stake. On the day of the execution, Lancelot and his men burst into the place of burning, carried the queen off, and hid her in his own lands. Arthur was forced to raise an army and pursue his former friend. He left his kingdom and his queen in Mordred's keeping, but Mordred seized power in his absence and tried to take Guinevere for himself.
 
 The order of the Round Table broke apart. Lancelot and Arthur fought each other, and the kingdom spent itself in the split, its border castles changing hands one by one. Guinevere entered the convent at Amesbury and ended her days in its grounds; the window where she prayed in her later years faced a vegetable garden, and the trees outside grew taller year by year. Lancelot laid aside his armor, became a hermit, and was buried on his own lands. His worn shield hung on the wall of the small chapel, its lacquer cracked, and no one came to take it down.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Sir Thomas Malory, Le Morte d'Arthur, Volume 1, Project Gutenberg Etext #1251 and is checked against World History Encyclopedia, Guinevere; Studies in the Lancelot Legend, monograph PDF (Meliagant abduction, blood-stained linen trial) for names, dates, and transmission. The primary source anchors the narrative: Sir Thomas Malory, Le Morte d'Arthur, Volume 1, Project Gutenberg Etext #1251. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Sir Thomas Malory, Le Morte d'Arthur, Volume 1, Project Gutenberg Etext #1251
+- World History Encyclopedia, Guinevere
+- Studies in the Lancelot Legend, monograph PDF (Meliagant abduction, blood-stained linen trial)
+- Benjamin West, Hector taking leave of Andromache: the Fright of Astyanax, 1766, The Metropolitan Museum of Art
+

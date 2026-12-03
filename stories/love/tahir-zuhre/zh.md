@@ -9,3 +9,26 @@
     这个结局在不同版本里变来变去：有的让祖赫雷殉情，有的让她被带回宫，有的让塔希尔在最后一刻被救活。共同点是“找到”与“失去”同时发生。高加索的 ashik 传统把爱情唱成旅行：男人必须离开，女人必须等待，最后两个人都被路程耗尽。
     
     今天，Tahir and Zühre 仍是阿塞拜疆和土耳其的民歌题材。它不赞美私奔，也不谴责家族；它只是把一对年轻人的声音留在帘子后面。那道帘子后来变成了国界、阶级和死亡，但纸条上的那句话没有变：今天下课，你在哪等我。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Tahir and Zühre, Azerbaijani-Turkish folk romance, in E. J. W. Gibb, A History of Ottoman Poetry, 1900 重述，并参照 Pertev Naili Boratav, Folk Literature of Turkey, 1950s、Ilhan Başgöz, Turkish Folklore and Oral Literature, Indiana University Press, 1998 核对人物、地名、年代与流传。故事以高加索与安纳托利亚口传及 19 世纪印刷唱本流传，版本在结局与人物身份上不同。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Tahir and Zühre, Azerbaijani-Turkish folk romance, in E. J. W. Gibb, A History of Ottoman Poetry, 1900
+- Pertev Naili Boratav, Folk Literature of Turkey, 1950s
+- Ilhan Başgöz, Turkish Folklore and Oral Literature, Indiana University Press, 1998
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属高加索与中亚档案的几篇故事与本篇共享“学堂”这一母题，却把结局推向不同方向。《阿尔祖与坎贝尔》讲阿尔祖与坎贝尔从小一起长大，家族把坎贝尔流放；他回来时，阿尔祖已经被迫出嫁，两人只隔着一场婚礼的距离。《凯雷姆与阿斯勒》讲歌手凯雷姆爱上阿斯勒，追着她从一个城市到另一个城市；每次快要成婚，障碍就重新长出来，最后他被一件燃烧的披风吞没。《艾曼与绍尔潘》讲艾曼爱上绍尔潘，绍尔潘却被许配给他的哥哥；兄弟之间的荣誉与嫉妒把三个人推上马背，最后只剩一首哀歌。《埃特里亚尼》讲王子阿贝萨洛姆爱上平民女子埃特里，宫廷却把她许给他的谋士；一场狩猎、一座塔和一杯毒酒，把三个人都关进了故事。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

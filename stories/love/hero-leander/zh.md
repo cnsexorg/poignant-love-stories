@@ -23,3 +23,21 @@
 此后每到起风的夜晚，岸边的人会留意塔上的灯有没有灭。来往渡海的船家知道，夜里行船不能只凭星象，海面的流会把船带偏，岸上总得有一点固定的光。遇到风暴天气，渡船歇在港里，不在海峡中段冒险。
 
 如今这道海峡仍旧横在欧亚两端，西斯托斯与阿拜多斯隔海相望。游人站在岸边，能看见对面的岸线；夜里灯塔的光在水面上拉成一道长条。风大的时辰，那道光随浪晃，却不再灭。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Ovid, Heroides XVIII–XIX (Leander to Hero; Hero to Leander), Perseus Digital Library 重述，并参照 Commentary on the Heroides of Ovid, Perseus Digital Library、Cleveland Museum of Art, Landscape with Tower at Seashore (132114) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Ovid, Heroides XVIII–XIX (Leander to Hero; Hero to Leander), Perseus Digital Library。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Ovid, Heroides XVIII–XIX (Leander to Hero; Hero to Leander), Perseus Digital Library
+- Commentary on the Heroides of Ovid, Perseus Digital Library
+- Cleveland Museum of Art, Landscape with Tower at Seashore (132114)
+- Cleveland Museum of Art, The Submersion of Pharaoh's Army in the Red Sea (129875)
+

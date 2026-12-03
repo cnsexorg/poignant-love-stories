@@ -11,3 +11,26 @@
     他们没有离婚，也没有和解。他们只是承认，两种元素不能住在同一个屋檐下。卡马普阿阿偶尔去看她，带一筐芋头；佩莱偶尔让他进来，给他留一个热石头烤芋头。爱情没有消失，只是换成了邻居的距离。
     
     这个故事在夏威夷常被读成“互补”而不是“冲突”：火创造土地，雨让土地长东西；没有佩莱，岛是岩石；没有卡马普阿阿，岛是沙漠。两个人不能相爱到老，但他们的争吵造出了可以住人的地方。这可能是最夏威夷式的结局：不是谁赢，是岛活了。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Pele and Kamapua‘a, in Martha Beckwith, Hawaiian Mythology, Yale University Press, 1940 重述，并参照 Nathaniel B. Emerson, Unwritten Literature of Hawaii, 1909、Margaret Orbell, The Illustrated Encyclopedia of Māori Myth and Legend, 1995 核对人物、地名、年代与流传。故事以夏威夷口传与 19–20 世纪记录本流传；Kamapua‘a 的形态在不同版本中是猪、半猪半人或多重化身。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Pele and Kamapua‘a, in Martha Beckwith, Hawaiian Mythology, Yale University Press, 1940
+- Nathaniel B. Emerson, Unwritten Literature of Hawaii, 1909
+- Margaret Orbell, The Illustrated Encyclopedia of Māori Myth and Legend, 1995
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属太平洋档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《佩莱与希伊阿卡》讲火山女神佩莱派妹妹希伊阿卡去接一个男人；妹妹在路上爱上他，姐姐在火山口等她回来，嫉妒把三个人都烧成了传说。《西娜与鳗鱼》讲一条鳗鱼爱上萨摩亚女孩西娜，追着她从河边到海边；它被杀后，头埋进土里，长出了第一棵椰子树。《毛伊与罗赫》讲毛伊娶了罗赫，却因为害怕死亡，试图从她身上偷走永生的秘密；罗赫回到月亮，留下他一个人在夜里。《礁石上的帕尼亚》讲海精灵帕尼亚爱上岸上的青年，答应只要他不问她的来处就留下；他问了，她回到礁石，只留下海浪的声音。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

@@ -13,3 +13,26 @@ Mwana Kupona lived in the Lamu Archipelago, a string of coral islands off the Ea
   Mwana Kupona died around 1860. The poem circulated in manuscript in Lamu, Pate, and Zanzibar and was collected, transcribed, and translated by scholars in the twentieth century. It is often called the beginning of “Swahili women’s literature” and is also used as a manual of Islamic marriage ethics. Both readings are true, and both are incomplete. It is at once a mother’s legacy to her daughter and society’s script handed to a woman.
   
   What moves a reader today is not how “progressive” the poem is but how concrete it is. A dying woman, with no strength left to shield her daughter, can only turn experience into lines: rise early, keep clean, fear God, preserve your dignity where no one sees you. She cannot change the rules, but she can take them apart and show her daughter what each one costs.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Mwana Kupona, Utendi wa Mwana Kupona, c. 1858, tr. Jan Knappert, in Swahili Islamic Poetry, Brill, 1971 and is checked against Lyndon Harries, Swahili Poetry, Oxford University Press, 1962; Patricia Romero, “Mwana Kupona”, in African Writers, ed. C. Brian Cox, Scribner’s, 1997 for names, dates, and transmission. The poem circulated in Swahili Arabic-script manuscripts, several of which survive from the East African coast; this retelling follows Knappert’s edition and does not treat oral performance as its only form.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Mwana Kupona, Utendi wa Mwana Kupona, c. 1858, tr. Jan Knappert, in Swahili Islamic Poetry, Brill, 1971
+- Lyndon Harries, Swahili Poetry, Oxford University Press, 1962
+- Patricia Romero, “Mwana Kupona”, in African Writers, ed. C. Brian Cox, Scribner’s, 1997
+
+<!-- v1.0-comparative-reading -->
+
+## Comparative reading
+
+Several stories in Africa share motifs with this one while driving them toward different endings. In Njinga of Angola, Njinga, queen of Ndongo, negotiates, fights, and allies with the Portuguese; she refuses to give up her throne for marriage and turns “companion” into a diplomatic instrument. In Mami Wata and the Fisherman, a fisherman finds a comb by the sea and returns it to Mami Wata, the water woman; she gives him wealth on a condition, he breaks it, the wealth vanishes, and he is taken back to the water. In Oroonoko and Imoinda, Prince Oroonoko of Coramantien loves Imoinda, daughter of a general; the king sells them into slavery, they meet again in Surinam, a revolt fails, he kills her, and is executed. In Wanjiru, a village suffers drought; divination demands a young girl, Wanjiru is placed in the earth, rain comes, and her lover goes down to bring her back. Set side by side, what matters is not the similarity of plot but the different weight given to “mother” as a motif in different periods, languages, and genres: it can be a crack in the social order, an excuse for war, or the last shape memory can keep.
+

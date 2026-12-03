@@ -11,3 +11,26 @@
     这个故事在平安文学里不是“贞洁”的教训，是“时间”的教训：一百夜不是考验他的爱，是考验她的耐心。她以为自己在控制节奏，其实时间在控制她。他死了，她才明白，九十九夜和一百夜之间，差的不是一夜，是一生。
     
     今天，小野小町的和歌仍在日本教科书里，深草少将的“百夜通”成了京都的传说。故事里的爱情没有拥抱，只有门里门外；她和他最近的时候，是隔着一扇纸门，听雪落下来。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Ono no Komachi, poems in Kokin Wakashū, 905, and the noh play Sotoba Komachi 重述，并参照 Donald Keene, Seeds in the Heart: Japanese Literature from Earliest Times to the Late Sixteenth Century, Henry Holt, 1993、Haruo Shirane, Traditional Japanese Literature, Columbia University Press, 2007 核对人物、地名、年代与流传。小野小町是《古今和歌集》的诗人，“百夜通”故事见于后世说话与能剧，不是同时代史料；深草少将的名字与结局有多个版本。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Ono no Komachi, poems in Kokin Wakashū, 905, and the noh play Sotoba Komachi
+- Donald Keene, Seeds in the Heart: Japanese Literature from Earliest Times to the Late Sixteenth Century, Henry Holt, 1993
+- Haruo Shirane, Traditional Japanese Literature, Columbia University Press, 2007
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属东亚档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《黄真伊与徐长可》讲朝鲜名妓黄真伊爱上书生徐长可，跟他走了一段路；他要去赶考，她留在原地，写诗送他，此后一生没有再相见。《奇皇后与元顺帝》讲高丽贡女奇氏被送入元朝宫廷，从宫女做到皇后；元朝灭亡时，她跟着顺帝逃到草原，死在路上。《御法》从另一条路径处理同一母题。《与谢野晶子与铁干》讲大阪商人之女与谢野晶子爱上已婚诗人铁干，写信、私奔、结婚；她一边生孩子、开助产院，一边写短歌，成了日本现代诗歌的代表。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

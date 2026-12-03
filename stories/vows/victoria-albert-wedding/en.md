@@ -15,3 +15,22 @@ After the ceremony the couple returned to Buckingham Palace for the wedding brea
 Back at the palace, the first spell of her headache came on, and by her own journal account she lay down to rest for a while. In the years after the wedding, Albert helped her with affairs of state and reordered the household; the two moved between Windsor and London, parliamentary papers and family letters stacked together on the desk. He arranged the furnishings of her study and looked into the royal accounts and the etiquette of official visits. He also planned her routes of visits and sorted the incoming and outgoing papers, taking half the household business off her desk.
 
 Albert died before her in 1861. Afterward Victoria kept his study and bedroom as they had been in his lifetime, leaving clothes, writing things, and books undisturbed. Every February 10 she had a bouquet of white flowers placed before his portrait, as clean and white as the orange blossom the bridesmaids had carried that day. His writing desk was kept as it had been: inkstand, pen rest, and open notebook, all placed where they had been on his last day.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Royal Archives, Queen Victoria's Journals, entry of 10 February 1840, Royal Collection Trust record and is checked against Historic Royal Palaces, 'Queen Victoria' (Kensington Palace history and stories); Wedding Cup, before 1949, lacquer, Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Royal Archives, Queen Victoria's Journals, entry of 10 February 1840, Royal Collection Trust record. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Royal Archives, Queen Victoria's Journals, entry of 10 February 1840, Royal Collection Trust record
+- Historic Royal Palaces, 'Queen Victoria' (Kensington Palace history and stories)
+- Wedding Cup, before 1949, lacquer, Cleveland Museum of Art
+- Portrait of Constantine Phipps, 1770, watercolor on ivory in a later gold and woven hair bracelet, Cleveland Museum of Art
+- The Botanical Magazine: White Cape-Coast Lily, 1806, hand-colored engraving, Cleveland Museum of Art
+

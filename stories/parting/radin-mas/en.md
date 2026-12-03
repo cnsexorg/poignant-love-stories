@@ -15,3 +15,26 @@ Radin Mas Ayu’s father was Pangeran Adipati Agung, a prince of a Javanese king
   This is not a love tragedy. Its centre is a father and daughter. Radin Mas is envied by women twice: first when the king envies her mother’s marriage, then when her stepmother envies her. Her last act is not to wait for rescue but to put her body between her father and the blade. Her death turns “golden princess” into a place name: Radin Mas district, Radin Mas Primary School, Radin Mas MRT station.
   
   Today the shrine at the foot of Mount Faber still stands, the tomb wrapped in yellow cloth, incense left burning in the censer. Visitors come for blessings; the Malay community treats it as a keramat, a holy grave. The story’s factuality cannot be verified, but it records a migrant family’s route—Java, Singapore, Telok Blangah—and the one choice a girl could make inside family politics. She did not die for love. She died for her father, and that is more worth remembering than any romance.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Marsita Omar, “Keramat Radin Mas”, Singapore Infopedia, National Library Board Singapore, valid as of May 2023 and is checked against Pugalenthi Sr., Myths and Legends: Singapore, VJ Times, 2002, pp. 89–100; National Heritage Board, “The Legend of Radin Mas Ayu”, Roots, 2023 for names, dates, and transmission. The story circulated in Malay oral tradition and Singapore local memory; there is no single early manuscript, and surviving versions were mostly collected or retold in the nineteenth and twentieth centuries.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Marsita Omar, “Keramat Radin Mas”, Singapore Infopedia, National Library Board Singapore, valid as of May 2023
+- Pugalenthi Sr., Myths and Legends: Singapore, VJ Times, 2002, pp. 89–100
+- National Heritage Board, “The Legend of Radin Mas Ayu”, Roots, 2023
+
+<!-- v1.0-comparative-reading -->
+
+## Comparative reading
+
+Several stories in Southeast Asia share motifs with this one while driving them toward different endings. In Trọng Thủy and Mỵ Châu, King An Dương has a magic crossbow; Zhao Tuo sends his son Trọng Thủy to marry Mỵ Châu; the crossbow is swapped, war breaks out, Mỵ Châu leaves a feather trail, her father kills her, and Trọng Thủy drowns himself. In Malim Deman, Malim Deman steals a heavenly nymph’s scarf and marries her, then loses his kingdom through gambling; she returns to heaven, and he follows, discovering that what he chases is not his wife but his lost luck. In Shin-Mway-Loon and Min-Nanda, Princess Shin-Mway-Loon is born in a cemetery; Prince Min-Nanda rides a crocodile across the river to meet her. A test of sleeping on his right arm leads crocodile, prince, and princess to death. In Sovann Maccha in the Reamker, Hanuman sees a golden fish in the sea and chases her until he catches her; she becomes a woman, his wife, and a freedom he can never fully possess. Set side by side, what matters is not the similarity of plot but the different weight given to “stepmother” as a motif in different periods, languages, and genres: it can be a crack in the social order, an excuse for war, or the last shape memory can keep.
+

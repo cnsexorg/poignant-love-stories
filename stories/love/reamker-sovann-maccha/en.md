@@ -13,3 +13,26 @@ Cambodia’s Ramayana is called the Reamker. It borrows its characters from the 
   In Cambodian classical dance Sovann Maccha is an important role. The dancer imitates a fish tail with her arms and uses slow turns to suggest water; Hanuman’s movements are quicker and more broken, like a monkey that will not stop. The dance turns “chasing” and “being chased” into two body languages: one desire, one freedom. The audience knows they will separate and still wants to watch.
   
   What moves in this story is that the golden fish is never written as a prize. She has her own element, territory, and son. Hanuman can catch her once; he cannot catch her every time. The Reamker uses a fish to remind us that loving someone is not the same as pulling her out of her water and putting her on your shore.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Reamker, Khmer version of the Ramayana, episodes in S. Singaravelu, “The Reamker”, Asian Variations in Ramayana, ed. K. R. Srinivasan, 1983 and is checked against Toni Samantha Phim and Ashley Thompson, Cambodian Dance: Celebration of the Gods, River Books, 2006; David Chandler, A History of Cambodia, 4th ed., Westview Press, 2008 for names, dates, and transmission. The Reamker survives in Khmer manuscripts and court-dance scripts, with many versions; the Sovann Maccha episode differs in detail between manuscripts.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Reamker, Khmer version of the Ramayana, episodes in S. Singaravelu, “The Reamker”, Asian Variations in Ramayana, ed. K. R. Srinivasan, 1983
+- Toni Samantha Phim and Ashley Thompson, Cambodian Dance: Celebration of the Gods, River Books, 2006
+- David Chandler, A History of Cambodia, 4th ed., Westview Press, 2008
+
+<!-- v1.0-comparative-reading -->
+
+## Comparative reading
+
+Several stories in Southeast Asia share motifs with this one while driving them toward different endings. In Phra Aphai Mani, Prince Phra Aphai Mani refuses a throne and sails with a flute; captured by a sea ogress, loved by a mermaid and a princess, he finally sees his choices in his sons’ war. In Preah Thong and Neang Neak, an exiled Indian prince drifts to the Mekong Delta, meets the naga king’s daughter Neang Neak; the naga king drinks the sea, gives up land, and their marriage founds the first kingdom of Funan. In The Princess of Mount Ledang, the Sultan of Malacca wants to marry the princess of Mount Ledang; she names a series of impossible conditions, and halfway there he understands: this is not an invitation but a refusal. In Roro Jonggrang and the Thousand Temples, Bandung Bondowoso builds a thousand temples in one night; Roro Jonggrang makes every rooster crow early, and at dawn he turns her into the thousandth statue. Set side by side, what matters is not the similarity of plot but the different weight given to “fish” as a motif in different periods, languages, and genres: it can be a crack in the social order, an excuse for war, or the last shape memory can keep.
+

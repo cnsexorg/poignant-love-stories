@@ -35,3 +35,21 @@
 护身符多系在孩童颈上，墓碑立在城外的坟地；门扇上的印纹被风雨磨浅，匠人按旧样再刻一道。
 
 谁压下这道印，谁就接续了戒指当年的用处——封镇、号令、作证。门扇合拢，墓碑立起，护身符系到孩子颈上，印纹一处一处留在地方。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 1 Kings, King James Version, Wikisource 重述，并参照 Babylonian Talmud, Gittin 68a, Sefaria、Encyclopaedia Britannica, Solomon 核对人物、地名、年代与流传。以首要来源为主要文本锚点：1 Kings, King James Version, Wikisource。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- 1 Kings, King James Version, Wikisource
+- Babylonian Talmud, Gittin 68a, Sefaria
+- Encyclopaedia Britannica, Solomon
+- Finger Ring with Figure of Frog, 1353–1337 BCE, Cleveland Museum of Art (97012)
+

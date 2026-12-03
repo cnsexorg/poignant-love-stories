@@ -17,3 +17,22 @@ The Trojan prince Paris visited Sparta; his hosts received him by the rites of h
 Storms bent the homecoming far off course; ships were blown from their route, and it was years before the two made landfall, stopping along the way at islands and city-states. Back in Sparta, Menelaus went on ruling the kingdom, and Helen remained queen; the palace attendants served the two by the old rites of daily life. Gifts brought back were shared among kin, and the old officers returned to allegiance; the palace furnishings went on as before, though after years of unrest many vessels had been replaced.
 
 Every year on the wedding anniversary, Menelaus had the golden cup from those days brought out, poured a round of wine at the altar, poured a libation to the gods first, then shared it with his attendants. The rim of the cup was worn bright, the painted band on its wall faded one layer; he remembered who had stood left and who had stood right on the oath day, and which way the altar smoke had slanted when the words were spoken.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Apollodorus, The Library, Book 3, tr. Sir James George Frazer, Theoi Classical Texts Library and is checked against Encyclopaedia Britannica, 'Helen of Troy'; Box Mirror with Head of Athena (disk), 330–270 BCE, bronze partially gilt, Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Apollodorus, The Library, Book 3, tr. Sir James George Frazer, Theoi Classical Texts Library. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Apollodorus, The Library, Book 3, tr. Sir James George Frazer, Theoi Classical Texts Library
+- Encyclopaedia Britannica, 'Helen of Troy'
+- Box Mirror with Head of Athena (disk), 330–270 BCE, bronze partially gilt, Cleveland Museum of Art
+- Box Mirror with Head of Athena (lid), 330–270 BCE, bronze partially gilt, Cleveland Museum of Art
+- Dancing Eros, 300–200 BCE, terracotta, Cleveland Museum of Art
+

@@ -11,3 +11,20 @@
   这个故事最容易被读成“聪明的女人用难题打发追求者”，但它还有一层政治含义。马六甲苏丹国在 15 世纪是东南亚最重要的贸易港，苏丹的权力延伸到海路，却很难深入内陆山地。金山公主的拒绝，是内陆对港口权力的一次象征性抵抗：你可以有船、有炮、有金库，但你不能把山上的东西列进你的财产清单。
   
   今天在马来西亚，金山公主仍是流行文化里的形象：歌剧、电视剧、旅游宣传都会用她。她的故事被简化成“美丽的公主与聪明的条件”，也被用来讲“不要贪心”。但回到最早的版本，她几乎没有台词，只有条件。她的力量不在于她说了什么，而在于她让一个国王在原地停下。那座金桥从未建成，银桥也没有；山还在那里。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Sejarah Melayu (Malay Annals), ed. W. G. Shellabear, 1896; English tr. C. C. Brown, Journal of the Malayan Branch of the Royal Asiatic Society, 1952 重述，并参照 Barbara Watson Andaya and Leonard Y. Andaya, A History of Malaysia, 2nd ed., University of Hawaii Press, 2001、C. C. Brown, “The Princess of Mount Ophir”, Journal of the Malayan Branch of the Royal Asiatic Society, 1952 核对人物、地名、年代与流传。《马来纪年》有多个抄本；金山公主的完整“不可能条件”主要见于后世口传与文学改写，而非纪年正文。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Sejarah Melayu (Malay Annals), ed. W. G. Shellabear, 1896; English tr. C. C. Brown, Journal of the Malayan Branch of the Royal Asiatic Society, 1952
+- Barbara Watson Andaya and Leonard Y. Andaya, A History of Malaysia, 2nd ed., University of Hawaii Press, 2001
+- C. C. Brown, “The Princess of Mount Ophir”, Journal of the Malayan Branch of the Royal Asiatic Society, 1952
+

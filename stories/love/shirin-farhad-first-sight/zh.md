@@ -25,3 +25,20 @@
 使者下山之后，法尔哈德在岩台上又站了一阵。山风把他的衣袍吹得贴在腿上，凿子还握在手里。他想起席琳骑马经过时说的那句话，想起石上摆着的烤饼，手里的锤子慢慢垂了下去。
 
 多年以后，比斯通山的岩壁还在。那条凿出的槽道留在石面上，雨水顺着槽痕往下淌，岩缝里长出细草。路过的人指给后来者看：这是当年石匠一凿一凿凿出来的山。槽道里积过雨水，长过青苔，凿痕一道压着一道，深浅都在石头上留着，风从山口吹过来，石面发凉。至于画框里那双眼睛，和坡上那场短聚，只留在一首长诗的行缝里，被一代一代读诗的人翻到。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Nizami Ganjavi, Khusrau and Shirin, Farhad episode, translated prose excerpt, Zoroastrian Centre (UK) archive 重述，并参照 Encyclopaedia Britannica, "Khosrow and Shirin"、An Episode from the Khusrau and Shirin of Nizami, folio from a Khamsa, 1540–70, Cleveland Museum of Art (125573) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Nizami Ganjavi, Khusrau and Shirin, Farhad episode, translated prose excerpt, Zoroastrian Centre (UK) archive。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Nizami Ganjavi, Khusrau and Shirin, Farhad episode, translated prose excerpt, Zoroastrian Centre (UK) archive
+- Encyclopaedia Britannica, "Khosrow and Shirin"
+- An Episode from the Khusrau and Shirin of Nizami, folio from a Khamsa, 1540–70, Cleveland Museum of Art (125573)
+

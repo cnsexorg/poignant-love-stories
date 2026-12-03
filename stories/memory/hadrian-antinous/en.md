@@ -17,3 +17,23 @@ The face of Antinous survives in many museums. Roman gold coins, Athenian relief
 In Rome today an obelisk stands near the Piazza del Popolo, inscribed with the name of Antinous and Egyptian ritual text. It was brought from Egypt and once stood near the temple Hadrian built for him. Visitors pass beneath it, most without knowing whose name is cut into the stone. Antinoopolis is a ruin on the Nile, its theater and baths scattered in sand. Hadrian’s tomb stands by the Tiber, later turned into a papal fortress; his Pantheon still stands, and the light through the dome’s opening moves around the wall each day.
 
 Antinous left no writing of his own. His image was cut by others, his divinity was declared by others, his death was conjectured by others. The telling here can only set out what those others left: a city, a body of statues, an obelisk, a few lines in ancient writers. As for the relation between him and Hadrian, the ancient texts use words such as “favorite,” “beloved,” and “grief.” Later readers have read it as same-sex love; others stress the inequality of power in a Roman emperor’s sexual relationships. The telling here does not invent the details. It puts power and grief on the same table.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Historia Augusta, Life of Hadrian 14.5–7, LacusCurtius and is checked against Cassius Dio, Roman History 69.11, LacusCurtius; Royston Lambert, Beloved and God: The Story of Hadrian and Antinous (Viking, 1984) for names, dates, and transmission. The primary source anchors the narrative: Historia Augusta, Life of Hadrian 14.5–7, LacusCurtius. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Historia Augusta, Life of Hadrian 14.5–7, LacusCurtius
+- Cassius Dio, Roman History 69.11, LacusCurtius
+- Royston Lambert, Beloved and God: The Story of Hadrian and Antinous (Viking, 1984)
+- Thorsten Opper, Hadrian: Empire and Conflict (British Museum Press, 2008)
+- Cleveland Museum of Art, Interior of the Pantheon, Rome (1974.39)
+- Cleveland Museum of Art, Portrait Head of a Youth (1947.188)
+

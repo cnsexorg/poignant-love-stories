@@ -23,3 +23,22 @@
 今天这幅画挂在美洲收藏馆的展厅里，说明牌上写着母子二人的姓名：伊丽莎白·休厄尔·韦斯特与她的儿子拉斐尔。牌面另注明，长子因画家推崇拉斐尔而得名，双人构图仿《椅中圣母》。站在画前的人不必翻生平目录，也能知道臂弯里那个孩子是谁。
 
 画中没有画上韦斯特自己。画室那一天留下的，是妻子与孩子两个人；画家退到画布之外，只在笔触与命名里留下痕迹。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 The Art Story, “Benjamin West Paintings, Bio, Ideas”: marriage to Elizabeth Shewell at St Martin-in-the-Fields (1765), eldest son named after Raphael, Madonna della Sedia pose 重述，并参照 W. C. Monkhouse, “West, Benjamin (1738–1820)”, Oxford Dictionary of National Biography（条目含 Raphael Lamar West 子条）、Pennsylvania Center for the Book, “Benjamin West”（宾州州立大学图书馆传记条目） 核对人物、地名、年代与流传。以首要来源为主要文本锚点：The Art Story, “Benjamin West Paintings, Bio, Ideas”: marriage to Elizabeth Shewell at St Martin-in-the-Fields (1765), eldest son named after Raphael, Madonna della Sedia pose。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- The Art Story, “Benjamin West Paintings, Bio, Ideas”: marriage to Elizabeth Shewell at St Martin-in-the-Fields (1765), eldest son named after Raphael, Madonna della Sedia pose
+- W. C. Monkhouse, “West, Benjamin (1738–1820)”, Oxford Dictionary of National Biography（条目含 Raphael Lamar West 子条）
+- Pennsylvania Center for the Book, “Benjamin West”（宾州州立大学图书馆传记条目）
+- Benjamin West, Elizabeth Shewell West and Her Son, Raphael, c.1770, oil on canvas, Cleveland Museum of Art (1927.393)
+- Portrait of Lisa Colt Curtis, Cleveland Museum of Art (160289)
+

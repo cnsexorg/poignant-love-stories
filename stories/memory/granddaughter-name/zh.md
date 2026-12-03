@@ -29,3 +29,20 @@
 访谈结束，录音文件与逐字稿存入安娜堡地区图书馆的 Legacies 项目线上档案。条目上记着访谈年份二〇二二年，受访者全名 Nancy Cornelia Wheeler，出生日一九四四年十月四日，出生地安娜堡。稿子里两个名字的来历分作两段：高祖母 Nancy 一段，教母艾丽斯与折中名科内莉亚一段。
 
 多年以后翻到这份记录，看到的仍是那两个名字摆在一处：一个从获释的先祖身上挪下来，一个是母亲避开教母的心愿之后定下的。惠勒在访谈末尾说，她喜欢科内莉亚；名字留在逐字稿里，跟她当年拼读的拼写一致。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Legacies Project Oral History: Nancy Cornelia Wheeler, interviewed 2022, Ann Arbor District Library (transcript, AADL node 610164) 重述，并参照 Born in Slavery: Slave Narratives from the Federal Writers' Project, 1936–1938, About this Collection, Library of Congress、Crowell Children at Avondale, 1885–1890, platinum print, Cleveland Museum of Art (162316) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Legacies Project Oral History: Nancy Cornelia Wheeler, interviewed 2022, Ann Arbor District Library (transcript, AADL node 610164)。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Legacies Project Oral History: Nancy Cornelia Wheeler, interviewed 2022, Ann Arbor District Library (transcript, AADL node 610164)
+- Born in Slavery: Slave Narratives from the Federal Writers' Project, 1936–1938, About this Collection, Library of Congress
+- Crowell Children at Avondale, 1885–1890, platinum print, Cleveland Museum of Art (162316)
+

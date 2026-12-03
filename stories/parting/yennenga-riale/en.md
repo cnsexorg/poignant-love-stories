@@ -17,3 +17,20 @@ A second time a patrol crossed her path; she lay flat in a dry riverbed and let 
 They made camp in the hunter's clearing. Rialé built her a shelter, and they hunted together and dried meat. In time the clearing became a household for the two of them. The tradition says they later had a son named Ouédraogo, a name meaning "male horse," in honor of the stallion on which his mother had fled. The boy grew up and visited his grandfather in Dagbon; his descendants multiplied and became the Mossi people of later times.
 
 Yennenga never returned to her father's court. She settled in the northern land, her spear and horse kept beside the shelter, and her people grazed and farmed across that plain. In what is now Burkina Faso she is still counted as the mother of the Mossi, and her story is told by the elders of the village to children sitting in a circle. The stallion that carried her across the waste lives on in the family name borne widely to this day.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Mossi oral tradition: legend of Princess Yennenga, DBpedia legend record and is checked against Joseph Ki-Zerbo, The Oral Tradition as a Source of African History, Cambridge University Press; Head of a Hobbyhorse (korèdugaso), late 1800s–early 1900s, wood and iron, Cleveland Museum of Art (115160) for names, dates, and transmission. The primary source anchors the narrative: Mossi oral tradition: legend of Princess Yennenga, DBpedia legend record. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Mossi oral tradition: legend of Princess Yennenga, DBpedia legend record
+- Joseph Ki-Zerbo, The Oral Tradition as a Source of African History, Cambridge University Press
+- Head of a Hobbyhorse (korèdugaso), late 1800s–early 1900s, wood and iron, Cleveland Museum of Art (115160)
+

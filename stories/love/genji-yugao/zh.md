@@ -21,3 +21,22 @@
 她下葬之后，源氏悲痛成疾，卧床二十天。病中右近把她的来历、她与头中将的女儿一五一十说给他听；他这才明白，自己在这处简陋院落里遇见的是怎样一个人。病好之后，他再路过五条，那丛夕颜还在篱边开着，院门换了人家。后来右近被安置到他二条院的住处，那位三岁的女儿，物语里没有再写下去。
 
 夕颜是傍晚开的花。她在这册物语里也没有留下真名，书里便用这花的名字称呼她。花在傍晚开，入夜便谢，他与她相见的日子也是这样短。墙头上那丛白花，后来开谢了多少回，题诗的扇子留在谁手里，物语都没有再交代。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Murasaki Shikibu, The Tale of Genji, 'Yugao' chapter, summary and embedded funeral waka (Helen McCullough translation), Willamette University 重述，并参照 Columbia University, Asia for Educators: The Tale of Genji, Plot Outline and Analysis of 'Yûgao'、Scenes from the Tale of Genji, six-panel folding screen, Cleveland Museum of Art 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Murasaki Shikibu, The Tale of Genji, 'Yugao' chapter, summary and embedded funeral waka (Helen McCullough translation), Willamette University。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Murasaki Shikibu, The Tale of Genji, 'Yugao' chapter, summary and embedded funeral waka (Helen McCullough translation), Willamette University
+- Columbia University, Asia for Educators: The Tale of Genji, Plot Outline and Analysis of 'Yûgao'
+- Scenes from the Tale of Genji, six-panel folding screen, Cleveland Museum of Art
+- Album of Illustrations for the Tale of Genji, 1600s, Cleveland Museum of Art
+- Letter Box, 1700s, Cleveland Museum of Art
+

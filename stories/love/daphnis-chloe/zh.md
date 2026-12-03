@@ -15,3 +15,21 @@
 婚礼在乡野间办，没有城里的排场。羊群围在坡下，芦笛和排箫吹起来，邻舍带来面包、乳酪和自酿的酒，孩子们在人腿间钻来钻去。两人在橡树下成了亲，从此牧放同一群羊，白天同上山坡，傍晚同回栏里，夜里并排睡在棚屋的草席上，清早一道听羊出栏的动静。
 
 莱斯博斯岛的山坡还在，海风掠过草地，羊铃顺着坡地一路响，羊群低头啃草，不慌不忙。牧人换了一代又一代，那片橡树林仍旧长在泉边；每到春天，野花开遍旧牧场，放羊的孩子在树影里歇晌，芦笛的调子和当年差不多，山泉照旧从石缝里流下去，汇入山坳尽头那片深蓝的海。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Longus, Daphnis and Chloe (Thornley translation), e-text PDF hosted by the University of North Carolina Wilmington course pages 重述，并参照 Fragment of a Goat's Head, Cleveland Museum of Art (108868)、Piping and Dancing Satyr, Cleveland Museum of Art (124395) 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Longus, Daphnis and Chloe (Thornley translation), e-text PDF hosted by the University of North Carolina Wilmington course pages。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Longus, Daphnis and Chloe (Thornley translation), e-text PDF hosted by the University of North Carolina Wilmington course pages
+- Fragment of a Goat's Head, Cleveland Museum of Art (108868)
+- Piping and Dancing Satyr, Cleveland Museum of Art (124395)
+- Longus, Daphnis and Chloe, the Athenian Society translation (In Parentheses Greek Series, York University e-text PDF)
+

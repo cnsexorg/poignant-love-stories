@@ -15,3 +15,21 @@ After the rescue both knew they could not be parted. Daphnis learned the ways be
 The wedding was held in the country, with no city pomp. The flock gathered below the slope, reed pipes and flutes playing; neighbors brought bread, cheese, and home-brewed wine, children darting between the grown-ups' legs. The two were married under the oak. Afterward they grazed one flock together, up the slope by day, back to the pen by evening, sleeping side by side on the straw mat in the hut.
 
 The slopes of Lesbos remain, the sea wind running through the grass, sheep bells sounding along the ground. Shepherds have changed through generations, but the oak grove still grows by the spring. Every spring wildflowers cover the old pasture, and shepherd children rest in the tree shade; the pipe tune is much as it was, and the spring still runs down through the stones into the sea at the end of the bay.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Longus, Daphnis and Chloe (Thornley translation), e-text PDF hosted by the University of North Carolina Wilmington course pages and is checked against Fragment of a Goat's Head, Cleveland Museum of Art (108868); Piping and Dancing Satyr, Cleveland Museum of Art (124395) for names, dates, and transmission. The primary source anchors the narrative: Longus, Daphnis and Chloe (Thornley translation), e-text PDF hosted by the University of North Carolina Wilmington course pages. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Longus, Daphnis and Chloe (Thornley translation), e-text PDF hosted by the University of North Carolina Wilmington course pages
+- Fragment of a Goat's Head, Cleveland Museum of Art (108868)
+- Piping and Dancing Satyr, Cleveland Museum of Art (124395)
+- Longus, Daphnis and Chloe, the Athenian Society translation (In Parentheses Greek Series, York University e-text PDF)
+

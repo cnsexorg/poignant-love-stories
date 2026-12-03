@@ -17,3 +17,23 @@
 复婚之后，两人相邻的屋子之间搭起一条通道，连着各自的画室。天气好的时候，弗里达从自己这边走过去迭戈的工作室，看他在墙上画大壁画；他也常到她这边来，翻看她案头的小画。通道被脚步踩得发亮，两边窗台上都摆着粗陶水罐，罐里的水换得勤。她把自己的小车床、画具和旧石膏模型留在屋里，生病卧床时让人把画板支在床边，能握笔就接着画。
 
 弗里达 1954 年去世，迭戈在 1957 年去世。他在自传里写，她去世那天是他一生中最悲痛的日子，他明白得太晚，自己生命里最好的部分，就是对她的爱。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Frida Kahlo Foundation, detailed biography (frida-kahlo.org) 重述，并参照 Encyclopaedia Britannica, 'Frida Kahlo'、Encyclopaedia Britannica, 'Diego Rivera' 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Frida Kahlo Foundation, detailed biography (frida-kahlo.org)。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Frida Kahlo Foundation, detailed biography (frida-kahlo.org)
+- Encyclopaedia Britannica, 'Frida Kahlo'
+- Encyclopaedia Britannica, 'Diego Rivera'
+- The Artist's Studio, 19th–20th century, Cleveland Museum of Art
+- Water Jar (Olla), probably 19th century, Cleveland Museum of Art
+- Mural Fragment with Elite Male and Maguey Cactus Leaves, 15th–16th century, Cleveland Museum of Art
+

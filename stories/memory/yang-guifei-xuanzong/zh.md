@@ -11,3 +11,26 @@
     这个故事在正史里是“女祸”的教训，在文学里是“长恨”的悲剧。杨贵妃不是政治家，她没有杀过人，也没有下过命令；她只是被爱，被恨，被当成一个王朝崩溃的替罪羊。玄宗也不是“昏君”，他前期开创开元盛世，后期老了，累了，只想跟一个人在一起。
     
     今天，华清池、马嵬坡、兴庆宫都成了旅游点。杨贵妃的墓在日本也有传说。故事里的爱情不是“从此幸福”，是“从此怀念”：他保住了江山，失去了她；她得到了爱，失去了命。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Sima Guang, Zizhi Tongjian, 1084, chapters on the An Lushan Rebellion 重述，并参照 Bai Juyi, “Chang hen ge” (Song of Everlasting Sorrow), 9th century、Howard S. Levy, Biography of Huang Ch’ao, 1961; and Denis Twitchett, The Cambridge History of China, Vol. 3, 1979 核对人物、地名、年代与流传。杨贵妃与玄宗的故事见于两《唐书》《资治通鉴》，白居易《长恨歌》与陈鸿《长恨歌传》做了文学化加工；马嵬坡之死的细节有不同说法。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Sima Guang, Zizhi Tongjian, 1084, chapters on the An Lushan Rebellion
+- Bai Juyi, “Chang hen ge” (Song of Everlasting Sorrow), 9th century
+- Howard S. Levy, Biography of Huang Ch’ao, 1961; and Denis Twitchett, The Cambridge History of China, Vol. 3, 1979
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属中国档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《陈圆圆与吴三桂》讲陈圆圆是苏州名妓，被送入北京，又被李自成的部下掠走；吴三桂在山海关听说后，引清兵入关，改写了中国历史。《甄宓与曹植》讲甄宓先嫁袁熙，后被曹丕纳为妻；传说曹植爱她，写下《洛神赋》；她后来被赐死，赋里的女神成了她的影子。《苏小小与阮郁》讲南齐钱塘名妓苏小小在西湖边遇见阮郁，两人相爱；阮郁被父亲叫回建康，再也没有回来，她等了一生，死后葬在西湖。《武则天与唐高宗》讲武则天从太宗的才人变成高宗的皇后，再与他并称“二圣”；高宗死后，她废了自己的儿子，自己做了皇帝。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

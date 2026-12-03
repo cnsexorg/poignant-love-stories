@@ -11,3 +11,26 @@
     这个故事在清初是“红颜祸水”的教训，在现代是“女性被历史书写利用”的例子。陈圆圆没有决定过任何国事，她只是被买、被送、被抢、被写进诗里。吴三桂的“怒”也不是为了她一个人，是为了自己的家族、军队和前途。
     
     今天，山海关还有吴三桂的塑像，昆明还有陈圆圆的遗迹。故事里的爱情不是“冲冠一怒”，是“一个人被当成理由”。她没有办法选择自己的命运，只能选择后来怎么活：她出家，不是因为看破，是因为不想再被安排。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Wu Weiye, “Yuanyuan Qu” (Song of Yuanyuan), 17th century 重述，并参照 Frederic Wakeman Jr., The Great Enterprise: The Manchu Reconstruction of Imperial Order in Seventeenth-Century China, University of California Press, 1985、Lynn Struve, Voices from the Ming-Qing Cataclysm, Yale University Press, 1993 核对人物、地名、年代与流传。“冲冠一怒为红颜”来自吴伟业长诗，是文学化的明清易代叙事；陈圆圆与吴三桂的实际关系、她被谁掠走，史料有出入。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Wu Weiye, “Yuanyuan Qu” (Song of Yuanyuan), 17th century
+- Frederic Wakeman Jr., The Great Enterprise: The Manchu Reconstruction of Imperial Order in Seventeenth-Century China, University of California Press, 1985
+- Lynn Struve, Voices from the Ming-Qing Cataclysm, Yale University Press, 1993
+
+<!-- v1.0-comparative-reading -->
+
+## 比较阅读
+
+同属中国档案的几篇故事与本篇共享人物处境或叙事结构，却把结局推向不同方向。《甄宓与曹植》讲甄宓先嫁袁熙，后被曹丕纳为妻；传说曹植爱她，写下《洛神赋》；她后来被赐死，赋里的女神成了她的影子。《杨贵妃与唐玄宗》讲唐玄宗爱上儿媳杨玉环，把她封为贵妃；安史之乱爆发，逃到马嵬坡时禁军逼他赐死她，他照做了，此后余生都在想她。《虞姬与项羽》讲项羽被汉军围在垓下，夜里听见四面楚歌；他知道大势已去，唱了一首歌，虞姬和了一首，然后拔剑自刎，让他走。《董小宛与冒辟疆》讲秦淮名妓董小宛嫁给冒辟疆，战乱中跟着他逃难，操持家务，最后病死在如皋；他写了一本书怀念她。把这些文本并置，最值得注意的不是情节的相似，而是同一母题在不同时代、语言与体裁里被赋予的不同重量：它有时是礼法的裂缝，有时是战争的借口，有时是记忆唯一还能保存的形状。
+

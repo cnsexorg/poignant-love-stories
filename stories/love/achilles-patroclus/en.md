@@ -17,3 +17,20 @@ In the new armor Achilles went out, overtook Hector by the Scamander River, kill
 ＊
 
 On the seaward side of the Trojan plain a burial mound rose; the bones in the urn lay beneath it. Years later, men sailing past the Hellespont could still make out that long ridge. Achilles too died before the city, and the two graves stand a stretch of plain apart. The two who had kept watch in the same tent never again stood side by side. The dust of the games by the river was scattered year after year by the sea wind.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows Homer, Iliad, Perseus Digital Library (Tufts University), Greek text with English translation and is checked against Encyclopaedia Britannica, Achilles; "Hector lying on his funeral pyre", marble relief, The Metropolitan Museum of Art (20.90.62) for names, dates, and transmission. The primary source anchors the narrative: Homer, Iliad, Perseus Digital Library (Tufts University), Greek text with English translation. See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- Homer, Iliad, Perseus Digital Library (Tufts University), Greek text with English translation
+- Encyclopaedia Britannica, Achilles
+- "Hector lying on his funeral pyre", marble relief, The Metropolitan Museum of Art (20.90.62)
+

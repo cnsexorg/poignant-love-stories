@@ -25,3 +25,21 @@ In the oral genealogy, Bawo's six sons later ruled Daura, Kano, Katsina, Zazzau,
 This account is a Hausa oral tradition, with no surviving chronology from the time. The traveler's eastern route, the snake guarding the well, the marriage, and the children all follow the oral record; well name, snake name, and personal names use the standard transliteration. The words spoken at the well are given in outline, not put forward as the original speech.
 
 Today traces of the Kusugu well still stand in Daura, the well platform kept in the middle of town. Visitors stopping by the well see the old stones and the marks of the rope; the seven-city descent continues in oral telling across Hausaland, and the well is the place this genealogy remembers first.
+
+<!-- v1.0-editorial-backmatter -->
+
+## Text, image, and further reading
+
+This retelling follows M. Hiskett, The Bayajida Legend in Hausa Folklore, Journal of African History (Cambridge Core) and is checked against Historical Nigeria, Bayajida and the Making of the Hausa States; Cleveland Museum of Art, Female Figure of a Pair (168759) for names, dates, and transmission. The primary source anchors the narrative: M. Hiskett, The Bayajida Legend in Hausa Folklore, Journal of African History (Cambridge Core). See the source list below for edition details and cross-checks.
+
+The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
+
+The images are drawn from public collections or historical materials to show the visible material culture of the tradition. They are not portraits of the characters and do not claim to depict the narrated scene.
+
+### Further reading
+
+- M. Hiskett, The Bayajida Legend in Hausa Folklore, Journal of African History (Cambridge Core)
+- Historical Nigeria, Bayajida and the Making of the Hausa States
+- Cleveland Museum of Art, Female Figure of a Pair (168759)
+- Cleveland Museum of Art, Woman's Shawl or Head Covering (674614)
+

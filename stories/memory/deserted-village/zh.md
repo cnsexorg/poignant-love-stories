@@ -21,3 +21,21 @@ Iqrit 的村址在山坡上。1948 年 11 月 5 日，村民被送往南面二�
 定期回 Iqrit 的人不止他家。每逢复活节和圣诞节，村民后代回教堂做礼拜，上墓园祭扫；村里的孩子夏天回来参加营地，学这个村子的历史。长辈带他们认教堂、认墓园，讲哪一块地原来属于哪一户；孩子记不住全部名字，先记住村子的位置和回去的路。Iqrit 的诗人 Aouni Sbeit 当年在总理府外的示威里对记者说，把耳朵贴到 Iqrit 孕妇的腹上，能听见孩子说：我们会回去。
 
 祭扫完，两人沿弯曲的小路下山。车从碎石堆之间慢慢倒出去，教堂钟楼留在坡顶，高草在风里伏下去又立起来。坡下的村子轮廓已经认不出来，只有钟楼还指向原来的方向，风从坡上的松梢间掠过去。马希尔说起这些年的奔走：报道写了很多，材料流散各处，他们仍没能回到自己的屋子。坡上的教堂、墓园和碑上的名字留着，作为这一家人与这座村址之间没有断开的联系。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Jiryis, Fida, “Non voglio riaprire le mie ferite…,” testimonianza di Maher Daoud di Iqrit, Amicizia Italo-Palestinese dossier 重述，并参照 Iqrit Village Association, A Historical Overview of Iqrit、Palestine Chronicle, “We Shall Return: The Story of Iqrit” 核对人物、地名、年代与流传。以首要来源为主要文本锚点：Jiryis, Fida, “Non voglio riaprire le mie ferite…,” testimonianza di Maher Daoud di Iqrit, Amicizia Italo-Palestinese dossier。另见下方来源的版本说明与交叉核对。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Jiryis, Fida, “Non voglio riaprire le mie ferite…,” testimonianza di Maher Daoud di Iqrit, Amicizia Italo-Palestinese dossier
+- Iqrit Village Association, A Historical Overview of Iqrit
+- Palestine Chronicle, “We Shall Return: The Story of Iqrit”
+- Overview of Palestinian Oral Testimonies and Archives, International University College, Israel
+

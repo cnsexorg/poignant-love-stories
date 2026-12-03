@@ -13,3 +13,20 @@
   这个故事在缅甸常被比作“罗密欧与朱丽叶”。它的悲剧不是“家族仇恨”，而是“禁忌”和“试探”：一个女孩出生在坟场，被当成不祥；一个王子为了爱她，违反父亲的命令；一个女仆利用传统，制造误会。没有人是纯粹的恶人。Ma Lat To 的嫉妒、父亲的偏见、信梅伦的任性，都是真实的。
   
   今天，仰光河两岸的城市已经连成一片，鳄鱼不再驮人过河。但故事还在讲。它提醒人们：把一个人当成“不祥”，会制造什么样的后果；以及，爱一个人时，不要用“证明”去试探他。信梅伦只想确认王子爱她，她的试探却把三个人都推向了死亡。彩虹很美，但它不是团圆，是两个人再也回不来之后，天空给的一个说法。
+
+<!-- v1.0-editorial-backmatter -->
+
+## 文本、图像与研究说明
+
+本页依据 Shin-Mway-Loon and Min-Nanda, Burmese legend, SEAsite, Northern Illinois University 重述，并参照 Maung Htin Aung, Folk Tales of Burma, Oxford University Press, 1976、Thailex, “Shin Mway Loon and Min Nandar”, Thailand Travel Encyclopedia 核对人物、地名、年代与流传。故事以缅甸口传与 19–20 世纪英文转述流传；SEAsite 文本是常见英文版本，但非唯一“定本”。
+
+中文正文是面向本站读者的编辑性重述，不是逐字翻译；原文的韵式、双关与修辞在散文化过程中有所取舍，专名与年代以所注版本为准。
+
+页面图像取自公共馆藏或历史材料，用来说明该传统可见的物质文化；它们不是人物肖像，也不表示叙事现场。
+
+### 延伸阅读
+
+- Shin-Mway-Loon and Min-Nanda, Burmese legend, SEAsite, Northern Illinois University
+- Maung Htin Aung, Folk Tales of Burma, Oxford University Press, 1976
+- Thailex, “Shin Mway Loon and Min Nandar”, Thailand Travel Encyclopedia
+
