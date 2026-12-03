@@ -23,9 +23,16 @@
     {
       "type": "oral",
       "primary": true,
-      "citation": "《鲁般鲁饶》，牛相奎、赵净修据三位东巴口诵整理，汉文版，2009 年；研究综述见 'A Study on the Naxi Love-death Culture and Lubanlurao', 2009",
-      "url": "http://www.mzywfyj.org.cn/downloadRepository/35d1ed27-e26a-460f-a58c-ca2fd0ffc8d3.pdf",
-      "note": "论文讨论《鲁般鲁饶》的仪式位置、五言体式与殉情文化；汉文整理本的具体版次以论文所注为准。中文正文为编辑性重述，不逐字翻译。"
+      "citation": "《鲁般鲁饶》，牛相奎、赵净修据三位东巴口诵整理，昆明：云南人民出版社，2009，ISBN 978-7-2220-5835-4",
+      "url": "https://www.ljstsg.cn/opac/book/273516",
+      "note": "丽江市图书馆馆藏记录，核对版次、页数与 ISBN；纸本为主要文本层。中文正文为编辑性重述，不逐字翻译。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "陈艳萍，《血色情殇：纳西族、拉祜族的殉情自杀遗风》，《吉首大学学报（社会科学版）》，2011",
+      "url": "https://skxb.jsu.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=191",
+      "note": "用于核对殉情与婚姻制度、改土归流后父母包办的历史关系；不把殉情写成浪漫传统。"
     },
     {
       "type": "history",
