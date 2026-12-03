@@ -1,0 +1,63 @@
+{
+  "id": "love-pursuit-knight-panther-skin",
+  "title_zh": "虎皮下的朋友",
+  "title_en": "Friends Under the Panther Skin",
+  "door": "love",
+  "collection": "pursuit",
+  "collection_order": 11,
+  "culture": "caucasus-central-asia",
+  "place": "格鲁吉亚·第比利斯（诗中的阿拉伯/印度）",
+  "era": "medieval",
+  "year_label": "12 世纪",
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "friendship",
+    "quest",
+    "captivity",
+    "kingship",
+    "disguise"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Shota Rustaveli, Vepkhistqaosani (The Knight in the Panther’s Skin), Georgian text, 12th century, c. 6,648 lines",
+      "url": "https://www.nplg.gov.ge/",
+      "note": "格鲁吉亚国家议会图书馆藏本/文本入口；用于核对长诗结构、人物与关键情节。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Shota Rustaveli, The Knight in the Panther’s Skin, English translation by Marjory Wardrop, 1912",
+      "url": "https://search.worldcat.org/search?q=The+Knight+in+the+Panther%27s+Skin+Wardrop",
+      "note": "公版英文译本的书目记录；用于核对英文人名、地名与段落划分，不把 Wardrop 的维多利亚语体当作唯一解释。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica, \"The Knight in the Panther’s Skin\"",
+      "url": "https://www.britannica.com/topic/The-Knight-in-the-Panthers-Skin",
+      "note": "工具书条目，用于核对鲁斯塔维利生平、塔玛尔女王时代、长诗长度与文学史位置。"
+    }
+  ],
+  "image_ids": [
+    "cma-95058-knight-panther",
+    "cma-95718-knight-panther"
+  ],
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Dish, Caucasus or northern Iran, c. 1600, Kubachi ware",
+    "Cleveland Museum of Art, CC0: Ecclesiastical Embroidery (Epimanikion), Armenia or Greece, 1700s"
+  ],
+  "original_language": "Georgian",
+  "textual_witness": "12 世纪格鲁吉亚语长诗，约 6,648 行；现存最早完整抄本为 16 世纪；1712 年瓦赫坦六世首次印刷。",
+  "translation_note": "中文为本站根据英文译本与格鲁吉亚文学研究所作的编辑性重述，不是四行押韵体的逐行翻译；人名按格鲁吉亚语/英译转写。",
+  "image_note": "配图为高加索库巴奇釉盘与亚美尼亚教会刺绣，提供物质文化与宗教艺术语境，不是《虎皮骑士》的插图或现场图像。",
+  "sensitivity": "mention",
+  "content_note_zh": "故事涉及战争、绑架、囚禁与暴力，本文以概述处理，不描写身体细节。",
+  "content_note_en": "The story involves war, abduction, captivity, and violence; these are summarised rather than depicted in physical detail.",
+  "status": "published",
+  "score": 91,
+  "published_at": "2026-12-03"
+}

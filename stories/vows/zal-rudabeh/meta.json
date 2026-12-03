@@ -65,5 +65,7 @@
   "content_note_en": "",
   "status": "published",
   "score": 87,
-  "published_at": "2026-12-02"
+  "published_at": "2026-12-02",
+  "series": "shahnameh",
+  "series_order": 1
 }

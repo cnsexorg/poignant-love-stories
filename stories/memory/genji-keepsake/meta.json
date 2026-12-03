@@ -63,5 +63,7 @@
   "content_note_en": "\"Murasaki's Box\" is framed by bereavement; the narrative summarizes illness and death without graphic detail.",
   "status": "published",
   "score": 90,
-  "published_at": "2026-12-02"
+  "published_at": "2026-12-02",
+  "series": "genji",
+  "series_order": 11
 }

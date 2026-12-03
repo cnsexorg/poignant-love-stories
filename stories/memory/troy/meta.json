@@ -61,5 +61,7 @@
   "content_note_en": "The background draws on epic war legend; the narrative stays with the mound, its strata, and the shepherd, without depicting violence.",
   "status": "published",
   "score": 90,
-  "published_at": "2026-12-02"
+  "published_at": "2026-12-02",
+  "series": "troy",
+  "series_order": 5
 }

@@ -58,5 +58,7 @@
   "content_note_en": "In \"The Women of Troy\", conflict and migration frame the story. The narrative does not dwell on battle or death.",
   "status": "published",
   "score": 88,
-  "published_at": "2026-12-02"
+  "published_at": "2026-12-02",
+  "series": "troy",
+  "series_order": 3
 }

@@ -1,0 +1,70 @@
+{
+  "id": "love-forbidden-tum-teav",
+  "title_zh": "洞里萨湖边的歌",
+  "title_en": "A Song by the Tonle Sap",
+  "door": "love",
+  "collection": "forbidden",
+  "collection_order": 11,
+  "culture": "southeast-asia",
+  "place": "柬埔寨·磅湛",
+  "era": "early-modern",
+  "year_label": "19 世纪文本",
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": [
+    "monastery",
+    "song",
+    "betel",
+    "forced-marriage",
+    "royal-power"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "George Chigas, Tum Teav: A Translation and Analysis of a Cambodian Literary Classic, Documentation Center of Cambodia, 2005",
+      "url": "https://search.worldcat.org/search?q=Tum+Teav+Chigas",
+      "note": "根据 Preah Botumthera Som 1915 年高棉语写定本所作的英译与研究；本文的人物、地名、事件次序依此核对。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica, \"Tum Teav\"",
+      "url": "https://www.britannica.com/topic/Tum-Teav",
+      "note": "工具书条目，用于核对故事梗概、19 世纪文本形成与柬埔寨文学史位置。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Documentation Center of Cambodia (DC-Cam), Tum Teav research and translation records",
+      "url": "https://www.dccam.org/",
+      "note": "柬埔寨文献中心对 Tum Teav 译本、版本与教学史的资料入口；用于核对文本流传与后世接受。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Étienne Aymonier, Textes khmers, 1878; early French translation of Tum Teav",
+      "url": "https://search.worldcat.org/search?q=Etienne+Aymonier+Textes+khmers",
+      "note": "19 世纪法国殖民官员、东方学家 Aymonier 的高棉文本整理与早期法译；用于说明故事进入印刷/殖民档案的路径，不将其法译当作高棉原貌。"
+    }
+  ],
+  "image_ids": [
+    "cma-151003-tum-teav",
+    "cma-143463-tum-teav"
+  ],
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Royal Female Figure, Cambodia, late 1000s",
+    "Cleveland Museum of Art, CC0: Lintel with Garuda, Cambodia, 875–925"
+  ],
+  "original_language": "Khmer",
+  "textual_witness": "19 世纪口传/诗歌传统；1915 年 Preah Botumthera Som 写定本；1880 年代 Étienne Aymonier 法译；2005 年 George Chigas 英译与研究。",
+  "translation_note": "中文为本站根据英译与研究文献所作的编辑性重述，不是高棉语诗歌的逐行翻译；人名与地名按英文转写。",
+  "image_note": "配图为柬埔寨吴哥时期青铜女性像与砂岩门楣，提供宗教与物质文化语境，不是 Tum Teav 的现场图像。",
+  "sensitivity": "content_note",
+  "content_note_zh": "故事涉及僧人破戒、强迫婚姻、殴打致死、自杀与大规模处决；本文以概述处理，不描写身体细节。",
+  "content_note_en": "The story involves a monk breaking vows, forced marriage, beating to death, suicide, and mass execution; these are summarised rather than depicted in physical detail.",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-03"
+}

@@ -1,0 +1,109 @@
+[
+  {
+    "slug": "qin-song",
+    "order": 1,
+    "titleZh": "琴声里的求婚",
+    "titleEn": "A proposal played on the qin",
+    "dekZh": "古琴不是背景音乐，而是一种可以被听懂、也可以被拒绝的语言。",
+    "dekEn": "The qin is not background music but a language that can be understood—and refused.",
+    "kind": "器乐表演",
+    "dateLabelZh": "传统",
+    "dateLabelEn": "Traditional",
+    "bodyZh": "司马相如与卓文君的故事里，琴声是求爱的工具。司马相如在卓家宴上弹琴，卓文君在帘后听见，二人连夜私奔。后世把这个场面叫“琴挑”：不是用话说服，而是用音乐制造一种只有两个人懂的空间。\n\n古琴的音量很小，适合室内、近距离、安静的环境；它的听众不是广场，而是几个人。琴曲的“知音”传统因此特别适合爱情叙事：听懂的人，才是被选中的人。但“知音”也可以是拒绝的理由：听不懂、不愿听懂、假装听懂，都是回应。\n\n琴挑的表演性还在于性别。弹琴的人通常是男性，听琴的人通常是女性；男性用音乐进入女性的空间，女性用沉默或回应决定是否让他进入。音乐在这里不是“自由恋爱”的证明，而是一种被礼仪允许的越界方式。\n\n读这个故事，不要只问“她爱不爱他”。要问：谁在弹，谁在听，谁被允许听懂，谁在帘子后面决定下一步。\n\n“琴挑”之所以能成为后世反复改编的场面，还因为它把音乐写成一种可被偷听的私密语言。古琴的音量小，帘子、屏风与庭院因此不是障碍，而是放大器：距离越近，越显得这是“只给一个人听”的演奏。观众在故事外，也在偷听；他们和卓文君一样，被安排在帘子后面。\n\n琴曲的版本也值得注意：同一首《凤求凰》在不同琴谱、不同演奏者手里会有不同的节奏与装饰音；所谓“司马相如弹的曲子”并不是一个固定文本。后世把“琴挑”画成插图、搬上舞台、写进才子佳人小说，每一次改编都在重新分配“谁有权力用音乐进入别人的空间”。它不能证明这段私奔真的发生过，却能证明中国文人如何把音乐想象成最体面的越界方式。",
+    "bodyEn": "In the story of Sima Xiangru and Zhuo Wenjun, the qin is a tool of courtship. Sima plays at a banquet in the Zhuo household; Wenjun hears him behind a curtain, and they elope that night. Later generations call the scene “qin tiao”: not persuading with words but using music to create a space that only two people understand.\n\nThe qin is quiet, made for rooms, close listening, and silence; its audience is not a square but a few people. The “zhiyin” tradition—the one who truly hears—is therefore especially suited to love narrative: the person who understands is the one chosen. But “zhiyin” can also be a refusal: not understanding, not wanting to understand, pretending to understand are all responses.\n\nThe performance is also gendered. The player is usually male, the listener female; the man uses music to enter the woman’s space, and the woman decides with silence or response whether to let him in. Music here is not proof of “free love” but a socially permitted way of crossing a boundary.\n\nWhen reading this story, do not ask only whether she loved him. Ask who plays, who listens, who is allowed to understand, and who decides from behind the curtain what happens next.\n\n“Qin seduction” became a scene repeatedly adapted because it turns music into a private language that can be overheard. The qin is soft; a curtain, screen, or courtyard is not an obstacle but an amplifier: the closer the listener, the more the performance seems meant for one person only. The audience outside the story is also eavesdropping; like Zhuo Wenjun, they are placed behind the curtain.\n\nThe version of the piece matters too: the same “Phoenix Seeking Phoenix” has different rhythms and ornaments in different qin manuals and players’ hands; “the tune Sima Xiangru played” is not a fixed text. Later illustrations, stage adaptations, and scholar-beauty novels each redistribute “who has the power to enter another person’s space through music.” It cannot prove the elopement happened, but it can prove how Chinese literati imagined music as the most respectable form of crossing a boundary.",
+    "storyRefs": [
+      "love-pursuit-sima-xiangru-zhuowenjun",
+      "love-secret-love-yuerenge",
+      "vows-companionship-zhou-enlai-dengyingchao"
+    ]
+  },
+  {
+    "slug": "yuerenge",
+    "order": 2,
+    "titleZh": "越人歌：一首被翻译的求爱",
+    "titleEn": "The Song of the Boatman: a courtship in translation",
+    "dekZh": "越人船夫用越语唱歌，楚国王子听不懂；翻译本身成了爱情事件。",
+    "dekEn": "The Yue boatman sings in Yue; the Chu prince does not understand. Translation itself becomes the love event.",
+    "kind": "歌曲",
+    "dateLabelZh": "先秦",
+    "dateLabelEn": "Pre-Qin",
+    "bodyZh": "《越人歌》来自《说苑》，讲楚国鄂君子皙在船上听见越人船夫唱歌。船夫用越语唱，子皙听不懂，让人翻译；译文说“山有木兮木有枝，心悦君兮君不知”。子皙听懂后，与船夫同床共枕。\n\n这首歌的核心不是“爱情跨越阶级”，而是“翻译制造亲密”。船夫的语言对子皙是噪音，翻译把它变成可理解的情感；一旦听懂，阶级与性别规范就被暂时搁置。但“暂时”很重要：故事没有说他们之后如何生活，也没有说船夫获得了什么身份。\n\n《越人歌》还提示我们：古代中国的“情歌”常常是跨语言的。越语、楚语、雅言之间的关系，不只是方言差异，也是权力差异。船夫必须让子皙听懂，才能被爱；子皙必须承认自己听不懂，才能进入这首歌。\n\n读这首歌，可以问：谁在翻译？翻译改变了什么？如果船夫用子皙听得懂的语言唱，效果会不同吗？\n\n《越人歌》的文本层次也值得拆开：它先被记录在《说苑》的叙事里，再由后人从越语转写、翻译成楚语，最后成为今天读到的四句歌。也就是说，我们看到的“情歌”已经是多次翻译的结果；越人船夫的原声、语调与演唱场合，都不在文本里。翻译让子皙听懂了，也让后世读者失去了原歌的声音。\n\n“同床共枕”这一句尤其需要谨慎：不同注家对它的解释并不一致，有人读作亲密接纳，有人读作礼仪性的同寝，也有人认为它是后世叙事对越人身份的想象。无论哪种读法，故事都没有给出船夫之后的身份与生活。它不能证明跨越阶级的爱情胜利，却能证明翻译如何在一瞬间制造出一种暂时的平等。",
+    "bodyEn": "The “Song of the Yue Boatman” comes from the Garden of Stories (Shuoyuan). Prince Ziqi of Chu hears a Yue boatman singing on a boat. The boatman sings in Yue; Ziqi does not understand and has it translated. The translation says: “On the mountain there are trees, and the trees have branches; in my heart I love you, but you do not know.” Once Ziqi understands, he shares his bed with the boatman.\n\nThe point is not “love across class” but “translation manufactures intimacy.” The boatman’s language is noise to Ziqi; translation turns it into understandable feeling; once understood, class and gender norms are temporarily suspended. But “temporarily” matters: the story does not say how they lived afterward, nor what status the boatman gained.\n\nThe song also reminds us that ancient Chinese “love songs” were often multilingual. The relation between Yue, Chu, and court speech was not just dialect difference but power difference. The boatman must make Ziqi understand in order to be loved; Ziqi must admit he does not understand in order to enter the song.\n\nAsk of this song: who translates? What does translation change? If the boatman sang in a language Ziqi already understood, would the effect be different?\n\nThe textual layers of the *Song of the Yue Boatman* need separating: it is first recorded inside a *Shuoyuan* narrative, then transcribed from Yue and translated into Chu, and only then becomes the four lines we read today. The “love song” is already the product of multiple translations; the boatman’s original sound, intonation, and performance context are not in the text. Translation lets the prince understand, and lets later readers lose the original voice.\n\nThe phrase usually translated as “sharing a bed” needs care: commentators disagree, some reading it as intimate acceptance, some as a formal act of hospitality, some as later narrative imagination of Yue identity. In every reading, the story gives no later status or life to the boatman. It cannot prove that love across class won, but it can prove how translation momentarily manufactures a kind of equality.",
+    "storyRefs": [
+      "love-secret-love-yuerenge",
+      "love-pursuit-sima-xiangru-zhuowenjun"
+    ]
+  },
+  {
+    "slug": "kora-performance",
+    "order": 3,
+    "titleZh": "科拉琴：把家谱弹成歌",
+    "titleEn": "Kora: playing a genealogy into song",
+    "dekZh": "格里奥不是“讲故事的”，而是把法律、家谱与政治记忆放进同一段旋律。",
+    "dekEn": "The jeli is not a “storyteller” but someone who puts law, genealogy, and political memory into one melody.",
+    "kind": "乐器表演",
+    "dateLabelZh": "活态传统",
+    "dateLabelEn": "Living tradition",
+    "bodyZh": "科拉琴（kora）是西非曼丁地区格里奥（jeli/jali）的乐器。它有 21 根弦，葫芦共鸣箱，音色明亮而细腻。格里奥在婚礼、命名礼、即位礼、调解场合演奏；他们不是“表演者”，而是家族史、法律先例与政治关系的保管者。\n\n在松迪亚塔史诗里，格里奥不只叙述过去，还在当下发挥作用：他们知道谁与谁结盟、谁欠谁、谁有资格继承。科拉琴的旋律可以标记人物、家族、事件；一个熟悉传统的听众，能从音乐里听出“这是谁的主题”。\n\n把科拉琴放进博物馆，会切断它的表演关系：没有婚礼、没有听众、没有即兴回应。但这并不意味着它死了；它仍然可以演奏，仍然可以教，仍然可以在新的政治场合被使用。问题是：谁有权演奏，谁有权录音，谁从录音中获利。\n\n读这件乐器，不要只问“它有多古老”。要问：它今天在谁的婚礼上响？谁在听？谁被允许修改旋律？\n\n科拉琴的构造本身决定了它的叙事方式：21 根弦按音高排列，演奏者用拇指与食指拨弦，低音提供持续的低音线，高音演奏旋律与装饰。葫芦共鸣箱让声音在近距离内饱满，适合室内、庭院与小型仪式，而不是大型广场。格里奥在演奏时会根据听众反应调整段落，重要的人物出现时插入相应的家族主题；史诗因此不是“背下来的文本”，而是一场现场编排。\n\n录音与版权是另一个层面：谁有权录下格里奥的演奏？录音获得的收入归谁？博物馆与唱片公司可以把声音变成档案与商品，但社区可能仍然认为某些段落只能在特定场合演奏。它不能证明史诗的“原版”，却能证明表演传统如何在录音、版权与社区授权之间继续协商。",
+    "bodyEn": "The kora is the instrument of the jeli (jali) in the Mande region of West Africa. It has twenty-one strings and a gourd resonator, with a bright, delicate tone. Jeli play at weddings, naming ceremonies, enthronements, and mediations; they are not “performers” but custodians of family history, legal precedent, and political relationships.\n\nIn the Sunjata epic, the jeli does not merely narrate the past but acts in the present: they know who is allied with whom, who owes whom, and who has the right to inherit. Kora melodies can mark persons, families, and events; a listener trained in the tradition can hear “this is whose theme.”\n\nPutting a kora in a museum cuts its performance relationships: no wedding, no audience, no improvisatory response. But that does not mean it is dead; it can still be played, taught, and used in new political occasions. The question is who has the right to play, to record, and to profit from the recording.\n\nAsk of this instrument, not only how old it is. Ask whose wedding it sounds at today, who listens, and who is allowed to change the melody.\n\nThe kora’s construction shapes its storytelling: twenty-one strings arranged by pitch, plucked with thumb and forefinger, bass strings providing a continuous line, high strings carrying melody and ornament. The gourd resonator gives the sound body at close range, suited to rooms, courtyards, and small rites rather than large plazas. The jeli adjusts passages to the audience, inserting a family’s theme when its members appear; the epic is not a memorised text but a live arrangement.\n\nRecording and copyright are another layer: who may record a jeli’s performance? Who receives the income? Museums and record companies can turn the sound into archive and commodity, while the community may still hold that certain passages belong only to certain occasions. It cannot prove the “original” epic, but it can prove how performance tradition keeps negotiating recording, copyright, and community authorisation.",
+    "storyRefs": [
+      "love-kindred-sunjata-balla",
+      "memory-descendants-griot-memory",
+      "parting-separation-sunjata-exile"
+    ]
+  },
+  {
+    "slug": "noh-aoi",
+    "order": 4,
+    "titleZh": "能剧《葵上》：嫉妒被做成面具",
+    "titleEn": "Noh Aoi no Ue: jealousy made into a mask",
+    "dekZh": "《源氏物语》的“葵上”被能剧改写成一场驱灵仪式，嫉妒有了脸、声音和脚步。",
+    "dekEn": "The Tale of Genji’s Lady Aoi becomes a Noh exorcism: jealousy acquires a face, a voice, and footsteps.",
+    "kind": "能剧",
+    "dateLabelZh": "室町时代以后",
+    "dateLabelEn": "After the Muromachi period",
+    "bodyZh": "能剧《葵上》取材于《源氏物语》：光源氏的正妻葵上被六条御息所的怨灵附身，病重；僧人诵经驱灵，怨灵现身，承认自己的嫉妒，最后被制服。能剧把小说里的心理冲突变成舞台上的仪式：面具、扇子、脚步、谣曲。\n\n能剧的表演极其节制：一个动作可以持续很久，声音低沉，舞台几乎空无一物。嫉妒不是通过哭喊表现，而是通过“静止”表现；观众必须自己补足情绪。这种表演方式把“嫉妒”从个人心理变成一种可被观看、可被驱除的外部力量。\n\n它不能证明《源氏物语》的人物真实存在，也不能证明平安朝宫廷的驱灵仪式就是如此。它证明的是：一部小说可以被能剧重新编排，而重新编排会改变我们对人物的同情。读小说时，我们可能同情六条；看能剧时，我们可能害怕她。\n\n读这出戏，可以问：谁被附身，谁被驱除，谁有权力定义“嫉妒”？当怨灵开口，她是在控诉，还是在被审判？\n\n能剧《葵上》的舞台结构也参与了叙事：主角是“仕手”，怨灵由副角或后场演员扮演；前场与后场之间有一次换装与身份揭示，观众先看见一个被附身的女人，再看见怨灵本身。舞台几乎空无一物，只有一扇松羽目、一个地谣队和几件道具；嫉妒不是靠布景表现，而是靠面具的角度、扇子的开合与脚步的停顿。\n\n这出戏还把佛教驱灵仪式搬上舞台：僧人诵经、结印、召唤，怨灵被迫现身并承认自己的嫉妒。但能剧并不简单地把怨灵“消灭”；她的独白让观众看见被压抑的女性愤怒，也让她在舞台上获得一种可怕的主体性。它不能证明平安朝宫廷的驱灵仪式就是如此，却能证明一部小说如何在舞台的另一套规则里被重新审判。",
+    "bodyEn": "The Noh play Aoi no Ue draws on The Tale of Genji: Lady Aoi, Genji’s wife, is possessed by the vengeful spirit of the Rokujo Lady and falls ill; monks chant and the spirit appears, admits its jealousy, and is subdued. Noh turns the novel’s psychological conflict into ritual on stage: masks, fans, footsteps, chant.\n\nNoh performance is extremely restrained: one gesture can last a long time, the voice is low, the stage almost empty. Jealousy is not expressed by screaming but by stillness; the audience must supply the feeling. This turns jealousy from a private psychology into an external force that can be watched and exorcised.\n\nIt cannot prove that the characters of Genji existed, nor that Heian court exorcism looked like this. It proves that a novel can be re-composed by Noh, and that re-composition changes whom we sympathise with. Reading the novel, we may pity Rokujo; watching the play, we may fear her.\n\nAsk of this play: who is possessed, who is exorcised, and who has the power to define “jealousy”? When the spirit speaks, is she accusing or being judged?\n\nThe staging of *Aoi no Ue* also tells the story: the shite is the main actor, the vengeful spirit performed by a supporting or rear-stage actor; a change of costume and disclosure separates the first half from the second, so the audience first sees a possessed woman and then the spirit itself. The stage is almost empty—a pine backdrop, a chorus, a few props; jealousy is not shown through scenery but through the angle of a mask, the opening of a fan, the pause of a foot.\n\nThe play also brings a Buddhist exorcism rite onto the stage: monks chant, form mudras, summon, and the spirit is forced to appear and admit her jealousy. But noh does not simply destroy the spirit; her monologue lets the audience see repressed female rage and gives her a terrifying subjectivity on stage. It cannot prove that Heian court exorcism worked this way, but it can prove how a novel is retried under another set of theatrical rules.",
+    "storyRefs": [
+      "vows-wedding-genji-aoi-wedding",
+      "love-secret-love-genji-yugao",
+      "memory-relics-genji-keepsake"
+    ]
+  },
+  {
+    "slug": "widow-lament",
+    "order": 5,
+    "titleZh": "寡妇的歌：哭丧不是即兴",
+    "titleEn": "The widow’s song: lament is not improvisation",
+    "dekZh": "哭丧有曲调、有词式、有听众；它把私人悲伤变成公共表演，也把公共规范塞回私人身体。",
+    "dekEn": "Lament has melody, formula, and audience; it turns private grief into public performance and pushes public norms back into the private body.",
+    "kind": "仪式歌唱",
+    "dateLabelZh": "多地传统",
+    "dateLabelEn": "Multiple traditions",
+    "bodyZh": "在许多地方，寡妇的哭丧不是“随便哭”，而是一种有曲调、有词式、有顺序的表演。她要在葬礼上哭、在头七哭、在周年哭；她要称呼死者、回忆他的好处、抱怨自己的命、请求他保佑孩子。哭得好不好，会被亲戚、邻居、甚至整个村子评价。\n\n哭丧因此同时是情感表达和社会义务。它给女性一个合法的公共声音，但这个声音必须按照丧葬制度来说；它可以让寡妇控诉，也可以让她被规训。谁哭得最响，谁最“贞”，谁最“命苦”，都是社会判断。\n\n在移民与战争之后，哭丧还会变成一种“跨地表演”：遗骨没有回来，尸体没有找到，寡妇只能对着空棺、照片或衣冠冢哭。她哭的对象不在场，但她的表演必须让在场的人相信她与死者的关系。\n\n读哭丧，不要只问“她有多悲伤”。要问：谁教她哭？谁在听？谁评价她？哭完之后，她得到什么，失去什么？\n\n哭丧的词式往往有固定结构：先称呼死者，再叙述死亡经过，再回忆死者好处，最后抱怨自己的处境、请求保佑孩子。即兴的部分在细节，不在框架；一个寡妇可以把丈夫的名字、村子的地名、葬礼的日期编进哭词，也可以把对婆家的不满藏进“命苦”的段落。听众会评价她哭得“真不真”，但“真”本身是按仪式标准判断的。\n\n哭丧还与女性的经济处境绑定：寡妇在葬礼上哭得越被认可，越可能获得家族与社区的同情、帮助与再婚的合法性；哭得不好，可能被说成“不贞”或“不祥”。在移民与战争之后，哭丧的对象可能不在场，仪式因此变成一种“替死者完成缺席”的表演。它不能证明她有多悲伤，却能证明悲伤如何被社会组织成一种工作。",
+    "bodyEn": "In many places, a widow’s lament is not “just crying” but a performance with melody, formula, and sequence. She must weep at the funeral, at the seventh-day rite, at the anniversary; she must address the dead, recall his virtues, complain of her fate, ask him to protect the children. Relatives, neighbours, even the whole village judge whether she cries well.\n\nLament is therefore both emotional expression and social obligation. It gives women a legitimate public voice, but the voice must speak through funerary institutions; it can let a widow accuse, and it can discipline her. Who cries loudest, who is most “chaste,” who is most “ill-fated” are social judgments.\n\nAfter migration and war, lament can become a “cross-locality performance”: the bones have not returned, the body has not been found, and the widow can only cry to an empty coffin, a photograph, or a cenotaph. The object of her grief is absent, but her performance must make those present believe in her relationship to the dead.\n\nWhen reading lament, do not ask only how sad she is. Ask who taught her to cry, who listens, who evaluates her, and what she gains or loses when the crying is over.\n\nWidow lament often has a fixed structure: address the dead, narrate the death, recall the dead person’s virtues, then complain of one’s own situation and ask for protection of the children. Improvisation lives in detail, not in frame; a widow can weave her husband’s name, the village, the funeral date into the lament, and can hide grievances against the in-laws inside the “bitter fate” passage. Listeners judge whether she cries “truly,” but “true” is itself judged by ritual standards.\n\nLament is also bound to a woman’s economic position: the more convincingly a widow mourns, the more likely she is to receive sympathy, help, and legitimacy for remarriage; a poor performance may be called unchaste or unlucky. After migration and war, the person mourned may be absent, and the rite becomes a performance that completes the dead person’s absence. It cannot prove how sad she was, but it can prove how grief is organised into work.",
+    "storyRefs": [
+      "memory-mourning-widow-song",
+      "parting-war-hecuba-trojan-women",
+      "memory-mourning-su-shi-jiangchengzi"
+    ]
+  },
+  {
+    "slug": "fado-saudade",
+    "order": 6,
+    "titleZh": "法多：把失去唱成一种职业",
+    "titleEn": "Fado: turning loss into a profession",
+    "dekZh": "里斯本的法多歌手在舞台上唱“saudade”，但舞台本身决定了谁能唱、谁被听。",
+    "dekEn": "Lisbon’s fado singers perform “saudade” on stage, but the stage decides who sings and who is heard.",
+    "kind": "歌曲",
+    "dateLabelZh": "19 世纪以后",
+    "dateLabelEn": "After the 19th century",
+    "bodyZh": "法多（fado）是葡萄牙里斯本的都市歌曲，通常由一位歌手、一把葡萄牙吉他伴奏。它的核心词是“saudade”：一种混合了思念、缺失、命运与接受的情绪。法多常唱爱情、离别、贫穷、航海与死亡；它不承诺团圆，而是把失去变成可以反复演唱的形式。\n\n法多的表演空间很重要：19 世纪的里斯本，法多出现在水手、妓女、工人聚集的街区；后来它被民族主义政权收编，成为“葡萄牙灵魂”的代表；再后来，它进入世界音乐市场。同一个曲调，在不同空间里服务不同的听众。\n\n它不能证明“葡萄牙人天生忧郁”，也不能证明每一首法多都关于爱情。它证明的是：一种表演可以同时是个人倾诉、社区记忆和国家品牌；歌手在舞台上唱自己的失去，也在唱观众想听的失去。\n\n读法多，可以问：谁在唱？谁在听？谁从“saudade”中赚钱？当失去变成职业，它还是失去吗？\n\n法多的音乐结构也值得听：通常由人声与葡萄牙吉他（guitarra portuguesa）构成，吉他的十二弦与梨形琴身产生一种介于曼陀林与竖琴之间的音色；歌手不追求炫技，而是把词句压在节拍后面，制造“说不出口”的延迟。saudade 不是一个可以直接翻译的词，它同时包含思念、缺失、对命运的接受，以及一种“我知道你不会回来，但我仍然要唱”的姿态。\n\n法多的空间变化也改变了它的政治：19 世纪的 Lisbon 街区把法多当成水手、工人与妓女的夜生活；萨拉查政权把它收编为“葡萄牙灵魂”，用于国家宣传与旅游；世界音乐市场又把它变成一种可识别的“葡萄牙声音”。同一个曲调，在码头、在国家馆、在音乐节上服务不同的听众。它不能证明葡萄牙人天生忧郁，却能证明一种表演如何被国家与市场反复征用。",
+    "bodyEn": "Fado is an urban song tradition from Lisbon, usually sung by one voice with Portuguese guitar. Its key word is “saudade”: a mixture of longing, absence, fate, and acceptance. Fado often sings of love, departure, poverty, seafaring, and death; it does not promise reunion but turns loss into a repeatable form.\n\nThe performance space matters: in nineteenth-century Lisbon, fado appeared in neighbourhoods of sailors, sex workers, and workers; later it was appropriated by the nationalist regime as the voice of the “Portuguese soul”; later still it entered the world-music market. The same melody serves different listeners in different spaces.\n\nIt cannot prove that “Portuguese people are naturally melancholic,” nor that every fado is about love. It proves that a performance can be personal confession, community memory, and national brand at once; the singer performs her own loss and also the loss the audience wants to hear.\n\nAsk of fado: who sings, who listens, and who profits from “saudade”? When loss becomes a profession, is it still loss?\n\nThe sound of fado matters: usually voice and Portuguese guitar, whose twelve strings and pear-shaped body produce a timbre between mandolin and harp; the singer does not chase display but pushes the phrase behind the beat, making a delay of what cannot be said. *Saudade* is not a word that translates cleanly; it holds longing, absence, acceptance of fate, and the stance of “I know you will not return, but I will sing anyway.”\n\nThe changing spaces of fado also change its politics: nineteenth-century Lisbon districts used it as the nightlife of sailors, workers, and prostitutes; the Salazar regime appropriated it as the “Portuguese soul” for national propaganda and tourism; the world-music market turned it into a recognisable “Portuguese sound.” The same form serves different listeners at the docks, the national pavilion, and the festival. It cannot prove that Portuguese people are naturally melancholic, but it can prove how a performance is repeatedly conscripted by state and market.",
+    "storyRefs": [
+      "parting-migration-european-emigrant",
+      "parting-separation-ovid-exile",
+      "memory-homeland-deserted-village"
+    ]
+  }
+]

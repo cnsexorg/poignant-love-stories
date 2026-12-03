@@ -1,0 +1,70 @@
+{
+  "id": "vows-betrayal-khun-chang-khun-phaen",
+  "title_zh": "她不能选",
+  "title_en": "She Could Not Choose",
+  "door": "vows",
+  "collection": "betrayal",
+  "collection_order": 11,
+  "culture": "southeast-asia",
+  "place": "泰国·素攀武里—阿瑜陀耶",
+  "era": "early-modern",
+  "year_label": "阿瑜陀耶时期口传，19 世纪文本",
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "love-triangle",
+    "war",
+    "magic",
+    "trial",
+    "execution"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Chris Baker and Pasuk Phongpaichit, The Tale of Khun Chang Khun Phaen: Siam’s Great Folk Epic of Love and War, Silkworm Books, 2010",
+      "url": "https://search.worldcat.org/search?q=The+Tale+of+Khun+Chang+Khun+Phaen+Baker+Pasuk",
+      "note": "完整英文散文译本，用于核对人物关系、战争、法庭与结局；不同泰文版本之间的差异依校勘说明处理。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Khun Chang Khun Phaen, Wachirayan Library standard edition, 1917–1918",
+      "url": "https://search.worldcat.org/search?q=Khun+Chang+Khun+Phaen+Wachirayan",
+      "note": "泰文标准版书目记录；用于核对 1872 年首次印刷、1917–18 年标准版与文本长度。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica, \"Khun Chang Khun Phaen\"",
+      "url": "https://www.britannica.com/topic/Khun-Chang-Khun-Phaen",
+      "note": "工具书条目，用于核对故事梗概、阿瑜陀耶背景与泰国文学史位置。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "National Library of Thailand, Thai literary manuscripts and printed collections",
+      "url": "https://www.nlt.go.th/",
+      "note": "泰国国家图书馆入口，用于查找泰文抄本、印刷本与版本信息；不把现代简介当作原始文本。"
+    }
+  ],
+  "image_ids": [
+    "cma-144893-khun-chang",
+    "cma-154789-khun-chang"
+  ],
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Head of Male Deity, possibly Aiyanar, Central Thailand, 600–650",
+    "Cleveland Museum of Art, CC0: Small Jar: Sawankhalok Ware, Thailand, 1300s–1400s"
+  ],
+  "original_language": "Thai",
+  "textual_witness": "阿瑜陀耶时期口传传统；1872 年首次印刷；1917–1918 年 Wachirayan 图书馆标准版；2010 年 Chris Baker 与 Pasuk Phongpaichit 英文全译本。",
+  "translation_note": "中文为本站根据英文全译本与泰文版本说明所作的编辑性重述，不是泰语韵文的逐行翻译；人名按泰语/英译转写。",
+  "image_note": "配图为泰国中部砂岩神像与宋加洛青瓷，提供宗教与物质文化语境，不是《坤昌坤平》的插图或现场图像。",
+  "sensitivity": "content_note",
+  "content_note_zh": "故事涉及战争、巫术、强迫婚姻、家庭暴力、处决与死亡；本文以概述处理，不描写身体细节。",
+  "content_note_en": "The story involves war, magic, forced marriage, domestic violence, execution, and death; these are summarised rather than depicted in physical detail.",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-03"
+}

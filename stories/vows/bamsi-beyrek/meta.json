@@ -1,0 +1,54 @@
+{
+  "id": "vows-promise-bamsi-beyrek",
+  "title_zh": "琴师回来的时候",
+  "title_en": "When the Minstrel Came Back",
+  "door": "vows",
+  "collection": "promise",
+  "collection_order": 11,
+  "culture": "caucasus-central-asia",
+  "place": "安纳托利亚—高加索·乌古斯营地",
+  "era": "medieval",
+  "year_label": "口传传统，16 世纪抄本",
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": ["oath", "captivity", "recognition", "music", "return"],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "The Book of Dede Korkut, Dresden manuscript (16th century), English translation by Geoffrey Lewis, Penguin Classics, 1974",
+      "url": "https://search.worldcat.org/search?q=The+Book+of+Dede+Korkut+Geoffrey+Lewis",
+      "note": "德累斯顿抄本系统的主要英译；巴姆西·贝雷克故事的赛马、射箭、摔跤、掳走、十六年囚禁、琴师归来与认亲次序依此核对。"
+    },
+    {
+      "type": "oral",
+      "primary": false,
+      "citation": "UNESCO Intangible Cultural Heritage, \"Dede Korkut epic culture\"",
+      "url": "https://ich.unesco.org/en/RL/dede-korkut-epic-culture-01499",
+      "note": "联合国教科文组织非物质文化遗产名录条目，用于核对活态传统、传承社区与跨国土库曼/突厥语境。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica, \"Book of Dede Korkut\"",
+      "url": "https://www.britannica.com/topic/Book-of-Dede-Korkut",
+      "note": "工具书条目，用于核对抄本、故事数目、乌古斯突厥历史背景与文学史位置。"
+    }
+  ],
+  "image_ids": ["cma-97084-bamsi-beyrek", "cma-154908-bamsi-beyrek"],
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Dagger (Khanjali) with Scabbard, Transcaucasian, Georgian, 1700s–1800s",
+    "Cleveland Museum of Art, CC0: Carpet, the Caucasus, Kazakh region, 1800–1850"
+  ],
+  "original_language": "Oghuz Turkic / Ottoman Turkish (manuscript)",
+  "textual_witness": "口传传统；现存 16 世纪德累斯顿本与梵蒂冈本，共 12 个故事；2018 年 UNESCO 非物质文化遗产。",
+  "translation_note": "中文为本站根据英文译本与相关研究所作的编辑性重述，不是突厥语韵文的逐行翻译；人名按土耳其语/英译转写。",
+  "image_note": "配图为高加索短剑与地毯，提供武器、纺织与物质文化语境，不是巴姆西·贝雷克的插图或现场图像。",
+  "sensitivity": "content_note",
+  "content_note_zh": "故事涉及战争、掳掠、长期囚禁、强迫婚姻与暴力；本文以概述处理，不描写身体细节。",
+  "content_note_en": "The story involves war, raid, long captivity, forced marriage, and violence; these are summarised rather than depicted in physical detail.",
+  "status": "published",
+  "score": 90,
+  "published_at": "2026-12-03"
+}

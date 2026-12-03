@@ -1,0 +1,77 @@
+[
+  {
+    "slug": "marriage-market",
+    "order": 1,
+    "titleZh": "相亲角：一张纸上的婚姻",
+    "titleEn": "The marriage market: a marriage on a sheet of paper",
+    "dekZh": "上海人民公园的周末，父母把子女的身高、户口、房产、年薪写在纸上；爱情没有消失，只是被折叠进条件里。",
+    "dekEn": "On weekends in Shanghai’s People’s Park, parents write their children’s height, hukou, property, and salary on paper; love has not disappeared, it has been folded into conditions.",
+    "kind": "当代观察",
+    "dateLabelZh": "2010 年代至今",
+    "dateLabelEn": "2010s–present",
+    "bodyZh": "周末的上海人民公园，有一片被雨伞和 A4 纸占满的角落。纸上写着：性别、出生年份、身高、学历、户口、房产、年薪、婚史、是否有孩子。父母替子女来“摆摊”，有时子女并不知道，有时子女站在旁边，沉默地看自己的条件被陌生人读取。\n\n相亲角常被嘲笑为“物质化婚姻”，但它其实把婚姻制度一直以来的逻辑公开了：婚姻是两家人的资源交换，是户口、住房、养老、生育与阶层的组合。过去这些交换发生在媒人、亲戚和单位之间；现在它被搬到公园，用塑封纸和二维码展示。爱情没有被禁止，只是被要求先通过条件筛选。\n\n相亲角也有明显的性别不对称。女性的年龄被写得更醒目，男性的房产被写得更醒目；离异、带孩、外地户口会被标注成“减分项”。这些纸面规则并不代表每个家庭都认同，却代表它们在市场上有效。\n\n它不能证明“中国人不爱情”，也不能证明所有婚姻都是交易。它证明的是：当住房、教育、养老和户籍压力变大，婚姻会被重新家庭化；父母不是“旧思想的残余”，而是风险的分担者。\n\n读相亲角，可以问：谁在替谁做决定？谁的条件被写在纸上，谁被留在家里？如果爱情要经过一张纸，那张纸到底在保护谁？\n\n相亲角的纸面条件还隐藏着一套“代际合同”：父母用自己积累的房产、户口、退休金与关系网，为子女争取一个更安全的婚姻；子女则被期待在生育、养老与家庭延续上回报。把婚姻说成“两个人的事”会遮住这份合同，也会遮住那些没有父母可依靠、没有房产可写、没有本地户口的人。相亲角不是“传统”的残余，而是住房市场化、教育资源竞争与养老压力共同塑造的当代制度。\n\n它也有自己的边界：纸上的条件可以筛选收入与户籍，却筛选不了暴力、冷漠、疾病与照护意愿；它可以制造“匹配”，却无法保证一段关系里的权力平衡。读相亲角，不妨把每张纸看成一份不完整的简历：它写了谁可以被考虑，也写了谁被提前排除。",
+    "bodyEn": "On weekends in Shanghai’s People’s Park, a corner is filled with umbrellas and A4 sheets. The sheets list sex, birth year, height, education, hukou, property, annual salary, marital history, and children. Parents “set up stall” for their children; sometimes the children do not know, sometimes they stand nearby in silence while strangers read their conditions.\n\nThe marriage corner is often mocked as “materialistic marriage,” but it makes public the logic that marriage has always carried: an exchange of resources between households, a combination of hukou, housing, eldercare, fertility, and class. These exchanges once happened through matchmakers, relatives, and work units; now they are moved to a park and displayed with laminated sheets and QR codes. Love is not forbidden; it is required to pass a filter of conditions first.\n\nThe corner is also visibly gendered. Women’s age is written more prominently, men’s property more prominently; divorce, children, and non-local hukou are marked as “deductions.” These paper rules do not mean every family agrees with them, but they mean the rules work in the market.\n\nIt cannot prove that “Chinese people do not love,” nor that all marriages are transactions. It proves that when housing, education, eldercare, and hukou pressure grow, marriage is re-familialised; parents are not “leftovers of old thinking” but risk-sharers.\n\nAsk of the marriage corner: who decides for whom? Whose conditions are written on the sheet, and who is left at home? If love must pass through a sheet of paper, who is that paper protecting?\n\nThe paper conditions at the marriage market also conceal an intergenerational contract: parents use accumulated property, household registration, pensions, and connections to secure a safer marriage for their children, while children are expected to repay through childbearing, eldercare, and family continuity. Calling marriage “a matter between two people” hides this contract and hides those who have no parents to rely on, no property to list, no local registration. The corner is not a remnant of “tradition” but a contemporary institution shaped by housing markets, educational competition, and eldercare pressure.\n\nIt has limits: paper conditions can screen income and registration but not violence, coldness, illness, or willingness to care; they can produce a “match” but cannot guarantee a balance of power in a relationship. Read each sheet as an incomplete CV: it says who may be considered, and who is excluded in advance.",
+    "storyRefs": [
+      "vows-bride-price-kongque-dongnan-fei",
+      "vows-wedding-baoyu-baochai-wedding",
+      "vows-family-qian-zhongshu-yangjiang"
+    ],
+    "links": [
+      {
+        "labelZh": "Pew：美国在线约会研究（方法参照）",
+        "labelEn": "Pew: online dating in the US (methodological reference)",
+        "url": "https://www.pewresearch.org/internet/2023/02/02/from-looking-for-love-to-swiping-for-hookups-online-dating-in-the-u-s/"
+      }
+    ]
+  },
+  {
+    "slug": "remote-intimacy",
+    "order": 2,
+    "titleZh": "远程亲密：摄像头里的共同生活",
+    "titleEn": "Remote intimacy: a shared life inside a camera",
+    "dekZh": "跨时区、跨城市、跨国的伴侣，用视频、语音和共享日历维持关系；距离没有消失，它被重新分配。",
+    "dekEn": "Partners across time zones, cities, and borders sustain love through video, voice, and shared calendars; distance does not disappear, it is redistributed.",
+    "kind": "当代观察",
+    "dateLabelZh": "2020 年代",
+    "dateLabelEn": "2020s",
+    "bodyZh": "远程恋爱不是新冠之后才出现的。海员、军人、移民、留学生、卡车司机、外出务工者，长期在异地维持关系；但智能手机与视频通话改变了“异地”的质地。以前一封信要走几周，现在一条消息几秒就到；以前只能想象对方的生活，现在可以看见对方的房间、饭菜、宠物和疲惫。\n\n这种“看见”并不等于亲密。视频通话需要网络、设备、隐私和空闲；一个在宿舍、一个在工地、一个在夜班，三个人都可能没有一间可以关门的房间。远程亲密因此是一种有阶级的亲密：谁有稳定的网络和私人空间，谁才能维持“像在一起一样”的错觉。\n\n远程恋爱也制造新的劳动：协调时差、安排通话、截图保存、解释延迟回复、管理社交媒体的可见性。这些劳动常常由女性承担，也常常不被计入“爱情”。当关系结束，聊天记录、照片、共享相册和云备份又变成数字遗物。\n\n它不能证明“距离产生美”，也不能证明“技术让爱情更容易”。它证明的是：距离不会被消灭，只会被重新分配；有人承担时差，有人承担网络费，有人承担等待。\n\n读远程亲密，可以问：谁总是先打电话？谁总是等？谁有私人房间？谁的关系被网络覆盖，谁的关系被网络切断？\n\n远程亲密的研究还提醒我们： “异地”不是一种均质的状态。海员在海上没有信号，军人在部署期间不能透露位置，移民工在宿舍里没有私人空间，留学生隔着时区上课；他们的“远程”由不同的基础设施、签证制度与劳动纪律决定。把远程恋爱写成“每天视频通话”的浪漫，会遮住那些连稳定网络都负担不起的人。\n\n平台也在改变亲密的形状：已读回执、在线状态、共享位置、聊天记录的云端保存，让“等待”变成可以被监控的东西。一个人可以反复查看对方是否在线，却无法知道对方是否在加班、照顾孩子或只是需要安静。远程亲密因此需要新的伦理：什么时候可以联系，什么时候必须停止，谁有权保存对话，谁有权删除。",
+    "bodyEn": "Long-distance love did not begin with COVID. Sailors, soldiers, migrants, students, truck drivers, and migrant workers have sustained relationships across distance for a long time; but smartphones and video calls changed the texture of “being apart.” A letter once took weeks; a message now takes seconds. One could once only imagine the other’s life; now one can see the other’s room, food, pet, and exhaustion.\n\nSeeing is not the same as intimacy. A video call needs network, device, privacy, and free time; one person in a dormitory, one on a construction site, one on a night shift may none have a room with a door that closes. Remote intimacy is therefore classed intimacy: whoever has stable network and private space can sustain the illusion of “being together.”\n\nRemote love also creates new labour: coordinating time zones, scheduling calls, saving screenshots, explaining delayed replies, managing social media visibility. This labour is often borne by women and often not counted as “love.” When the relationship ends, chat logs, photographs, shared albums, and cloud backups become digital relics.\n\nIt cannot prove that “distance produces beauty,” nor that “technology makes love easier.” It proves that distance is not abolished but redistributed; someone bears the time difference, someone bears the data cost, someone bears the waiting.\n\nAsk of remote intimacy: who always calls first? Who always waits? Who has a private room? Whose relationship is covered by the network, and whose is cut off by it?\n\nResearch on remote intimacy also reminds us that “long distance” is not one condition. Sailors have no signal at sea, soldiers cannot reveal location during deployment, migrant workers lack private space in dormitories, students attend across time zones; their “distance” is shaped by different infrastructures, visa regimes, and labour discipline. To write remote love as “a video call every day” hides those who cannot afford stable connectivity.\n\nPlatforms also reshape intimacy: read receipts, online status, location sharing, and cloud-saved chats turn “waiting” into something that can be monitored. A person can check repeatedly whether the other is online, but cannot know whether the other is working late, caring for a child, or simply needs quiet. Remote intimacy therefore needs a new ethics: when may one contact, when must one stop, who may keep the conversation, and who may delete it.",
+    "storyRefs": [
+      "parting-migration-xia-nanyang",
+      "parting-war-vera-roland-letters",
+      "parting-migration-syrian-refugee"
+    ],
+    "links": [
+      {
+        "labelZh": "Pew：数字时代的远距离关系（背景）",
+        "labelEn": "Pew: relationships in the digital age (background)",
+        "url": "https://www.pewresearch.org/internet/2020/02/06/americans-views-of-technology-companies/"
+      }
+    ]
+  },
+  {
+    "slug": "digital-relics",
+    "order": 3,
+    "titleZh": "数字遗物：当聊天记录变成遗物",
+    "titleEn": "Digital relics: when chat logs become keepsakes",
+    "dekZh": "死者留下的不是箱子，而是账号、云盘、聊天记录和一张永远不会再回复的头像。",
+    "dekEn": "The dead leave not boxes but accounts, cloud drives, chat logs, and a profile picture that will never reply.",
+    "kind": "当代观察",
+    "dateLabelZh": "2010 年代至今",
+    "dateLabelEn": "2010s–present",
+    "bodyZh": "过去，遗物是箱子里的信、衣服、照片、首饰；现在，遗物也可能是手机里的聊天记录、云盘里的合照、社交账号的草稿箱、外卖地址、共享日历和一张再也不会亮起的头像。数字遗物没有重量，却需要密码、平台、服务器和许可才能打开。\n\n数字遗物改变了哀悼的时间。传统遗物会腐烂、褪色、被收进柜子；数字遗物可以无限复制、自动备份、被算法重新推送。一个人死后，平台可能提醒你“今天是你们成为好友的纪念日”，也可能把逝者的照片放进“回忆”里。哀悼被平台节奏重新编排。\n\n数字遗物也制造新的伦理问题：谁有权访问死者的账号？谁有权删除、公开或下载聊天记录？如果死者没有留下密码，伴侣、父母、子女之间可能发生争夺。AI 悼念聊天机器人又把这个问推进一步：如果一个人的聊天记录被用来训练“他”，那个“他”是谁？\n\n它不能证明“数字时代更深情”，也不能证明“技术让人不朽”。它证明的是：遗物从来不是中性的；它需要被保管、被解释、被授权。过去是箱子，现在是服务器。\n\n读数字遗物，可以问：谁有密码？谁有版权？谁有权利说“这就是他”？当头像不再回复，我们还在和谁说话？\n\n数字遗物还牵涉平台条款与继承法之间的缝隙：账号属于平台，内容可能属于用户，聊天记录又涉及对方的隐私；即使伴侣有密码，也不等于有法律权限下载、公开或删除。不同平台对“纪念账号”“删除账号”“数据导出”的规定不一样，家属往往要在客服、证明文件与司法程序之间来回。数字遗物因此不是“打开手机”那么简单，而是一场关于所有权、隐私与同意的谈判。\n\nAI 悼念把问题再推一步：如果用一个逝者的聊天记录训练出一个“他”，这个“他”是纪念物、服务，还是对逝者的再利用？谁有权同意？如果逝者生前没有留下意愿，伴侣、父母与平台谁说了算？它不能证明技术让人不朽，却能证明哀悼从来不是私人的，它需要被制度、平台与市场共同许可。",
+    "bodyEn": "In the past, relics were letters, clothes, photographs, and jewellery in a box; now they may be chat logs on a phone, photographs in a cloud drive, drafts in a social account, delivery addresses, shared calendars, and a profile picture that will never light up again. Digital relics have no weight, but they need passwords, platforms, servers, and permission to open.\n\nDigital relics change the time of mourning. Traditional relics decay, fade, and are put away in a cupboard; digital relics can be copied endlessly, backed up automatically, and pushed again by algorithms. After a death, a platform may remind you that “today is the anniversary of your friendship,” or place the dead person’s photograph in “memories.” Mourning is re-scheduled by platform rhythms.\n\nDigital relics also create new ethical questions: who has the right to access the dead person’s account? Who may delete, publish, or download chat logs? If the dead left no password, partner, parents, and children may fight over access. AI grief chatbots push the question further: if a person’s chat logs are used to train “him,” who is that “he”?\n\nIt cannot prove that “the digital age is more loving,” nor that “technology makes people immortal.” It proves that relics are never neutral; they must be kept, interpreted, and authorised. Once the box; now the server.\n\nAsk of digital relics: who has the password? Who has the copyright? Who has the right to say “this is him”? When the profile picture no longer replies, whom are we still talking to?\n\nDigital relics also sit in the gap between platform terms and inheritance law: the account belongs to the platform, the content may belong to the user, and the chats involve the other person’s privacy; even a partner with the password does not necessarily have legal authority to download, publish, or delete. Platforms differ on memorial accounts, deletion, and data export, and families often move between customer service, documents, and court. A digital relic is therefore not “opening a phone” but a negotiation over ownership, privacy, and consent.\n\nAI mourning pushes the question further: if a dead person’s chats are used to train a “him,” is that a memorial, a service, or a reuse of the dead? Who may consent? If the dead left no wishes, who decides among partner, parents, and platform? It cannot prove that technology makes people immortal, but it can prove that mourning is never private; it must be authorised by institutions, platforms, and markets.",
+    "storyRefs": [
+      "memory-relics-genji-keepsake",
+      "memory-mourning-widower-letters",
+      "memory-relics-pocahontas-locket"
+    ],
+    "links": [
+      {
+        "labelZh": "Pew：数字遗产与哀悼（背景）",
+        "labelEn": "Pew: digital legacy and mourning (background)",
+        "url": "https://www.pewresearch.org/internet/2011/02/17/digital-graves/"
+      }
+    ]
+  }
+]

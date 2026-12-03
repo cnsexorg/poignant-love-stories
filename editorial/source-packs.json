@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "geser",
+    "order": 1,
+    "titleZh": "《格萨尔》来源包",
+    "titleEn": "Source pack: The Epic of King Gesar",
+    "dekZh": "一部仍在演唱、仍在扩展的活态史诗；在没有社区来源之前，我们不把它写成一篇“异国史诗故事”。",
+    "dekEn": "A living epic still sung and still expanding; until community sources are in place, we do not turn it into an “exotic epic story.”",
+    "kind": "活态史诗",
+    "dateLabelZh": "活态传统",
+    "dateLabelEn": "Living tradition",
+    "bodyZh": "《格萨尔》是藏族、蒙古族、土族、裕固族等民族共享的史诗传统，主要流传于青藏高原、蒙古高原及周边地区。它讲述岭国国王格萨尔降伏妖魔、统一部落、护持佛法的故事；不同地区、不同艺人、不同文本之间的差异极大，长度也从数十万行到数百万行不等。\n\n我们把它放进来源包，而不是直接写成一篇故事，原因有三：第一，它不是一个“固定文本”，而是活态表演传统；第二，它的宗教、族群与政治语境复杂，脱离社区来源容易把史诗变成“东方奇观”；第三，现有中文与英文材料多为节译或改编，不能支撑一篇“完整叙事”。\n\n这个来源包收什么：联合国教科文组织人类非物质文化遗产名录的条目；中国、蒙古国、西藏与青海的史诗研究机构目录；藏语、蒙古语文本的翻译与整理版本；艺人（仲堪/说唱艺人）的表演录音与研究成果。我们不收：旅游宣传、没有出处的“格萨尔王爱情故事”、把格萨尔与某位历史人物简单对应的网络文章。\n\n如果将来写成故事，我们会先做社区咨询，明确哪些段落可以公开讲述、哪些属于仪式或地方知识；不把神圣叙事改写成“爱情线”，也不把格萨尔的婚姻与战争简化成浪漫情节。",
+    "bodyEn": "The Epic of King Gesar is a shared epic tradition of Tibetan, Mongolian, Tu, Yugur, and other peoples, transmitted mainly across the Tibetan Plateau, the Mongolian Plateau, and neighbouring regions. It tells of King Gesar of Ling subduing demons, unifying tribes, and protecting the Dharma; versions differ enormously by region, performer, and text, ranging from hundreds of thousands to millions of lines.\n\nWe place it in a source pack rather than writing a story directly for three reasons: it is not a “fixed text” but a living performance tradition; its religious, ethnic, and political contexts are complex, and extracting it from community sources easily turns the epic into “Oriental spectacle”; and most Chinese and English materials available to us are abridgements or adaptations, not enough for a “complete narrative.”\n\nWhat this pack collects: the UNESCO Intangible Cultural Heritage listing; catalogues from epic research institutions in China, Mongolia, Tibet, and Qinghai; translations and edited versions of Tibetan and Mongolian texts; recordings and studies of performers (drongpa/gesar bards). We do not collect tourism copy, unsourced “Gesar love stories,” or internet articles that simply identify Gesar with a historical figure.\n\nIf we later write a story, we will first consult communities about which passages may be told publicly and which belong to ritual or local knowledge; we will not rewrite sacred narrative into a “love line,” nor reduce Gesar’s marriages and wars to romance.",
+    "links": [
+      {
+        "labelZh": "UNESCO：格萨尔史诗",
+        "labelEn": "UNESCO: Epic of King Gesar",
+        "url": "https://ich.unesco.org/en/RL/epic-of-king-gesar-00176"
+      },
+      {
+        "labelZh": "中国非物质文化遗产网",
+        "labelEn": "China Intangible Cultural Heritage",
+        "url": "https://www.ihchina.cn/"
+      }
+    ]
+  },
+  {
+    "slug": "hinemoa",
+    "order": 2,
+    "titleZh": "Hinemoa 来源包",
+    "titleEn": "Source pack: Hinemoa",
+    "dekZh": "一个关于游泳、笛声与禁忌的毛利传统；先做来源，不急着把它写成“私奔故事”。",
+    "dekEn": "A Māori tradition of swimming, flute music, and prohibition; sources first, not another “elopement story.”",
+    "kind": "口传传统",
+    "dateLabelZh": "口传传统",
+    "dateLabelEn": "Oral tradition",
+    "bodyZh": "Hinemoa 是新西兰毛利人的一个著名传统：一位高等级女性游过罗托鲁瓦湖，循着笛声找到恋人 Tūtānekai。故事涉及湖泊、岛屿、部落身份、婚姻禁忌与女性主动行动；它在 19 世纪被记录、翻译、出版，后来成为旅游、歌剧、电影与学校教材的常见题材。\n\n我们暂不把它写成故事，因为现有英文版本大多经过维多利亚时代的改写，把 Hinemoa 变成“为爱游泳的少女”，削弱了她作为高等级女性的政治身份，也淡化了部落间的婚姻规则。没有毛利社区来源与毛利语文本的对照，很容易把故事写成“浪漫冒险”。\n\n这个来源包收什么：毛利语文本与早期记录；新西兰 Te Ara 百科全书、Te Papa 博物馆的条目；毛利学者关于罗托鲁瓦、Tūtānekai 与 Hinemoa 传统的研究；旅游宣传与歌剧改编只作为“接受史”材料，不作为事实来源。\n\n如果将来写成故事，我们会先确认：Hinemoa 属于哪个 hapū/iwi？故事有哪些版本？哪些细节属于公共叙事，哪些属于地方知识？不把“游泳”写成唯一的英雄行为，也不把她的选择从部落政治中抽出来。",
+    "bodyEn": "Hinemoa is a well-known Māori tradition: a high-ranking woman swims across Lake Rotorua, following the sound of a flute to her lover Tūtānekai. The story involves the lake, an island, tribal identity, marriage prohibition, and female initiative; it was recorded, translated, and published in the nineteenth century and later became a staple of tourism, opera, film, and school textbooks.\n\nWe do not yet write it as a story because most English versions passed through Victorian rewriting, turning Hinemoa into “the girl who swam for love,” weakening her political status as a high-ranking woman and blurring inter-tribal marriage rules. Without Māori community sources and comparison with Māori-language texts, it is easy to turn the story into “romantic adventure.”\n\nWhat this pack collects: Māori-language texts and early records; entries in Te Ara and Te Papa; Māori scholarship on Rotorua, Tūtānekai, and the Hinemoa tradition; tourism copy and opera adaptations only as reception history, not as factual sources.\n\nIf we later write a story, we will first establish which hapū/iwi Hinemoa belongs to, which versions exist, and which details are public narrative and which are local knowledge. We will not make “swimming” the only heroic act, nor pull her choice out of tribal politics.",
+    "links": [
+      {
+        "labelZh": "Te Ara：毛利传统",
+        "labelEn": "Te Ara: Māori traditions",
+        "url": "https://teara.govt.nz/en/maori-mythology-and-tradition"
+      },
+      {
+        "labelZh": "Te Papa：毛利藏品",
+        "labelEn": "Te Papa: Māori collections",
+        "url": "https://www.tepapa.govt.nz/"
+      }
+    ]
+  },
+  {
+    "slug": "wide-sargasso-sea",
+    "order": 3,
+    "titleZh": "《藻海无边》来源包",
+    "titleEn": "Source pack: Wide Sargasso Sea",
+    "dekZh": "一部 1966 年的小说，不能当作历史档案；它是对《简·爱》的回应，也是对殖民与性别的重写。",
+    "dekEn": "A 1966 novel is not a historical archive; it answers Jane Eyre and rewrites colonialism and gender.",
+    "kind": "现代小说",
+    "dateLabelZh": "1966 年",
+    "dateLabelEn": "1966",
+    "bodyZh": "《藻海无边》（Wide Sargasso Sea）是加勒比作家 Jean Rhys 1966 年出版的小说，被视为《简·爱》的前传与回应。它重写 Bertha Mason（Antoinette Cosway）的加勒比背景、婚姻与疯狂，把夏洛蒂·勃朗特笔下的“阁楼上的疯女人”还原成一个有殖民历史、家族创伤与语言困境的人。\n\n它是 20 世纪版权作品，不能全文转载，也不能把小说情节当作历史事实。我们的来源包只做研究性使用：短引、情节概述、人物与主题分析；不提供盗版文本，不把 Antoinette 当成“真实历史人物”。\n\n这个来源包收什么：Jean Rhys 的生平与加勒比背景研究；《简·爱》与《藻海无边》的互文研究；后殖民与女性主义批评；多米尼克、牙买加的历史与奴隶制档案；作者书信与访谈。我们不收：把小说当“历史真相”的旅游文章、没有出处的“Bertha 原型”猜测。\n\n如果将来写相关文章，我们会把“小说如何重写经典”与“历史中的加勒比女性如何生活”分开；不把 Antoinette 的悲剧简化为“爱情失败”，也不把 Rhys 的文学想象当成殖民档案。",
+    "bodyEn": "Wide Sargasso Sea is a 1966 novel by the Caribbean writer Jean Rhys, read as a prequel and response to Jane Eyre. It rewrites the Caribbean background, marriage, and madness of Bertha Mason (Antoinette Cosway), restoring the “madwoman in the attic” as a person shaped by colonial history, family trauma, and linguistic displacement.\n\nIt is a twentieth-century copyrighted work; we cannot reproduce it in full, nor treat its plot as historical fact. This source pack is for research use only: short quotation, plot summary, character and theme analysis; no pirated text, and no treatment of Antoinette as a “real historical person.”\n\nWhat this pack collects: studies of Rhys’s life and Caribbean context; scholarship on the intertext between Jane Eyre and Wide Sargasso Sea; postcolonial and feminist criticism; historical and slavery archives of Dominica and Jamaica; author letters and interviews. We do not collect tourism articles that treat the novel as “historical truth,” or unsourced guesses about Bertha’s “original.”\n\nIf we later write on this, we will separate “how the novel rewrites a classic” from “how Caribbean women actually lived in history”; we will not reduce Antoinette’s tragedy to “failed love,” nor treat Rhys’s imagination as colonial archive.",
+    "links": [
+      {
+        "labelZh": "British Library：Wide Sargasso Sea",
+        "labelEn": "British Library: Wide Sargasso Sea",
+        "url": "https://www.bl.uk/works/wide-sargasso-sea"
+      },
+      {
+        "labelZh": "WorldCat 检索",
+        "labelEn": "WorldCat search",
+        "url": "https://search.worldcat.org/search?q=Wide+Sargasso+Sea"
+      }
+    ]
+  },
+  {
+    "slug": "their-eyes-were-watching-god",
+    "order": 4,
+    "titleZh": "《他们眼望上苍》来源包",
+    "titleEn": "Source pack: Their Eyes Were Watching God",
+    "dekZh": "Zora Neale Hurston 1937 年的小说：爱情、种族、劳动与南方黑人女性的自我形成。",
+    "dekEn": "Zora Neale Hurston’s 1937 novel: love, race, labour, and a Southern Black woman’s self-formation.",
+    "kind": "现代小说",
+    "dateLabelZh": "1937 年",
+    "dateLabelEn": "1937",
+    "bodyZh": "《他们眼望上苍》（Their Eyes Were Watching God）是 Zora Neale Hurston 1937 年出版的小说，讲 Janie Crawford 在佛罗里达的黑人社区中经历三次婚姻，逐渐形成自己的声音与欲望。它涉及种族隔离、黑人劳动、性别权力、口传文化与非裔美国人的方言书写。\n\n它是 20 世纪版权作品；我们只做研究性来源包，不全文转载。小说中的方言与叙事框架常被误读为“民俗风味”，其实它们是 Hurston 对黑人英语、口述传统与叙事权威的精心处理。把 Janie 的故事简化为“爱情小说”，会忽略她对婚姻、财产与自我定义的持续谈判。\n\n这个来源包收什么：Hurston 的生平与人类学训练；1930 年代佛罗里达的黑人社区历史；非裔美国文学批评；关于方言、口述传统与女性叙事的讨论；小说出版史与最初接受情况。我们不收：把 Janie 当“恋爱脑”的通俗书评、没有出处的“Hurston 爱情观”语录。\n\n如果将来写相关文章，我们会把“小说中的爱情”放回种族与劳动制度中；不把 Janie 的三段婚姻当成“择偶指南”，也不把 Hurston 的方言实验当成“真实口语”的透明记录。",
+    "bodyEn": "Their Eyes Were Watching God is a 1937 novel by Zora Neale Hurston. It follows Janie Crawford through three marriages in Black communities in Florida as she forms her own voice and desire. It engages racial segregation, Black labour, gender power, oral culture, and African American dialect writing.\n\nIt is a twentieth-century copyrighted work; we offer a research source pack only, not full reproduction. The novel’s dialect and narrative frame are often misread as “folk flavour,” but they are Hurston’s careful handling of Black English, oral tradition, and narrative authority. Reducing Janie’s story to a “love novel” ignores her ongoing negotiation of marriage, property, and self-definition.\n\nWhat this pack collects: Hurston’s life and anthropological training; histories of Black Florida in the 1930s; African American literary criticism; discussions of dialect, oral tradition, and women’s narrative; publication history and early reception. We do not collect popular reviews that treat Janie as “boy-crazy,” or unsourced “Hurston quotes on love.”\n\nIf we later write on this, we will place “love in the novel” back inside race and labour institutions; we will not turn Janie’s three marriages into a “dating guide,” nor treat Hurston’s dialect experiment as a transparent record of “real speech.”",
+    "links": [
+      {
+        "labelZh": "British Library：Their Eyes Were Watching God",
+        "labelEn": "British Library: Their Eyes Were Watching God",
+        "url": "https://www.bl.uk/works/their-eyes-were-watching-god"
+      },
+      {
+        "labelZh": "WorldCat 检索",
+        "labelEn": "WorldCat search",
+        "url": "https://search.worldcat.org/search?q=Their+Eyes+Were+Watching+God"
+      }
+    ]
+  },
+  {
+    "slug": "tale-of-kieu",
+    "order": 5,
+    "titleZh": "《断肠新声》来源包",
+    "titleEn": "Source pack: The Tale of Kieu",
+    "dekZh": "越南最著名的长诗：一个女子为救家人卖身，在十五年的流离中反复失去与找回自己。",
+    "dekEn": "Vietnam’s most famous long poem: a woman sells herself to save her family and loses and finds herself across fifteen years of displacement.",
+    "kind": "古典长诗",
+    "dateLabelZh": "19 世纪初",
+    "dateLabelEn": "Early 19th century",
+    "bodyZh": "《断肠新声》（Truyện Kiều，又译《金云翘传》）是越南诗人阮攸（Nguyễn Du，1765–1820）以喃字写成的长诗，约 3,254 行，改编自中国明末清初的才子书《金云翘传》。它讲王翠翘（Thúy Kiều）为救父兄而卖身，经历婚姻、欺骗、妓院、叛乱、流亡与重逢；它既是一部爱情故事，也是一部关于债务、家族、性别与命运的社会史诗。\n\n我们使用它时，会区分三个层次：中国 source material、阮攸的越南语重写、以及后世翻译与改编。它不是“越南版《红楼梦》”这么简单的对应；它的六八体（lục bát）韵律、喃字与越南语口语，都是翻译难以完全保留的。\n\n这个来源包收什么：阮攸生平与西山朝/阮朝历史；喃字文本与权威校注；英、法、中文译本（标明译者与版本）；关于卖身、贞节、债务与女性agency的研究；越南舞台与电影改编。我们不收：把翠翘当“恋爱脑”的通俗改写、没有出处的“越南爱情观”概括。\n\n如果写故事，我们会把“爱情”放回她与家庭、金钱、权力之间的关系；不把她的牺牲浪漫化，也不把她的选择简化成“为爱卖身”。",
+    "bodyEn": "The Tale of Kieu (Truyện Kiều), also known as The New Cry of a Broken Heart, is a long poem in chữ Nôm by the Vietnamese poet Nguyễn Du (1765–1820), about 3,254 lines, adapted from the Chinese scholar-beauty novel Jin Yun Qiao. It tells how Thúy Kiều sells herself to save her father and brother and passes through marriage, deception, brothels, rebellion, exile, and reunion; it is both a love story and a social epic of debt, family, gender, and fate.\n\nWhen using it, we distinguish three layers: the Chinese source material, Nguyễn Du’s Vietnamese rewriting, and later translations and adaptations. It is not simply “the Vietnamese Dream of the Red Chamber”; its lục bát metre, chữ Nôm script, and Vietnamese colloquial language are difficult to preserve fully in translation.\n\nWhat this pack collects: Nguyễn Du’s life and Tây Sơn/Nguyễn dynasty history; chữ Nôm texts and authoritative editions; English, French, and Chinese translations (with translator and edition); scholarship on sale, chastity, debt, and female agency; Vietnamese stage and film adaptations. We do not collect popular rewrites that make Kiều “boy-crazy,” or unsourced generalisations about “Vietnamese views of love.”\n\nIf we write a story, we will place “love” back inside her relations with family, money, and power; we will not romanticise her sacrifice, nor reduce her choices to “selling herself for love.”",
+    "links": [
+      {
+        "labelZh": "Britannica：The Tale of Kieu",
+        "labelEn": "Britannica: The Tale of Kieu",
+        "url": "https://www.britannica.com/topic/The-Tale-of-Kieu"
+      },
+      {
+        "labelZh": "WorldCat 检索",
+        "labelEn": "WorldCat search",
+        "url": "https://search.worldcat.org/search?q=Truyen+Kieu"
+      }
+    ],
+    "storyRefs": [
+      "parting-separation-tale-of-kieu"
+    ]
+  },
+  {
+    "slug": "tum-teav",
+    "order": 6,
+    "titleZh": "Tum Teav 来源包",
+    "titleEn": "Source pack: Tum Teav",
+    "dekZh": "柬埔寨最著名的爱情故事之一：它既被当作“真爱悲剧”，也被当作佛教伦理教材。",
+    "dekEn": "One of Cambodia’s most famous love stories: read both as a “tragedy of true love” and as a Buddhist ethical lesson.",
+    "kind": "口传/文学传统",
+    "dateLabelZh": "19 世纪文本，更早口传",
+    "dateLabelEn": "19th-century text, earlier oral tradition",
+    "bodyZh": "Tum Teav 是柬埔寨最广为人知的爱情故事之一：年轻僧人 Tum 与少女 Teav 相爱，因阶层、寺院与家庭压力而分离，最终双双死亡。它被改编为诗歌、小说、电影、电视剧与舞台剧；不同版本对 Teav 的主动性、Tum 的僧侣身份、母亲的贪婪与国王的判决，处理差异很大。\n\n它常被旅游宣传写成“柬埔寨版罗密欧与朱丽叶”，但这个类比会遮住两个关键：一是 Tum 的僧人身份与佛教戒律，二是 19 世纪柬埔寨文本中的阶层、婚姻与王室司法。故事不是“爱情对抗封建礼教”这么简单；它也在讨论欲望、修行、业力与社区责任。\n\n这个来源包收什么：19 世纪高棉语文本与法文/英文译本；柬埔寨文学史与佛教研究；关于寺院、婚姻与王权的历史研究；不同改编版本（电影、舞台）的接受史。我们不收：没有出处的“Tum Teav 真实遗址”旅游文、把 Teav 写成被动受害者的单一路径。\n\n如果写故事，我们会明确使用哪一个版本，并把“爱情”与“戒律/阶层/司法”放在同一个框架里；不把两人的死简单写成“为爱殉情”，也不把佛教语境当成装饰。",
+    "bodyEn": "Tum Teav is one of Cambodia’s best-known love stories: the young monk Tum and the girl Teav fall in love, are separated by class, monastic status, and family pressure, and finally both die. It has been adapted into poetry, fiction, film, television, and stage; versions differ greatly in how they treat Teav’s agency, Tum’s monastic identity, her mother’s greed, and the king’s judgment.\n\nTourism often calls it “the Cambodian Romeo and Juliet,” but that analogy obscures two things: Tum’s monastic status and Buddhist precepts, and the class, marriage, and royal justice of the nineteenth-century Khmer text. The story is not simply “love against feudal morality”; it also debates desire, monastic discipline, karma, and community obligation.\n\nWhat this pack collects: nineteenth-century Khmer texts and French/English translations; Cambodian literary history and Buddhist studies; historical work on monasteries, marriage, and kingship; reception history of adaptations (film, stage). We do not collect unsourced “real Tum Teav site” tourism, or a single narrative that makes Teav only a passive victim.\n\nIf we write a story, we will state which version we use and place “love” inside the framework of precepts, class, and justice; we will not reduce the deaths to “dying for love,” nor treat the Buddhist context as decoration.",
+    "links": [
+      {
+        "labelZh": "Britannica：Tum Teav",
+        "labelEn": "Britannica: Tum Teav",
+        "url": "https://www.britannica.com/topic/Tum-Teav"
+      },
+      {
+        "labelZh": "WorldCat 检索",
+        "labelEn": "WorldCat search",
+        "url": "https://search.worldcat.org/search?q=Tum+Teav"
+      }
+    ],
+    "storyRefs": [
+      "love-forbidden-tum-teav"
+    ]
+  },
+  {
+    "slug": "khun-chang-khun-phaen",
+    "order": 7,
+    "titleZh": "《坤昌坤平》来源包",
+    "titleEn": "Source pack: Khun Chang Khun Phaen",
+    "dekZh": "泰国最著名的民间史诗：爱情、战争、巫术、出家与司法，被写成一部巨大的口传/文本传统。",
+    "dekEn": "Thailand’s most famous folk epic: love, war, magic, ordination, and justice in a vast oral/textual tradition.",
+    "kind": "民间史诗",
+    "dateLabelZh": "口传传统，19 世纪文本",
+    "dateLabelEn": "Oral tradition, 19th-century texts",
+    "bodyZh": "《坤昌坤平》（Khun Chang Khun Phaen）是泰国最著名的民间叙事之一，讲述两个男人——坤昌与坤平——与同一个女人 Wanthong 之间的爱情、战争、巫术、出家与司法纠纷。它篇幅巨大，融合了宫廷、村落、战场、寺院与超自然元素；不同版本、不同表演者、不同地方抄本差异很大。\n\n它常被简化为“两个男人争一个女人”，但 Wanthong 并不是被动奖品：她在不同版本中有不同的选择、反抗与代价。故事还涉及佛教出家、军功、奴隶制、王权与地方司法；把它当成“泰国爱情史诗”会丢掉这些制度背景。\n\n这个来源包收什么：泰语文本与英译本（如 Chris Baker 与 Pasuk Phongpaichit 的译本）；泰国文学史、佛教与军制研究；表演传统与抄本史；关于 Wanthong 的性别研究。我们不收：把 Wanthong 写成“祸水”的通俗改写、没有出处的“泰国古代爱情观”。\n\n如果写故事，我们会选择一个明确版本，并把“爱情”放回战争、巫术与司法制度中；不把 Wanthong 的悲剧只归因于“嫉妒”，也不把她的选择写成现代意义上的“自由恋爱”。",
+    "bodyEn": "Khun Chang Khun Phaen is one of Thailand’s best-known folk narratives. It tells of two men, Khun Chang and Khun Phaen, and one woman, Wanthong, through love, war, magic, ordination, and legal dispute. It is vast, mixing court, village, battlefield, monastery, and the supernatural; versions, performers, and local manuscripts differ greatly.\n\nIt is often reduced to “two men fighting over a woman,” but Wanthong is not a passive prize: versions give her different choices, resistances, and costs. The story also involves Buddhist ordination, military merit, slavery, kingship, and local justice; calling it a “Thai love epic” loses these institutions.\n\nWhat this pack collects: Thai texts and English translations (such as Chris Baker and Pasuk Phongpaichit’s version); Thai literary history, Buddhist and military studies; performance tradition and manuscript history; gender scholarship on Wanthong. We do not collect popular rewrites that make Wanthong a “femme fatale,” or unsourced “ancient Thai views of love.”\n\nIf we write a story, we will choose a clear version and place “love” inside war, magic, and justice; we will not attribute Wanthong’s tragedy only to “jealousy,” nor read her choices as modern “free love.”",
+    "links": [
+      {
+        "labelZh": "Britannica：Khun Chang Khun Phaen",
+        "labelEn": "Britannica: Khun Chang Khun Phaen",
+        "url": "https://www.britannica.com/topic/Khun-Chang-Khun-Phaen"
+      },
+      {
+        "labelZh": "WorldCat 检索",
+        "labelEn": "WorldCat search",
+        "url": "https://search.worldcat.org/search?q=Khun+Chang+Khun+Phaen"
+      }
+    ],
+    "storyRefs": [
+      "vows-betrayal-khun-chang-khun-phaen"
+    ]
+  },
+  {
+    "slug": "bamsi-beyrek",
+    "order": 8,
+    "titleZh": "Bamsi Beyrek 来源包",
+    "titleEn": "Source pack: Bamsi Beyrek",
+    "dekZh": "《德德·科尔库特之书》中的一条故事线：誓言、绑架、归返与认亲。",
+    "dekEn": "A story cycle in the Book of Dede Korkut: vow, abduction, return, and recognition.",
+    "kind": "突厥史诗",
+    "dateLabelZh": "口传传统，16 世纪抄本",
+    "dateLabelEn": "Oral tradition, 16th-century manuscript",
+    "bodyZh": "Bamsi Beyrek 是《德德·科尔库特之书》（Kitab-ı Dede Korkut）中的一个故事群：Bamsi Beyrek 与 Banu Chichek 订婚，却被敌人掳走，多年后以琴师身份归来，经过认出、考验与重逢。它涉及乌古斯突厥部落的婚姻、誓言、战俘、身份与音乐。\n\n它不是“土耳其版奥德赛”，虽然归返与认亲的结构相似。它的口传表演、抄本差异、伊斯兰化与突厥部落传统交织；不同版本对 Banu Chichek 的主动性、Beyrek 的伪装、婚礼与战斗的处理不同。把它写成“忠贞爱情”会忽略政治联盟与部落荣誉。\n\n这个来源包收什么：《德德·科尔库特之书》的土耳其语、英语与中文译本；乌古斯突厥史与伊斯兰化研究；关于口传史诗、音乐与身份的研究；不同抄本与表演传统。我们不收：没有出处的“突厥爱情传奇”通俗改写、把 Banu Chichek 写成等待者的单一路径。\n\n如果写故事，我们会选择一个明确版本，并把“爱情”放回誓言、部落政治与战俘制度中；不把 Beyrek 的归来写成单纯的“团圆”，也不把 Banu Chichek 的等待写成被动美德。",
+    "bodyEn": "Bamsi Beyrek is a story cycle in the Book of Dede Korkut: Bamsi Beyrek is betrothed to Banu Chichek, is captured by enemies, returns years later as a musician, and passes through recognition, testing, and reunion. It involves Oghuz Turkic marriage, oath, captivity, identity, and music.\n\nIt is not “the Turkish Odyssey,” though the structure of return and recognition is similar. Its oral performance, manuscript differences, Islamisation, and Turkic tribal tradition are intertwined; versions differ in how they treat Banu Chichek’s agency, Beyrek’s disguise, wedding, and combat. Writing it as “faithful love” would ignore political alliance and tribal honour.\n\nWhat this pack collects: Turkish, English, and Chinese translations of the Book of Dede Korkut; Oghuz Turkic history and Islamisation studies; scholarship on oral epic, music, and identity; different manuscripts and performance traditions. We do not collect unsourced popular “Turkic love legends,” or a single narrative that makes Banu Chichek only a waiter.\n\nIf we write a story, we will choose a clear version and place “love” inside oath, tribal politics, and captivity; we will not turn Beyrek’s return into simple “reunion,” nor make Banu Chichek’s waiting a passive virtue.",
+    "links": [
+      {
+        "labelZh": "Britannica：Book of Dede Korkut",
+        "labelEn": "Britannica: Book of Dede Korkut",
+        "url": "https://www.britannica.com/topic/Book-of-Dede-Korkut"
+      },
+      {
+        "labelZh": "UNESCO：Dede Korkut",
+        "labelEn": "UNESCO: Dede Korkut",
+        "url": "https://ich.unesco.org/en/RL/dede-korkut-epic-culture-01499"
+      }
+    ],
+    "storyRefs": [
+      "vows-promise-bamsi-beyrek"
+    ]
+  },
+  {
+    "slug": "knight-in-the-panther-skin",
+    "order": 9,
+    "titleZh": "《虎皮骑士》来源包",
+    "titleEn": "Source pack: The Knight in the Panther’s Skin",
+    "dekZh": "格鲁吉亚民族史诗：爱情、友谊、王权与远征，被写成一部 12 世纪的长诗。",
+    "dekEn": "Georgia’s national epic: love, friendship, kingship, and quest in a twelfth-century poem.",
+    "kind": "古典史诗",
+    "dateLabelZh": "12 世纪",
+    "dateLabelEn": "12th century",
+    "bodyZh": "《虎皮骑士》（Vepkhistqaosani）是格鲁吉亚诗人 Shota Rustaveli 的 12 世纪长诗，被视为格鲁吉亚民族文学的巅峰。它讲阿拉伯王子 Tariel 与印度公主 Nestan-Darejan 的爱情，以及 Tariel 与 Avtandil 的友谊；故事横跨阿拉伯、印度、中国与未知岛屿，充满远征、伪装、战斗与宫廷政治。\n\n它不是“格鲁吉亚版罗密欧与朱丽叶”。Tariel 与 Nestan 的爱情与 Avtandil 的友谊同等重要；长诗的核心是“忠诚、友谊、王权与命运”的组合，而不是单纯的浪漫。它的格鲁吉亚语韵律、典故与基督教/伊斯兰语境，使翻译很难保留全部层次。\n\n这个来源包收什么：格鲁吉亚语文本与英、俄、中文译本；Rustaveli 生平与 12 世纪格鲁吉亚历史；关于友谊、性别、王权与东方主义的研究；格鲁吉亚舞台与电影改编。我们不收：没有出处的“虎皮骑士爱情故事”通俗改写、把 Nestan 写成被动公主的单一路径。\n\n如果写故事，我们会把“爱情”与“友谊/政治”放在一起；不把 Tariel 的远征写成个人英雄主义，也不把 Nestan 的等待写成唯一美德。",
+    "bodyEn": "The Knight in the Panther’s Skin (Vepkhistqaosani) is a twelfth-century poem by the Georgian poet Shota Rustaveli, regarded as the summit of Georgian national literature. It tells of the love of the Arab prince Tariel and the Indian princess Nestan-Darejan, and of Tariel’s friendship with Avtandil; the story spans Arabia, India, China, and unknown islands, with quests, disguise, combat, and court politics.\n\nIt is not “the Georgian Romeo and Juliet.” Tariel and Nestan’s love is as important as Avtandil’s friendship; the poem’s core is the combination of loyalty, friendship, kingship, and fate, not romance alone. Its Georgian metre, allusions, and Christian/Islamic contexts make translation lose layers.\n\nWhat this pack collects: Georgian texts and English, Russian, and Chinese translations; Rustaveli’s life and twelfth-century Georgian history; scholarship on friendship, gender, kingship, and Orientalism; Georgian stage and film adaptations. We do not collect unsourced popular “Knight in the Panther’s Skin love stories,” or a single narrative that makes Nestan a passive princess.\n\nIf we write a story, we will keep “love” together with friendship and politics; we will not turn Tariel’s quest into individual heroism, nor make Nestan’s waiting the only virtue.",
+    "links": [
+      {
+        "labelZh": "Britannica：The Knight in the Panther’s Skin",
+        "labelEn": "Britannica: The Knight in the Panther’s Skin",
+        "url": "https://www.britannica.com/topic/The-Knight-in-the-Panthers-Skin"
+      },
+      {
+        "labelZh": "WorldCat 检索",
+        "labelEn": "WorldCat search",
+        "url": "https://search.worldcat.org/search?q=Knight+in+the+Panther%27s+Skin"
+      }
+    ],
+    "storyRefs": [
+      "love-pursuit-knight-panther-skin"
+    ]
+  }
+]

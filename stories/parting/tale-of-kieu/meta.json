@@ -1,0 +1,61 @@
+{
+  "id": "parting-separation-tale-of-kieu",
+  "title_zh": "断肠新声",
+  "title_en": "A New Cry from a Broken Heart",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 11,
+  "culture": "southeast-asia",
+  "place": "越南·升龙—临淄—钱塘",
+  "era": "early-modern",
+  "year_label": "约 1800–1820",
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": ["debt", "brothel", "chastity", "karma", "reunion"],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Nguyễn Du, Truyện Kiều (Đoạn Trường Tân Thanh), Vietnamese text in chữ Nôm, 3,254 lines",
+      "url": "https://vi.wikisource.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u",
+      "note": "越南语原文/转写文本，用于核对人物、情节次序与关键意象；本文不逐行翻译，只作编辑性重述。"
+    },
+    {
+      "type": "literature",
+      "primary": false,
+      "citation": "Huỳnh Sanh Thông, The Tale of Kieu, bilingual edition, Yale University Press, 1983",
+      "url": "https://search.worldcat.org/search?q=The+Tale+of+Kieu+Huynh+Sanh+Thong",
+      "note": "英越双语译本，用于核对英文人名、地名与段落划分；其译文风格不代表唯一解释。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Encyclopaedia Britannica, \"The Tale of Kieu\"",
+      "url": "https://www.britannica.com/topic/The-Tale-of-Kieu",
+      "note": "工具书条目，用于核对阮攸生平、成书年代、喃字/六八体与作品在越南文学史中的位置。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Nguyễn Du official site, summary and textual history of Truyện Kiều",
+      "url": "https://nguyendu.com.vn/",
+      "note": "阮攸纪念站点的作品提要，用于交叉核对情节与人物关系；不将其现代概括当作原始文本。"
+    }
+  ],
+  "image_ids": ["cma-160456-tale-of-kieu", "cma-155586-tale-of-kieu"],
+  "image_plan": [
+    "Cleveland Museum of Art, CC0: Covered Jar, Vietnam, 1500s–1600s",
+    "Cleveland Museum of Art, CC0: Apsara Bracket, Vietnam (Champa), 900s"
+  ],
+  "original_language": "Vietnamese (chữ Nôm)",
+  "textual_witness": "3,254 行喃字六八体；约 1800–1820 年成书；据中国《金云翘传》改写；现存早期印本为 19 世纪。",
+  "translation_note": "中文为本站参考越南语文本与英译所作的编辑性重述，不是六八体押韵翻译；人名、地名按越南语/英译转写。",
+  "image_note": "配图为越南青花盖罐与占婆砂岩飞天托架，提供物质文化与宗教艺术语境，不是《断肠新声》的插图或现场图像。",
+  "sensitivity": "content_note",
+  "content_note_zh": "故事涉及人口贩卖、强迫卖淫、性暴力、自伤与自杀；本文以概述处理，不描写身体细节。",
+  "content_note_en": "The story involves trafficking, forced prostitution, sexual violence, self-harm, and suicide; these are summarised rather than depicted in physical detail.",
+  "status": "published",
+  "score": 91,
+  "published_at": "2026-12-03"
+}

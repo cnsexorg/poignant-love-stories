@@ -70,5 +70,7 @@
   "content_note_en": "In \"The Wedding of Lady Aoi\", bereavement and mourning form the emotional background. The narrative keeps to the outline and does not describe death in detail.",
   "status": "published",
   "score": 90,
-  "published_at": "2026-12-02"
+  "published_at": "2026-12-02",
+  "series": "genji",
+  "series_order": 7
 }

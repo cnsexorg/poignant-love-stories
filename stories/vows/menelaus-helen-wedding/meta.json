@@ -70,5 +70,7 @@
   "content_note_en": "In \"Helen’s Choice\", war, death, and displacement form the background. The narrative summarizes these passages and does not describe combat in detail.",
   "status": "published",
   "score": 90,
-  "published_at": "2026-12-02"
+  "published_at": "2026-12-02",
+  "series": "troy",
+  "series_order": 1
 }
