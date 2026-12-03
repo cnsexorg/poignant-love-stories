@@ -92,5 +92,21 @@
   "summary_en": "In the shipyards below the palace, freshly hewn keels lay one after another on their supports, the pine still smelling of resin. From the terrace Dido watched rafts of timber drift down the shore, and the carpenters' axes reached her across the water in broken strokes.",
   "place_en": "Carthage (present-day Tunisia)",
   "editorial_form": "short",
-  "language_family": "古希腊语"
+  "language_family": "古希腊语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Virgil, Aeneid, Book 4, translated by John Dryden, Internet Classics Archive。另见下方来源的版本说明与交叉核对。",
+      "source": "Virgil, Aeneid, Book 4, translated by John Dryden, Internet Classics Archive",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

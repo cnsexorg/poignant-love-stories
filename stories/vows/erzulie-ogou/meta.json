@@ -66,5 +66,21 @@
   "summary_zh": "爱之女神埃尔祖莉爱上战争之神奥古；一个要拥抱，一个要拔刀，他们的结合像海地的历史：温柔和暴力住在同一间屋子。",
   "summary_en": "Erzulie, lwa of love, loves Ogou, lwa of war; one wants an embrace, the other draws a sword, and their union is like Haiti’s history: tenderness and violence in one house.",
   "editorial_form": "standard",
-  "language_family": "海地克里奥尔语"
+  "language_family": "海地克里奥尔语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以海地伏都教口传与 20 世纪民族志记录流传；lwa 不是“神”，而是人与神圣之间的中介，形象随仪式与家庭不同。",
+      "source": "Erzulie and Ogou, Vodou lwa tradition, in Maya Deren, Divine Horsemen: The Living Gods of Haiti, 1953",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — caribbean tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「caribbean」传统批次审读覆盖：加勒比批次：把殖民档案、克里奥尔口传与 20 世纪小说分开；不把“加勒比”当旅游意象。重点复核 Wide Sargasso Sea 的殖民地背景、La Diablesse 的社区变异与殖民人类学照片的观看伦理。",
+    "note_en": "Covered by the caribbean tradition batch: Caribbean batch: colonial archive, Creole oral narrative and twentieth-century novel are kept apart; “Caribbean” is not reduced to tourist imagery. The colonial setting of Wide Sargasso Sea, the community variants of La Diablesse and the ethics of colonial anthropometric photographs were rechecked."
+  }
 }

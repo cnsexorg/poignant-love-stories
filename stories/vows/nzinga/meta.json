@@ -66,5 +66,21 @@
   "summary_zh": "恩东戈女王恩津加与葡萄牙人谈判、打仗、结盟；她拒绝为婚姻放弃王位，把“伴侣”变成外交工具。",
   "summary_en": "Njinga, queen of Ndongo, negotiates, fights, and allies with the Portuguese; she refuses to give up her throne for marriage and turns “companion” into a diplomatic instrument.",
   "editorial_form": "standard",
-  "language_family": "基姆本杜语/葡萄牙语"
+  "language_family": "基姆本杜语/葡萄牙语",
+  "claims": [
+    {
+      "claim": "文本锚点：Njinga 的生平见于葡萄牙殖民档案、传教士记录与非洲口传；她的婚姻与联盟常被欧洲叙述性化，本文只取政治关系。",
+      "source": "Linda Heywood, Njinga of Angola: Africa’s Warrior Queen, Harvard University Press, 2017",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

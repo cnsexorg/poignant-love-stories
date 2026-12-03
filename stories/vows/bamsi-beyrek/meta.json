@@ -95,5 +95,14 @@
       "source": "The Book of Dede Korkut; UNESCO",
       "status": "contested"
     }
-  ]
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1"
+    ],
+    "date": "2026-12-03",
+    "note": "口传/高加索审读：以 Dede Korkut 德累斯顿本、Lewis 英译与 UNESCO 2018 年名录核对；保留“口传传统—16 世纪抄本—现代译本”的层次；不把 Bamsi Beyrek 当历史人物；短剑与地毯只作物质文化语境。",
+    "note_en": "Oral/Caucasus review: checked the Dresden manuscript, Lewis’s translation and the 2018 UNESCO listing. The oral tradition, the sixteenth-century manuscript and the modern translation are kept distinct; Bamsi Beyrek is not presented as a historical person, and the dagger and carpet are material context only."
+  }
 }

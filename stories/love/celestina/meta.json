@@ -74,5 +74,21 @@
   "summary_zh": "卡利斯托爱上梅利贝娅，老鸨塞莱斯蒂娜替他们牵线；金钱、欲望和阶级把一场私情推成三具尸体。",
   "summary_en": "Calisto loves Melibea; the old go-between Celestina arranges the affair, and money, desire, and class turn a private passion into three corpses.",
   "editorial_form": "standard",
-  "language_family": "西班牙语"
+  "language_family": "西班牙语",
+  "claims": [
+    {
+      "claim": "文本锚点：1499 年《Comedia》为十六幕，1502 年《Tragicomedia》扩为二十一幕；早期版本众多，本文以 Russell 校勘本为准。",
+      "source": "Fernando de Rojas, Comedia de Calisto y Melibea, 1499; Tragicomedia de Calisto y Melibea, 1502, ed. Peter E. Russell, Clásicos Castalia, 1991",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

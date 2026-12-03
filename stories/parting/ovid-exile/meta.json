@@ -73,5 +73,21 @@
   "summary_en": "The night before he left Rome, Ovid tied several scrolls of verse into his baggage, his fingers pausing on the knot. The rest of the books still stood on the shelf in the room, the candlestick on the desk, the folded robes, a servant waiting by the door to carry the last things.",
   "place_en": "Tomis, the Roman Empire",
   "editorial_form": "short",
-  "language_family": "古希腊语"
+  "language_family": "古希腊语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Ovid, Tristia (LCL 151), Loeb Classical Library, Harvard University Press。另见下方来源的版本说明与交叉核对。",
+      "source": "Ovid, Tristia (LCL 151), Loeb Classical Library, Harvard University Press",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

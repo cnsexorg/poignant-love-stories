@@ -76,5 +76,21 @@
   "summary_en": "On the small slope outside Kyoto, the autumn has already grown deep. The grave mound carries no tall trees, only a layer of silver grass whose heads lean together in one direction when the wind passes.",
   "place_en": "Kyoto, Japan",
   "editorial_form": "standard",
-  "language_family": "日语"
+  "language_family": "日语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Murasaki Shikibu, Genji Monogatari, ch. 40 \"Minori\" (御法, The Rites) and ch. 41 \"Maboroshi\", Japanese Text Initiative, University of Virginia。另见下方来源的版本说明与交叉核对。",
+      "source": "Murasaki Shikibu, Genji Monogatari, ch. 40 \"Minori\" (御法, The Rites) and ch. 41 \"Maboroshi\", Japanese Text Initiative, University of Virginia",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

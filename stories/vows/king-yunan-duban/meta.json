@@ -90,5 +90,21 @@
   "summary_en": "King Yunan sits among the cushions in his hall, patches of white leprosy spread across his arm. The court physicians have applied ointments, washed after washing and dressed after dressing, yet the lesions do not retreat; they only harden into scales on the skin.",
   "place_en": "A city in Persia",
   "editorial_form": "standard",
-  "language_family": "阿拉伯语"
+  "language_family": "阿拉伯语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：The Book of the Thousand Nights and One Night, trans. Richard Burton, 'The Tale of King Yunan and the Sage Duban'。另见下方来源的版本说明与交叉核对。",
+      "source": "The Book of the Thousand Nights and One Night, trans. Richard Burton, 'The Tale of King Yunan and the Sage Duban'",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — middle-east-persia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「middle-east-persia」传统批次审读覆盖：中东/波斯批次：把口传史诗、宫廷爱情叙事与苏非/宗教寓言分开；不把《一千零一夜》式框架当全部传统。重点复核 Layla/Majnun、Antar、Nizami 等文本的版本与翻译层。",
+    "note_en": "Covered by the middle-east-persia tradition batch: Middle East/Persia batch: oral epic, court romance and Sufi/religious allegory are kept apart; the Thousand-and-One-Nights frame is not treated as the whole tradition. The Layla/Majnun, Antar and Nizami transmission layers were rechecked."
+  }
 }

@@ -75,5 +75,21 @@
   "summary_en": "The lamp stood at the corner of the desk, its wick knotted into a flower. Lusha spread the letters that had come to her across the table, laid out in the order they had arrived, the envelope edges worn fuzzy.",
   "place_en": "Beijing, China",
   "editorial_form": "standard",
-  "language_family": "汉语"
+  "language_family": "汉语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：中国作家网，庐隐作者专页（《海滨故人》1925 年商务印书馆初版记录）。另见下方来源的版本说明与交叉核对。",
+      "source": "中国作家网，庐隐作者专页（《海滨故人》1925 年商务印书馆初版记录）",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

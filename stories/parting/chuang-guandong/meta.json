@@ -75,5 +75,21 @@
   "summary_en": "The dry spell in northern Shandong had run into its second year; the crops lay wilted in the fields, cracks in the soil wide enough to slip a finger into.",
   "place_en": "Shandong, China",
   "editorial_form": "standard",
-  "language_family": "汉语"
+  "language_family": "汉语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：国家民族事务委员会，《长城内外都是家：“闯关东”圆梦第二故乡》。另见下方来源的版本说明与交叉核对。",
+      "source": "国家民族事务委员会，《长城内外都是家：“闯关东”圆梦第二故乡》",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

@@ -75,5 +75,21 @@
   "summary_en": "Ink thickened at the quill's point, and Washington set the pen beside the inkstone, rubbing the fingers of his right hand. On July 9, 1799, at Mount Vernon, the study window looked out over a bend in the Potomac; July cicadas rose in waves, leather-bound books lining the shelf to the wall corner.",
   "place_en": "Mount Vernon, USA",
   "editorial_form": "short",
-  "language_family": "英语"
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：George Washington's Last Will and Testament, July 9, 1799 (handwritten transcript), George Washington's Mount Vernon, Primary Source Collections。另见下方来源的版本说明与交叉核对。",
+      "source": "George Washington's Last Will and Testament, July 9, 1799 (handwritten transcript), George Washington's Mount Vernon, Primary Source Collections",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

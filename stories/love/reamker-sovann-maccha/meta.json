@@ -66,5 +66,21 @@
   "summary_zh": "哈努曼在海里看见一条金鱼，追了很久才抓住她；金鱼变成女人，成了他的妻子，也成了他无法完全拥有的自由。",
   "summary_en": "Hanuman sees a golden fish in the sea and chases her until he catches her; she becomes a woman, his wife, and a freedom he can never fully possess.",
   "editorial_form": "short",
-  "language_family": "高棉语"
+  "language_family": "高棉语",
+  "claims": [
+    {
+      "claim": "文本锚点：Reamker 以高棉语抄本与宫廷舞蹈脚本流传，现存版本众多；Sovann Maccha 插曲在不同抄本中细节有差异。",
+      "source": "Reamker, Khmer version of the Ramayana, episodes in S. Singaravelu, “The Reamker”, Asian Variations in Ramayana, ed. K. R. Srinivasan, 1983",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

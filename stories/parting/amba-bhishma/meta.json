@@ -66,5 +66,21 @@
   "summary_zh": "毗湿摩为弟弟抢亲，抢来的安巴已经爱上别人；她被退婚后无处可去，发誓要杀死毗湿摩，最后转世为战士，在战场上站在他对面。",
   "summary_en": "Bhishma abducts brides for his brother; one of them, Amba, already loves another man. Rejected by both, she vows to kill Bhishma and returns as a warrior on the opposite side of the war.",
   "editorial_form": "short",
-  "language_family": "梵语"
+  "language_family": "梵语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事横跨《摩诃婆罗多》初篇与战争篇；Amba 的复仇、转世与最终导致 Bhishma 之死的细节在不同文本中有差异。",
+      "source": "The Mahabharata, Book 1 and Book 5, Amba and Bhishma episodes",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

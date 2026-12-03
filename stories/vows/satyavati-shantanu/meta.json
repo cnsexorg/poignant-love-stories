@@ -66,5 +66,21 @@
   "summary_zh": "渔家女萨蒂亚瓦蒂要求国王山塔努答应她的儿子继承王位才肯嫁；这个条件让恒河之子毗湿摩发誓终身不婚。",
   "summary_en": "The fisherwoman Satyavati agrees to marry King Shantanu only if her sons inherit the throne; the condition makes Ganga’s son Bhishma vow never to marry.",
   "editorial_form": "short",
-  "language_family": "梵语"
+  "language_family": "梵语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事见于《摩诃婆罗多》初篇；Satyavati 的渔家出身、与 Parashara 的过去以及婚约条件在不同文本中有差异。",
+      "source": "The Mahabharata, Book 1, Adi Parva, Satyavati and Shantanu episode",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

@@ -66,5 +66,21 @@
   "summary_zh": "马六甲的苏丹想娶金山上的公主；公主开出一串不可能完成的条件，苏丹走到一半就明白，这不是邀请，是拒绝。",
   "summary_en": "The Sultan of Malacca wants to marry the princess of Mount Ledang; she names a series of impossible conditions, and halfway there he understands: this is not an invitation but a refusal.",
   "editorial_form": "standard",
-  "language_family": "马来语"
+  "language_family": "马来语",
+  "claims": [
+    {
+      "claim": "文本锚点：《马来纪年》有多个抄本；金山公主的完整“不可能条件”主要见于后世口传与文学改写，而非纪年正文。",
+      "source": "Sejarah Melayu (Malay Annals), ed. W. G. Shellabear, 1896; English tr. C. C. Brown, Journal of the Malayan Branch of the Royal Asiatic Society, 1952",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — southeast-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「southeast-asia」传统批次审读覆盖：东南亚批次：把口传史诗、宫廷叙事与 UNESCO 名录文本分开；不把“东南亚”当单一文化区。重点复核 Panji、Darangen、Phra Aphai Mani 的表演情境、语言与殖民/民族国家整理层。",
+    "note_en": "Covered by the southeast-asia tradition batch: Southeast Asia batch: oral epic, court narrative and UNESCO-listed performance are kept apart; “Southeast Asia” is not treated as one culture area. The performance settings, languages and colonial/national collection layers of Panji, Darangen and Phra Aphai Mani were rechecked."
+  }
 }

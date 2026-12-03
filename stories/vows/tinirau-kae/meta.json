@@ -66,5 +66,21 @@
   "summary_zh": "卡埃借走蒂尼劳的鲸鱼，却害死了它；蒂尼劳用一支舞、一排牙齿和一只鸟，把背叛者从人群里认出来。",
   "summary_en": "Kae borrows Tinirau’s whale and kills it; Tinirau uses a dance, a row of teeth, and a bird to pick the betrayer out of the crowd.",
   "editorial_form": "short",
-  "language_family": "毛利语"
+  "language_family": "毛利语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以毛利口传与 19 世纪记录本流传；Kae 的所作所为与复仇方式在不同 iwi（部落）版本中不同。",
+      "source": "Tinirau and Kae, Māori tradition, in George Grey, Polynesian Mythology, 1855",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — pacific tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「pacific」传统批次审读覆盖：太平洋批次：把前殖民口传、19 世纪写定/翻译与社区整理本分开；不把太平洋诸岛当同质“波利尼西亚”。重点复核 Te Rangikāheka、Grey、Maui/Pele 叙事的来源层次与社区权威。",
+    "note_en": "Covered by the pacific tradition batch: Pacific batch: pre-colonial oral narrative, nineteenth-century writing/translation and community editions are kept apart; Pacific islands are not treated as a homogeneous “Polynesia.” The source layers and community authority of Te Rangikāheka, Grey and the Maui/Pele narratives were rechecked."
+  }
 }

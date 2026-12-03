@@ -75,5 +75,21 @@
   "summary_zh": "阿尔斯特王 Conchobar 把预言中“将带来灾祸”的女孩 Deirdre 养在身边，她却与 Naoise 私奔；王的承诺与报复把这段关系变成一场流亡。",
   "summary_en": "Conchobar raises the prophesied Deirdre for himself, but she elopes with Naoise; the king’s promise and revenge turn their love into an exile.",
   "editorial_form": "standard",
-  "language_family": "中古爱尔兰语"
+  "language_family": "中古爱尔兰语",
+  "claims": [
+    {
+      "claim": "文本锚点：首要文本为《Longes mac nUislenn》，现存于《伦斯特之书》等中古写本；本文以 Vernam Hull 校译本与 CELT 原文对照。",
+      "source": "Longes mac nUislenn (The Exile of the Sons of Uisliu), tr. Vernam Hull, Modern Language Association, 1949; Irish text in CELT, University College Cork, T301012",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

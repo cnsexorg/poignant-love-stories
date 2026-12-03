@@ -81,5 +81,21 @@
   "summary_en": "In the crypt below the former Franciscan convent of San Francesco al Corso, at number five Via Luigi da Porto in the south of old Verona, stands a red marble sarcophagus.",
   "place_en": "Verona, Italy",
   "editorial_form": "standard",
-  "language_family": "英语"
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Verona official tourism portal, POI record: Juliet's Tomb and Frescoes Museum, San Francesco al Corso。另见下方来源的版本说明与交叉核对。",
+      "source": "Verona official tourism portal, POI record: Juliet's Tomb and Frescoes Museum, San Francesco al Corso",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1"
+    ],
+    "date": "2026-12-03",
+    "note": "口传/地点审读：以维罗纳官方 POI 与莎士比亚文本核对；明确“朱丽叶之墓”是后世纪念性地点，不是考古证实的墓葬；正文不把旅游叙事当作史实，图像为墓葬雕塑而非现场照片。",
+    "note_en": "Oral/place review: checked the Verona official POI record and Shakespeare’s text. “Juliet’s tomb” is framed as a later memorial site, not an archaeologically confirmed grave; the images are funerary sculpture, not photographs of the site."
+  }
 }

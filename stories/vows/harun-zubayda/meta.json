@@ -66,5 +66,21 @@
   "summary_zh": "阿拔斯哈里发哈伦娶了表妹祖拜达，两个人是夫妻也是政治盟友；她修路、挖井、建水库，他打仗、听诗、微服私访。",
   "summary_en": "The Abbasid caliph Harun al-Rashid marries his cousin Zubayda; they are spouses and political allies, she builds roads, wells, and reservoirs, he campaigns, listens to poetry, and wanders in disguise.",
   "editorial_form": "short",
-  "language_family": "阿拉伯语"
+  "language_family": "阿拉伯语",
+  "claims": [
+    {
+      "claim": "文本锚点：哈伦与祖拜达的婚姻见于塔巴里史书与《一千零一夜》故事；史书强调政治与继承，故事集强调宫廷生活与旅行。",
+      "source": "Al-Tabari, History of the Prophets and Kings, 9th–10th century, and the Arabian Nights tales of Harun",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

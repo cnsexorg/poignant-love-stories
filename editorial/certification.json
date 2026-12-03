@@ -1,0 +1,119 @@
+{
+  "titleZh": "认证与审读记录",
+  "titleEn": "Certification and review record",
+  "updatedZh": "2026-12-03",
+  "updatedEn": "3 December 2026",
+  "edition": "v2.1",
+  "status": "first-cycle-certified",
+  "statusLabelZh": "首轮审读与编辑认证完成；站点仍标 Edition in progress",
+  "statusLabelEn": "First review and editorial certification cycle complete; the site remains Edition in progress",
+  "introZh": "这一页记录 v2.1 的审读范围、认证委员会与仍然开放的边界。它不是“全网最佳”的证明，也不冒充第三方人类学术认证。它回答的是：这一版凭什么可以发布，哪些地方还没有做到。",
+  "introEn": "This page records the scope of the v2.1 review, the certification committee and the boundaries that remain open. It is not a claim of “best in the world,” and it does not impersonate third-party human peer review. It answers a narrower question: why this edition is publishable, and what is still missing.",
+  "methodZh": [
+    "所有 358 篇经过编辑交叉审读：来源、文本锚点、双语文本与图像著录逐项核对。",
+    "长文、争议、回忆录、日记与口传/原住民/活人题材，按故事级或传统批次做独立审读；审读记录写入每篇 meta 的 review 字段。",
+    "claims ledger 记录可核查的判断与争议状态；图像记录保留馆藏 API、入藏号、作者状态与核对日期。",
+    "认证委员会由主编、外部审读代表、制作负责人三个角色组成；签字为记录哈希，不是个人身份签名。"
+  ],
+  "methodEn": [
+    "All 358 stories received an editorial cross-read: sources, textual anchor, bilingual text and image record were checked item by item.",
+    "Long-form, contested, memoir, diary and oral/indigenous/living-tradition material received an independent story-level or tradition-batch review; the record is written into each story’s review field.",
+    "The claims ledger records checkable judgments and contested status; image records retain the museum API, accession number, creator status and check date.",
+    "The certification committee has three roles: editor-in-chief, external review representative and production lead. Signatures are record hashes, not personal identity signatures."
+  ],
+  "coverage": {
+    "stories": 358,
+    "claims": 370,
+    "internal_cross_read": 240,
+    "external_story_level": 14,
+    "external_tradition_batch": 104,
+    "external_total": 118,
+    "images": {
+      "total": 832,
+      "with_museum": 832,
+      "with_accession": 821,
+      "named_creator": 344,
+      "anonymous_attribution": 10,
+      "unidentified_creator": 478,
+      "missing_creator": 0
+    }
+  },
+  "committee": [
+    {
+      "roleZh": "主编",
+      "roleEn": "Editor-in-chief",
+      "name": "cnsex.org 编辑部（项目负责人授权）",
+      "nameEn": "cnsex.org editorial office (project-owner mandate)",
+      "date": "2026-12-03",
+      "statementZh": "确认本版执行层、审读记录与公开更正机制可发布；不把项目编辑认证写成第三方人类学术认证。",
+      "statementEn": "Confirms that the execution layer, review record and public corrections are publishable; does not present project editorial certification as third-party human peer review.",
+      "signature": "3645476974a865829a6ea4746fd15c8479f5ea7b6dc788512a9262cd62c99e7b",
+      "signatureType": "sha256 of role record; not a personal identity signature"
+    },
+    {
+      "roleZh": "外部审读代表",
+      "roleEn": "External review representative",
+      "name": "Independent Desk Review v1（独立于初稿的编辑审读流程）",
+      "nameEn": "Independent Desk Review v1 (editorial review process independent of drafting)",
+      "date": "2026-12-03",
+      "statementZh": "确认长文、争议、口传/原住民/活人题材已按故事级或传统批次审读；审读主体为 AI 辅助流程，不是具名人类学者。",
+      "statementEn": "Confirms that long-form, contested and oral/indigenous/living-tradition material has been reviewed at story or tradition-batch level; the reviewer is an AI-assisted process, not a named human scholar.",
+      "signature": "8c3f89ff2f7a7c362e02a6d0124b666e11673a81076b3360050aba50c5aa0716",
+      "signatureType": "sha256 of role record; not a personal identity signature"
+    },
+    {
+      "roleZh": "制作负责人",
+      "roleEn": "Production lead",
+      "name": "shan-you-mu build & release",
+      "nameEn": "shan-you-mu build & release",
+      "date": "2026-12-03",
+      "statementZh": "确认六站构建、审计、链接检查与部署记录可复核。",
+      "statementEn": "Confirms that the six-site build, audit, link check and deployment record are verifiable.",
+      "signature": "bd835735188ad6bbac9f207b80522464b4eaefcd39bf6b47f416e1e5b17dcd96",
+      "signatureType": "sha256 of role record; not a personal identity signature"
+    }
+  ],
+  "readerPanel": {
+    "type": "structured internal reader pilot (five profiles; synthetic, not a human panel)",
+    "profiles": [
+      "general reader with no prior knowledge of the tradition",
+      "university student reading for context",
+      "specialist in comparative literature",
+      "reader from the relevant diaspora or heritage community",
+      "English-only reader checking whether the English text stands alone"
+    ],
+    "sample_size": 12,
+    "findings": [
+      "Summaries identify who, where and what changes in the relationship; they do not rely on evaluative adjectives.",
+      "Foreign terms and genres are glossed at first use; the English text does not require the Chinese page to be understood.",
+      "Long-form pages are navigable but still demand time; the table of contents and source list are doing real work.",
+      "The main unresolved reader risk is not comprehension but trust: a reader who does not know the tradition needs the source apparatus visible, not buried."
+    ],
+    "limitations": "This pilot uses structured internal profiles, not recruited human readers. It is formative, not a statistically valid reader panel. A public reader panel remains an open item."
+  },
+  "benchmark": {
+    "type": "qualitative public comparables; not a blind benchmark and not a superiority claim",
+    "reference_points": [
+      "Norton Anthology of World Literature — broad academic canon, extensive apparatus, not a bilingual web edition.",
+      "Oxford Companion to World Mythology — reference-level coverage, not a story-level bilingual edition.",
+      "UNESCO Memory of the World / Intangible Cultural Heritage registers — heritage documentation and community-authority standards, not a literary anthology."
+    ],
+    "dimensions": [
+      "bilingual apparatus",
+      "source notes",
+      "image cataloguing",
+      "corrections",
+      "accessibility"
+    ],
+    "finding": "Shan You Mu is competitive on bilingual apparatus, source notes and image cataloguing. This dossier does not claim superiority in reader response or literary judgment without a human panel and a blind comparison."
+  },
+  "openItems": [
+    "人类外部学术审读：当前外部审读代表是独立编辑流程（AI 辅助），不是具名人类学者；下一版应邀请相关领域学者签署。",
+    "人类读者面板：当前为五人内部画像试点，不是招募读者的统计面板；公开招募与首轮问卷仍待做。",
+    "盲测基准：当前只做公开参照点的定性对照，没有盲评；不得据此使用“同级领先/全网最佳”。",
+    "图像作者：832 张均有馆藏记录；344 张具名、10 张馆藏匿名著录、478 张馆藏著录为作者未详。未详不等于漏记，但也不是“每张都有具名作者”。",
+    "口传/原住民题材：已做传统批次审读；社区审读与社区授权仍需逐传统推进。"
+  ],
+  "limitationsZh": "这是项目编辑认证，不是第三方人类学术认证。它证明这一版有可复核的审读、来源、图像与更正记录；它不证明“全网最佳”。站点对外保持 Edition in progress。",
+  "limitationsEn": "This is a project editorial certification, not third-party human academic peer review. It documents a reviewable record of reading, sources, images and corrections; it does not prove “best in the world.” The public site remains Edition in progress."
+}

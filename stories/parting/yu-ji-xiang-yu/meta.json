@@ -66,5 +66,21 @@
   "summary_zh": "项羽被汉军围在垓下，夜里听见四面楚歌；他知道大势已去，唱了一首歌，虞姬和了一首，然后拔剑自刎，让他走。",
   "summary_en": "Xiang Yu is surrounded at Gaixia and hears Chu songs from every side; knowing the war is lost, he sings a song, Yu Ji answers, and she kills herself with his sword so he can flee.",
   "editorial_form": "standard",
-  "language_family": "汉语"
+  "language_family": "汉语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事见于《史记·项羽本纪》；虞姬在正史中没有独立传记，她的名字与《垓下歌》的对应是后世戏曲、诗歌补充的。",
+      "source": "Sima Qian, Shiji, “Basic Annals of Xiang Yu”, c. 94 BCE",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

@@ -67,5 +67,21 @@
   "summary_zh": "Bandung Bondowoso 一夜建成千座神庙，罗罗·琼格朗让全村的鸡提前打鸣；天亮时，他把她变成了第一千座雕像。",
   "summary_en": "Bandung Bondowoso builds a thousand temples in one night; Roro Jonggrang makes every rooster crow early, and at dawn he turns her into the thousandth statue.",
   "editorial_form": "standard",
-  "language_family": "爪哇语"
+  "language_family": "爪哇语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以爪哇口传与后世儿童读物、旅游叙事流传；普兰巴南的碑铭与考古材料不含“罗罗·琼格朗”完整故事。",
+      "source": "Roro Jonggrang, Javanese oral legend, in Folk Tales from Indonesia, ed. Jan Knappert, 1980",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — southeast-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「southeast-asia」传统批次审读覆盖：东南亚批次：把口传史诗、宫廷叙事与 UNESCO 名录文本分开；不把“东南亚”当单一文化区。重点复核 Panji、Darangen、Phra Aphai Mani 的表演情境、语言与殖民/民族国家整理层。",
+    "note_en": "Covered by the southeast-asia tradition batch: Southeast Asia batch: oral epic, court narrative and UNESCO-listed performance are kept apart; “Southeast Asia” is not treated as one culture area. The performance settings, languages and colonial/national collection layers of Panji, Darangen and Phra Aphai Mani were rechecked."
+  }
 }

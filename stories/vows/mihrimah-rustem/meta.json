@@ -66,5 +66,21 @@
   "summary_zh": "苏莱曼的女儿米赫里马赫嫁给大维齐尔鲁斯坦；他比她大很多，是政治婚姻，但她守寡后没有再嫁，用财产建了两座清真寺。",
   "summary_en": "Suleiman’s daughter Mihrimah marries the grand vizier Rüstem, a much older man, in a political match; after his death she does not remarry and builds two mosques with her wealth.",
   "editorial_form": "standard",
-  "language_family": "奥斯曼土耳其语"
+  "language_family": "奥斯曼土耳其语",
+  "claims": [
+    {
+      "claim": "文本锚点：米赫里马赫是苏莱曼与许蕾姆的女儿，鲁斯坦是她的丈夫、帝国大维齐尔；他们的婚姻是政治联盟，感情细节多来自后世传说。",
+      "source": "Ottoman court registers and the biographical tradition of Mihrimah Sultan, 16th century",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

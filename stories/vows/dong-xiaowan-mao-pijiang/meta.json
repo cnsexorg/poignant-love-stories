@@ -66,5 +66,21 @@
   "summary_zh": "秦淮名妓董小宛嫁给冒辟疆，战乱中跟着他逃难，操持家务，最后病死在如皋；他写了一本书怀念她。",
   "summary_en": "Dong Xiaowan, a famous courtesan of Nanjing, marries Mao Pijiang, follows him through war and displacement, runs his household, and dies of illness in Rugao; he writes a book in her memory.",
   "editorial_form": "short",
-  "language_family": "汉语"
+  "language_family": "汉语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事主要来自冒辟疆《影梅庵忆语》，是男性视角的悼亡回忆；董小宛的形象与事迹需与同时代笔记互证。",
+      "source": "Mao Pijiang, Yingmei’an Yiyu (Recollections from the Shadow-Plum Studio), 17th century",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1"
+    ],
+    "date": "2026-12-03",
+    "note": "回忆录审读：以冒辟疆《影梅庵忆语》与同时代笔记互证；这是男性悼亡视角，董小宛的形象经过文学化与道德化；正文保留“需与同时代笔记互证”的限定，不把悼亡文字当客观传记。",
+    "note_en": "Memoir review: checked Mao Pijiang’s Recollections and contemporary notes. The account is a male mourning narrative, and Dong Xiaowan’s image is literary and moralized; the text keeps the need for cross-checking against contemporary notes."
+  }
 }

@@ -66,5 +66,21 @@
   "summary_zh": "柏柏尔女王卡希娜抵抗阿拉伯军队，打了多年游击；她被击败后，儿子们改宗，她的名字成了山里的回声。",
   "summary_en": "The Berber queen al-Kahina resists the Arab armies for years; after defeat her sons convert, and her name becomes an echo in the mountains.",
   "editorial_form": "short",
-  "language_family": "柏柏尔语/阿拉伯语"
+  "language_family": "柏柏尔语/阿拉伯语",
+  "claims": [
+    {
+      "claim": "文本锚点：Dihya 的形象主要见于阿拉伯编年史与柏柏尔口传，历史细节与传说成分难以分离；本文不把“烧国土”当作确定史实。",
+      "source": "Dihya al-Kahina, Berber queen, in Ibn Khaldun, Kitab al-Ibar, 14th century",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

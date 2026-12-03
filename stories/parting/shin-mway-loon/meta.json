@@ -68,5 +68,21 @@
   "summary_zh": "公主信梅伦出生在坟场，王子敏南达骑鳄鱼过河与她相会；一次“枕右臂”的试探，让鳄鱼、王子和公主一起走向死亡。",
   "summary_en": "Princess Shin-Mway-Loon is born in a cemetery; Prince Min-Nanda rides a crocodile across the river to meet her. A test of sleeping on his right arm leads crocodile, prince, and princess to death.",
   "editorial_form": "standard",
-  "language_family": "缅甸语"
+  "language_family": "缅甸语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以缅甸口传与 19–20 世纪英文转述流传；SEAsite 文本是常见英文版本，但非唯一“定本”。",
+      "source": "Shin-Mway-Loon and Min-Nanda, Burmese legend, SEAsite, Northern Illinois University",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — southeast-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「southeast-asia」传统批次审读覆盖：东南亚批次：把口传史诗、宫廷叙事与 UNESCO 名录文本分开；不把“东南亚”当单一文化区。重点复核 Panji、Darangen、Phra Aphai Mani 的表演情境、语言与殖民/民族国家整理层。",
+    "note_en": "Covered by the southeast-asia tradition batch: Southeast Asia batch: oral epic, court narrative and UNESCO-listed performance are kept apart; “Southeast Asia” is not treated as one culture area. The performance settings, languages and colonial/national collection layers of Panji, Darangen and Phra Aphai Mani were rechecked."
+  }
 }

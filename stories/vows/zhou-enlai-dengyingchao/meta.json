@@ -74,5 +74,21 @@
   "summary_en": "Deng Yingchao turned down the wick of the kerosene lamp, folded the letter she had written once, twice, and slid it into its envelope. Outside the Tianjin alley the street had gone quiet; somewhere a tram rolled past, its sound low along the ground before it thinned away.",
   "place_en": "Tianjin, China",
   "editorial_form": "standard",
-  "language_family": "汉语"
+  "language_family": "汉语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：周恩来1951年3月17日家书（载周恩来纪念网·人民网）。另见下方来源的版本说明与交叉核对。",
+      "source": "周恩来1951年3月17日家书（载周恩来纪念网·人民网）",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

@@ -66,5 +66,21 @@
   "summary_zh": "马林·德曼偷走天女的披巾，娶了她，又因为赌博失去王国；天女回到天上，他一路追到云端，才发现自己追的不是妻子，是失去的运气。",
   "summary_en": "Malim Deman steals a heavenly nymph’s scarf and marries her, then loses his kingdom through gambling; she returns to heaven, and he follows, discovering that what he chases is not his wife but his lost luck.",
   "editorial_form": "standard",
-  "language_family": "马来语"
+  "language_family": "马来语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以米南加保口传与马来语写本流传；Winstedt 的 1920 年代整理本是常见文本，但不是唯一版本。",
+      "source": "Hikayat Malim Deman, ed. R. O. Winstedt, Journal of the Malayan Branch of the Royal Asiatic Society, 1920s; Malay text and summary",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — southeast-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「southeast-asia」传统批次审读覆盖：东南亚批次：把口传史诗、宫廷叙事与 UNESCO 名录文本分开；不把“东南亚”当单一文化区。重点复核 Panji、Darangen、Phra Aphai Mani 的表演情境、语言与殖民/民族国家整理层。",
+    "note_en": "Covered by the southeast-asia tradition batch: Southeast Asia batch: oral epic, court narrative and UNESCO-listed performance are kept apart; “Southeast Asia” is not treated as one culture area. The performance settings, languages and colonial/national collection layers of Panji, Darangen and Phra Aphai Mani were rechecked."
+  }
 }

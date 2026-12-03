@@ -66,5 +66,21 @@
   "summary_zh": "一个穿长裙、戴大帽子的美女在夜里引诱男人走进森林；她的裙下只有一只脚，另一只是牛蹄。",
   "summary_en": "A beautiful woman in a long dress and wide hat lures men into the forest at night; under the dress she has one human foot and one cow hoof.",
   "editorial_form": "short",
-  "language_family": "英语"
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以特立尼达和多巴哥口传流传，没有单一写本；La Diablesse 的形象在不同社区中有不同细节。",
+      "source": "La Diablesse, Trinidadian folk tale, in collected Caribbean folklore",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — caribbean tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「caribbean」传统批次审读覆盖：加勒比批次：把殖民档案、克里奥尔口传与 20 世纪小说分开；不把“加勒比”当旅游意象。重点复核 Wide Sargasso Sea 的殖民地背景、La Diablesse 的社区变异与殖民人类学照片的观看伦理。",
+    "note_en": "Covered by the caribbean tradition batch: Caribbean batch: colonial archive, Creole oral narrative and twentieth-century novel are kept apart; “Caribbean” is not reduced to tourist imagery. The colonial setting of Wide Sargasso Sea, the community variants of La Diablesse and the ethics of colonial anthropometric photographs were rechecked."
+  }
 }

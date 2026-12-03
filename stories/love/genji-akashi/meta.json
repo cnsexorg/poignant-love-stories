@@ -84,5 +84,21 @@
   "summary_en": "The night tide at Akashi Bay broke against the pines along the shore. Genji stood on the veranda of the guest house and watched the moon rise off the water.",
   "place_en": "Akashi, Japan",
   "editorial_form": "short",
-  "language_family": "日语"
+  "language_family": "日语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：紫式部《源氏物语》明石卷，日本文本典藏（JTI）。另见下方来源的版本说明与交叉核对。",
+      "source": "紫式部《源氏物语》明石卷，日本文本典藏（JTI）",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

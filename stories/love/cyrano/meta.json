@@ -82,5 +82,21 @@
   "summary_en": "Leaves lay scattered in the small Marais garden in Paris, and Cyrano de Bergerac waited by a tree for Roxane. He wore the short cloak of a Gascony cadet, his hand on his sword hilt, the words he had rehearsed lined up one after another on his tongue.",
   "place_en": "Paris, France",
   "editorial_form": "short",
-  "language_family": "法语"
+  "language_family": "法语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Edmond Rostand, Cyrano de Bergerac, Act III, balcony scene (English translation, Monadnock Valley Press)。另见下方来源的版本说明与交叉核对。",
+      "source": "Edmond Rostand, Cyrano de Bergerac, Act III, balcony scene (English translation, Monadnock Valley Press)",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

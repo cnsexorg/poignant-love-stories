@@ -75,5 +75,21 @@
   "summary_en": "On a morning in the Bay of Naples, the liner lay at its berth, third-class passengers queuing under the gangway to board. Antonio carried an old leather trunk, its corners bound in copper, the handle worn smooth.",
   "place_en": "Naples, Italy",
   "editorial_form": "standard",
-  "language_family": "意大利语"
+  "language_family": "意大利语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Douglas S. North, 'Italian Migration Movements, 1876 to 1926', NBER Chapters。另见下方来源的版本说明与交叉核对。",
+      "source": "Douglas S. North, 'Italian Migration Movements, 1876 to 1926', NBER Chapters",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

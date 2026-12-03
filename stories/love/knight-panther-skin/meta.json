@@ -73,5 +73,21 @@
   "summary_en": "In twelfth-century Georgia, Tbilisi was not yet the city of glass and billboards it is today. Rustaveli writes of Arabia, India, China, and islands across the sea, but he is not writing a geography book; he is writing the Georgian Golden Age’s imagination of its own power, friendship, and love.",
   "place_en": "Tbilisi, Georgia (Arabia and India in the poem)",
   "editorial_form": "short",
-  "language_family": "格鲁吉亚语"
+  "language_family": "格鲁吉亚语",
+  "claims": [
+    {
+      "claim": "文本锚点：12 世纪格鲁吉亚语长诗，约 6,648 行；现存最早完整抄本为 16 世纪；1712 年瓦赫坦六世首次印刷。",
+      "source": "Shota Rustaveli, Vepkhistqaosani (The Knight in the Panther’s Skin), Georgian text, 12th century, c. 6,648 lines",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

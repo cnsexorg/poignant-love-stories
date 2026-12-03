@@ -82,5 +82,21 @@
   "summary_en": "In Brabantio's hall the candles ran the length of the long table, pine logs crackling on the hearth, old Venetian officers' weapons hung on the wall.",
   "place_en": "Venice, Italy",
   "editorial_form": "standard",
-  "language_family": "英语"
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：William Shakespeare, Othello, Project Gutenberg eBook 1531。另见下方来源的版本说明与交叉核对。",
+      "source": "William Shakespeare, Othello, Project Gutenberg eBook 1531",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

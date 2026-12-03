@@ -66,5 +66,21 @@
   "summary_zh": "贾内尔·米尔扎女扮男装，带领部落抵抗入侵；她赢得战争，却失去丈夫和兄弟，最后把弓箭挂在墙上。",
   "summary_en": "Janyl Myrza dresses as a man and leads her tribe against invaders; she wins the war but loses her husband and brothers, and finally hangs up her bow.",
   "editorial_form": "standard",
-  "language_family": "吉尔吉斯语"
+  "language_family": "吉尔吉斯语",
+  "claims": [
+    {
+      "claim": "文本锚点：Janyl Myrza 以吉尔吉斯口传史诗流传，篇幅与结局因歌手而异；她是女性 warrior，但故事的核心是部落战争与离别。",
+      "source": "Janyl Myrza, Kyrgyz epic, in Kyrgyz oral epic collections",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — caucasus-central-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「caucasus-central-asia」传统批次审读覆盖：高加索/中亚批次：把口传史诗、苏联时期转写与民族国家经典化分开；不把 Manas、Dede Korkut、Kozy Korpesh 当作单一民族财产。重点复核译者、转写者与表演者署名。",
+    "note_en": "Covered by the caucasus-central-asia tradition batch: Caucasus/Central Asia batch: oral epic, Soviet-era transcription and national canonization are kept apart; Manas, Dede Korkut and Kozy Korpesh are not treated as the property of a single nation. Translators, transcribers and performers were rechecked for attribution."
+  }
 }

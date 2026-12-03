@@ -66,5 +66,21 @@
   "summary_zh": "海精灵帕尼亚爱上岸上的青年，答应只要他不问她的来处就留下；他问了，她回到礁石，只留下海浪的声音。",
   "summary_en": "The sea spirit Pania loves a young man on shore and stays as long as he does not ask where she comes from; he asks, and she returns to the reef, leaving only the sound of waves.",
   "editorial_form": "standard",
-  "language_family": "毛利语"
+  "language_family": "毛利语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以纳皮尔地区毛利口传与 19–20 世纪记录流传；Pania 的身份是海精灵，不是历史人物。",
+      "source": "Pania of the Reef, Māori tradition, in James Cowan, Fairy Folk Tales of the Maori, 1925",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — pacific tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「pacific」传统批次审读覆盖：太平洋批次：把前殖民口传、19 世纪写定/翻译与社区整理本分开；不把太平洋诸岛当同质“波利尼西亚”。重点复核 Te Rangikāheka、Grey、Maui/Pele 叙事的来源层次与社区权威。",
+    "note_en": "Covered by the pacific tradition batch: Pacific batch: pre-colonial oral narrative, nineteenth-century writing/translation and community editions are kept apart; Pacific islands are not treated as a homogeneous “Polynesia.” The source layers and community authority of Te Rangikāheka, Grey and the Maui/Pele narratives were rechecked."
+  }
 }

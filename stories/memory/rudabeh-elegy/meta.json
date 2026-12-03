@@ -77,5 +77,21 @@
   "summary_en": "The courier rode across the plain of Sistan, hoofbeats striking all the way to the palace gates. Zal stood holding the hall rail, his white hair blown across his shoulders.",
   "place_en": "Sistan, Persia",
   "editorial_form": "short",
-  "language_family": "波斯语"
+  "language_family": "波斯语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Ferdowsi, Shahnameh, \"Death of Rustem\" (translation mirror)。另见下方来源的版本说明与交叉核对。",
+      "source": "Ferdowsi, Shahnameh, \"Death of Rustem\" (translation mirror)",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — middle-east-persia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「middle-east-persia」传统批次审读覆盖：中东/波斯批次：把口传史诗、宫廷爱情叙事与苏非/宗教寓言分开；不把《一千零一夜》式框架当全部传统。重点复核 Layla/Majnun、Antar、Nizami 等文本的版本与翻译层。",
+    "note_en": "Covered by the middle-east-persia tradition batch: Middle East/Persia batch: oral epic, court romance and Sufi/religious allegory are kept apart; the Thousand-and-One-Nights frame is not treated as the whole tradition. The Layla/Majnun, Antar and Nizami transmission layers were rechecked."
+  }
 }

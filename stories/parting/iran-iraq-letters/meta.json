@@ -76,5 +76,21 @@
   "summary_en": "On the earthen slope beside the trenches in the Fakkeh sector, the letter paper was issued by the unit, its ruled lines printed faint, the pencil stub worn down to a nub.",
   "place_en": "Fakhr on the western front, Iran",
   "editorial_form": "standard",
-  "language_family": "阿拉伯语"
+  "language_family": "阿拉伯语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Peace Be on Ibrahim: The Biography and Memories of the Martyr Ibrahim Hadi, trans. Sayyid Haydar Jamaludeen (AIM Foundation / Tales of Valour), English PDF。另见下方来源的版本说明与交叉核对。",
+      "source": "Peace Be on Ibrahim: The Biography and Memories of the Martyr Ibrahim Hadi, trans. Sayyid Haydar Jamaludeen (AIM Foundation / Tales of Valour), English PDF",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

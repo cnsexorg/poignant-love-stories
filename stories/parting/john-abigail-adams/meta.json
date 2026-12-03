@@ -75,5 +75,21 @@
   "summary_en": "In the kitchen of the Braintree farm, Abigail Adams laid a sheet of letter paper on the table, the ink bottle set in the corner.",
   "place_en": "Boston, USA",
   "editorial_form": "standard",
-  "language_family": "英语"
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Massachusetts Historical Society, Adams Family Papers: Letter from Abigail Adams to John Adams, 31 March 1776 (manuscript, Adams Papers Digital Edition)。另见下方来源的版本说明与交叉核对。",
+      "source": "Massachusetts Historical Society, Adams Family Papers: Letter from Abigail Adams to John Adams, 31 March 1776 (manuscript, Adams Papers Digital Edition)",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

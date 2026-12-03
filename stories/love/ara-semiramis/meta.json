@@ -66,5 +66,21 @@
   "summary_zh": "亚述女王塞米拉米斯听说亚美尼亚王阿拉美丽，出兵要他做情人；阿拉战死，女王试图让他复活，最后把他变成山。",
   "summary_en": "The Assyrian queen Semiramis hears of the beautiful Armenian king Ara and goes to war to take him as a lover; Ara dies, she tries to revive him, and he becomes a mountain.",
   "editorial_form": "short",
-  "language_family": "亚美尼亚语"
+  "language_family": "亚美尼亚语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事见于 Moses of Khoren 的《亚美尼亚史》，是文学化的建国传说，不是同时代档案；Semiramis 的历史原型与亚述女王不同。",
+      "source": "Moses of Khoren, History of Armenia, Book I, legend of Ara and Semiramis",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

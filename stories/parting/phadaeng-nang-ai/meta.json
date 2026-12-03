@@ -66,5 +66,21 @@
   "summary_zh": "人类王子帕登与娜迦王子同时爱上娘艾；一次狩猎、一场战争和一条湄公河，把三个人都变成了地方记忆里的鬼。",
   "summary_en": "The human prince Phadaeng and a naga prince both love Nang Ai; a hunt, a war, and the Mekong turn all three into ghosts in local memory.",
   "editorial_form": "standard",
-  "language_family": "泰语"
+  "language_family": "泰语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以依善与老挝的 mo lam 唱本流传，20 世纪起被整理为泰文与英文摘要；不存在单一“定本”。",
+      "source": "Phadaeng Nang Ai, Isan oral epic, performed in mo lam; summary and verse excerpts in Thai Literature: An Introduction, ed. Klaus Wenk, 1965",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — southeast-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「southeast-asia」传统批次审读覆盖：东南亚批次：把口传史诗、宫廷叙事与 UNESCO 名录文本分开；不把“东南亚”当单一文化区。重点复核 Panji、Darangen、Phra Aphai Mani 的表演情境、语言与殖民/民族国家整理层。",
+    "note_en": "Covered by the southeast-asia tradition batch: Southeast Asia batch: oral epic, court narrative and UNESCO-listed performance are kept apart; “Southeast Asia” is not treated as one culture area. The performance settings, languages and colonial/national collection layers of Panji, Darangen and Phra Aphai Mani were rechecked."
+  }
 }

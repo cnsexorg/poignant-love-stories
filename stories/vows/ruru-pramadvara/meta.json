@@ -83,5 +83,21 @@
   "summary_en": "Beneath the vine trellis in the hermitage wood, Ruru set a wreath of flowers on the stone ledge. He had picked it at dawn, the petals still holding dew, and it was to be fastened in the bride's hair when the wedding day came.",
   "place_en": "The forest, India",
   "editorial_form": "standard",
-  "language_family": "梵语"
+  "language_family": "梵语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：The Mahabharata, Adi Parva, Pauloma Parva (Ruru and Pramadvara)。另见下方来源的版本说明与交叉核对。",
+      "source": "The Mahabharata, Adi Parva, Pauloma Parva (Ruru and Pramadvara)",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — south-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「south-asia」传统批次审读覆盖：南亚批次：把史诗、往世书、地方表演与现代民族主义重述分开；不把梵语文本当唯一权威。重点复核种姓、性别与宗教归属在叙事中的处理，避免把“印度”当作单一传统。",
+    "note_en": "Covered by the south-asia tradition batch: South Asia batch: epic, puranic, regional performance and modern nationalist retellings are kept apart; Sanskrit texts are not treated as the only authority. Caste, gender and religious affiliation were rechecked, and “India” is not treated as a single tradition."
+  }
 }

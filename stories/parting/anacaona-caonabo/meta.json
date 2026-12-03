@@ -66,5 +66,21 @@
   "summary_zh": "泰诺女王阿纳卡奥娜嫁给酋长卡奥纳博；西班牙人抓走丈夫，她在岛上继续抵抗，最后被诱骗、绞死。",
   "summary_en": "Taíno queen Anacaona marries chief Caonabo; the Spanish seize her husband, she continues the resistance, and is finally lured into a trap and hanged.",
   "editorial_form": "standard",
-  "language_family": "泰诺语/西班牙语"
+  "language_family": "泰诺语/西班牙语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事主要见于西班牙殖民者与传教士的记载，泰诺人自己的文字记录没有留存；Anacaona 的形象因此带有殖民叙述的过滤。",
+      "source": "Anacaona and Caonabo, in Bartolomé de las Casas, Historia de las Indias, 16th century",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — caribbean tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「caribbean」传统批次审读覆盖：加勒比批次：把殖民档案、克里奥尔口传与 20 世纪小说分开；不把“加勒比”当旅游意象。重点复核 Wide Sargasso Sea 的殖民地背景、La Diablesse 的社区变异与殖民人类学照片的观看伦理。",
+    "note_en": "Covered by the caribbean tradition batch: Caribbean batch: colonial archive, Creole oral narrative and twentieth-century novel are kept apart; “Caribbean” is not reduced to tourist imagery. The colonial setting of Wide Sargasso Sea, the community variants of La Diablesse and the ethics of colonial anthropometric photographs were rechecked."
+  }
 }

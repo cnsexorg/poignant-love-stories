@@ -75,5 +75,21 @@
   "summary_en": "In October 2015 an inflatable dinghy was pushed onto the pebbled shore of southern Lesbos. Tariq helped his wife off first, then turned back to carry their little daughter down.",
   "place_en": "Lesbos, Greece",
   "editorial_form": "standard",
-  "language_family": "阿拉伯语"
+  "language_family": "阿拉伯语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：UNHCR, Refugees/Migrants Emergency Response – Mediterranean, Europe's Refugee Emergency Response Update #7, October 2015。另见下方来源的版本说明与交叉核对。",
+      "source": "UNHCR, Refugees/Migrants Emergency Response – Mediterranean, Europe's Refugee Emergency Response Update #7, October 2015",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

@@ -66,5 +66,21 @@
   "summary_zh": "平安女诗人小野小町对深草少将说：你连续一百个夜晚来见我，我就答应你；他走了九十九夜，最后一夜冻死在路上。",
   "summary_en": "The Heian poet Ono no Komachi tells Fukakusa: come to me a hundred nights in a row and I will accept you; he comes ninety-nine nights and dies of cold on the last.",
   "editorial_form": "short",
-  "language_family": "日语"
+  "language_family": "日语",
+  "claims": [
+    {
+      "claim": "文本锚点：小野小町是《古今和歌集》的诗人，“百夜通”故事见于后世说话与能剧，不是同时代史料；深草少将的名字与结局有多个版本。",
+      "source": "Ono no Komachi, poems in Kokin Wakashū, 905, and the noh play Sotoba Komachi",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

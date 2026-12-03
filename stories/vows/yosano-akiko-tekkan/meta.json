@@ -66,5 +66,21 @@
   "summary_zh": "大阪商人之女与谢野晶子爱上已婚诗人铁干，写信、私奔、结婚；她一边生孩子、开助产院，一边写短歌，成了日本现代诗歌的代表。",
   "summary_en": "The Osaka merchant’s daughter Yosano Akiko loves the married poet Tekkan, writes to him, elopes, and marries him; she bears children, runs a midwifery clinic, and writes tanka that make her a voice of modern Japanese poetry.",
   "editorial_form": "standard",
-  "language_family": "日语"
+  "language_family": "日语",
+  "claims": [
+    {
+      "claim": "文本锚点：晶子与铁干的通信、日记与《乱发》是主要依据；铁干当时的婚姻状况与两人的私奔细节有不同记载。",
+      "source": "Yosano Akiko, Midaregami (Tangled Hair), 1901, and letters to Yosano Tekkan",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

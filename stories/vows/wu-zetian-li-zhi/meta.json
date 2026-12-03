@@ -66,5 +66,21 @@
   "summary_zh": "武则天从太宗的才人变成高宗的皇后，再与他并称“二圣”；高宗死后，她废了自己的儿子，自己做了皇帝。",
   "summary_en": "Wu Zetian rises from Taizong’s concubine to Gaozong’s empress and rules with him as the “Two Sages”; after his death she deposes her sons and becomes emperor herself.",
   "editorial_form": "standard",
-  "language_family": "汉语"
+  "language_family": "汉语",
+  "claims": [
+    {
+      "claim": "文本锚点：武则天与高宗的 relationship 见于两《唐书》《资治通鉴》；她先为太宗才人、后为高宗皇后的经历有明确记载，但“杀死亲生女儿”等细节存疑。",
+      "source": "Liu Xu et al., Jiu Tang Shu, “Biography of Empress Wu”, 945",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

@@ -74,5 +74,21 @@
   "summary_en": "When the moon climbed over the mud wall of the earthen hut in Qiang Village, Fuzhou, Lady Yang was still awake. She sat by the window and drew a corner of the thin curtain aside.",
   "place_en": "Fuzhou (Shaanxi), China",
   "editorial_form": "short",
-  "language_family": "汉语"
+  "language_family": "汉语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：杜甫《月夜》（天宝十五载，756），中国华文教育网诗词解读页。另见下方来源的版本说明与交叉核对。",
+      "source": "杜甫《月夜》（天宝十五载，756），中国华文教育网诗词解读页",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

@@ -66,5 +66,21 @@
   "summary_zh": "高丽贡女奇氏被送入元朝宫廷，从宫女做到皇后；元朝灭亡时，她跟着顺帝逃到草原，死在路上。",
   "summary_en": "Ki, a tribute woman from Goryeo, enters the Yuan palace, rises from maid to empress, and when the dynasty falls flees with Toghon Temur to the steppe, dying on the way.",
   "editorial_form": "short",
-  "language_family": "汉语"
+  "language_family": "汉语",
+  "claims": [
+    {
+      "claim": "文本锚点：奇氏的生平见于《元史》与高丽史料；她从贡女到皇后的经历有明确记载，但与顺帝的感情细节多来自后世叙述。",
+      "source": "History of Yuan (Yuanshi), “Biography of Empress Ki”, 14th century",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

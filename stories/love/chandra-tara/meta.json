@@ -66,5 +66,21 @@
   "summary_zh": "月神钱德拉爱上老师布里哈斯帕蒂的妻子塔拉，把她带走；一场大战后，塔拉回到丈夫身边，生下的儿子布达成了月亮的王朝祖先。",
   "summary_en": "The moon god Chandra loves Tara, wife of his teacher Brihaspati, and takes her away; after a great war Tara returns to her husband, and her son Budha becomes the ancestor of the lunar dynasty.",
   "editorial_form": "short",
-  "language_family": "梵语"
+  "language_family": "梵语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以往世书与史诗传统流传，不同文本对 Chandra、Tara 与 Brihaspati 的关系有不同说法；本文依最常见的“偷情—生子—归还”版本。",
+      "source": "Chandra and Tara, Puranic tradition, in Wendy Doniger, The Hindus: An Alternative History, 2009",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

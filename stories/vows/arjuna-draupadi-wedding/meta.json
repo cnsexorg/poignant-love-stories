@@ -91,5 +91,21 @@
   "summary_en": "In the great hall of the Panchala palace, white stone pillars stood one after another, their capitals carved with lotus patterns. The bow rested on a wooden frame in the middle of the hall, its body black, its string freshly twisted ox sinew.",
   "place_en": "Panchala, India",
   "editorial_form": "standard",
-  "language_family": "梵语"
+  "language_family": "梵语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：The Mahabharata, Book 1: Adi Parva, tr. Kisari Mohan Ganguli, Sacred Texts。另见下方来源的版本说明与交叉核对。",
+      "source": "The Mahabharata, Book 1: Adi Parva, tr. Kisari Mohan Ganguli, Sacred Texts",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — south-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「south-asia」传统批次审读覆盖：南亚批次：把史诗、往世书、地方表演与现代民族主义重述分开；不把梵语文本当唯一权威。重点复核种姓、性别与宗教归属在叙事中的处理，避免把“印度”当作单一传统。",
+    "note_en": "Covered by the south-asia tradition batch: South Asia batch: epic, puranic, regional performance and modern nationalist retellings are kept apart; Sanskrit texts are not treated as the only authority. Caste, gender and religious affiliation were rechecked, and “India” is not treated as a single tradition."
+  }
 }

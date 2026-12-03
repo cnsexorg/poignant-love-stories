@@ -93,5 +93,21 @@
   "summary_en": "When the Shining Prince Genji was seventeen, he went to Gojo to visit his ailing old wet nurse. The carriage stopped at the lane mouth; he got down and walked between the low earthen walls on either side.",
   "place_en": "Kyoto, Japan",
   "editorial_form": "standard",
-  "language_family": "日语"
+  "language_family": "日语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Murasaki Shikibu, The Tale of Genji, 'Yugao' chapter, summary and embedded funeral waka (Helen McCullough translation), Willamette University。另见下方来源的版本说明与交叉核对。",
+      "source": "Murasaki Shikibu, The Tale of Genji, 'Yugao' chapter, summary and embedded funeral waka (Helen McCullough translation), Willamette University",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

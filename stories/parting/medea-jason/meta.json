@@ -92,5 +92,21 @@
   "summary_en": "The afternoon light was already slanting over Corinth when Medea sat inside her house with the door drawn shut behind her. The two boys were led in by their tutor, their hems brushing the threshold.",
   "place_en": "Colchis, Iolcos and Corinth (present-day Georgia and Greece)",
   "editorial_form": "standard",
-  "language_family": "古希腊语"
+  "language_family": "古希腊语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Euripides, Medea, translated by E. P. Coleridge, Internet Classics Archive。另见下方来源的版本说明与交叉核对。",
+      "source": "Euripides, Medea, translated by E. P. Coleridge, Internet Classics Archive",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

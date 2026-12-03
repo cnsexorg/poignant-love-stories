@@ -66,5 +66,21 @@
   "summary_zh": "南齐钱塘名妓苏小小在西湖边遇见阮郁，两人相爱；阮郁被父亲叫回建康，再也没有回来，她等了一生，死后葬在西湖。",
   "summary_en": "Su Xiaoxiao, a famous courtesan of Qiantang, meets Ruan Yu by West Lake and loves him; his father calls him back to the capital and he never returns, and she waits all her life and is buried by the lake.",
   "editorial_form": "standard",
-  "language_family": "汉语"
+  "language_family": "汉语",
+  "claims": [
+    {
+      "claim": "文本锚点：苏小小的生平不见于正史，主要见于乐府诗、笔记与杭州地方传说；她与阮郁的故事是后世层层累积的。",
+      "source": "Su Xiaoxiao, legends and poems of the Southern Qi courtesan, in Yuefu poetry and later Hangzhou lore",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

@@ -66,5 +66,21 @@
   "summary_zh": "阿尔巴尼亚公爵之子弗洛兰特被篡位者投入牢狱，在森林里遇见穆斯林王子阿拉丁；两个“敌人”交换故事，最后一起回去救出劳拉。",
   "summary_en": "Florante, son of the Duke of Albania, is imprisoned by a usurper and meets the Muslim prince Aladin in the forest; the two “enemies” exchange stories and return to save Laura.",
   "editorial_form": "standard",
-  "language_family": "他加禄语"
+  "language_family": "他加禄语",
+  "claims": [
+    {
+      "claim": "文本锚点：1838 年初版以 awit 体印行；后世版本众多，部分段落被殖民审查删改。本文依 Lumbera 校勘本。",
+      "source": "Francisco Balagtas, Florante at Laura, 1838; critical ed. Bienvenido Lumbera, Ateneo de Manila University Press, 1973",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

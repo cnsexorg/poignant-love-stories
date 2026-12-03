@@ -75,5 +75,21 @@
   "summary_en": "By May the sun had bleached the flagstones of the small Castilian town. In the Exhemera courtyard two leather trunks stood open; the mother folded linen shirts into them while the father stood by the door counting what could be carried away.",
   "place_en": "Several cities in Europe",
   "editorial_form": "standard",
-  "language_family": "希伯来语"
+  "language_family": "希伯来语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：The Alhambra Decree of 1492, English translation, Florida Atlantic University, 'Historical Hindsights: The Alhambra Decree'。另见下方来源的版本说明与交叉核对。",
+      "source": "The Alhambra Decree of 1492, English translation, Florida Atlantic University, 'Historical Hindsights: The Alhambra Decree'",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

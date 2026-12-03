@@ -66,5 +66,21 @@
   "summary_zh": "恒河女神答应嫁给山塔努，条件是他永远不能问她为什么把孩子扔进河里；他问了，她走了，留下一个儿子和一条河。",
   "summary_en": "The goddess Ganga agrees to marry Shantanu on condition that he never ask why she drowns their children; he asks, she leaves, and a river and one son remain.",
   "editorial_form": "standard",
-  "language_family": "梵语"
+  "language_family": "梵语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事见于《摩诃婆罗多》初篇；恒河女神的条件、儿子数量与最后留下的孩子在不同抄本中略有差异。",
+      "source": "The Mahabharata, Book 1, Adi Parva, Ganga and Shantanu episode",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

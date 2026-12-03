@@ -66,5 +66,21 @@
   "summary_zh": "乌克兰女孩被卖进奥斯曼后宫，成为苏莱曼的宠妃，后来正式结婚；她不再只是“妃子”，而是苏丹的政治伙伴。",
   "summary_en": "A Ukrainian girl sold into the Ottoman harem becomes Suleiman’s favourite and later his legal wife; she is no longer only a concubine but a political partner.",
   "editorial_form": "standard",
-  "language_family": "奥斯曼土耳其语/鲁塞尼亚语"
+  "language_family": "奥斯曼土耳其语/鲁塞尼亚语",
+  "claims": [
+    {
+      "claim": "文本锚点：许蕾姆是乌克兰裔，被鞑靼人掳卖入奥斯曼后宫；她与苏莱曼的婚姻、书信与慈善事业有史料依据，但“女巫”“干政”等说法多来自欧洲传闻。",
+      "source": "Ottoman court chronicles and the letters of Hurrem Sultan, 16th century",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

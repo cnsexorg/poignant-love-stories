@@ -74,5 +74,21 @@
   "summary_en": "On the ridge at Kelong Village, Anzhen Township, Pengshan County, the pines have just put out new buds. A villager tends the grave, squatting before the earthen mound and raking pine needles layer by layer to its foot; the branches brush the turf in a dry, rustling sound.",
   "place_en": "Meishan, China",
   "editorial_form": "standard",
-  "language_family": "汉语"
+  "language_family": "汉语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：苏轼《亡妻王氏墓志铭》，古诗文网全文页。另见下方来源的版本说明与交叉核对。",
+      "source": "苏轼《亡妻王氏墓志铭》，古诗文网全文页",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

@@ -83,5 +83,21 @@
   "summary_en": "Thunderstorms moved fast across the grassland. Clouds pressed in from the horizon, rain hammered the grass, and stopped as quickly as it had come.",
   "place_en": "The prairies of North America",
   "editorial_form": "standard",
-  "language_family": "原住民语言"
+  "language_family": "原住民语言",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Cheyenne afterlife tradition, spirit journey along the Milky Way to the ancestors' camp, World History Encyclopedia。另见下方来源的版本说明与交叉核对。",
+      "source": "Cheyenne afterlife tradition, spirit journey along the Milky Way to the ancestors' camp, World History Encyclopedia",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — americas tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「americas」传统批次审读覆盖：美洲批次：把原住民口传、殖民记录与后世民族主义重述分开；不把 Pocahontas、Hiawatha 等殖民中介文本当“原住民原声”。重点复核部落归属、同意与殖民档案的观看伦理。",
+    "note_en": "Covered by the americas tradition batch: Americas batch: Indigenous oral tradition, colonial records and later nationalist retellings are kept apart. Pocahontas, Hiawatha and similar mediated texts are not presented as unmediated Indigenous voice. Tribal attribution, consent and the ethics of viewing colonial archives were rechecked."
+  }
 }

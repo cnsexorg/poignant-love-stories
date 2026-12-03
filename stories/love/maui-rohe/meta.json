@@ -66,5 +66,21 @@
   "summary_zh": "毛伊娶了罗赫，却因为害怕死亡，试图从她身上偷走永生的秘密；罗赫回到月亮，留下他一个人在夜里。",
   "summary_en": "Maui marries Rohe but, fearing death, tries to steal the secret of immortality from her; Rohe returns to the moon and leaves him alone in the night.",
   "editorial_form": "standard",
-  "language_family": "毛利语"
+  "language_family": "毛利语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以毛利口传与 19 世纪记录本流传；Rohe 的身份在不同版本中是毛伊的妻子、姐姐或月亮里的女人。",
+      "source": "Maui and Rohe, Māori tradition, in George Grey, Polynesian Mythology, 1855",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — pacific tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「pacific」传统批次审读覆盖：太平洋批次：把前殖民口传、19 世纪写定/翻译与社区整理本分开；不把太平洋诸岛当同质“波利尼西亚”。重点复核 Te Rangikāheka、Grey、Maui/Pele 叙事的来源层次与社区权威。",
+    "note_en": "Covered by the pacific tradition batch: Pacific batch: pre-colonial oral narrative, nineteenth-century writing/translation and community editions are kept apart; Pacific islands are not treated as a homogeneous “Polynesia.” The source layers and community authority of Te Rangikāheka, Grey and the Maui/Pele narratives were rechecked."
+  }
 }

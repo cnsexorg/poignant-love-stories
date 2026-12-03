@@ -66,5 +66,21 @@
   "summary_zh": "阿尔祖与坎贝尔从小一起长大，家族把坎贝尔流放；他回来时，阿尔祖已经被迫出嫁，两人只隔着一场婚礼的距离。",
   "summary_en": "Arzu and Kamber grow up together; their families exile Kamber, and when he returns Arzu has been forced into marriage, leaving them one wedding apart.",
   "editorial_form": "standard",
-  "language_family": "阿塞拜疆语"
+  "language_family": "阿塞拜疆语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以高加索口传与 ashik 唱本流传；Arzu 与 Kamber 的身份在不同版本中从公主/仆人变成两个贵族青年。",
+      "source": "Arzu and Kamber, Azerbaijani folk romance, in Azeri oral literature collections",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — caucasus-central-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「caucasus-central-asia」传统批次审读覆盖：高加索/中亚批次：把口传史诗、苏联时期转写与民族国家经典化分开；不把 Manas、Dede Korkut、Kozy Korpesh 当作单一民族财产。重点复核译者、转写者与表演者署名。",
+    "note_en": "Covered by the caucasus-central-asia tradition batch: Caucasus/Central Asia batch: oral epic, Soviet-era transcription and national canonization are kept apart; Manas, Dede Korkut and Kozy Korpesh are not treated as the property of a single nation. Translators, transcribers and performers were rechecked for attribution."
+  }
 }

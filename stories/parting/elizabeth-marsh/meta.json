@@ -66,5 +66,21 @@
   "summary_zh": "英国女人伊丽莎白·马什在海上被摩洛哥海盗俘虏，卖给萨累的官员；她嫁给一个同被俘的英国人，改宗、生子，最后回到英国。",
   "summary_en": "The Englishwoman Elizabeth Marsh is captured at sea by Moroccan corsairs and sold in Salé; she marries a fellow English captive, converts, bears a child, and eventually returns to Britain.",
   "editorial_form": "short",
-  "language_family": "英语"
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事主要来自马什本人的《女俘记》（1769）与琳达·科利的档案研究；她的婚姻、改宗与返回英国的细节有不同说法。",
+      "source": "Elizabeth Marsh, The Female Captive: A Narrative of Facts, Which Happened in Barbary, 1769",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1"
+    ],
+    "date": "2026-12-03",
+    "note": "回忆录审读：以 1769 年《女俘记》与 Linda Colley 的档案研究核对；回忆录带有自我辩护与市场化的叙事策略；正文保留“婚姻、改宗与返回英国的细节有不同说法”，不把单一自述当完整事实。",
+    "note_en": "Memoir review: checked the 1769 Female Captive and Linda Colley’s archival study. The memoir has a self-justifying and commercial narrative strategy; the text keeps the disputed details of marriage, conversion and return open rather than treating one account as complete."
+  }
 }

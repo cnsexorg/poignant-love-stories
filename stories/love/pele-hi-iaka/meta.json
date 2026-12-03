@@ -66,5 +66,21 @@
   "summary_zh": "火山女神佩莱派妹妹希伊阿卡去接一个男人；妹妹在路上爱上他，姐姐在火山口等她回来，嫉妒把三个人都烧成了传说。",
   "summary_en": "The volcano goddess Pele sends her sister Hi‘iaka to fetch a man; Hi‘iaka falls in love with him on the road, Pele waits at the crater, and jealousy burns all three into legend.",
   "editorial_form": "standard",
-  "language_family": "夏威夷语"
+  "language_family": "夏威夷语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以夏威夷口传与 19 世纪记录本流传；Pele 与 Hi‘iaka 的关系在不同版本中有姐妹、女神与行者等不同侧重。",
+      "source": "The Pele and Hi‘iaka cycle, in Nathaniel B. Emerson, Unwritten Literature of Hawaii, 1909",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — pacific tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「pacific」传统批次审读覆盖：太平洋批次：把前殖民口传、19 世纪写定/翻译与社区整理本分开；不把太平洋诸岛当同质“波利尼西亚”。重点复核 Te Rangikāheka、Grey、Maui/Pele 叙事的来源层次与社区权威。",
+    "note_en": "Covered by the pacific tradition batch: Pacific batch: pre-colonial oral narrative, nineteenth-century writing/translation and community editions are kept apart; Pacific islands are not treated as a homogeneous “Polynesia.” The source layers and community authority of Te Rangikāheka, Grey and the Maui/Pele narratives were rechecked."
+  }
 }

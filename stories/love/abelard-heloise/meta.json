@@ -104,5 +104,14 @@
       "source": "Peter Abelard, Historia Calamitatum, ch. VII",
       "status": "checked"
     }
-  ]
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1"
+    ],
+    "date": "2026-12-03",
+    "note": "争议题材审读：以 Historia Calamitatum、Fordham Medieval Sourcebook 与 Europeana 记述交叉；阿伯拉尔自述有自我辩护；书信是否全为原始情侣通信仍有争议；claims 已把“自述事件”和“书信真伪争议”分开标注。",
+    "note_en": "Contested review: checked Historia Calamitatum against the Fordham Medieval Sourcebook and Europeana. Abelard’s account is self-justifying, and the authenticity of the whole correspondence remains disputed; the claims ledger separates narrated events from the authenticity debate."
+  }
 }

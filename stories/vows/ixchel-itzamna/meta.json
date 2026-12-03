@@ -66,5 +66,21 @@
   "summary_zh": "月亮女神伊希切尔与太阳神伊察姆纳是夫妻，也是同事；她管医药、织布和生育，他管文字、时间和雨，两个人在天上各忙各的。",
   "summary_en": "The moon goddess Ixchel and the sun god Itzamna are spouses and colleagues; she rules medicine, weaving, and childbirth, he writing, time, and rain, and each is busy in the sky.",
   "editorial_form": "standard",
-  "language_family": "玛雅语"
+  "language_family": "玛雅语",
+  "claims": [
+    {
+      "claim": "文本锚点：Ixchel 与 Itzamna 的形象见于玛雅抄本、殖民时期尤卡坦文献与口传；两人的关系在不同城邦传统中不完全一致。",
+      "source": "Ixchel and Itzamna, Maya tradition, in the Dresden Codex and colonial Yucatec sources",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

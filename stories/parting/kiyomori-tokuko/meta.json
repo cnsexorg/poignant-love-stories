@@ -76,5 +76,21 @@
   "summary_en": "The sea at Dannoura looked blue-green in the late May wind. Tokuko stood on the ship in the robes of an imperial consort, the wind pressing her sleeves against her arms.",
   "place_en": "Dan-no-ura, Japan",
   "editorial_form": "short",
-  "language_family": "日语"
+  "language_family": "日语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：The Tale of the Heike, English translation excerpt (Genpei War narrative tradition)。另见下方来源的版本说明与交叉核对。",
+      "source": "The Tale of the Heike, English translation excerpt (Genpei War narrative tradition)",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — east-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「east-asia」传统批次审读覆盖：东亚批次：把宫廷文学、口传传说与近代民俗学整理分开；不把《源氏物语》当日本“国民性”证据。重点复核韩国盘索里/春香传的表演传统与日本记纪神话的编纂层。",
+    "note_en": "Covered by the east-asia tradition batch: East Asia batch: court literature, oral legend and modern folklore collection are kept apart; Genji is not treated as evidence of a national character. The pansori/Chunhyang performance tradition and the compilation layers of Japanese myth-histories were rechecked."
+  }
 }

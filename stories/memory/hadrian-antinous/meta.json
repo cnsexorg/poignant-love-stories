@@ -95,5 +95,21 @@
   "summary_en": "At evening on the Nile the boat came in by a bank of reeds. Hadrian stood at the bow and asked where Antinous had gone.",
   "place_en": "The Nile and Rome, Roman Empire",
   "editorial_form": "standard",
-  "language_family": "古希腊语"
+  "language_family": "古希腊语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Historia Augusta, Life of Hadrian 14.5–7, LacusCurtius。另见下方来源的版本说明与交叉核对。",
+      "source": "Historia Augusta, Life of Hadrian 14.5–7, LacusCurtius",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

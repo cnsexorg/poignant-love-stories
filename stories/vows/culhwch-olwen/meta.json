@@ -75,5 +75,21 @@
   "summary_zh": "库尔威奇被继母诅咒，只能娶巨人之女奥尔温；亚瑟答应他的请求，于是一连串几乎不可能完成的任务把“求婚”变成了一场王国总动员。",
   "summary_en": "Cursed by his stepmother to marry only Olwen, daughter of a giant, Culhwch asks Arthur for the boon; the courtship becomes a kingdom-wide labour of impossible tasks.",
   "editorial_form": "standard",
-  "language_family": "中古威尔士语"
+  "language_family": "中古威尔士语",
+  "claims": [
+    {
+      "claim": "文本锚点：文本主要见于《白书》（约 1350）与《红书》（约 1400）；本文以 Sioned Davies 的现代译本为阅读底本。",
+      "source": "Culhwch and Olwen, tr. Sioned Davies, The Mabinogion, Oxford University Press, 2007",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

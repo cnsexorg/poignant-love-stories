@@ -81,5 +81,21 @@
   "summary_en": "Yusuf crossed the courtyard carrying bolts of cloth the master's household needed to count. Zulaykha sat on the veranda and watched him walk through the sunlight, his step light, his features clear, the brocade patterns on the veranda unable to dim the light on his face.",
   "place_en": "Memphis, Egypt",
   "editorial_form": "standard",
-  "language_family": "阿拉伯语"
+  "language_family": "阿拉伯语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Qur'an 12, Surah Yusuf, verses 21–35, 50–57, quran.com。另见下方来源的版本说明与交叉核对。",
+      "source": "Qur'an 12, Surah Yusuf, verses 21–35, 50–57, quran.com",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

@@ -66,5 +66,21 @@
   "summary_zh": "萨珊国王巴赫拉姆建了七座彩色的穹顶，每个穹顶住一位来自不同地方的公主；他每晚去一座，听一个故事，七天一轮。",
   "summary_en": "The Sasanian king Bahram builds seven coloured domes, each housing a princess from a different land; he visits one each night, hears a story, and the week begins again.",
   "editorial_form": "short",
-  "language_family": "波斯语"
+  "language_family": "波斯语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事见于尼扎米《七美人》；七位公主来自不同地区，七个穹顶对应七种颜色与七星，是文学构造，不是历史记录。",
+      "source": "Nizami Ganjavi, Haft Paykar (Seven Beauties), 1197",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

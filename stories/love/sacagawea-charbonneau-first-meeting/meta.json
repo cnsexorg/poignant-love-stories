@@ -74,5 +74,21 @@
   "summary_en": "Sacagawea was a girl of the Shoshone band, her home where three rivers met in the western mountains. When she was twelve or thirteen, her people were camped by the river when a party of Hidatsa raiders struck.",
   "place_en": "The Missouri River, North America",
   "editorial_form": "standard",
-  "language_family": "原住民语言"
+  "language_family": "原住民语言",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Journals of the Lewis and Clark Expedition, Appendix: A Note on Sacagawea, University of Nebraska Lincoln Digital Archive。另见下方来源的版本说明与交叉核对。",
+      "source": "Journals of the Lewis and Clark Expedition, Appendix: A Note on Sacagawea, University of Nebraska Lincoln Digital Archive",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

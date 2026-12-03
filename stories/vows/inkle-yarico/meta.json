@@ -66,5 +66,21 @@
   "summary_zh": "英国商人英克尔在美洲被俘，印第安女子亚里科救了他；他答应带她回英国，却把她卖到巴巴多斯的奴隶市场。",
   "summary_en": "The English trader Inkle is captured in the Americas; an Indigenous woman, Yarico, saves him, and he promises to take her to England but sells her in the Barbados slave market.",
   "editorial_form": "standard",
-  "language_family": "英语"
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事最早见于 1711 年《旁观者》，是文学化的“真实故事”；后世版本增加细节，Yarico 的形象随时代变化。",
+      "source": "Richard Steele, “Inkle and Yarico”, The Spectator, No. 11, 1711",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — caribbean tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「caribbean」传统批次审读覆盖：加勒比批次：把殖民档案、克里奥尔口传与 20 世纪小说分开；不把“加勒比”当旅游意象。重点复核 Wide Sargasso Sea 的殖民地背景、La Diablesse 的社区变异与殖民人类学照片的观看伦理。",
+    "note_en": "Covered by the caribbean tradition batch: Caribbean batch: colonial archive, Creole oral narrative and twentieth-century novel are kept apart; “Caribbean” is not reduced to tourist imagery. The colonial setting of Wide Sargasso Sea, the community variants of La Diablesse and the ethics of colonial anthropometric photographs were rechecked."
+  }
 }

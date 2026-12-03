@@ -66,5 +66,21 @@
   "summary_zh": "玛纳斯的妻子卡妮凯不是等待英雄归来的女人；她管营地、劝丈夫、养儿子，在史诗的战争之间维持一个可以回去的家。",
   "summary_en": "Manas’s wife Kanikey is not a woman waiting for a hero; she runs the camp, advises her husband, raises their son, and keeps a home to return to between wars.",
   "editorial_form": "standard",
-  "language_family": "吉尔吉斯语"
+  "language_family": "吉尔吉斯语",
+  "claims": [
+    {
+      "claim": "文本锚点：《玛纳斯》由 manaschi 口头演唱，最长版本超过五十万行；卡妮凯的形象在不同歌手口中差异很大。",
+      "source": "Manas, Kyrgyz epic, in Daniel Prior, The Semetey of Kenje Kara, 2006",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — caucasus-central-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「caucasus-central-asia」传统批次审读覆盖：高加索/中亚批次：把口传史诗、苏联时期转写与民族国家经典化分开；不把 Manas、Dede Korkut、Kozy Korpesh 当作单一民族财产。重点复核译者、转写者与表演者署名。",
+    "note_en": "Covered by the caucasus-central-asia tradition batch: Caucasus/Central Asia batch: oral epic, Soviet-era transcription and national canonization are kept apart; Manas, Dede Korkut and Kozy Korpesh are not treated as the property of a single nation. Translators, transcribers and performers were rechecked for attribution."
+  }
 }

@@ -92,5 +92,21 @@
   "summary_en": "When Menelaus stepped into the great hall of the palace, Helen was seated by her loom, the wool in her hands not yet spun out.",
   "place_en": "Sparta and Troy, Greece",
   "editorial_form": "short",
-  "language_family": "古希腊语"
+  "language_family": "古希腊语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Homer, Iliad, translated by Samuel Butler, Internet Classics Archive。另见下方来源的版本说明与交叉核对。",
+      "source": "Homer, Iliad, translated by Samuel Butler, Internet Classics Archive",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — europe tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「europe」传统批次审读覆盖：欧洲批次：把中世纪文学、圣徒传、地方传说与回忆录分开；不把“民间”当成无作者的自然生长，也不把某国版本当唯一正统。重点复核亚瑟王、特洛伊、罗密欧与朱丽叶等后世接受史层。",
+    "note_en": "Covered by the europe tradition batch: Europe batch: medieval literature, hagiography, local legend and memoir are kept distinct. “Folklore” is not treated as anonymous natural growth, and no national version is made the only orthodox one. Arthurian, Trojan and Romeo-and-Juliet reception layers were rechecked."
+  }
 }

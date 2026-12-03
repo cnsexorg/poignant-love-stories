@@ -82,5 +82,21 @@
   "summary_en": "On Good Friday, Maher Daoud drove from Mi'ilya in Galilee toward Iqrit, his wife Njoud beside him. The trip was to visit his mother's grave; she had died two years before, and among Palestinian Christians the custom was to go to the grave on Good Friday.",
   "place_en": "Iqrit, Galilee, Palestine (near Mi'ilya and Rama)",
   "editorial_form": "standard",
-  "language_family": "阿拉伯语"
+  "language_family": "阿拉伯语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Jiryis, Fida, “Non voglio riaprire le mie ferite…,” testimonianza di Maher Daoud di Iqrit, Amicizia Italo-Palestinese dossier。另见下方来源的版本说明与交叉核对。",
+      "source": "Jiryis, Fida, “Non voglio riaprire le mie ferite…,” testimonianza di Maher Daoud di Iqrit, Amicizia Italo-Palestinese dossier",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

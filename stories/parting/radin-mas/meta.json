@@ -68,5 +68,21 @@
   "summary_zh": "爪哇公主拉登玛斯幼年随父亲流落新加坡；继母为除掉她设下圈套，她为救父亲挡下一刀，死后葬在花芭山脚。",
   "summary_en": "The Javanese princess Radin Mas grows up in Singapore with her exiled father; her stepmother plots against her, and she dies shielding her father from a kris, buried at the foot of Mount Faber.",
   "editorial_form": "standard",
-  "language_family": "马来语"
+  "language_family": "马来语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以马来世界口传与新加坡地方记忆流传，没有单一的早期写本；现存版本多为 19–20 世纪采集与报刊转述。",
+      "source": "Marsita Omar, “Keramat Radin Mas”, Singapore Infopedia, National Library Board Singapore, valid as of May 2023",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — southeast-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「southeast-asia」传统批次审读覆盖：东南亚批次：把口传史诗、宫廷叙事与 UNESCO 名录文本分开；不把“东南亚”当单一文化区。重点复核 Panji、Darangen、Phra Aphai Mani 的表演情境、语言与殖民/民族国家整理层。",
+    "note_en": "Covered by the southeast-asia tradition batch: Southeast Asia batch: oral epic, court narrative and UNESCO-listed performance are kept apart; “Southeast Asia” is not treated as one culture area. The performance settings, languages and colonial/national collection layers of Panji, Darangen and Phra Aphai Mani were rechecked."
+  }
 }

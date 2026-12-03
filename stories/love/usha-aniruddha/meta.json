@@ -66,5 +66,21 @@
   "summary_zh": "公主乌莎梦见一个男人，醒来后一定要找到他；女友画遍三界，终于认出克里希纳的孙子阿尼鲁达，于是把他从梦中偷到现实。",
   "summary_en": "Princess Usha dreams of a man and insists on finding him; her friend paints the three worlds, identifies Aniruddha, Krishna’s grandson, and brings him from dream into waking life.",
   "editorial_form": "short",
-  "language_family": "梵语"
+  "language_family": "梵语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事见于《薄伽梵往世书》与后世往世书传统；Usha 的梦境与 Chitralekha 的帮助是核心母题。",
+      "source": "Bhagavata Purana, Book 10, Usha and Aniruddha episode",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

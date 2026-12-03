@@ -86,5 +86,21 @@
   "summary_en": "In the camp at Gibeah, Jonathan took off his outer robe and put it on David, then unfastened his sword, his bow, and his belt and handed them over one by one.",
   "place_en": "Gibeah and Jerusalem, the Levant",
   "editorial_form": "standard",
-  "language_family": "希伯来语"
+  "language_family": "希伯来语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：1 Samuel 18–20, New Revised Standard Version Updated Edition, Bible Gateway。另见下方来源的版本说明与交叉核对。",
+      "source": "1 Samuel 18–20, New Revised Standard Version Updated Edition, Bible Gateway",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

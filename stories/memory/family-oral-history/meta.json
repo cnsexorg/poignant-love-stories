@@ -75,5 +75,21 @@
   "summary_en": "The notebook lay open on her knees, the pencil sharpened twice, its point worn blunt. On May 12, 1937, in Zebulon, North Carolina, the roadside kapok had dropped one last round of flowers.",
   "place_en": "Zebulon, North Carolina, USA",
   "editorial_form": "short",
-  "language_family": "英语"
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Slave Narratives: A Folk History of Slavery in the United States from Interviews with Former Slaves, Vol. XI, North Carolina Narratives, Part 2 (FWP, 1936–1938), Project Gutenberg eBook No. 31219。另见下方来源的版本说明与交叉核对。",
+      "source": "Slave Narratives: A Folk History of Slavery in the United States from Interviews with Former Slaves, Vol. XI, North Carolina Narratives, Part 2 (FWP, 1936–1938), Project Gutenberg eBook No. 31219",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — americas tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「americas」传统批次审读覆盖：美洲批次：把原住民口传、殖民记录与后世民族主义重述分开；不把 Pocahontas、Hiawatha 等殖民中介文本当“原住民原声”。重点复核部落归属、同意与殖民档案的观看伦理。",
+    "note_en": "Covered by the americas tradition batch: Americas batch: Indigenous oral tradition, colonial records and later nationalist retellings are kept apart. Pocahontas, Hiawatha and similar mediated texts are not presented as unmediated Indigenous voice. Tribal attribution, consent and the ethics of viewing colonial archives were rechecked."
+  }
 }

@@ -91,5 +91,21 @@
   "summary_en": "At Dukuza, beside the royal cattle pen, Shaka stands watching the herd come home. The dry-season wind rolls red dust across the compound; thorn scrub lies gray and still in the distance, and the lowing of the cattle rises in waves.",
   "place_en": "Zululand, South Africa",
   "editorial_form": "standard",
-  "language_family": "祖鲁语/英语"
+  "language_family": "祖鲁语/英语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Thomas Mofolo, Chaka (historical romance drawing on Zulu oral tradition), English translation, Open Library work record。另见下方来源的版本说明与交叉核对。",
+      "source": "Thomas Mofolo, Chaka (historical romance drawing on Zulu oral tradition), English translation, Open Library work record",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

@@ -66,5 +66,21 @@
   "summary_zh": "士兵唐·何塞爱上吉普赛女郎卡门，为她放弃军队、加入走私；卡门不再爱他，他跟踪她到斗牛场外，用刀杀了她。",
   "summary_en": "The soldier Don José loves the Roma woman Carmen and gives up the army to join smugglers; when she stops loving him, he follows her to the bullring and kills her with a knife.",
   "editorial_form": "short",
-  "language_family": "法语"
+  "language_family": "法语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事先以梅里美小说（1845）出现，后由比才改编为歌剧（1875）；小说与歌剧的结局、人物性格有差异，本文以小说为主、歌剧为辅。",
+      "source": "Prosper Mérimée, Carmen, 1845",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

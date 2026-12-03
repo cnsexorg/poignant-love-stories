@@ -76,5 +76,21 @@
   "summary_en": "The notebook was an ordinary exercise book, its ruled lines close together; she kept each day on the left page and left the right for later additions.",
   "place_en": "Leningrad, USSR",
   "editorial_form": "standard",
-  "language_family": "俄语"
+  "language_family": "俄语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Lena Mukhina, Siege Diary entries, My Regiment UK transcript。另见下方来源的版本说明与交叉核对。",
+      "source": "Lena Mukhina, Siege Diary entries, My Regiment UK transcript",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1"
+    ],
+    "date": "2026-12-03",
+    "note": "日记审读：以 My Regiment UK 转写与 Anna Reid 书评核对；现存日记经过编辑与删节，不是逐日完整原件；正文保留围困背景与日记文本的编辑层，不把文学化补写当原始记录。",
+    "note_en": "Diary review: checked the My Regiment UK transcript and Anna Reid’s review. The surviving diary is edited and abridged, not a complete day-by-day original; the text keeps the siege context and the editorial layer distinct from the raw record."
+  }
 }

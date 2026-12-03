@@ -74,5 +74,21 @@
   "summary_en": "The assembly hall in Bordeaux was full, and candle wax ran down the brass holders in slow trails. Étienne de La Boétie stood before the gathering and read from what he had written.",
   "place_en": "Bordeaux, France",
   "editorial_form": "short",
-  "language_family": "法语"
+  "language_family": "法语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Michel de Montaigne, Essais I.28, \"Of Friendship\", tr. John Florio (1603), Monadnock Valley Press。另见下方来源的版本说明与交叉核对。",
+      "source": "Michel de Montaigne, Essais I.28, \"Of Friendship\", tr. John Florio (1603), Monadnock Valley Press",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

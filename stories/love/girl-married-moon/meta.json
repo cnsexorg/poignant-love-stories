@@ -66,5 +66,21 @@
   "summary_zh": "阿科马女孩爱上月亮，跟他住到天上；她得到一切，却开始想家，最后回到地面，月亮每晚来看她。",
   "summary_en": "An Acoma girl loves the Moon and goes to live with him in the sky; she has everything but begins to miss home, returns to earth, and the Moon visits her every night.",
   "editorial_form": "short",
-  "language_family": "Keres 语"
+  "language_family": "Keres 语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以阿科马 Pueblo 口传与 20 世纪民族志记录流传；不同 Pueblo 有不同版本，月亮常是男性神。",
+      "source": "The Girl Who Married the Moon, Acoma Pueblo story, in Pueblo oral tradition collections",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — americas tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「americas」传统批次审读覆盖：美洲批次：把原住民口传、殖民记录与后世民族主义重述分开；不把 Pocahontas、Hiawatha 等殖民中介文本当“原住民原声”。重点复核部落归属、同意与殖民档案的观看伦理。",
+    "note_en": "Covered by the americas tradition batch: Americas batch: Indigenous oral tradition, colonial records and later nationalist retellings are kept apart. Pocahontas, Hiawatha and similar mediated texts are not presented as unmediated Indigenous voice. Tribal attribution, consent and the ethics of viewing colonial archives were rechecked."
+  }
 }

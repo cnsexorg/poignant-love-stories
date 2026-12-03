@@ -89,5 +89,21 @@
   "summary_en": "The lamp is a pressure lantern hung from a bamboo pole at the edge of the village. The drum begins before the dancer appears. Everyone knows the scene: not the prince finding the princess, but the prince failing to recognize her.",
   "place_en": "East Java, Indonesia; Jakarta (manuscript)",
   "editorial_form": "long",
-  "language_family": "爪哇语/马来语"
+  "language_family": "爪哇语/马来语",
+  "claims": [
+    {
+      "claim": "文本锚点：以 Br. 126 马来语抄本为主要文本锚点；另见莱顿大学图书馆与印度尼西亚国家图书馆的 Panji 抄本群，以及 2017 年 UNESCO 记忆遗产提名文件。",
+      "source": "Hikayat Panji Semirang, MS Br. 126, National Library of Indonesia, Jakarta; Malay text discussed in 'The Sexual Orientation of Panji: Cultural Construction in Intermediation', Lekesan: Interdisciplinary Journal of Asia Pacific Arts, 2020",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1"
+    ],
+    "date": "2026-12-03",
+    "note": "长篇审读：核对 Br. 126 抄本群、Leiden 数字馆藏与 UNESCO 2017 年《Panji Tales Manuscripts》提名；正文把 Panji 面具与蜡染限定为表演/物质语境，未把 Panji 对应到某一历史王子。保留“19 世纪马来抄本”的版本限定。",
+    "note_en": "Long-form review: checked the Br. 126 manuscript group, the Leiden digital collection and the 2017 UNESCO Memory of the World nomination. The masks and batik are framed as performance and material context, not as portraits or a documented historical court."
+  }
 }

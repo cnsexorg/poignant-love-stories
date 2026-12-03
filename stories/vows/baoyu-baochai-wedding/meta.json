@@ -90,5 +90,21 @@
   "summary_en": "Red candles had burned halfway through the night, wax tears gathering in a thin ring around the bronze stands. The jade bauble on Baoyu's chest, tied with a red cord, tapped lightly against his robe as he rose.",
   "place_en": "Jinling (Nanjing), China",
   "editorial_form": "standard",
-  "language_family": "汉语"
+  "language_family": "汉语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：曹雪芹、高鹗《红楼梦》第九十七回「林黛玉焚稿断痴情 薛宝钗出闺成大礼」，汉典古籍全文库。另见下方来源的版本说明与交叉核对。",
+      "source": "曹雪芹、高鹗《红楼梦》第九十七回「林黛玉焚稿断痴情 薛宝钗出闺成大礼」，汉典古籍全文库",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

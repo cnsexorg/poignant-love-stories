@@ -67,5 +67,21 @@
   "summary_zh": "两兄弟追着一只沾湿的狗找到地下泉水；弟弟在洞里失踪七天，从另一端的 Wai Lia 出来，娶了包考的姑娘，两个村子从此结成亲家。",
   "summary_en": "Two brothers follow a wet dog to an underground spring; the younger disappears for seven days, emerges at Wai Lia, marries a Baucau woman, and links two villages as kin.",
   "editorial_form": "standard",
-  "language_family": "Waima’a 语"
+  "language_family": "Waima’a 语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以包考 Waima’a 社区口传流传，2025 年由何塞·达科斯塔以英文记录；不存在早期写本。",
+      "source": "Jose da Costa, “Sacred Water”, Inside Indonesia 162, October–December 2025",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — southeast-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「southeast-asia」传统批次审读覆盖：东南亚批次：把口传史诗、宫廷叙事与 UNESCO 名录文本分开；不把“东南亚”当单一文化区。重点复核 Panji、Darangen、Phra Aphai Mani 的表演情境、语言与殖民/民族国家整理层。",
+    "note_en": "Covered by the southeast-asia tradition batch: Southeast Asia batch: oral epic, court narrative and UNESCO-listed performance are kept apart; “Southeast Asia” is not treated as one culture area. The performance settings, languages and colonial/national collection layers of Panji, Darangen and Phra Aphai Mani were rechecked."
+  }
 }

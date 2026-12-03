@@ -75,5 +75,21 @@
   "summary_en": "In the wooden council house at Jamestown, tobacco leaves lay spread on the table to dry. The walls were freshly sawn planks, a rush mat on the floor, guards' rifles propped by the gate outside.",
   "place_en": "Jamestown, North America",
   "editorial_form": "standard",
-  "language_family": "原住民语言"
+  "language_family": "原住民语言",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：John Rolfe, \"Letter to Sir Thomas Dale\" (1614), Encyclopedia Virginia (reproducing the original letter)。另见下方来源的版本说明与交叉核对。",
+      "source": "John Rolfe, \"Letter to Sir Thomas Dale\" (1614), Encyclopedia Virginia (reproducing the original letter)",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

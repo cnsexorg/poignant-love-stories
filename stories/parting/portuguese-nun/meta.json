@@ -73,5 +73,21 @@
   "summary_zh": "一位贝雅修女写给离开葡萄牙的法国军官的五封信，把被遗弃的爱写成了一种不肯闭嘴的控诉；但“修女”可能是文学史上最成功的虚构之一。",
   "summary_en": "Five letters from a nun in Beja to a French officer who has left Portugal turn abandonment into an unquiet accusation; yet the “nun” may be one of literary history’s most successful fictions.",
   "editorial_form": "standard",
-  "language_family": "法语"
+  "language_family": "法语",
+  "claims": [
+    {
+      "claim": "文本锚点：1669 年巴黎首版收五封信，书名声称是葡萄牙修女写给法国军官的法文译本；原葡语手稿从未被发现，作者归属至今有争议。",
+      "source": "Lettres portugaises, Paris, 1669; ed. Frédéric Deloffre and Jacques Rougeot, Geneva, 1962",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

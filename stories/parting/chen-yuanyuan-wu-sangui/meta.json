@@ -66,5 +66,21 @@
   "summary_zh": "陈圆圆是苏州名妓，被送入北京，又被李自成的部下掠走；吴三桂在山海关听说后，引清兵入关，改写了中国历史。",
   "summary_en": "Chen Yuanyuan, a Suzhou courtesan, is sent to Beijing and then seized by Li Zicheng’s men; Wu Sangui at Shanhai Pass hears of it, lets the Qing army through, and changes Chinese history.",
   "editorial_form": "standard",
-  "language_family": "汉语"
+  "language_family": "汉语",
+  "claims": [
+    {
+      "claim": "文本锚点：“冲冠一怒为红颜”来自吴伟业长诗，是文学化的明清易代叙事；陈圆圆与吴三桂的实际关系、她被谁掠走，史料有出入。",
+      "source": "Wu Weiye, “Yuanyuan Qu” (Song of Yuanyuan), 17th century",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

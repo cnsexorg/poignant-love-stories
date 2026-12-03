@@ -81,5 +81,21 @@
   "summary_en": "After Apollo killed the Python at Delphi, he came back among the rivers, bow still at his side. He saw the boy god Cupid working with that bow and laughed, saying that at his age the weapon was no fit match; bows belonged to hunters and warriors.",
   "place_en": "Thessaly, Greece",
   "editorial_form": "short",
-  "language_family": "古希腊语"
+  "language_family": "古希腊语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Ovid, Metamorphoses Book I, MIT Classics。另见下方来源的版本说明与交叉核对。",
+      "source": "Ovid, Metamorphoses Book I, MIT Classics",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

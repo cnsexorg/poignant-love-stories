@@ -66,5 +66,21 @@
   "summary_zh": "唐玄宗爱上儿媳杨玉环，把她封为贵妃；安史之乱爆发，逃到马嵬坡时禁军逼他赐死她，他照做了，此后余生都在想她。",
   "summary_en": "Emperor Xuanzong loves his son’s wife Yang Yuhuan and makes her his consort; when the An Lushan rebellion breaks out, at Mawei his guards force him to order her death, and he spends the rest of his life remembering her.",
   "editorial_form": "standard",
-  "language_family": "汉语"
+  "language_family": "汉语",
+  "claims": [
+    {
+      "claim": "文本锚点：杨贵妃与玄宗的故事见于两《唐书》《资治通鉴》，白居易《长恨歌》与陈鸿《长恨歌传》做了文学化加工；马嵬坡之死的细节有不同说法。",
+      "source": "Sima Guang, Zizhi Tongjian, 1084, chapters on the An Lushan Rebellion",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

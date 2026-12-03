@@ -66,5 +66,21 @@
   "summary_zh": "一条鳗鱼爱上萨摩亚女孩西娜，追着她从河边到海边；它被杀后，头埋进土里，长出了第一棵椰子树。",
   "summary_en": "An eel loves the Samoan girl Sina and follows her from river to sea; after it is killed, its head is buried and the first coconut tree grows.",
   "editorial_form": "standard",
-  "language_family": "萨摩亚语"
+  "language_family": "萨摩亚语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以萨摩亚口传与 19–20 世纪民族志记录流传；不同岛屿版本对鳗鱼的身份与西娜的去向有差异。",
+      "source": "Sina and the Eel, Samoan legend, in Augustin Krämer, The Samoa Islands, 1900s",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — pacific tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「pacific」传统批次审读覆盖：太平洋批次：把前殖民口传、19 世纪写定/翻译与社区整理本分开；不把太平洋诸岛当同质“波利尼西亚”。重点复核 Te Rangikāheka、Grey、Maui/Pele 叙事的来源层次与社区权威。",
+    "note_en": "Covered by the pacific tradition batch: Pacific batch: pre-colonial oral narrative, nineteenth-century writing/translation and community editions are kept apart; Pacific islands are not treated as a homogeneous “Polynesia.” The source layers and community authority of Te Rangikāheka, Grey and the Maui/Pele narratives were rechecked."
+  }
 }

@@ -115,5 +115,14 @@
       "source": "Gayatri Chakravorty Spivak, Critical Inquiry 12:1 (1985)",
       "status": "checked"
     }
-  ]
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1"
+    ],
+    "date": "2026-12-03",
+    "note": "争议/加勒比审读：以 Penguin Classics 2000 年版与 Sydney Review of Books 五十周年评论核对；小说不是历史档案；殖民人类学测量照片被明确标为“需要批判观看的殖民档案”，不充当异域插图。",
+    "note_en": "Contested/Caribbean review: checked the Penguin Classics 2000 edition and the Sydney Review of Books fiftieth-anniversary essay. The novel is not treated as a historical archive; the colonial anthropometric photograph is explicitly framed as a colonial document to be read critically, not as exotic illustration."
+  }
 }

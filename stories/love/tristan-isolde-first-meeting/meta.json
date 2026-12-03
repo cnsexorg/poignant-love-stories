@@ -76,5 +76,21 @@
   "summary_en": "In the tradition, Tristan came from Cornwall and grew up at the court of his uncle, King Mark. His parents had died young, and the knights at the court taught him to ride and wield a sword, along with the harp and falconry.",
   "place_en": "The coast of Ireland",
   "editorial_form": "short",
-  "language_family": "法语"
+  "language_family": "法语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：The Tristram Legend and Its Treatment by Three Victorian Poets, University of British Columbia Open Collections (survey of the Celtic oral folk-tale stratum and early written versions)。另见下方来源的版本说明与交叉核对。",
+      "source": "The Tristram Legend and Its Treatment by Three Victorian Poets, University of British Columbia Open Collections (survey of the Celtic oral folk-tale stratum and early written versions)",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — europe tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「europe」传统批次审读覆盖：欧洲批次：把中世纪文学、圣徒传、地方传说与回忆录分开；不把“民间”当成无作者的自然生长，也不把某国版本当唯一正统。重点复核亚瑟王、特洛伊、罗密欧与朱丽叶等后世接受史层。",
+    "note_en": "Covered by the europe tradition batch: Europe batch: medieval literature, hagiography, local legend and memoir are kept distinct. “Folklore” is not treated as anonymous natural growth, and no national version is made the only orthodox one. Arthurian, Trojan and Romeo-and-Juliet reception layers were rechecked."
+  }
 }

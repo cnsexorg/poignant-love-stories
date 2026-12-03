@@ -75,5 +75,21 @@
   "summary_en": "At the school in Lagos, Aku-nna held her exercise book under her arm and waited for the closing bell. The concrete corridor burned in the sun, chalk dust lay in the blackboard tray, and somewhere down the street a vendor called out his palm wine.",
   "place_en": "Lagos, Nigeria",
   "editorial_form": "short",
-  "language_family": "伊博语/英语"
+  "language_family": "伊博语/英语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Buchi Emecheta, The Bride Price (1976), Open Library work record OL2504681W。另见下方来源的版本说明与交叉核对。",
+      "source": "Buchi Emecheta, The Bride Price (1976), Open Library work record OL2504681W",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

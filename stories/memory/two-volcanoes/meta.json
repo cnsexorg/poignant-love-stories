@@ -73,5 +73,21 @@
   "summary_en": "Wind at the pass carries frost, driving people to tuck their shawls tighter. An old farmer below the pass stands by the lookout stone, lifting a hand across the whole valley to the two distant snow caps.",
   "place_en": "The Valley of Mexico, Mexico",
   "editorial_form": "short",
-  "language_family": "西班牙语"
+  "language_family": "西班牙语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：INAH, \"Iztaccíhuatl, la mujer dormida\"（墨西哥国家人类学与历史研究所地方传说记录）。另见下方来源的版本说明与交叉核对。",
+      "source": "INAH, \"Iztaccíhuatl, la mujer dormida\"（墨西哥国家人类学与历史研究所地方传说记录）",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — americas tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「americas」传统批次审读覆盖：美洲批次：把原住民口传、殖民记录与后世民族主义重述分开；不把 Pocahontas、Hiawatha 等殖民中介文本当“原住民原声”。重点复核部落归属、同意与殖民档案的观看伦理。",
+    "note_en": "Covered by the americas tradition batch: Americas batch: Indigenous oral tradition, colonial records and later nationalist retellings are kept apart. Pocahontas, Hiawatha and similar mediated texts are not presented as unmediated Indigenous voice. Tribal attribution, consent and the ethics of viewing colonial archives were rechecked."
+  }
 }

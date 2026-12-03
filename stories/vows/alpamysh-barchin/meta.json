@@ -66,5 +66,21 @@
   "summary_zh": "阿尔帕米什在赛马中赢得巴尔钦，却在婚礼前被俘；七年囚禁后他回到故乡，发现妻子正被逼改嫁。",
   "summary_en": "Alpamysh wins Barchin in a horse race but is captured before the wedding; after seven years he returns to find his wife being forced to remarry.",
   "editorial_form": "standard",
-  "language_family": "乌兹别克语"
+  "language_family": "乌兹别克语",
+  "claims": [
+    {
+      "claim": "文本锚点：Alpamysh 以乌兹别克、哈萨克、卡拉卡尔帕克等多语种口传流传；本文依 Paksoy 整理的乌兹别克版本。",
+      "source": "Alpamysh, Uzbek epic, tr. H. B. Paksoy, Alpamysh: Central Asian Identity under Russian Rule, 1989",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — caucasus-central-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「caucasus-central-asia」传统批次审读覆盖：高加索/中亚批次：把口传史诗、苏联时期转写与民族国家经典化分开；不把 Manas、Dede Korkut、Kozy Korpesh 当作单一民族财产。重点复核译者、转写者与表演者署名。",
+    "note_en": "Covered by the caucasus-central-asia tradition batch: Caucasus/Central Asia batch: oral epic, Soviet-era transcription and national canonization are kept apart; Manas, Dede Korkut and Kozy Korpesh are not treated as the property of a single nation. Translators, transcribers and performers were rechecked for attribution."
+  }
 }

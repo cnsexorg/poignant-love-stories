@@ -66,5 +66,21 @@
   "summary_zh": "猪神卡马普阿阿爱上火山女神佩莱；雨水和岩浆无法住在同一张床上，他们试过，最后把岛分成两半。",
   "summary_en": "The pig god Kamapua‘a loves the volcano goddess Pele; rain and lava cannot share a bed, and after they try, the island is divided between them.",
   "editorial_form": "standard",
-  "language_family": "夏威夷语"
+  "language_family": "夏威夷语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以夏威夷口传与 19–20 世纪记录本流传；Kamapua‘a 的形态在不同版本中是猪、半猪半人或多重化身。",
+      "source": "Pele and Kamapua‘a, in Martha Beckwith, Hawaiian Mythology, Yale University Press, 1940",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — pacific tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「pacific」传统批次审读覆盖：太平洋批次：把前殖民口传、19 世纪写定/翻译与社区整理本分开；不把太平洋诸岛当同质“波利尼西亚”。重点复核 Te Rangikāheka、Grey、Maui/Pele 叙事的来源层次与社区权威。",
+    "note_en": "Covered by the pacific tradition batch: Pacific batch: pre-colonial oral narrative, nineteenth-century writing/translation and community editions are kept apart; Pacific islands are not treated as a homogeneous “Polynesia.” The source layers and community authority of Te Rangikāheka, Grey and the Maui/Pele narratives were rechecked."
+  }
 }

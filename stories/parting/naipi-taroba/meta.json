@@ -66,5 +66,21 @@
   "summary_zh": "瓜拉尼女孩奈皮被许配给蛇神，她和恋人塔罗巴划独木舟逃走；蛇神把河床撕开，瀑布出现，两人被分开，一个在崖上，一个在崖下。",
   "summary_en": "The Guarani girl Naipi is promised to the serpent god; she and her lover Tarobá flee by canoe, the serpent tears the riverbed, the falls appear, and the two are separated above and below the cliff.",
   "editorial_form": "short",
-  "language_family": "瓜拉尼语"
+  "language_family": "瓜拉尼语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以瓜拉尼口传与 20 世纪旅游文学流传；Naipi 与 Tarobá 的名字和细节在不同版本中有差异。",
+      "source": "Naipi and Tarobá, Guarani legend of Iguazu Falls, in oral tradition and Brazilian/Argentine collections",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — americas tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「americas」传统批次审读覆盖：美洲批次：把原住民口传、殖民记录与后世民族主义重述分开；不把 Pocahontas、Hiawatha 等殖民中介文本当“原住民原声”。重点复核部落归属、同意与殖民档案的观看伦理。",
+    "note_en": "Covered by the americas tradition batch: Americas batch: Indigenous oral tradition, colonial records and later nationalist retellings are kept apart. Pocahontas, Hiawatha and similar mediated texts are not presented as unmediated Indigenous voice. Tribal attribution, consent and the ethics of viewing colonial archives were rechecked."
+  }
 }

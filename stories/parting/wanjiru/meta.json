@@ -66,5 +66,21 @@
   "summary_zh": "村庄干旱，占卜说需要一个小女孩献祭；万吉鲁被放进土里，雨水来了，她的爱人下去找她，把她带回来。",
   "summary_en": "A village suffers drought; divination demands a young girl, Wanjiru is placed in the earth, rain comes, and her lover goes down to bring her back.",
   "editorial_form": "standard",
-  "language_family": "基库尤语"
+  "language_family": "基库尤语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以基库尤口传与 20 世纪民族志记录流传；Wanjiru 的“被大地吞没”在不同版本中有不同解释。",
+      "source": "Wanjiru, Kikuyu oral narrative, in Jomo Kenyatta, Facing Mount Kenya, 1938",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — africa tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「africa」传统批次审读覆盖：非洲批次：把 griot 表演、口传史诗与殖民/民族志记录分开；不把“部落”当固定单位。重点复核 Sunjata、Bayajidda、Mami Wata 等叙事的表演情境与族群归属，避免把区域案例写成全洲通则。",
+    "note_en": "Covered by the africa tradition batch: Africa batch: griot performance, oral epic and colonial/ethnographic records are kept apart; “tribe” is not treated as a fixed unit. The performance settings and ethnic attributions of Sunjata, Bayajidda and Mami Wata were rechecked, and regional cases are not generalized to the continent."
+  }
 }

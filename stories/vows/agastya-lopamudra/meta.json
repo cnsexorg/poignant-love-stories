@@ -66,5 +66,21 @@
   "summary_zh": "苦行僧阿加斯提亚想要一个妻子，国王把女儿洛帕穆德拉嫁给他；她在森林里跟他过苦日子，也用一首诗提醒他：修行不能代替陪伴。",
   "summary_en": "The ascetic Agastya wants a wife, and a king gives him his daughter Lopamudra; she lives with him in the forest and uses a poem to remind him that discipline cannot replace companionship.",
   "editorial_form": "short",
-  "language_family": "梵语"
+  "language_family": "梵语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事见于《梨俱吠陀》的对话诗与后世往世书；Lopamudra 的形象从“妻子”扩展到“诗人与女神”。",
+      "source": "Agastya and Lopamudra, in the Rig Veda and Puranic tradition",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

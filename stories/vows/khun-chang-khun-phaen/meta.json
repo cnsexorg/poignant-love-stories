@@ -81,5 +81,21 @@
   "summary_en": "In Suphanburi, in the Ayutthaya kingdom, three children grow up together: Phlai Kaeo, later titled Khun Phaen; Khun Chang; and Phim, later renamed Wanthong. Khun Phaen’s father is a military officer executed after a hunting accident offends the king; the family property is confiscated.",
   "place_en": "Suphan Buri–Ayutthaya, Thailand",
   "editorial_form": "standard",
-  "language_family": "泰语"
+  "language_family": "泰语",
+  "claims": [
+    {
+      "claim": "文本锚点：阿瑜陀耶时期口传传统；1872 年首次印刷；1917–1918 年 Wachirayan 图书馆标准版；2010 年 Chris Baker 与 Pasuk Phongpaichit 英文全译本。",
+      "source": "Chris Baker and Pasuk Phongpaichit, The Tale of Khun Chang Khun Phaen: Siam’s Great Folk Epic of Love and War, Silkworm Books, 2010",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

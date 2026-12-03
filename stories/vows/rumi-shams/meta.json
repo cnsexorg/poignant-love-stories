@@ -66,5 +66,21 @@
   "summary_zh": "苏菲诗人鲁米遇见流浪苦行僧沙姆斯，两个人形影不离；沙姆斯失踪后，鲁米把思念写成诗，旋转成了梅夫拉维教团的起点。",
   "summary_en": "The Sufi poet Rumi meets the wandering ascetic Shams, and the two are inseparable; after Shams disappears, Rumi writes his longing into poetry and spins, founding the Mevlevi path.",
   "editorial_form": "short",
-  "language_family": "波斯语"
+  "language_family": "波斯语",
+  "claims": [
+    {
+      "claim": "文本锚点：鲁米与沙姆斯的交往见于苏菲传记与鲁米自己的诗；两人的关系是精神友谊，后世有“同性爱”解读，但 13 世纪语境更接近苏菲师徒/朋友。",
+      "source": "Rumi, Divan-i Shams-i Tabrizi and Masnavi, 13th century",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

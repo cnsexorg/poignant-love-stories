@@ -66,5 +66,21 @@
   "summary_zh": "塞浦路斯雕刻家皮格马利翁厌恶真实女人，却爱上自己雕的象牙少女；他求维纳斯给她生命，女神答应了，雕像在吻里变暖。",
   "summary_en": "The Cypriot sculptor Pygmalion dislikes real women but falls in love with his ivory statue; he asks Venus for life, she grants it, and the statue warms under his kiss.",
   "editorial_form": "short",
-  "language_family": "拉丁语"
+  "language_family": "拉丁语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事见于奥维德《变形记》第十卷；伽拉忒亚的名字是后世添加的，奥维德原文只称“象牙少女”。",
+      "source": "Ovid, Metamorphoses, Book 10, Pygmalion and Galatea, 8 CE",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

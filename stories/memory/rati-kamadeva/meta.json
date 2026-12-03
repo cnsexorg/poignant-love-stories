@@ -66,5 +66,21 @@
   "summary_zh": "爱神伽摩被湿婆的第三只眼烧成灰，妻子拉蒂抱着灰烬哭；春天来了，他被复活，但只作为“无形的欲望”存在。",
   "summary_en": "The love god Kamadeva is burned to ash by Shiva’s third eye; his wife Rati mourns over the ashes, and when spring returns he is revived only as formless desire.",
   "editorial_form": "short",
-  "language_family": "梵语"
+  "language_family": "梵语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以往世书与史诗传统流传；Kamadeva 被烧成灰、Rati 的哀悼与他的复活在不同文本中有不同版本。",
+      "source": "Rati and Kamadeva, Puranic tradition, in Cornelia Dimmitt and J. A. B. van Buitenen, Classical Hindu Mythology, 1978",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

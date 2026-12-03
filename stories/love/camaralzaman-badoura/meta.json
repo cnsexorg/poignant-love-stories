@@ -66,5 +66,21 @@
   "summary_zh": "王子卡马拉尔扎曼和公主巴杜拉在各自梦里见过对方；一个精灵把他们的画像互换，他们在现实里找梦里的脸，最后在海岛上重逢。",
   "summary_en": "Prince Camaralzaman and Princess Badoura see each other in dreams; a jinni exchanges their portraits, and they search the waking world for the face they saw, meeting at last on an island.",
   "editorial_form": "standard",
-  "language_family": "阿拉伯语"
+  "language_family": "阿拉伯语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事见于《一千零一夜》的多个抄本与布拉克/加尔各答印本，篇幅与插曲不同；本文依 Haddawy 的选译本。",
+      "source": "“Camaralzaman and Badoura”, The Arabian Nights, tr. Husain Haddawy, W. W. Norton, 1990",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

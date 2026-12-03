@@ -66,5 +66,21 @@
   "summary_zh": "科尔多瓦诗人伊本·宰敦与公主瓦拉达相爱，写诗、写信、互相赞美；分手后，两个人用诗互相攻击，成了安达卢斯最著名的文学官司。",
   "summary_en": "The Córdoba poet Ibn Zaydun and the princess Wallada love, write poems and letters, and praise each other; after parting they attack each other in verse, in al-Andalus’s most famous literary feud.",
   "editorial_form": "short",
-  "language_family": "阿拉伯语"
+  "language_family": "阿拉伯语",
+  "claims": [
+    {
+      "claim": "文本锚点：两人的诗与书信存于后世阿拉伯文学汇编；他们的恋情、分手与互相讽刺的细节有文学加工成分。",
+      "source": "Ibn Zaydun and Wallada bint al-Mustakfi, poems and letters, 11th-century al-Andalus",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

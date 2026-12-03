@@ -66,5 +66,21 @@
   "summary_zh": "瓦米克爱上阿兹拉，却只能隔着帘子看她；他为了见她一面，放弃王位、经历囚禁，最后在她窗前唱完最后一支歌。",
   "summary_en": "Wamiq loves Azra but can only see her through a curtain; to meet her once he gives up a throne, endures prison, and finally sings his last song beneath her window.",
   "editorial_form": "standard",
-  "language_family": "波斯语"
+  "language_family": "波斯语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以 11 世纪波斯叙事诗与后世改写流传；原作与改写之间的关系复杂，本文依常见波斯传奇版本。",
+      "source": "Wamiq and Azra, Persian romance, in Persian narrative poetry collections, 11th century",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

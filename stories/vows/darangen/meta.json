@@ -81,5 +81,21 @@
   "summary_en": "The wedding is held by the lake. The house stands on wooden posts, its floor tied with rattan; at night the wind comes off the water and bends the smoke of the oil lamps.",
   "place_en": "Lake Lanao, the Philippines",
   "editorial_form": "long",
-  "language_family": "马拉瑙语（kirim 字母书写）"
+  "language_family": "马拉瑙语（kirim 字母书写）",
+  "claims": [
+    {
+      "claim": "文本锚点：以棉兰老州立大学 1986 年第一卷为主要文本锚点：马拉瑙文本由 Hadji Lawa Cali 从 kirim 抄本转写，Ma. Delia Coronel 主持英文韵译；另见 UNESCO 2008 年名录文件与马拉瑙社区演唱传统。",
+      "source": "Darangen: In Original Maranao Verse with English Translation, Volume One, trans. Ma. Delia Coronel et al., Maranao text transcribed by Hadji Lawa Cali (Marawi: Mindanao State University Folklore Division, 1986)",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1"
+    ],
+    "date": "2026-12-03",
+    "note": "长篇审读：核对 1986 年棉兰老州立大学版、UNESCO 2008 年名录与马拉瑙 kirim 转写说明；保留“前伊斯兰口传、20 世纪写定”的层次；kulintang 图注明确为 Bukidnon Lumad 合奏，不是马拉瑙婚礼现场。",
+    "note_en": "Long-form review: checked the 1986 Mindanao State University edition, the 2008 UNESCO listing and the kirim transcription note. The oral/pre-Islamic layer and the twentieth-century writing-down are kept distinct; the kulintang image is labelled as Bukidnon Lumad, not a Maranao wedding."
+  }
 }

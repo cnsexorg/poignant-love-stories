@@ -90,5 +90,21 @@
   "summary_en": "Khusrau Parviz unfolded a portrait in his palace chamber. The canvas had been brought from the Armenian highlands; the woman's brows were drawn with indigo, an amber pin at her temple, the folds of her robe outlined in pale ink.",
   "place_en": "Ctesiphon, Persia",
   "editorial_form": "standard",
-  "language_family": "波斯语"
+  "language_family": "波斯语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Nizami Ganjavi, Khosrow and Shirin, trans. Dick Davis, Penguin Classics (Penguin Random House edition record)。另见下方来源的版本说明与交叉核对。",
+      "source": "Nizami Ganjavi, Khosrow and Shirin, trans. Dick Davis, Penguin Classics (Penguin Random House edition record)",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

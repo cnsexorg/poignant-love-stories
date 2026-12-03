@@ -82,5 +82,21 @@
   "summary_en": "In the old house at Hyde Park the fire burned steady; Eleanor sat beside it writing letters, a stack of notes on her lap. Outside, New York State snow lay heavy on the pine boughs.",
   "place_en": "Hyde Park, USA",
   "editorial_form": "standard",
-  "language_family": "英语"
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Encyclopaedia Britannica, “Eleanor Roosevelt”。另见下方来源的版本说明与交叉核对。",
+      "source": "Encyclopaedia Britannica, “Eleanor Roosevelt”",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

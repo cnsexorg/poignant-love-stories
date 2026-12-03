@@ -66,5 +66,21 @@
   "summary_zh": "塔赫米娜在夜里向罗斯塔姆求婚，条件是若怀孕，孩子归她；她生下苏赫拉布，儿子长大后与父亲在战场上相遇，谁也不知道对方是谁。",
   "summary_en": "Tahmineh asks Rostam to marry her for one night on condition that a child stays with her; she bears Sohrab, who grows up to meet his father in battle without either knowing.",
   "editorial_form": "short",
-  "language_family": "波斯语"
+  "language_family": "波斯语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事见于《列王纪》，是 Rostam 传奇的一部分；“一夜婚姻”与苏赫拉布之死的细节在不同抄本中略有差异。",
+      "source": "Abolqasem Ferdowsi, Shahnameh, tr. Dick Davis, Penguin Classics, 2006",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

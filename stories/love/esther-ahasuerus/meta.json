@@ -66,5 +66,21 @@
   "summary_zh": "犹太孤女以斯帖被选入波斯王宫，成为王后；她隐藏身份，在宰相哈曼要灭绝犹太人时站出来，救了族人。",
   "summary_en": "The Jewish orphan Esther is chosen for the Persian palace and becomes queen; she hides her identity and, when the vizier Haman plots to destroy the Jews, speaks out and saves her people.",
   "editorial_form": "short",
-  "language_family": "希伯来语"
+  "language_family": "希伯来语",
+  "claims": [
+    {
+      "claim": "文本锚点：《以斯帖记》有希伯来文本与希腊文本两个传统，希腊文本更长，增加了祈祷与神的名字；本文依希伯来文本。",
+      "source": "The Book of Esther, Hebrew Bible, c. 4th–3rd century BCE",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

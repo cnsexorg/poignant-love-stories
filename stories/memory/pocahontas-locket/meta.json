@@ -100,5 +100,14 @@
       "status": "checked"
     }
   ],
-  "editorial_note": "Pocahontas died at Gravesend, but the story and the locket belong to the Virginia–London exchange. culture=americas follows the American strand, not the English burial place."
+  "editorial_note": "Pocahontas died at Gravesend, but the story and the locket belong to the Virginia–London exchange. culture=americas follows the American strand, not the English burial place.",
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1"
+    ],
+    "date": "2026-12-03",
+    "note": "争议/美洲审读：以 Historic Jamestowne、Smithsonian 与 Britannica 交叉；1617 年格雷夫森德、肖像盒与后世肖像传统分开处理；不把浪漫化画像当写生；claims 保留“肖像盒是否属于 Pocahontas”的争议状态。",
+    "note_en": "Contested/Americas review: checked Historic Jamestowne against Smithsonian and Britannica. The 1617 Gravesend death, the locket and the later portrait tradition are kept distinct; the romanticized portrait is not treated as a life image, and the locket’s attribution remains contested in the claims ledger."
+  }
 }

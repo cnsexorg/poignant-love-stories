@@ -74,5 +74,21 @@
   "summary_en": "Dante was walking through the lanes by the Arno beside his father, still turning over a poem he had read at home that morning. It was a spring feast at the house of Folco Portinari, and guests were arriving one after another; the children were led aside to play among the adults' knees.",
   "place_en": "Florence, Italy",
   "editorial_form": "short",
-  "language_family": "意大利语"
+  "language_family": "意大利语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Dante Alighieri, La Vita Nuova (The New Life), tr. Dante Gabriel Rossetti, Project Gutenberg EBook #41085。另见下方来源的版本说明与交叉核对。",
+      "source": "Dante Alighieri, La Vita Nuova (The New Life), tr. Dante Gabriel Rossetti, Project Gutenberg EBook #41085",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

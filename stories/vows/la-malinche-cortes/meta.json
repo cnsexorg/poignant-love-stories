@@ -91,5 +91,21 @@
   "summary_en": "At the camp along the coast, a clay pot stood over the fire, and corn cakes turned on the hot ash. Malinche squatted by the fire, shaping the ground maize into thin cakes; when her name was called, she rose and brushed the ash from her skirt.",
   "place_en": "From the Mexican coast to Tenochtitlan",
   "editorial_form": "short",
-  "language_family": "西班牙语"
+  "language_family": "西班牙语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Bernal Díaz del Castillo, The True History of the Conquest of New Spain, trans. A. P. Maudslay, Cambridge University Press。另见下方来源的版本说明与交叉核对。",
+      "source": "Bernal Díaz del Castillo, The True History of the Conquest of New Spain, trans. A. P. Maudslay, Cambridge University Press",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

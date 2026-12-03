@@ -81,5 +81,21 @@
   "summary_en": "When Nguyễn Du wrote The Tale of Kieu, Vietnam did not yet have the word “literary history.",
   "place_en": "Thăng Long, Linzi and Qiantang, Vietnam",
   "editorial_form": "standard",
-  "language_family": "越南语（喃字）"
+  "language_family": "越南语（喃字）",
+  "claims": [
+    {
+      "claim": "文本锚点：3,254 行喃字六八体；约 1800–1820 年成书；据中国《金云翘传》改写；现存早期印本为 19 世纪。",
+      "source": "Nguyễn Du, Truyện Kiều (Đoạn Trường Tân Thanh), Vietnamese text in chữ Nôm, 3,254 lines",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

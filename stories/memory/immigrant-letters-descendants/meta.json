@@ -75,5 +75,21 @@
   "summary_en": "The trunk stood at the back of the bedroom closet, its iron corners rusted and the latch no longer closing tight. Rosa squatted and lifted the lid a crack; the first thing that reached her was a smell of camphor mixed with old wool.",
   "place_en": "New York, USA",
   "editorial_form": "short",
-  "language_family": "英语"
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Emmy E. Werner, Passages to America: Oral Histories of Child Immigrants from Ellis Island and Angel Island, NYPL Research Catalog (b21239777)。另见下方来源的版本说明与交叉核对。",
+      "source": "Emmy E. Werner, Passages to America: Oral Histories of Child Immigrants from Ellis Island and Angel Island, NYPL Research Catalog (b21239777)",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

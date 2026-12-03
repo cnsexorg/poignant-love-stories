@@ -76,5 +76,21 @@
   "summary_en": "In the garden of the Nijō mansion the cherry blossoms had passed, and the red plum was putting out buds again. Murasaki lay on the couch by the window, watching the leaves turn over in the wind.",
   "place_en": "Kyoto, Japan",
   "editorial_form": "standard",
-  "language_family": "日语"
+  "language_family": "日语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：紫式部《源氏物语》御法卷（与谢野晶子译，青空文库 #5056）。另见下方来源的版本说明与交叉核对。",
+      "source": "紫式部《源氏物语》御法卷（与谢野晶子译，青空文库 #5056）",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

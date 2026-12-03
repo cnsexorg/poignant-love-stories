@@ -66,5 +66,21 @@
   "summary_zh": "泰诺公主瓜尼娜爱上西班牙征服者索托马约尔；她的族人起兵，他去迎战，她在两种忠诚之间只能选一个。",
   "summary_en": "Taíno princess Guanina loves the Spanish conquistador Sotomayor; when her people rise up and he goes to fight, she must choose between two loyalties.",
   "editorial_form": "standard",
-  "language_family": "西班牙语"
+  "language_family": "西班牙语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以波多黎各口传与 19–20 世纪文学改写流传；Guanina 与 Sotomayor 的历史真实性无法完全核实。",
+      "source": "Guanina and Sotomayor, Puerto Rican legend, in Ramón Pané, Relación acerca de las antigüedades de los indios, 1498, and later chronicles",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — caribbean tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「caribbean」传统批次审读覆盖：加勒比批次：把殖民档案、克里奥尔口传与 20 世纪小说分开；不把“加勒比”当旅游意象。重点复核 Wide Sargasso Sea 的殖民地背景、La Diablesse 的社区变异与殖民人类学照片的观看伦理。",
+    "note_en": "Covered by the caribbean tradition batch: Caribbean batch: colonial archive, Creole oral narrative and twentieth-century novel are kept apart; “Caribbean” is not reduced to tourist imagery. The colonial setting of Wide Sargasso Sea, the community variants of La Diablesse and the ethics of colonial anthropometric photographs were rechecked."
+  }
 }

@@ -66,5 +66,21 @@
   "summary_zh": "太阳神派儿子曼科·卡帕克和女儿玛玛·奥克略从的的喀喀湖出发，用金杖找到库斯科，教人建城、种地、织布。",
   "summary_en": "The sun sends his son Manco Capac and daughter Mama Ocllo from Lake Titicaca; with a golden staff they find Cusco and teach people to build, farm, and weave.",
   "editorial_form": "standard",
-  "language_family": "克丘亚语"
+  "language_family": "克丘亚语",
+  "claims": [
+    {
+      "claim": "文本锚点：印加起源有两个主要版本：Manco Capac 与兄弟姐妹从 Pacaritambo 出来，或他与 Mama Ocllo 从的的喀喀湖出来；本文取后者。",
+      "source": "Manco Capac and Mama Ocllo, Inca origin myth, in Inca Garcilaso de la Vega, Comentarios Reales, 1609",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

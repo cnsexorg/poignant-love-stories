@@ -81,5 +81,21 @@
   "summary_en": "At the swayamvara of Vidarbha, the hall with its golden pillars was filled with princes and lords. Damayanti came out from behind the curtain, and the princes and guests in the hall lifted their eyes to her.",
   "place_en": "Vidarbha, India",
   "editorial_form": "standard",
-  "language_family": "梵语"
+  "language_family": "梵语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Mahabharata, Vana Parva, Nalopakhyana Section LVII (swayamvara), trans. M.N. Dutt, ibiblio。另见下方来源的版本说明与交叉核对。",
+      "source": "Mahabharata, Vana Parva, Nalopakhyana Section LVII (swayamvara), trans. M.N. Dutt, ibiblio",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — south-asia tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「south-asia」传统批次审读覆盖：南亚批次：把史诗、往世书、地方表演与现代民族主义重述分开；不把梵语文本当唯一权威。重点复核种姓、性别与宗教归属在叙事中的处理，避免把“印度”当作单一传统。",
+    "note_en": "Covered by the south-asia tradition batch: South Asia batch: epic, puranic, regional performance and modern nationalist retellings are kept apart; Sanskrit texts are not treated as the only authority. Caste, gender and religious affiliation were rechecked, and “India” is not treated as a single tradition."
+  }
 }

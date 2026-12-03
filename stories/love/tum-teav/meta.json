@@ -81,5 +81,21 @@
   "summary_en": "In the nineteenth-century Khmer text, the water of the Tonle Sap and the Mekong is not yet the colour of the present. Tum, a young novice, leaves Ba Phnum in Prey Veng with bamboo rice containers made at his pagoda and follows the road towards Tboung Khmum.",
   "place_en": "Kampong Cham, Cambodia",
   "editorial_form": "standard",
-  "language_family": "高棉语"
+  "language_family": "高棉语",
+  "claims": [
+    {
+      "claim": "文本锚点：19 世纪口传/诗歌传统；1915 年 Preah Botumthera Som 写定本；1880 年代 Étienne Aymonier 法译；2005 年 George Chigas 英译与研究。",
+      "source": "George Chigas, Tum Teav: A Translation and Analysis of a Cambodian Literary Classic, Documentation Center of Cambodia, 2005",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

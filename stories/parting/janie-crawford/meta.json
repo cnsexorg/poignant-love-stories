@@ -75,5 +75,21 @@
   "summary_en": "Dawn was just breaking when Janie stood at the gate of Logan's place, watching the big road stretch out both ways. It was packed red clay, wheel ruts one after another, dew on the grass blades.",
   "place_en": "Florida, USA",
   "editorial_form": "short",
-  "language_family": "英语"
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Library of America, Zora Neale Hurston writer page。另见下方来源的版本说明与交叉核对。",
+      "source": "Library of America, Zora Neale Hurston writer page",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

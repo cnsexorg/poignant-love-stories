@@ -66,5 +66,21 @@
   "summary_zh": "战士波波卡特佩特出征前答应回来娶伊斯特西瓦特尔；她以为他战死，绝食而死；他回来抱着她的身体走进雪山，两座火山从此相对。",
   "summary_en": "The warrior Popocatépetl promises to return and marry Iztaccíhuatl; believing him dead, she starves herself, and he returns to carry her body into the mountains, where two volcanoes face each other.",
   "editorial_form": "short",
-  "language_family": "纳瓦特尔语"
+  "language_family": "纳瓦特尔语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以墨西哥口传与 19–20 世纪文学改写流传；阿兹特克时期的原始文本没有完整保存，火山形象后被浪漫化。",
+      "source": "Popocatépetl and Iztaccíhuatl, Nahua legend, in Mexican oral tradition and chronicles",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

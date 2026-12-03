@@ -66,5 +66,21 @@
   "summary_zh": "拉穆女诗人姆瓦娜·库波娜在生命末期写下长诗，教女儿如何面对婚姻、家务、宗教与一个并不总是温柔的世界。",
   "summary_en": "Near the end of her life, the Lamu poet Mwana Kupona writes a long poem teaching her daughter how to face marriage, household work, religion, and a world that is not always kind.",
   "editorial_form": "standard",
-  "language_family": "斯瓦希里语"
+  "language_family": "斯瓦希里语",
+  "claims": [
+    {
+      "claim": "文本锚点：诗作以斯瓦希里语阿拉伯字母抄本流传，现存多份东非沿海抄本；本文依 Knappert 的校译本，不把口头演唱当作唯一形态。",
+      "source": "Mwana Kupona, Utendi wa Mwana Kupona, c. 1858, tr. Jan Knappert, in Swahili Islamic Poetry, Brill, 1971",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

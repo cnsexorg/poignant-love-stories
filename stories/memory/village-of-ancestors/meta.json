@@ -82,5 +82,21 @@
   "summary_en": "Usu came back to the Senegalese plateau from the south of Spain. Counting the five years he had spent abroad, his crossings between the two countries had been few.",
   "place_en": "Taabe, a plateau village in Senegal (near Wuro, Mali)",
   "editorial_form": "short",
-  "language_family": "沃洛夫语/法语"
+  "language_family": "沃洛夫语/法语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：The Verbal Art of Mobility in West Africa, Ch.3 “Usu Returns to Taabe: Articulating Mobility, Articulating Relationships,” Indiana University Press。另见下方来源的版本说明与交叉核对。",
+      "source": "The Verbal Art of Mobility in West Africa, Ch.3 “Usu Returns to Taabe: Articulating Mobility, Articulating Relationships,” Indiana University Press",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1"
+    ],
+    "date": "2026-12-03",
+    "note": "口传/民族志审读：以 Indiana University Press 专著第三章核对 Usu 返乡叙事；这是单一民族志案例，不概括为“非洲”整体；图注中的塞内加尔/马里器物只作区域物质文化参照，不作人物或现场证明。",
+    "note_en": "Oral/ethnographic review: checked Chapter 3 of the Indiana University Press study of Usu’s return. It is a single ethnographic case, not a continental generalization; the Senegalese/Malian objects are regional material context, not evidence of the person or scene."
+  }
 }

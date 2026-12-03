@@ -114,5 +114,14 @@
       "source": "Cleveland Museum of Art, 1969.107; 1961.405",
       "status": "checked"
     }
-  ]
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1"
+    ],
+    "date": "2026-12-03",
+    "note": "口传/太平洋审读：以 Te Rangikāheka 1849 年毛利语手稿、Grey 1855 年英译与 Rotorua Library 社区整理本核对；明确“前殖民口传—1849 写定—1855 英译”的层次；不把传说当历史事件，图注为 19 世纪毛利器物。",
+    "note_en": "Oral/Pacific review: checked Te Rangikāheke’s 1849 Māori manuscript, Grey’s 1855 English translation and the Rotorua Library community account. The pre-colonial oral layer, the 1849 writing-down and the 1855 translation are kept distinct; the story is not presented as a documented historical event."
+  }
 }

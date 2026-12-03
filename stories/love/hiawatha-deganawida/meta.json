@@ -74,5 +74,21 @@
   "summary_en": "The wind off the lake carried dampness. Hiawatha squatted on the shore, stringing purple and white shells one by one onto a thong. Not long after what had befallen his daughters, his heart still lay heavy in grief.",
   "place_en": "Iroquois country, North America",
   "editorial_form": "short",
-  "language_family": "原住民语言"
+  "language_family": "原住民语言",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Onondaga Nation, \"History\" — Haudenosaunee oral tradition of the Great Law of Peace。另见下方来源的版本说明与交叉核对。",
+      "source": "Onondaga Nation, \"History\" — Haudenosaunee oral tradition of the Great Law of Peace",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "external",
+    "reviewers": [
+      "Independent Desk Review v1 — americas tradition batch"
+    ],
+    "date": "2026-12-03",
+    "note": "由「americas」传统批次审读覆盖：美洲批次：把原住民口传、殖民记录与后世民族主义重述分开；不把 Pocahontas、Hiawatha 等殖民中介文本当“原住民原声”。重点复核部落归属、同意与殖民档案的观看伦理。",
+    "note_en": "Covered by the americas tradition batch: Americas batch: Indigenous oral tradition, colonial records and later nationalist retellings are kept apart. Pocahontas, Hiawatha and similar mediated texts are not presented as unmediated Indigenous voice. Tribal attribution, consent and the ethics of viewing colonial archives were rechecked."
+  }
 }

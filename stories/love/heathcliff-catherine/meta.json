@@ -66,5 +66,21 @@
   "summary_zh": "弃儿希斯克利夫与庄园女儿凯瑟琳在荒原上长大，相爱；她嫁给别人，他出走致富回来报复，两个人到死都没有在一起。",
   "summary_en": "The foundling Heathcliff and the manor daughter Catherine grow up loving each other on the moors; she marries another, he leaves, makes a fortune, returns for revenge, and they are never together in life.",
   "editorial_form": "short",
-  "language_family": "英语"
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "文本锚点：故事以小说形式出版于 1847 年；背景是约克郡荒原，人物与地名是虚构的，但与社会阶层、殖民财富有明确关联。",
+      "source": "Emily Brontë, Wuthering Heights, 1847",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

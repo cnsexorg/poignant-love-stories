@@ -66,5 +66,21 @@
   "summary_zh": "阿肯那顿推行太阳神改革，纳芙蒂蒂站在他身边，出现在神庙浮雕和边界碑上；他们一起建了一座新都城，也一起失去了它。",
   "summary_en": "Akhenaten reforms Egypt around the sun disk, and Nefertiti stands beside him in temple reliefs and boundary stelae; together they build a new capital and together lose it.",
   "editorial_form": "standard",
-  "language_family": "古埃及语"
+  "language_family": "古埃及语",
+  "claims": [
+    {
+      "claim": "文本锚点：关于纳芙蒂蒂与阿肯那顿的记载主要来自阿马尔那的碑铭、浮雕与信件；她的出身、共治程度与死因仍有争议。",
+      "source": "Amarna Letters and boundary stelae of Akhenaten, 14th century BCE, in William J. Murnane, Texts from the Amarna Period in Egypt, 1995",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }

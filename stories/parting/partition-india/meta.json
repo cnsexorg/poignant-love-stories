@@ -75,5 +75,21 @@
   "summary_en": "The platform was so crowded the original edge of it could no longer be made out. In August 1947, every station in Punjab held people with their families: bundles at their feet, children held close, luggage carts lined out past the station building.",
   "place_en": "Punjab, India",
   "editorial_form": "standard",
-  "language_family": "旁遮普语/乌尔都语/英语"
+  "language_family": "旁遮普语/乌尔都语/英语",
+  "claims": [
+    {
+      "claim": "文本锚点：以首要来源为主要文本锚点：Urvashi Butalia, The Other Side of Silence: Voices from the Partition of India, Penguin Books India, 1998 (full text PDF)。另见下方来源的版本说明与交叉核对。",
+      "source": "Urvashi Butalia, The Other Side of Silence: Voices from the Partition of India, Penguin Books India, 1998 (full text PDF)",
+      "status": "checked"
+    }
+  ],
+  "review": {
+    "status": "internal",
+    "reviewers": [
+      "Editorial Cross-Read v1"
+    ],
+    "date": "2026-12-03",
+    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
+    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+  }
 }
