@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "Benjamin Fillon, Man of Letters, 1862 etching, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/132487",
+      "url": "https://clevelandart.org/art/1954.935",
       "note": "欧洲文人版画像蚀刻，作为十六世纪法国读书人世界的同地域器物参照；版画人物并非蒙田或拉博埃西。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Michel de Montaigne, Essais I.28, \"Of Friendship\", tr. John Florio (1603), Monadnock Valley Press。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "法语",
+  "textual_witness": "以首要来源为主要文本锚点：Michel de Montaigne, Essais I.28, \"Of Friendship\", tr. John Florio (1603), Monadnock Valley Press。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "French"
 }

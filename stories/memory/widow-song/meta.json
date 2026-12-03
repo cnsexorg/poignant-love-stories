@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "Commemorative figure (lefem), Cleveland Museum of Art (153765)",
-      "url": "https://www.clevelandart.org/art/153765",
+      "url": "https://clevelandart.org/art/1987.62",
       "note": "中非纪念雕像，作为丧仪与家屋记忆的同文化圈器物参照；不对应马桑加本人。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "非洲各语言与英语、法语、葡萄牙语等殖民语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Carine Planeke, \"Pain, Rhythm, and Relation: Funerary Lament Among the Punu of Congo-Brazzaville\", Yearbook for Traditional Music 47 (2015): 97–115, Cambridge Core。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "刚果语言/法语",
+  "textual_witness": "以首要来源为主要文本锚点：Carine Planeke, \"Pain, Rhythm, and Relation: Funerary Lament Among the Punu of Congo-Brazzaville\", Yearbook for Traditional Music 47 (2015): 97–115, Cambridge Core。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Kongo languages / French"
 }

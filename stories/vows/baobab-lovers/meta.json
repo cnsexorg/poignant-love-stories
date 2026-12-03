@@ -32,21 +32,20 @@
       "type": "oral",
       "primary": false,
       "citation": "Avenue of the Baobabs, Madagascar, Feelnubia travel folklore record",
-      "url": "https://feelnubia.org.uk/index.php/journey-travel-tourism/natural-landmarks-of-the-continent-avenue-of-baobabs-madagascar/",
-      "note": "核对双生猴面包树的地理位置、树种与当地称谓。"
+      "note": "核对双生猴面包树的地理位置、树种与当地称谓。 原旅行网站链接已失效，地理与树种信息改以正文所注地方记录核对。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Water Transport Jar, The Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/159001",
+      "url": "https://clevelandart.org/art/1995.210",
       "note": "非洲储水器，对应旱季取水与檐下水缸的生活场景。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Headdress (chi wara), The Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/141744",
+      "url": "https://clevelandart.org/art/1965.325",
       "note": "非洲农耕题材头饰，用作萨凡纳村落语境的图像参照。"
     }
   ],
@@ -66,7 +65,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "非洲各语言与英语、法语、葡萄牙语等殖民语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Malagasy oral tradition, Baobab Amoureux legend near Morondava。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "马尔加什语/法语",
+  "textual_witness": "以首要来源为主要文本锚点：Malagasy oral tradition, Baobab Amoureux legend near Morondava。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Malagasy / French"
 }

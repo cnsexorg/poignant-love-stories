@@ -37,21 +37,21 @@
       "type": "history",
       "primary": false,
       "citation": "Mandolin (wood, calabash, rawhide, string), Cleveland Museum of Art (98692)",
-      "url": "https://www.clevelandart.org/art/98692",
+      "url": "https://clevelandart.org/art/1918.384",
       "note": "非洲葫芦壳体的器物参照；藏品为乐器，不附会为家用盛器。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Kora (gourd, wood, leather, string), Cleveland Museum of Art (98653)",
-      "url": "https://www.clevelandart.org/art/98653",
+      "url": "https://clevelandart.org/art/1918.352",
       "note": "西非葫芦共鸣体的形制与壳面打磨参照；与本篇南部非家用葫芦非同一件实物。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Male Figure of a Pair, 19th century, Cleveland Museum of Art (168758)",
-      "url": "https://www.clevelandart.org/art/168758",
+      "url": "https://clevelandart.org/art/2010.459.1",
       "note": "非洲木雕人像的文化圈参照；不对应本篇人物。"
     }
   ],
@@ -71,7 +71,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "非洲各语言与英语、法语、葡萄牙语等殖民语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Ursula Nafula, \"Khayanga and her Gourd\", African Storybook (Storybooks Saide, 0345)。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "英语/非洲语言",
+  "textual_witness": "以首要来源为主要文本锚点：Ursula Nafula, \"Khayanga and her Gourd\", African Storybook (Storybooks Saide, 0345)。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "English / African languages"
 }

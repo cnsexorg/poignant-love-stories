@@ -30,14 +30,14 @@
       "type": "history",
       "primary": false,
       "citation": "Fragment of a Goat's Head, Cleveland Museum of Art (108868)",
-      "url": "https://www.clevelandart.org/art/108868",
+      "url": "https://clevelandart.org/art/1926.538",
       "note": "古希腊羊头雕刻残片，作为牧场牲畜母题的同文化器用参照；年代晚于故事成书。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Piping and Dancing Satyr, Cleveland Museum of Art (124395)",
-      "url": "https://www.clevelandart.org/art/124395",
+      "url": "https://clevelandart.org/art/1945.366",
       "note": "古希腊吹笛舞蹈萨堤罗斯雕像，对应田园牧歌中芦笛与歌舞的场景母题；神话形象，非故事人物。"
     },
     {
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Longus, Daphnis and Chloe (Thornley translation), e-text PDF hosted by the University of North Carolina Wilmington course pages。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "古希腊语",
+  "textual_witness": "以首要来源为主要文本锚点：Longus, Daphnis and Chloe (Thornley translation), e-text PDF hosted by the University of North Carolina Wilmington course pages。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Ancient Greek"
 }

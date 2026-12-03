@@ -38,7 +38,7 @@
       "type": "history",
       "primary": false,
       "citation": "Saying Farewell at Xunyang (Song of the Pipa), 16th century, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/132014",
+      "url": "https://clevelandart.org/art/1954.581",
       "note": "中国绢本手卷，水滨送别题材；非本篇叙事现场，仅取同文化圈的送别语境。"
     }
   ],
@@ -58,7 +58,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Qiaopi and Yinxin Correspondence and Remittance Documents from Overseas Chinese, UNESCO Memory of the World Register, 2013。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "现代汉语",
+  "textual_witness": "以首要来源为主要文本锚点：Qiaopi and Yinxin Correspondence and Remittance Documents from Overseas Chinese, UNESCO Memory of the World Register, 2013。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Modern Chinese"
 }

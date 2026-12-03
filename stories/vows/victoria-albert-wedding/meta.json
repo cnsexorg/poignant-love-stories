@@ -37,21 +37,21 @@
       "type": "history",
       "primary": false,
       "citation": "Wedding Cup, before 1949, lacquer, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/127090",
+      "url": "https://clevelandart.org/art/1949.420",
       "note": "婚礼杯器，用于近代宴饮器物参照。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Portrait of Constantine Phipps, 1770, watercolor on ivory in a later gold and woven hair bracelet, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/128815",
+      "url": "https://clevelandart.org/art/1951.437",
       "note": "微型肖像与发辫手镯，用于随身纪念饰物的器物参照。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "The Botanical Magazine: White Cape-Coast Lily, 1806, hand-colored engraving, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/132618",
+      "url": "https://clevelandart.org/art/1955.142",
       "note": "白色花卉版画，与婚礼白纱的意象对应。"
     }
   ],
@@ -71,7 +71,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Royal Archives, Queen Victoria's Journals, entry of 10 February 1840, Royal Collection Trust record。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "英语",
+  "textual_witness": "以首要来源为主要文本锚点：Royal Archives, Queen Victoria's Journals, entry of 10 February 1840, Royal Collection Trust record。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "English"
 }

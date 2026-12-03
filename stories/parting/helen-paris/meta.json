@@ -37,7 +37,7 @@
       "type": "oral",
       "primary": false,
       "citation": "Box Mirror with Head of Athena, Greek, Cleveland Museum of Art (147041)",
-      "url": "https://www.clevelandart.org/art/147041",
+      "url": "https://clevelandart.org/art/1972.66",
       "note": "希腊古典时期铜镜，作斯巴达宫室妆奁器物的同文化圈参照；画面不绘海伦本人。"
     }
   ],
@@ -59,7 +59,8 @@
   "published_at": "2026-12-02",
   "series": "troy",
   "series_order": 2,
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Homer, Iliad, Book III, Theoi Classical Texts Library (Murray translation)。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "古希腊语",
+  "textual_witness": "以首要来源为主要文本锚点：Homer, Iliad, Book III, Theoi Classical Texts Library (Murray translation)。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Ancient Greek"
 }

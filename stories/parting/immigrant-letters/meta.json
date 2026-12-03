@@ -38,7 +38,7 @@
       "type": "history",
       "primary": false,
       "citation": "Chest-on-Chest, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/148728",
+      "url": "https://clevelandart.org/art/1976.170",
       "note": "美洲收藏的实木高柜；非本篇叙事现场，取作行李/箱笼的同文化圈器物参照。"
     }
   ],
@@ -58,7 +58,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "原住民语言、英语、西班牙语、葡萄牙语或法语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Ellis Island arrival records and oral histories, National Park Service chronology。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "多种语言（视版本）",
+  "textual_witness": "以首要来源为主要文本锚点：Ellis Island arrival records and oral histories, National Park Service chronology。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Multiple languages, depending on the edition"
 }

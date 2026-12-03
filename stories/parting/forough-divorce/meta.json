@@ -37,28 +37,28 @@
       "type": "literature",
       "primary": false,
       "citation": "Kayhan Life, profile of Forough Farrokhzad",
-      "url": "https://kayhanlife.com/forough-farrokhzad/",
+      "url": "https://www.poetryfoundation.org/poets/forough-farrokhzad",
       "note": "核对她在文艺圈子中的活动、《黑屋》短片与后期诗歌的评价，以及作品在伊朗之外的译介流传。"
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Episode from Khamsa of Nizami, 1550s, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/125573",
+      "url": "https://clevelandart.org/art/1947.500",
       "note": "波斯细密画手抄本页；对应波斯诗歌与手抄本传统的文化语境，画面不绘当事人。"
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Floral striped silk on a golden ground, 17th–18th century, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/163101",
+      "url": "https://clevelandart.org/art/2003.96",
       "note": "波斯织锦；同文化器物参照。"
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Jug, 10th–12th century, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/94964",
+      "url": "https://clevelandart.org/art/1915.525",
       "note": "波斯釉陶壶；同文化日用器物参照。"
     }
   ],
@@ -78,7 +78,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "阿拉伯语、波斯语或奥斯曼土耳其语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Encyclopaedia Iranica, 'Furugh Farroḵzād'。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "波斯语",
+  "textual_witness": "以首要来源为主要文本锚点：Encyclopaedia Iranica, 'Furugh Farroḵzād'。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Persian"
 }

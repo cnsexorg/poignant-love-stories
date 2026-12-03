@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "Jatayu hinders Ravana's chariot trying to prevent Sita's abduction (recto), Kalighat album, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/162445",
+      "url": "https://clevelandart.org/art/2003.111.a",
       "note": "印度加尔各答 Kalighat 画派战车题材纸画，作为南亚战车与战场叙事的同文化圈视觉参照；画中为《罗摩衍那》情节，非俱卢之野战场。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "梵语、泰米尔语、孟加拉语或其他南亚语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Bhagavad Gita, chapter 2 (Arjuna's despair and Krishna's counsel), Bhagavad-Gita.org full-text verse page。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "梵语",
+  "textual_witness": "以首要来源为主要文本锚点：Bhagavad Gita, chapter 2 (Arjuna's despair and Krishna's counsel), Bhagavad-Gita.org full-text verse page。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Sanskrit"
 }

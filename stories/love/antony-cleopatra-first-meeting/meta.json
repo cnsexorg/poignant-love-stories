@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "Cleopatra, 1515–50, engraving, Cleveland Museum of Art (124945)",
-      "url": "https://www.clevelandart.org/art/124945",
+      "url": "https://clevelandart.org/art/1946.395",
       "note": "早期版画中的克利奥帕特拉形象，作为埃及王室女性服饰与珠饰氛围的视觉参照；画面并非塔尔苏斯会面现场。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 88,
   "published_at": "2026-12-02",
-  "original_language": "非洲各语言与英语、法语、葡萄牙语等殖民语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Plutarch, Life of Antony, ch. 25–27, Thayer translation, University of Chicago Penelope Web。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "古希腊语/拉丁语",
+  "textual_witness": "以首要来源为主要文本锚点：Plutarch, Life of Antony, ch. 25–27, Thayer translation, University of Chicago Penelope Web。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Ancient Greek / Latin"
 }

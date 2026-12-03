@@ -37,14 +37,14 @@
       "type": "oral",
       "primary": false,
       "citation": "Tsukudajima from Eitai Bridge, 1858, color woodblock print, Cleveland Museum of Art (156858)",
-      "url": "https://www.clevelandart.org/art/156858",
+      "url": "https://clevelandart.org/art/1992.73",
       "note": "江户时代桥与河的浮世绘，作天河渡口与桥架水面的同文化圈场景参照；画面为江户实景，不绘双星。"
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Pleasure Boats on the Sumida River beneath Shin-Ōhashi Bridge, c. 1792, woodblock print, Cleveland Museum of Art (95400)",
-      "url": "https://www.clevelandart.org/art/95400",
+      "url": "https://clevelandart.org/art/1916.1153",
       "note": "江户河畔桥影与舟船题材版画，作本篇河上夜会的场景参照。"
     }
   ],
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "日语、韩语或越南语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Manyōshū: The Nippon Gakujutsu Shinkokushi Translation of One Thousand Poems, Tanabata poems, MUA Collection record。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "日语（古典日语）",
+  "textual_witness": "以首要来源为主要文本锚点：Manyōshū: The Nippon Gakujutsu Shinkokushi Translation of One Thousand Poems, Tanabata poems, MUA Collection record。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Japanese"
 }

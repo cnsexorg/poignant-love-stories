@@ -23,14 +23,14 @@
       "type": "oral",
       "primary": true,
       "citation": "Mahabharata, Vana Parva, Nalopakhyana Section LVII (swayamvara), trans. M.N. Dutt, ibiblio",
-      "url": "https://www.ibiblio.org/sripedia/ebooks/mb/m03057.htm",
+      "url": "https://www.sacred-texts.com/hin/m03/m03057.htm",
       "note": "选婿大典上五位形貌相同者、达摩衍蒂辨认那罗并授花环，依此史诗章节；天神化身与会的情节为史诗原貌。"
     },
     {
       "type": "oral",
       "primary": true,
       "citation": "Mahabharata, Vana Parva, Nalopakhyana Section LXIV (forest lament and separation), trans. M.N. Dutt, ibiblio",
-      "url": "https://www.ibiblio.org/sripedia/ebooks/mb/m03064.htm",
+      "url": "https://www.sacred-texts.com/hin/m03/m03064.htm",
       "note": "掷骰失国、林中失散、达摩衍蒂返父国、那罗隐名为御者等经过，依此章节；手镯作为随身信物属于民间传讲层，史诗中识别那罗靠的是对答与车技，而非手镯。"
     },
     {
@@ -44,7 +44,7 @@
       "type": "history",
       "primary": false,
       "citation": "Pair of Bangles, late 1700s, Cleveland Museum of Art (147562)",
-      "url": "https://www.clevelandart.org/art/147562",
+      "url": "https://clevelandart.org/art/1973.64",
       "note": "南亚手镯器物参照；藏品为近代铜镯，形制与磨损位置可对照，不附会为史诗中那罗夫妇的原物。"
     }
   ],
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "梵语、泰米尔语、孟加拉语或其他南亚语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Mahabharata, Vana Parva, Nalopakhyana Section LVII (swayamvara), trans. M.N. Dutt, ibiblio。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "梵语",
+  "textual_witness": "以首要来源为主要文本锚点：Mahabharata, Vana Parva, Nalopakhyana Section LVII (swayamvara), trans. M.N. Dutt, ibiblio。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Sanskrit"
 }

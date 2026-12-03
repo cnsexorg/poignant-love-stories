@@ -38,7 +38,7 @@
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Two Women with Needlework in a Garden, 1800s",
-      "url": "https://www.clevelandart.org/art/151033",
+      "url": "https://clevelandart.org/art/1982.68.6",
       "note": "配图来源与 CC0 授权；仕女庭院针线场景参照，非小说人物。"
     }
   ],
@@ -58,7 +58,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：中国作家网，庐隐作者专页（《海滨故人》1925 年商务印书馆初版记录）。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "现代汉语",
+  "textual_witness": "以首要来源为主要文本锚点：中国作家网，庐隐作者专页（《海滨故人》1925 年商务印书馆初版记录）。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Modern Chinese"
 }

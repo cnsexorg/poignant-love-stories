@@ -37,14 +37,14 @@
       "type": "literature",
       "primary": false,
       "citation": "Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight, c. 1870, albumen print, Cleveland Museum of Art (167673)",
-      "url": "https://www.clevelandart.org/art/167673",
+      "url": "https://clevelandart.org/art/2009.350",
       "note": "月夜威尼斯水景照片，作本篇夜窗、火把与运河背景的同文化圈场景参照；画面不绘杰西卡一行。"
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "View of Venice, 1500, woodcut from six blocks, Cleveland Museum of Art (127250)",
-      "url": "https://www.clevelandart.org/art/127250",
+      "url": "https://clevelandart.org/art/1949.565",
       "note": "早期威尼斯城市全景木刻，作本篇街巷与码头环境参照。"
     }
   ],
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：William Shakespeare, The Merchant of Venice, Acts II–III, Project Gutenberg EBook #1515。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "英语",
+  "textual_witness": "以首要来源为主要文本锚点：William Shakespeare, The Merchant of Venice, Acts II–III, Project Gutenberg EBook #1515。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "English"
 }

@@ -44,21 +44,21 @@
       "type": "history",
       "primary": false,
       "citation": "The Artist's Studio, 19th–20th century, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/170235",
+      "url": "https://clevelandart.org/art/2012.41",
       "note": "画室场景油画；对应两位画家日常作画的工作空间。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Water Jar (Olla), probably 19th century, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/104753",
+      "url": "https://clevelandart.org/art/1923.1082",
       "note": "墨西哥粗陶水罐；同文化器物参照。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Mural Fragment with Elite Male and Maguey Cactus Leaves, 15th–16th century, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/138881",
+      "url": "https://clevelandart.org/art/1963.252",
       "note": "墨西哥壁画残片与龙舌兰纹样；对应迭戈所从事的本土壁画传统。"
     }
   ],
@@ -78,7 +78,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "原住民语言、英语、西班牙语、葡萄牙语或法语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Frida Kahlo Foundation, detailed biography (frida-kahlo.org)。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "西班牙语",
+  "textual_witness": "以首要来源为主要文本锚点：Frida Kahlo Foundation, detailed biography (frida-kahlo.org)。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Spanish"
 }

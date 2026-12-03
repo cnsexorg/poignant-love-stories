@@ -38,7 +38,7 @@
       "type": "history",
       "primary": false,
       "citation": "Music in the Jade Palace, 1736–95, multicolor woodblock print, Cleveland Museum of Art (679111)",
-      "url": "https://www.clevelandart.org/art/679111",
+      "url": "https://clevelandart.org/art/2025.83",
       "note": "清代仕女题材套色木版画，作为同时代中国女性服饰与家居氛围的视觉参照；画面并非宝黛情节现场。"
     }
   ],
@@ -58,7 +58,8 @@
   "status": "published",
   "score": 88,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：曹雪芹、高鹗《红楼梦》第三回「托内兄如海荐西宾 接外孙贾母惜孤女」，识典古籍全文库。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "汉语（文言/白话，视版本）",
+  "textual_witness": "以首要来源为主要文本锚点：曹雪芹、高鹗《红楼梦》第三回「托内兄如海荐西宾 接外孙贾母惜孤女」，识典古籍全文库。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical or vernacular Chinese, depending on the edition"
 }

@@ -30,14 +30,14 @@
       "type": "history",
       "primary": false,
       "citation": "Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight, Cleveland Museum of Art (167673)",
-      "url": "https://www.clevelandart.org/art/167673",
+      "url": "https://clevelandart.org/art/2009.350",
       "note": "十九世纪威尼斯夜景油画，作为故事开场城市环境的欧洲视觉参照；画作不临剧中场景。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "View of the Doge's Palace, Venice, Cleveland Museum of Art (152765)",
-      "url": "https://www.clevelandart.org/art/152765",
+      "url": "https://clevelandart.org/art/1985.56",
       "note": "威尼斯总督宫景观版画，作为城邦议事与权力空间的背景参照；年代晚于剧情年代。"
     },
     {
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：William Shakespeare, Othello, Project Gutenberg eBook 1531。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "英语",
+  "textual_witness": "以首要来源为主要文本锚点：William Shakespeare, Othello, Project Gutenberg eBook 1531。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "English"
 }

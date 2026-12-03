@@ -37,14 +37,14 @@
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Thalia from Tarocchi: Apollo and the Muses (106358)",
-      "url": "https://www.clevelandart.org/art/106358",
+      "url": "https://clevelandart.org/art/1924.432.16",
       "note": "文艺复兴塔罗牌版画中的阿波罗与众缪斯，作阿波罗形象的古典参照；画面与达芙妮情节无关。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Head of a Woman, marble, 300–200 BCE (97197)",
-      "url": "https://www.clevelandart.org/art/97197",
+      "url": "https://clevelandart.org/art/1916.831",
       "note": "希腊古典时期女性头像石雕，作达芙妮身份的古风工艺参照；头像并非达芙妮肖像。"
     }
   ],
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Ovid, Metamorphoses Book I, MIT Classics。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "古希腊语",
+  "textual_witness": "以首要来源为主要文本锚点：Ovid, Metamorphoses Book I, MIT Classics。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Ancient Greek"
 }

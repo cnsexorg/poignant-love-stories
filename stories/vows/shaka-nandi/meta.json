@@ -30,14 +30,14 @@
       "type": "history",
       "primary": false,
       "citation": "Mother and Child Figure, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/112818",
+      "url": "https://clevelandart.org/art/1931.426",
       "note": "非洲母子造像，作为母亲背负、抚育幼子这一动作的器物参照；造像族群与祖鲁不同，仅作母职意象。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Necklace (Amazipho), Zulu beadwork, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/168479",
+      "url": "https://clevelandart.org/art/2010.231",
       "note": "祖鲁编珠颈饰，作为文中珠串与编珠日常的器物参照；作品年代晚于故事时期，仅作工艺与材质参照。"
     },
     {
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "非洲各语言与英语、法语、葡萄牙语等殖民语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：\"Queen Nandi ka Bhebhe: the forgotten mother of the Zulu nation\", Central African Journal of Humanities, Vol. 23 No. 4 (2025)。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "祖鲁语/英语",
+  "textual_witness": "以首要来源为主要文本锚点：\"Queen Nandi ka Bhebhe: the forgotten mother of the Zulu nation\", Central African Journal of Humanities, Vol. 23 No. 4 (2025)。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Zulu / English"
 }

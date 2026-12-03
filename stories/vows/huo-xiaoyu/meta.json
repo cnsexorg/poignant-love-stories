@@ -38,14 +38,14 @@
       "type": "history",
       "primary": false,
       "citation": "Saying Farewell at Xunyang (Song of the Pipa), 1500s handscroll, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/132014",
+      "url": "https://clevelandart.org/art/1954.581",
       "note": "明代送别题材手卷，作为唐代长安歌筵与别离情境的同文化绘画参照；画作本身绘《琵琶行》，不作情节现场。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Court Lady with Tall Headdress: Tomb Figurine, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/151403",
+      "url": "https://clevelandart.org/art/1983.24",
       "note": "唐代高髻女俑，用于长安女性装束与仪态的器物参照。"
     },
     {
@@ -72,7 +72,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：蒋防《霍小玉传》，《太平广记》卷四八七。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "汉语（文言）",
+  "textual_witness": "以首要来源为主要文本锚点：蒋防《霍小玉传》，《太平广记》卷四八七。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Chinese"
 }

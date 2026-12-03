@@ -72,7 +72,7 @@
     "Cleveland Museum of Art, CC0: Gamin, Augusta Savage",
     "Cleveland Museum of Art, CC0: The Power of Music, William Sidney Mount"
   ],
-  "original_language": "English",
+  "original_language": "英语",
   "textual_witness": "1937 年 J. B. Lippincott 初版；2006 年 Harper Perennial Modern Classics 版。",
   "translation_note": "中文为本站据英文原著与批评文献所作的研究性重述；方言对白为概述，不冒充原文转写。",
   "image_note": "两图均为博物馆藏品，提供 1920—30 年代黑人艺术与 19 世纪美国音乐场景的视觉语境；不是小说人物肖像，也不把黑人生活当作‘地方色彩’。",
@@ -82,5 +82,6 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-03",
-  "image_note_en": "Both images are museum objects that provide visual context for 1920s-30s Black art and nineteenth-century American music; they are not portraits of the novel's characters, nor do they turn Black life into 'local colour.'"
+  "image_note_en": "Both images are museum objects that provide visual context for 1920s-30s Black art and nineteenth-century American music; they are not portraits of the novel's characters, nor do they turn Black life into 'local colour.'",
+  "original_language_en": "English"
 }

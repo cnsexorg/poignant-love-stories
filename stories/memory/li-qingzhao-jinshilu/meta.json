@@ -37,21 +37,21 @@
       "type": "history",
       "primary": false,
       "citation": "Zhao Mengfu Writing the Heart Sutra in Exchange for Tea, 1542–43, Cleveland Museum of Art (138688)",
-      "url": "https://www.clevelandart.org/art/138688",
+      "url": "https://clevelandart.org/art/1963.102",
       "note": "写经手卷与纸册的视觉参照；画作内容为赵孟頫换茶写经，不附会为本篇家中现场。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Carved Lacquer Scroll Box, 1736–95, Cleveland Museum of Art (144690)",
-      "url": "https://www.clevelandart.org/art/144690",
+      "url": "https://clevelandart.org/art/1969.32",
       "note": "收卷藏匣的器物参照；雕漆盒用于说明卷轴入箱、系绳、磨损的存放方式。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Calligraphy in Running Style based on Wang Bo's Essay on Tengwang Pavilion, 1811, Cleveland Museum of Art (162091)",
-      "url": "https://www.clevelandart.org/art/162091",
+      "url": "https://clevelandart.org/art/2001.42",
       "note": "行书手卷，作为书法纸卷的年代与形制参照；卷文与本篇情节无关。"
     }
   ],
@@ -71,7 +71,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：李清照《金石录后序》全文，古诗文岛。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "汉语（文言）",
+  "textual_witness": "以首要来源为主要文本锚点：李清照《金石录后序》全文，古诗文岛。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Chinese"
 }

@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "Parvati Placing a Wedding Garland on Shiva (verso), Cleveland Museum of Art (162469)",
-      "url": "https://www.clevelandart.org/art/162469",
+      "url": "https://clevelandart.org/art/2003.129",
       "note": "帕瓦蒂为湿婆戴花环的绘画，与婚礼戴花环情节直接对应；画作年代晚于传说本身。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "梵语、泰米尔语、孟加拉语或其他南亚语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Kalidasa, Kumārasambhava, Canto 1 (English commentary with Sanskrit verses, Sri Kanchi Kamakoti Peetham)。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "梵语",
+  "textual_witness": "以首要来源为主要文本锚点：Kalidasa, Kumārasambhava, Canto 1 (English commentary with Sanskrit verses, Sri Kanchi Kamakoti Peetham)。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Sanskrit"
 }

@@ -37,14 +37,14 @@
       "type": "history",
       "primary": false,
       "citation": "Fragment of Silk Taffeta with \"Rose and Nightingale\" Motif, Safavid Iran, Cleveland Museum of Art (1943.91)",
-      "url": "https://www.clevelandart.org/art/123491",
+      "url": "https://clevelandart.org/art/1943.91",
       "note": "波斯宫廷鸟纹丝织品实物，用于核对故事所处的波斯宫廷器物与装饰语境；器物不被当作维斯与拉明交往的现场。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Luster Dish with Seated Prince, 1170–1220, Kashan, Seljuq Iran, Cleveland Museum of Art (1951.289)",
-      "url": "https://www.clevelandart.org/art/128300",
+      "url": "https://clevelandart.org/art/1951.289",
       "note": "十二至十三世纪波斯彩釉陶盘，盘心绘坐地王子；作为中世纪波斯宫廷生活的器物参照，与长诗中的王廷场景互参。"
     }
   ],
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "阿拉伯语、波斯语或奥斯曼土耳其语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Fakhr al-Dīn Asʿad Gorgānī, Vīs o Rāmīn, Persian full text, Ganjur (ganjoor.net)。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "波斯语",
+  "textual_witness": "以首要来源为主要文本锚点：Fakhr al-Dīn Asʿad Gorgānī, Vīs o Rāmīn, Persian full text, Ganjur (ganjoor.net)。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Persian"
 }

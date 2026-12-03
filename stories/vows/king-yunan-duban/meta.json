@@ -38,21 +38,21 @@
       "type": "oral",
       "primary": false,
       "citation": "Portrait of Nushirwan the Just (verso) from a Shahnama of Firdausi, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/135808",
+      "url": "https://clevelandart.org/art/1959.330.b",
       "note": "波斯君王画像与王者书卷传统，用于国王在殿中议事、翻阅医书段落的图像参照。"
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Fragment with Equestrian Falconer King, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/146033",
+      "url": "https://clevelandart.org/art/1971.23",
       "note": "骑马王室残片，对应国王上马持槌、在场地奔走发汗的段落参照。"
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Ram-Head Drinking Vessel, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/139702",
+      "url": "https://clevelandart.org/art/1963.479",
       "note": "波斯地区金属饮器，用于宫中陈设与宴饮环境的器物参照。"
     }
   ],
@@ -72,7 +72,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "阿拉伯语、波斯语或奥斯曼土耳其语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：The Book of the Thousand Nights and One Night, trans. Richard Burton, 'The Tale of King Yunan and the Sage Duban'。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "阿拉伯语/波斯语",
+  "textual_witness": "以首要来源为主要文本锚点：The Book of the Thousand Nights and One Night, trans. Richard Burton, 'The Tale of King Yunan and the Sage Duban'。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Arabic / Persian"
 }

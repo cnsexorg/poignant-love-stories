@@ -38,21 +38,21 @@
       "type": "history",
       "primary": false,
       "citation": "Pair of Covered Tureens on Stand (Paire de pots-à-oille), Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/130499",
+      "url": "https://clevelandart.org/art/1953.25",
       "note": "法国十八世纪餐用器皿，用于外省家庭餐桌与日常器物参照。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Washerwomen, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/133026",
+      "url": "https://clevelandart.org/art/1955.451",
       "note": "欧洲乡村劳作女性场景，作为诺曼底乡镇生活的同文化图像参照。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Glass Cooler (Seau à verre ordinaire), Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/146740",
+      "url": "https://clevelandart.org/art/1972.180",
       "note": "法国玻璃酒具，用于宴席与居家陈设段落的器物参照。"
     }
   ],
@@ -72,7 +72,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Gustave Flaubert, Madame Bovary, translated by Eleanor Marx-Aveling, Project Gutenberg。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "法语",
+  "textual_witness": "以首要来源为主要文本锚点：Gustave Flaubert, Madame Bovary, translated by Eleanor Marx-Aveling, Project Gutenberg。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "French"
 }

@@ -39,14 +39,14 @@
       "type": "history",
       "primary": false,
       "citation": "Portrait of a Man at Nanking Tombs / Stone Warriors, The Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/712133",
+      "url": "https://clevelandart.org/art/2026.69.a",
       "note": "南朝陵墓石刻武士形象，用作宋国坟冢段落的图像背景。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Tomb Guardians, The Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/161426",
+      "url": "https://clevelandart.org/art/2000.118",
       "note": "镇墓俑群，呼应两座相望之冢的墓葬语境。"
     }
   ],
@@ -66,7 +66,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：干宝《搜神记》卷十一《韩凭妻》，《太平御览》卷五五九引文。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "汉语（文言）",
+  "textual_witness": "以首要来源为主要文本锚点：干宝《搜神记》卷十一《韩凭妻》，《太平御览》卷五五九引文。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Chinese"
 }

@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "Kay Kaus Luhrasp on his Throne, Shahnama folio, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/137309",
+      "url": "https://clevelandart.org/art/1962.24",
       "note": "波斯王座题材细密画，作为宫廷父子、王座与仪仗日常的器物参照；画面人物为《王书》另一故事，不绘库斯洛一家。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "阿拉伯语、波斯语或奥斯曼土耳其语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Nizami Ganjavi, Khosrow and Shirin, tr. Dick Davis, Penguin Classics (Penguin Random House record)。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "波斯语",
+  "textual_witness": "以首要来源为主要文本锚点：Nizami Ganjavi, Khosrow and Shirin, tr. Dick Davis, Penguin Classics (Penguin Random House record)。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Persian"
 }

@@ -30,14 +30,14 @@
       "type": "history",
       "primary": false,
       "citation": "Bahram Gur at the House of a Merchant, from a Shahnama, Cleveland Museum of Art (123433)",
-      "url": "https://www.clevelandart.org/art/123433",
+      "url": "https://clevelandart.org/art/1943.658.a",
       "note": "波斯叙事诗手抄本中的商人家宅场景，作为半岛商旅与家宅情境的参照；画中人物不对应当事人。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Qur'an Manuscript Folio (recto); Fragment of Qur'an Manuscript (verso), Cleveland Museum of Art (114269)",
-      "url": "https://www.clevelandart.org/art/114269",
+      "url": "https://clevelandart.org/art/1933.494.b",
       "note": "早期古兰经抄本残页，作为经籍传承的视觉参照；纸页不属赫蒂彻本人。"
     },
     {
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "阿拉伯语、波斯语或奥斯曼土耳其语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Encyclopaedia Britannica, “Khadijah”。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "阿拉伯语",
+  "textual_witness": "以首要来源为主要文本锚点：Encyclopaedia Britannica, “Khadijah”。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Arabic"
 }

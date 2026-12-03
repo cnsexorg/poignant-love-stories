@@ -1,4 +1,4 @@
-# Beneath the Atlantic
+# The Middle Passage
 
 The harbor wind carried salt and the smell of brine as the boy was brought to the stone quay to wait for the ship. A three-masted vessel lay on the water, her hull riding deep, masts rising above the embankment. He wore only the short tunic he had left home in, no belt at the waist, straw sandals on his feet. The people lined up along the quay came from places inland; none could speak to another. What could be heard was coughing, footsteps, and the creak of ropes being tightened. By his own later account in his narrative, he was still a child when he was taken with his sister, and the two were separated during the handover from one party to the next.
 

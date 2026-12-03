@@ -72,7 +72,7 @@
     "Cleveland Museum of Art, CC0: Horse, Tang dynasty",
     "Cleveland Museum of Art, CC0: Green Tara, Central Tibet"
   ],
-  "original_language": "Mongolian (1716 Beijing print); Tibetan and Mongolian oral traditions",
+  "original_language": "蒙古语/藏语",
   "textual_witness": "藏语口传传统；1716 年北京蒙古文刻本；2017 年 ANU Press 英译第一章。",
   "translation_note": "中文为本站据英译与注释所作的编辑性重述，不是蒙古文诗歌的逐行翻译；人名按英译转写。",
   "image_note": "两图均为博物馆藏品，提供马匹与藏传佛教的物质文化语境，不是《格斯尔》的叙事现场或历史插图。",
@@ -82,5 +82,6 @@
   "status": "published",
   "score": 88,
   "published_at": "2026-12-03",
-  "image_note_en": "Both images are museum objects that provide material context for horses and Tibetan Buddhist material culture; they are not scenes from Geser or historical illustrations."
+  "image_note_en": "Both images are museum objects that provide material context for horses and Tibetan Buddhist material culture; they are not scenes from Geser or historical illustrations.",
+  "original_language_en": "Mongolian / Tibetan"
 }

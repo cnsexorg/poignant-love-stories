@@ -37,21 +37,21 @@
       "type": "history",
       "primary": false,
       "citation": "Box Mirror with Head of Athena (disk), 330–270 BCE, bronze partially gilt, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/147043",
+      "url": "https://clevelandart.org/art/1972.66.b",
       "note": "希腊古典时代铜镜，用于斯巴达女性妆奁的器物参照。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Box Mirror with Head of Athena (lid), 330–270 BCE, bronze partially gilt, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/147042",
+      "url": "https://clevelandart.org/art/1972.66.a",
       "note": "同一铜镜的盖面，与前件配成一组。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Dancing Eros, 300–200 BCE, terracotta, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/94593",
+      "url": "https://clevelandart.org/art/1915.1",
       "note": "希腊化时期赤陶小爱神，用于同文化圈婚礼宴乐的图像参照。"
     }
   ],
@@ -73,7 +73,8 @@
   "published_at": "2026-12-02",
   "series": "troy",
   "series_order": 1,
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Apollodorus, The Library, Book 3, tr. Sir James George Frazer, Theoi Classical Texts Library。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "古希腊语",
+  "textual_witness": "以首要来源为主要文本锚点：Apollodorus, The Library, Book 3, tr. Sir James George Frazer, Theoi Classical Texts Library。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Ancient Greek"
 }

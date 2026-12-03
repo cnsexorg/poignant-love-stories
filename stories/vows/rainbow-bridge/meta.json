@@ -39,14 +39,14 @@
       "type": "history",
       "primary": false,
       "citation": "View of Schroon Mountain After a Storm, The Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/93014",
+      "url": "https://clevelandart.org/art/1917.1335",
       "note": "雨后山岳风景，对应草原雷阵雨与虹光初现的环境。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Water Jar (Olla) with Rainbird, The Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/117338",
+      "url": "https://clevelandart.org/art/1937.898",
       "note": "北美西南原住民雨鸟陶罐，用作雨虹与部族生活语境的图像参照。"
     }
   ],
@@ -66,7 +66,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "原住民语言、英语、西班牙语、葡萄牙语或法语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Cheyenne afterlife tradition, spirit journey along the Milky Way to the ancestors' camp, World History Encyclopedia。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "原住民语言/英语",
+  "textual_witness": "以首要来源为主要文本锚点：Cheyenne afterlife tradition, spirit journey along the Milky Way to the ancestors' camp, World History Encyclopedia。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Indigenous languages / English"
 }

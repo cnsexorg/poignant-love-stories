@@ -57,7 +57,7 @@
     "Cleveland Museum of Art, CC0: Royal Female Figure, Cambodia, late 1000s",
     "Cleveland Museum of Art, CC0: Lintel with Garuda, Cambodia, 875–925"
   ],
-  "original_language": "Khmer",
+  "original_language": "高棉语",
   "textual_witness": "19 世纪口传/诗歌传统；1915 年 Preah Botumthera Som 写定本；1880 年代 Étienne Aymonier 法译；2005 年 George Chigas 英译与研究。",
   "translation_note": "中文为本站根据英译与研究文献所作的编辑性重述，不是高棉语诗歌的逐行翻译；人名与地名按英文转写。",
   "image_note": "配图为柬埔寨吴哥时期青铜女性像与砂岩门楣，提供宗教与物质文化语境，不是 Tum Teav 的现场图像。",
@@ -67,5 +67,6 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-03",
-  "image_note_en": "The images are an Angkorian bronze female figure and a sandstone lintel from Cambodia, providing religious and material context; they are not photographs of Tum Teav's scenes."
+  "image_note_en": "The images are an Angkorian bronze female figure and a sandstone lintel from Cambodia, providing religious and material context; they are not photographs of Tum Teav's scenes.",
+  "original_language_en": "Khmer"
 }

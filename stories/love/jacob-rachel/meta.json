@@ -30,14 +30,14 @@
       "type": "history",
       "primary": false,
       "citation": "Fragment with tripartite band, Cleveland Museum of Art (127915)",
-      "url": "https://www.clevelandart.org/art/127915",
+      "url": "https://clevelandart.org/art/1950.551",
       "note": "古代近东织锦残片，作为西亚器用与服饰织物的同文化参照；年代与故事年代不对应。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Qur'an Manuscript Folio (recto); Fragment of Qur'an Manuscript (verso), Cleveland Museum of Art (114269)",
-      "url": "https://www.clevelandart.org/art/114269",
+      "url": "https://clevelandart.org/art/1933.494.b",
       "note": "亚伯拉罕传统抄本残页，作为近东经文抄写传统的文化背景参照；与本篇故事无直接图像对应。"
     },
     {
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "阿拉伯语、波斯语或奥斯曼土耳其语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Genesis 29: Jacob's flight to Haran, the well at Rachel's flock, seven years' service, Laban's substitution of Leah, the second seven years, Biblehub mirror of the King James text。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "希伯来语",
+  "textual_witness": "以首要来源为主要文本锚点：Genesis 29: Jacob's flight to Haran, the well at Rachel's flock, seven years' service, Laban's substitution of Leah, the second seven years, Biblehub mirror of the King James text。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Hebrew"
 }

@@ -38,21 +38,21 @@
       "type": "history",
       "primary": false,
       "citation": "The Toilet, from The Rape of the Lock by Alexander Pope, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/130369",
+      "url": "https://clevelandart.org/art/1953.136",
       "note": "欧洲贵族女性梳妆场景的版画，用于社交圈段落的器物与服饰参照。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Prisoner of War Writing a Letter, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/107063",
+      "url": "https://clevelandart.org/art/1925.1059",
       "note": "写信人伏案书写的欧洲图像，用于短信在两人之间传递的段落。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Woman in a Striped Dress, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/123915",
+      "url": "https://clevelandart.org/art/1944.431",
       "note": "十九世纪欧洲女性服饰肖像，作为安娜日常装束的同文化参照。"
     }
   ],
@@ -72,7 +72,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Leo Tolstoy, Anna Karenina, translated by Constance Garnett, Project Gutenberg。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "俄语",
+  "textual_witness": "以首要来源为主要文本锚点：Leo Tolstoy, Anna Karenina, translated by Constance Garnett, Project Gutenberg。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Russian"
 }

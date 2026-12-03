@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "Our Hill from Dumstown, Ohio, 1873, etching, Cleveland Museum of Art (103972)",
-      "url": "https://www.clevelandart.org/art/103972",
+      "url": "https://clevelandart.org/art/1922.158",
       "note": "配图为十九世纪北美乡野坡地题材版画，作山地墓地语境参照；非克罗塞特墓地实景。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "原住民语言、英语、西班牙语、葡萄牙语或法语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Duxbury Historical Society, Vermont: Crossett Hill Cemetery survey record, Duxbury, Washington County, Vermont, June 1, 2004。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "英语",
+  "textual_witness": "以首要来源为主要文本锚点：Duxbury Historical Society, Vermont: Crossett Hill Cemetery survey record, Duxbury, Washington County, Vermont, June 1, 2004。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "English"
 }

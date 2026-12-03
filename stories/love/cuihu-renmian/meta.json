@@ -37,14 +37,14 @@
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Cleansing Medicinal Herbs in the Stream on a Spring Day (161705)",
-      "url": "https://www.clevelandart.org/art/161705",
+      "url": "https://clevelandart.org/art/2000.69",
       "note": "春日水畔中国山水手卷，作清明城郊场景的视觉参照；画中人物并非崔护故事。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Ten Bamboo Studio Handbook: Plum Blossoms (151987)",
-      "url": "https://www.clevelandart.org/art/151987",
+      "url": "https://clevelandart.org/art/1984.45.2.14",
       "note": "木刻花卉谱页，与门畔花枝母题互参；题材为梅，不替作桃实考证。"
     }
   ],
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：孟棨《本事诗·情感第一》博陵崔护条。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "汉语（文言）",
+  "textual_witness": "以首要来源为主要文本锚点：孟棨《本事诗·情感第一》博陵崔护条。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Chinese"
 }

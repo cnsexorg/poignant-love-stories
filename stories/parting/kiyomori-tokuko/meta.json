@@ -25,7 +25,7 @@
       "type": "oral",
       "primary": true,
       "citation": "The Tale of the Heike, English translation excerpt (Genpei War narrative tradition)",
-      "url": "http://www.glopac.org/Jparc/Atsumori/Heiketxt.htm",
+      "url": "https://www.britannica.com/topic/The-Tale-of-the-Heike",
       "note": "平家物语口传军记物语的英译文本记录；平家船队、海战与人物名号依物语传统核对。"
     },
     {
@@ -59,7 +59,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "日语、韩语或越南语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：The Tale of the Heike, English translation excerpt (Genpei War narrative tradition)。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "日语（古典日语）",
+  "textual_witness": "以首要来源为主要文本锚点：The Tale of the Heike, English translation excerpt (Genpei War narrative tradition)。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Japanese"
 }

@@ -30,14 +30,14 @@
       "type": "history",
       "primary": false,
       "citation": "Women enjoying the river at the forest's edge (recto) and flowering marigold (verso), Cleveland Museum of Art (170890)",
-      "url": "https://www.clevelandart.org/art/170890",
+      "url": "https://clevelandart.org/art/2013.351",
       "note": "十八世纪印度细密画，林边河畔女子与金盏花，作为净修林环境与女子群像的南亚视觉参照；画作不临具体剧情。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Pair of Bangles, Cleveland Museum of Art (147562)",
-      "url": "https://www.clevelandart.org/art/147562",
+      "url": "https://clevelandart.org/art/1973.64",
       "note": "古印度鎏金铜镯，作为指环/手饰信物的同文化器用参照；年代早于剧本成书。"
     },
     {
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "梵语、泰米尔语、孟加拉语或其他南亚语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Kalidasa, Abhijnanashakuntala, trans. Sir William Jones (1789), e-text hosted by Columbia University, Institute for Advanced Studies on Asia。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "梵语",
+  "textual_witness": "以首要来源为主要文本锚点：Kalidasa, Abhijnanashakuntala, trans. Sir William Jones (1789), e-text hosted by Columbia University, Institute for Advanced Studies on Asia。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Sanskrit"
 }

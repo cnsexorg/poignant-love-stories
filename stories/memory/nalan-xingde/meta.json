@@ -37,14 +37,14 @@
       "type": "history",
       "primary": false,
       "citation": "Wine Cup, Cleveland Museum of Art (135021)",
-      "url": "https://www.clevelandart.org/art/135021",
+      "url": "https://clevelandart.org/art/1957.71",
       "note": "中国古代酒器，作为词中茶酒小杯的同文化圈器物参照；藏品本身不属纳兰时代。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Drinking in the Moonlight, Cleveland Museum of Art (160128)",
-      "url": "https://www.clevelandart.org/art/160128",
+      "url": "https://clevelandart.org/art/1997.89",
       "note": "东亚月下饮酒题材绘画，作为秋日残阳独坐一段的视觉参照。"
     }
   ],
@@ -62,7 +62,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：纳兰性德《浣溪沙·谁念西风独自凉》，汉典诗词录文及注释。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "汉语（文言/白话，视版本）",
+  "textual_witness": "以首要来源为主要文本锚点：纳兰性德《浣溪沙·谁念西风独自凉》，汉典诗词录文及注释。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical or vernacular Chinese, depending on the edition"
 }

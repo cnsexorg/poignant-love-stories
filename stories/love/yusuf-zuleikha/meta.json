@@ -44,7 +44,7 @@
       "type": "history",
       "primary": false,
       "citation": "Folio: Khamsa of Nizami (verso) and Haft Awrang of Jami (recto), 1540–70, Shiraz, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/125573",
+      "url": "https://clevelandart.org/art/1947.500",
       "note": "十六世纪波斯双页抄本，背面绘胡斯陆与席琳一段，正面为贾米《七宝座》波斯诗行；作为波斯爱情诗抄本与细密画传统的器物参照。"
     }
   ],
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "阿拉伯语、波斯语或奥斯曼土耳其语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Qur'an 12, Surah Yusuf, verses 21–35, 50–57, quran.com。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "阿拉伯语/波斯语",
+  "textual_witness": "以首要来源为主要文本锚点：Qur'an 12, Surah Yusuf, verses 21–35, 50–57, quran.com。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Arabic / Persian"
 }

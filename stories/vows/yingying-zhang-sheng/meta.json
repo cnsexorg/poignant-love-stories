@@ -38,21 +38,21 @@
       "type": "history",
       "primary": false,
       "citation": "View of the Gardens and Buddhist Temple of Pekin, 1860 albumen print, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/711643",
+      "url": "https://clevelandart.org/art/2026.58",
       "note": "寺院园林景致照片，作为普救寺庭院与廊庑环境的同文化参照。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Story of the Western Chamber – The Delivery of the Love Letter, 1736–95 polychrome woodblock print, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/679094",
+      "url": "https://clevelandart.org/art/2025.66",
       "note": "《西厢记》传书版画，对应诗笺与丫鬟传话的段落；题材为后世改编，不作唐代现场。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Album of Landscape Paintings Illustrating Old Poems: Two Women with Needlework in a Garden, 1745 album leaf, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/151033",
+      "url": "https://clevelandart.org/art/1982.68.6",
       "note": "园中女红场景册页，作为莺莺与红娘日常起居的同文化图像参照。"
     }
   ],
@@ -72,7 +72,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：元稹《莺莺传》，《太平广记》卷四八八。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "汉语（文言）",
+  "textual_witness": "以首要来源为主要文本锚点：元稹《莺莺传》，《太平广记》卷四八八。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Chinese"
 }

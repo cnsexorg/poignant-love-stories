@@ -39,14 +39,14 @@
       "type": "history",
       "primary": false,
       "citation": "Clouds Visiting a Mountain Retreat, 1633, The Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/145987",
+      "url": "https://clevelandart.org/art/1971.19",
       "note": "明代山水立轴，用作归隐湖山段落的图像背景。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Boats at Anchor on West Lake at the City Gate, The Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/149415",
+      "url": "https://clevelandart.org/art/1978.68",
       "note": "江南水网与泊舟场景，对应五湖泛舟一段。"
     }
   ],
@@ -66,7 +66,8 @@
   "status": "published",
   "score": 88,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：司马迁《史记》卷四十一《越王勾践世家》。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "汉语（文言）",
+  "textual_witness": "以首要来源为主要文本锚点：司马迁《史记》卷四十一《越王勾践世家》。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Chinese"
 }

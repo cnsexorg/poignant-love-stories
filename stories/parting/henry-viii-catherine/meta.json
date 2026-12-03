@@ -44,21 +44,21 @@
       "type": "history",
       "primary": false,
       "citation": "Portrait of Philip II, King of Spain, mid-1550s, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/170436",
+      "url": "https://clevelandart.org/art/2012.53",
       "note": "十六世纪欧洲王室人物肖像（黄水晶金珐琅挂坠）；作为王权与宫廷语境的器物图像参照，画面不绘亨利八世。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Pope Pius VI Descending the Throne to Take Leave of the Doge in the Hall of Saints Giovanni e Paolo, 1782, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/126770",
+      "url": "https://clevelandart.org/art/1949.187",
       "note": "教会与世俗政权厅堂仪式场景；对应故事中教会法庭与王国文书往来的语境。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Marriage Beaker, late 1400s, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/133336",
+      "url": "https://clevelandart.org/art/1955.70",
       "note": "晚期中世纪欧洲珐琅玻璃婚用杯；作为婚姻信物与仪节器物的参照。"
     }
   ],
@@ -78,7 +78,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Letters and Papers, Foreign and Domestic, of the Reign of Henry VIII, Vol. 6, Preface, British History Online。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "英语",
+  "textual_witness": "以首要来源为主要文本锚点：Letters and Papers, Foreign and Domestic, of the Reign of Henry VIII, Vol. 6, Preface, British History Online。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "English"
 }

@@ -38,21 +38,21 @@
       "type": "history",
       "primary": false,
       "citation": "Scenes from the Tale of Genji, six-panel folding screen, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/683744",
+      "url": "https://clevelandart.org/art/2024.160",
       "note": "《源氏物语》场景屏风画，平安京屋舍与人物群像，作为物语卷章的同文化视觉参照。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Album of Illustrations for the Tale of Genji, 1600s, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/136664",
+      "url": "https://clevelandart.org/art/1961.202",
       "note": "源氏物语绘卷册页，室内女房与屏风场景，用于平安贵族内室氛围参照；不绘夕颜本人。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Letter Box, 1700s, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/146718",
+      "url": "https://clevelandart.org/art/1972.165",
       "note": "黑漆描金书信匣，对应物语中扇面赠诗、书札往来的器物传统；日本近代工艺，不作年代同期物证。"
     }
   ],
@@ -74,7 +74,8 @@
   "published_at": "2026-12-02",
   "series": "genji",
   "series_order": 3,
-  "original_language": "日语、韩语或越南语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Murasaki Shikibu, The Tale of Genji, 'Yugao' chapter, summary and embedded funeral waka (Helen McCullough translation), Willamette University。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "日语（古典日语）",
+  "textual_witness": "以首要来源为主要文本锚点：Murasaki Shikibu, The Tale of Genji, 'Yugao' chapter, summary and embedded funeral waka (Helen McCullough translation), Willamette University。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Japanese"
 }

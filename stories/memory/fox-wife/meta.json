@@ -30,14 +30,14 @@
       "type": "oral",
       "primary": false,
       "citation": "국가유산진흥원 「구미호」 민속자료 항목",
-      "url": "https://www.kh.or.kr/board/view.do?grpCat=00002&cat=0000202&no=20243278",
+      "url": "https://www.kh.or.kr/brd/board/741/L/menu/740?bbIdx=112290&brdType=R",
       "note": "官方民俗机构条目记狐形女子与村落异文分布；用于核对九尾、化形等通行母题，不取未载的人名地名。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Kuzunoha Dancer, Cleveland Museum of Art (103281)",
-      "url": "https://www.clevelandart.org/art/103281",
+      "url": "https://clevelandart.org/art/1921.350",
       "note": "日本江户舞乐图中狐女舞姿，作为东亚狐妻题材的同圈绘画参照；画作不充当朝鲜山村现场。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "日语、韩语或越南语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：아카데미한국정신문화연구원 디지털 한글 박물관 위키백과 「구미호」。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "韩语（朝鲜王朝时期文本，汉字/谚文并用）",
+  "textual_witness": "以首要来源为主要文本锚点：아카데미한국정신문화연구원 디지털 한글 박물관 위키백과 「구미호」。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Korean (Joseon-period texts, mixed hanja and hangul)"
 }

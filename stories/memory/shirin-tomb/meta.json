@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "Fragment of Tomb Cover, before 1955, silk double-face compound twill, Cleveland Museum of Art (133122)",
-      "url": "https://www.clevelandart.org/art/133122",
+      "url": "https://clevelandart.org/art/1955.52",
       "note": "配图为波斯葬具盖织物残片，作墓葬题材语境参照；非希琳墓原物。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "阿拉伯语、波斯语或奥斯曼土耳其语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Nizami Ganjavi, Khusrau and Shirin (Khusrow va Shirin), ending episode: Shirin at Khusrau's tomb, translated prose excerpt, Zoroastrian Centre archive。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "波斯语",
+  "textual_witness": "以首要来源为主要文本锚点：Nizami Ganjavi, Khusrau and Shirin (Khusrow va Shirin), ending episode: Shirin at Khusrau's tomb, translated prose excerpt, Zoroastrian Centre archive。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Persian"
 }

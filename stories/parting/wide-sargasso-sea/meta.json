@@ -72,7 +72,7 @@
     "Cleveland Museum of Art, CC0: Untitled (West Indian Women Being Measured)",
     "Cleveland Museum of Art, CC0: Portrait of Sandford Peacocke"
   ],
-  "original_language": "English",
+  "original_language": "英语",
   "textual_witness": "1966 年 André Deutsch 初版；2000 年 Penguin Classics Angela Smith 编本。",
   "translation_note": "中文为本站据英文原著与批评文献所作的研究性重述；引号内为概念转述，不冒充原文引语。",
   "image_note": "第一张是 1860 年代殖民人类学测量照片，本文把它作为需要被批判观看的殖民档案，而不是插图或‘异域风情’；第二张是 1801 年英国男子肖像，仅作视觉类型参照。",
@@ -82,5 +82,6 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-03",
-  "image_note_en": "The first is a colonial anthropological measuring photograph from the 1860s, used here as a colonial archive that must be looked at critically, not as an illustration or 'exotic colour'; the second is an 1801 British portrait of a man, used only as a visual type."
+  "image_note_en": "The first is a colonial anthropological measuring photograph from the 1860s, used here as a colonial archive that must be looked at critically, not as an illustration or 'exotic colour'; the second is an 1801 British portrait of a man, used only as a visual type.",
+  "original_language_en": "English"
 }

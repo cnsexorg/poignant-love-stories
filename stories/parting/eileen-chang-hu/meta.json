@@ -44,21 +44,21 @@
       "type": "history",
       "primary": false,
       "citation": "Story of the Western Chamber — The Delivery of the Love Letter, 1700–1800, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/679094",
+      "url": "https://clevelandart.org/art/2025.66",
       "note": "戏曲版画，传书场景；对应故事中婚书与分手信的书信线索。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Zhao Mengfu Writing the Heart Sutra in Exchange for Tea, 1300s, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/138688",
+      "url": "https://clevelandart.org/art/1963.102",
       "note": "书法写经长卷；对应两人都以文字为业、稿纸往来的文化语境。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "River Landscape, 1644–1911, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/152832",
+      "url": "https://clevelandart.org/art/1985.71.8",
       "note": "清代山水立轴；同文化器物图像参照，画面不绘当事人。"
     }
   ],
@@ -78,7 +78,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：《环球人物》：张爱玲与胡兰成，人民日报海外版。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "现代汉语",
+  "textual_witness": "以首要来源为主要文本锚点：《环球人物》：张爱玲与胡兰成，人民日报海外版。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Modern Chinese"
 }

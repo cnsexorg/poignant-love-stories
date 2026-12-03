@@ -51,7 +51,7 @@
       "type": "history",
       "primary": false,
       "citation": "Finger Ring with Figure of Nike, 300s BCE, Cleveland Museum of Art (152815)",
-      "url": "https://www.clevelandart.org/art/152815",
+      "url": "https://clevelandart.org/art/1985.66",
       "note": "金戒指首饰形制参照；藏品年代与题材早于本篇，不附会为发饰原物。"
     }
   ],
@@ -71,7 +71,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：CMSMC, \"The Performativity of Mourning Jewellery\" (scholarly paper on Victorian hairwork)。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "英语",
+  "textual_witness": "以首要来源为主要文本锚点：CMSMC, \"The Performativity of Mourning Jewellery\" (scholarly paper on Victorian hairwork)。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "English"
 }

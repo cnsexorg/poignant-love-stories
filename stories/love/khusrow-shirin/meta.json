@@ -37,14 +37,14 @@
       "type": "history",
       "primary": false,
       "citation": "An Episode from the Story of the Sasanian King Khusrau and His Beloved Shirin, from a Khamsa of Nizami, Cleveland Museum of Art (125575)",
-      "url": "https://www.clevelandart.org/art/125575",
+      "url": "https://clevelandart.org/art/1947.500.b",
       "note": "波斯《五诗集》抄本插图页，作为宫廷宴聚与人物形象的同文化图像参照。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Velvet Fragment: Khusrau Sees Shirin Bathing, Cleveland Museum of Art (124013)",
-      "url": "https://www.clevelandart.org/art/124013",
+      "url": "https://clevelandart.org/art/1944.499",
       "note": "丝绒织片织入泉边相会母题，作为场景母题的织物参照；年代晚于史诗成书。"
     },
     {
@@ -71,7 +71,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "阿拉伯语、波斯语或奥斯曼土耳其语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Nizami Ganjavi, Khosrow and Shirin, trans. Dick Davis, Penguin Classics (Penguin Random House edition record)。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "波斯语",
+  "textual_witness": "以首要来源为主要文本锚点：Nizami Ganjavi, Khosrow and Shirin, trans. Dick Davis, Penguin Classics (Penguin Random House edition record)。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Persian"
 }

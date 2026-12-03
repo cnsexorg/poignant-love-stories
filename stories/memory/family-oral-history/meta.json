@@ -38,7 +38,7 @@
       "type": "history",
       "primary": false,
       "citation": "Portrait of William Leete Stone, Cleveland Museum of Art (136610)",
-      "url": "https://www.clevelandart.org/art/136610",
+      "url": "https://clevelandart.org/art/1961.171",
       "note": "十九世纪美洲男性肖像同文化圈图像参照；不对应 Whitley 本人。"
     }
   ],
@@ -58,7 +58,8 @@
   "status": "published",
   "score": 85,
   "published_at": "2026-12-02",
-  "original_language": "原住民语言、英语、西班牙语、葡萄牙语或法语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Slave Narratives: A Folk History of Slavery in the United States from Interviews with Former Slaves, Vol. XI, North Carolina Narratives, Part 2 (FWP, 1936–1938), Project Gutenberg eBook No. 31219。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "英语",
+  "textual_witness": "以首要来源为主要文本锚点：Slave Narratives: A Folk History of Slavery in the United States from Interviews with Former Slaves, Vol. XI, North Carolina Narratives, Part 2 (FWP, 1936–1938), Project Gutenberg eBook No. 31219。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "English"
 }

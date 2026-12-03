@@ -37,14 +37,14 @@
       "type": "history",
       "primary": false,
       "citation": "Spring Rain: Thatched Hut in the Style of Ni Zan, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/165736",
+      "url": "https://clevelandart.org/art/2008.108",
       "note": "中国草堂雨景水墨，作同文化圈图像参照；画中屋宇与本篇草堂无直接对应。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cottages in the Misty Grove in Autumn, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/139830",
+      "url": "https://clevelandart.org/art/1963.588",
       "note": "溪林茅舍山水册页，村居溪树气氛参照。"
     }
   ],
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：杜甫《茅屋为秋风所破歌》，古诗文网录文。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "汉语（文言）",
+  "textual_witness": "以首要来源为主要文本锚点：杜甫《茅屋为秋风所破歌》，古诗文网录文。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Chinese"
 }

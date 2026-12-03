@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "A Vignette of Life on the Frontier, c. 1717–22, Cleveland Museum of Art",
-      "url": "https://clevelandart.org/art/149590",
+      "url": "https://clevelandart.org/art/1979.18",
       "note": "清代折扇上的边地生活小景，用于出塞段落的北方地貌与行旅氛围；不充当人物肖像依据。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：《汉书》卷九十四下·匈奴传第六十四下。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "汉语（文言）",
+  "textual_witness": "以首要来源为主要文本锚点：《汉书》卷九十四下·匈奴传第六十四下。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Chinese"
 }

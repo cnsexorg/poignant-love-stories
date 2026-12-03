@@ -37,7 +37,7 @@
       "type": "oral",
       "primary": false,
       "citation": "Head of a Hobbyhorse (korèdugaso), late 1800s–early 1900s, wood and iron, Cleveland Museum of Art (115160)",
-      "url": "https://www.clevelandart.org/art/115160",
+      "url": "https://clevelandart.org/art/1935.307",
       "note": "西非木雕马首，作本篇坐骑与骑乘母题的同文化圈器物参照；雕刻不绘耶嫩加本人。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "非洲各语言与英语、法语、葡萄牙语等殖民语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Mossi oral tradition: legend of Princess Yennenga, DBpedia legend record。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "莫西语/法语",
+  "textual_witness": "以首要来源为主要文本锚点：Mossi oral tradition: legend of Princess Yennenga, DBpedia legend record。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Mossi / French"
 }

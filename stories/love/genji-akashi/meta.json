@@ -37,14 +37,14 @@
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Moon-Viewing Promontory (152499)",
-      "url": "https://www.clevelandart.org/art/152499",
+      "url": "https://clevelandart.org/art/1985.320",
       "note": "海岸岬角望月的浮世绘，作海上月夜场景参照；画面与源氏故事无涉。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Album of Illustrations for the Tale of Genji (136664)",
-      "url": "https://www.clevelandart.org/art/136664",
+      "url": "https://clevelandart.org/art/1961.202",
       "note": "《源氏物语》绘卷册页，作日本中世物语视觉语境参照；具体画页不指明对应明石情节。"
     }
   ],
@@ -66,7 +66,8 @@
   "published_at": "2026-12-02",
   "series": "genji",
   "series_order": 6,
-  "original_language": "日语、韩语或越南语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：紫式部《源氏物语》明石卷，日本文本典藏（JTI）。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "日语（古典日语）",
+  "textual_witness": "以首要来源为主要文本锚点：紫式部《源氏物语》明石卷，日本文本典藏（JTI）。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Japanese"
 }

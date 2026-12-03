@@ -38,7 +38,7 @@
       "type": "history",
       "primary": false,
       "citation": "Marriage of Pradyumna and Rukmavati, page from a Bhagavata Purana, Cleveland Museum of Art (148767)",
-      "url": "https://www.clevelandart.org/art/148767",
+      "url": "https://clevelandart.org/art/1976.26",
       "note": "印度宫廷婚礼细密画，作为王廷联姻与花环选婿场面的视觉参照；画面并非俱卢人物。"
     }
   ],
@@ -60,7 +60,8 @@
   "published_at": "2026-12-02",
   "series": "mahabharata",
   "series_order": 1,
-  "original_language": "梵语、泰米尔语、孟加拉语或其他南亚语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：The Mahabharata, Adi Parva, Section CXII (Kunti's childhood, Durvasa's mantra, Karna's birth and the basket), Ganguli translation, ibiblio。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "梵语",
+  "textual_witness": "以首要来源为主要文本锚点：The Mahabharata, Adi Parva, Section CXII (Kunti's childhood, Durvasa's mantra, Karna's birth and the basket), Ganguli translation, ibiblio。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Sanskrit"
 }

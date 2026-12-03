@@ -37,14 +37,14 @@
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Luster Wall Tile with a Couple (94963)",
-      "url": "https://www.clevelandart.org/art/94963",
+      "url": "https://clevelandart.org/art/1915.524",
       "note": "波斯釉面砖上的成对人物，作近东情侣题材视觉参照；年代与地域均晚于故事背景。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Cleveland Museum of Art, Fragment with Inscription (137341)",
-      "url": "https://www.clevelandart.org/art/137341",
+      "url": "https://clevelandart.org/art/1962.264",
       "note": "带阿拉伯铭文的织物残片，与诗行口传母题互参；铭文内容不与故事挂钩。"
     }
   ],
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "阿拉伯语、波斯语或奥斯曼土耳其语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Qays and Lubna: fragments from Kitab al-Aghani, edited and analyzed in CEJSH journal record。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "阿拉伯语",
+  "textual_witness": "以首要来源为主要文本锚点：Qays and Lubna: fragments from Kitab al-Aghani, edited and analyzed in CEJSH journal record。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Arabic"
 }

@@ -57,7 +57,7 @@
     "Cleveland Museum of Art, CC0: Covered Jar, Vietnam, 1500s–1600s",
     "Cleveland Museum of Art, CC0: Apsara Bracket, Vietnam (Champa), 900s"
   ],
-  "original_language": "Vietnamese (chữ Nôm)",
+  "original_language": "越南语（喃字）",
   "textual_witness": "3,254 行喃字六八体；约 1800–1820 年成书；据中国《金云翘传》改写；现存早期印本为 19 世纪。",
   "translation_note": "中文为本站参考越南语文本与英译所作的编辑性重述，不是六八体押韵翻译；人名、地名按越南语/英译转写。",
   "image_note": "配图为越南青花盖罐与占婆砂岩飞天托架，提供物质文化与宗教艺术语境，不是《断肠新声》的插图或现场图像。",
@@ -67,5 +67,6 @@
   "status": "published",
   "score": 91,
   "published_at": "2026-12-03",
-  "image_note_en": "The images are a Vietnamese blue-and-white covered jar and a Cham sandstone apsara bracket, providing material and religious-art context; they are not illustrations of The Tale of Kieu or photographs of its scenes."
+  "image_note_en": "The images are a Vietnamese blue-and-white covered jar and a Cham sandstone apsara bracket, providing material and religious-art context; they are not illustrations of The Tale of Kieu or photographs of its scenes.",
+  "original_language_en": "Vietnamese (chữ Nôm)"
 }

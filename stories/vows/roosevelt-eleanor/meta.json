@@ -30,14 +30,14 @@
       "type": "history",
       "primary": false,
       "citation": "Woman in Front of a Fireplace, Cleveland Museum of Art (148001)",
-      "url": "https://www.clevelandart.org/art/148001",
+      "url": "https://clevelandart.org/art/1974.93",
       "note": "十八世纪欧美室内壁炉场景粉笔画，与文中炉边通信、分工议事的情境相应；画中人不对应当事人。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Pair of Portrait Miniatures, Cleveland Museum of Art (119027)",
-      "url": "https://www.clevelandart.org/art/119027",
+      "url": "https://clevelandart.org/art/1940.1213",
       "note": "成对肖像小像，作为夫妻并置关系的视觉参照；画像人物与罗斯福夫妇无关。"
     },
     {
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "原住民语言、英语、西班牙语、葡萄牙语或法语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Encyclopaedia Britannica, “Eleanor Roosevelt”。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "英语",
+  "textual_witness": "以首要来源为主要文本锚点：Encyclopaedia Britannica, “Eleanor Roosevelt”。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "English"
 }

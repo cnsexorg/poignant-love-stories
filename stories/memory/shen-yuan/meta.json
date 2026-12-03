@@ -37,14 +37,14 @@
       "type": "history",
       "primary": false,
       "citation": "Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman's Buff in a Garden, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/151036",
+      "url": "https://clevelandart.org/art/1982.68.9",
       "note": "中国园林题材册页，作同文化圈图像参照；画中儿童戏耍并非沈园现场。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Happy Birds in a Spring Garden, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/679040",
+      "url": "https://clevelandart.org/art/2025.39",
       "note": "春园花鸟版画，园林气氛参照；与本篇叙事无直接对应。"
     }
   ],
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：陆游《沈园二首》，古诗文网录文。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "汉语（文言）",
+  "textual_witness": "以首要来源为主要文本锚点：陆游《沈园二首》，古诗文网录文。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Chinese"
 }

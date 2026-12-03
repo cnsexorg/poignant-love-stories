@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "Water Jar (Olla) with Rainbird, Cleveland Museum of Art (117338)",
-      "url": "https://www.clevelandart.org/art/117338",
+      "url": "https://clevelandart.org/art/1937.898",
       "note": "美洲西南陶水罐与雨鸟纹饰，作为水边储水器物的同圈参照；不充当亚马逊海豚形象。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "原住民语言、英语、西班牙语、葡萄牙语或法语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：O Boto Cor de Rosa (The Pink Dolphin), informant-collected tale, DigitalCommons@Utah State University folklore archive。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "葡萄牙语/原住民口传",
+  "textual_witness": "以首要来源为主要文本锚点：O Boto Cor de Rosa (The Pink Dolphin), informant-collected tale, DigitalCommons@Utah State University folklore archive。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Portuguese / Indigenous oral tradition"
 }

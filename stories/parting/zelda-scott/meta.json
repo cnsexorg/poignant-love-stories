@@ -44,21 +44,21 @@
       "type": "literature",
       "primary": false,
       "citation": "Family Party Playing at Fox and Geese, 1640s, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/121506",
+      "url": "https://clevelandart.org/art/1942.1351.a",
       "note": "家庭聚会风俗画；对应两人早年派对与家庭生活的氛围。"
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Poppy Filigree Table Lamp, 1906–12, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/89212",
+      "url": "https://clevelandart.org/art/2018.275",
       "note": "新艺术风格桌灯；对应夜间写作、灯下稿页的场景器物。"
     },
     {
       "type": "literature",
       "primary": false,
       "citation": "Locket, 19th century, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/122381",
+      "url": "https://clevelandart.org/art/1942.67",
       "note": "金饰水晶纪念盒；作为随身信物与纪念物的参照。"
     }
   ],
@@ -78,7 +78,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "原住民语言、英语、西班牙语、葡萄牙语或法语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Estate of F. Scott and Zelda Fitzgerald, timeline and recorded correspondence。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "英语",
+  "textual_witness": "以首要来源为主要文本锚点：Estate of F. Scott and Zelda Fitzgerald, timeline and recorded correspondence。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "English"
 }

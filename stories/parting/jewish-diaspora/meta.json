@@ -38,7 +38,7 @@
       "type": "history",
       "primary": false,
       "citation": "Persian Verses from a Shahnama of Firdausi, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/135806",
+      "url": "https://clevelandart.org/art/1959.330",
       "note": "波斯抄本书页；非本篇叙事现场，仅取同文化圈的手抄本流传语境。"
     }
   ],
@@ -58,7 +58,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "阿拉伯语、波斯语或奥斯曼土耳其语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：The Alhambra Decree of 1492, English translation, Florida Atlantic University, 'Historical Hindsights: The Alhambra Decree'。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "希伯来语/意第绪语/拉迪诺语/德语等",
+  "textual_witness": "以首要来源为主要文本锚点：The Alhambra Decree of 1492, English translation, Florida Atlantic University, 'Historical Hindsights: The Alhambra Decree'。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Hebrew, Yiddish, Ladino, German, and others"
 }

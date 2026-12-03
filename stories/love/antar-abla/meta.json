@@ -38,21 +38,21 @@
       "type": "history",
       "primary": false,
       "citation": "Mirror Case with Lid, 1000s, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/113109",
+      "url": "https://clevelandart.org/art/1932.13",
       "note": "波斯黑漆描金镜匣，中东器物传统；作为悬诗时代之后阿拉伯—波斯工艺文化的氛围参照，不绘安塔拉。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Lampas fragment with blossoms in ogival lattice, 1200s, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/95152",
+      "url": "https://clevelandart.org/art/1915.666",
       "note": "中东织锦残片，花卉与连拱纹样，作为丝绸织物与部落华美装饰的物质参照。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Nishapur Figural Bowl, 900s, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/135708",
+      "url": "https://clevelandart.org/art/1959.249",
       "note": "尼沙普尔釉下彩陶碗，带人物与骑手纹样，作为中东民间器用与人物造型参照。"
     }
   ],
@@ -72,7 +72,8 @@
   "status": "published",
   "score": 88,
   "published_at": "2026-12-02",
-  "original_language": "阿拉伯语、波斯语或奥斯曼土耳其语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Antarah ibn Shaddād, The Muʿallaqa, Arabic text and English translation, The Arabic Poetry。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "阿拉伯语",
+  "textual_witness": "以首要来源为主要文本锚点：Antarah ibn Shaddād, The Muʿallaqa, Arabic text and English translation, The Arabic Poetry。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Arabic"
 }

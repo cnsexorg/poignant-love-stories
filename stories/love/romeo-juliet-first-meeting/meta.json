@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "Cross Section of the Hôtel de Ville, 1739–40, ball decoration and illumination, Cleveland Museum of Art (166699)",
-      "url": "https://www.clevelandart.org/art/166699",
+      "url": "https://clevelandart.org/art/2008.408",
       "note": "欧洲近代宫廷宴会厅堂剖面素描，作为舞会灯火、宾客与厅堂布置的视觉参照；画面并非维罗纳舞会现场。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 88,
   "published_at": "2026-12-02",
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：William Shakespeare, The Tragedy of Romeo and Juliet, Act I Scene 5, Project Gutenberg EBook #1112。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "英语",
+  "textual_witness": "以首要来源为主要文本锚点：William Shakespeare, The Tragedy of Romeo and Juliet, Act I Scene 5, Project Gutenberg EBook #1112。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "English"
 }

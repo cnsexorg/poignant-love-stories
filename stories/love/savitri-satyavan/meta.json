@@ -30,14 +30,14 @@
       "type": "history",
       "primary": false,
       "citation": "Rama's brothers Bharata and Shatrughna set out from Ayodhya to find Rama and Lakshmana in the forest, from a Ramayana (Rama's Journey), Cleveland Museum of Art (314378)",
-      "url": "https://www.clevelandart.org/art/314378",
+      "url": "https://clevelandart.org/art/2018.119",
       "note": "十八世纪印度细密画，林中远行的人物与车马，作为森林行旅环境的南亚视觉参照；画中为《罗摩衍那》情节，不临莎维德丽场景。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "A woman mistakes a cow for the Angel of Death, from a Lights of Canopus (Anwar-i Suhaili) of Kashifi, Cleveland Museum of Art (344611)",
-      "url": "https://www.clevelandart.org/art/344611",
+      "url": "https://clevelandart.org/art/2019.81",
       "note": "十六世纪波斯—印度寓言细密画，女子与死亡使者相遇的母题，作为莎维德丽尾随死神一段的图像参照；画作并非同一故事。"
     },
     {
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "梵语、泰米尔语、孟加拉语或其他南亚语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：The Mahabharata, Vana Parva (Book of the Forest), Savitri episodes, Kisari Mohan Ganguli translation, IntraText Digital Library。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "梵语",
+  "textual_witness": "以首要来源为主要文本锚点：The Mahabharata, Vana Parva (Book of the Forest), Savitri episodes, Kisari Mohan Ganguli translation, IntraText Digital Library。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Sanskrit"
 }

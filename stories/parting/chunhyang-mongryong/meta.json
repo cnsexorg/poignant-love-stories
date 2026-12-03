@@ -37,14 +37,14 @@
       "type": "oral",
       "primary": false,
       "citation": "Gathering among the Members of Office Censor-General, 1700s, hanging scroll with calligraphy, Cleveland Museum of Art (159835)",
-      "url": "https://www.clevelandart.org/art/159835",
+      "url": "https://clevelandart.org/art/1997.147",
       "note": "朝鲜王朝官场人物题材卷轴，作本篇两班子弟与官场背景的同文化圈参照；画面不绘春香一行。"
     },
     {
       "type": "oral",
       "primary": false,
       "citation": "Bridal Robe (Hwarot), late 1800s, silk satin weave, Cleveland Museum of Art (98884)",
-      "url": "https://www.clevelandart.org/art/98884",
+      "url": "https://clevelandart.org/art/1918.552",
       "note": "朝鲜王朝后期婚服，作本篇婚礼与女子服饰的同文化圈参照。"
     }
   ],
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "日语、韩语或越南语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：《春香歌》（Chunhyangga），朝鲜盘索里传统曲目，DBpedia 曲目记录。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "韩语（朝鲜王朝时期文本，汉字/谚文并用）",
+  "textual_witness": "以首要来源为主要文本锚点：《春香歌》（Chunhyangga），朝鲜盘索里传统曲目，DBpedia 曲目记录。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Korean (Joseon-period texts, mixed hanja and hangul)"
 }

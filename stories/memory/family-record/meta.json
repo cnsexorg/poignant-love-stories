@@ -38,7 +38,7 @@
       "type": "history",
       "primary": false,
       "citation": "The Family Record, 1875, wood engraving, Cleveland Museum of Art (121582)",
-      "url": "https://www.clevelandart.org/art/121582",
+      "url": "https://clevelandart.org/art/1942.1417",
       "note": "家族名册主题同文化圈图像参照；年代晚于本册设定，不对应册籍本身。"
     }
   ],
@@ -58,7 +58,8 @@
   "status": "published",
   "score": 85,
   "published_at": "2026-12-02",
-  "original_language": "日语、韩语或越南语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Death register (kakocho), Jōdo Shinshū tradition, Japan, 17th–18th century, gold on blue-dyed paper with silk inset paintings, Chester Beatty Library CBL J 1049.5 (separated folios 1049.1–4; 29–48), Europeana record 1100/6522。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "日语（近世日语）",
+  "textual_witness": "以首要来源为主要文本锚点：Death register (kakocho), Jōdo Shinshū tradition, Japan, 17th–18th century, gold on blue-dyed paper with silk inset paintings, Chester Beatty Library CBL J 1049.5 (separated folios 1049.1–4; 29–48), Europeana record 1100/6522。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Early modern Japanese"
 }

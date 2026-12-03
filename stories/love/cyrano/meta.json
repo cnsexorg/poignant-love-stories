@@ -30,14 +30,14 @@
       "type": "history",
       "primary": false,
       "citation": "Under the Trees (from \"The Public Gardens\"), Cleveland Museum of Art (130457)",
-      "url": "https://www.clevelandart.org/art/130457",
+      "url": "https://clevelandart.org/art/1953.212",
       "note": "十九世纪法国园林题材布面画，作为巴黎院落与树荫场景的欧洲视觉参照；年代晚于剧情背景。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Benjamin Fillon, Man of Letters, Cleveland Museum of Art (132487)",
-      "url": "https://www.clevelandart.org/art/132487",
+      "url": "https://clevelandart.org/art/1954.935",
       "note": "蚀刻版画家文人肖像，对应剧中诗人与代写书信者的身份；画像并非西拉诺本人。"
     },
     {
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Edmond Rostand, Cyrano de Bergerac, Act III, balcony scene (English translation, Monadnock Valley Press)。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "法语",
+  "textual_witness": "以首要来源为主要文本锚点：Edmond Rostand, Cyrano de Bergerac, Act III, balcony scene (English translation, Monadnock Valley Press)。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "French"
 }

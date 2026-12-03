@@ -30,14 +30,14 @@
       "type": "history",
       "primary": false,
       "citation": "Painting of Three Horses and Four Grooms, Yuan dynasty handscroll, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/136295",
+      "url": "https://clevelandart.org/art/1960.181",
       "note": "中国长篇手卷人马题材绘画，作为家中长物、书卷相伴这一日常意象的参照；画面本身不绘钱氏一家。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Chest for Storing Garments, lacquer and wood, 1400s, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/148009",
+      "url": "https://clevelandart.org/art/1975.10",
       "note": "储物衣箱，作为迁徙装箱、旧物留存这一动作的器物参照；器物年代与故事年代不同，仅作家用箱具意象。"
     },
     {
@@ -64,7 +64,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "汉语（文言、白话或戏本，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：《杨绛：集戏剧家、散文家与小说家于一身》，中国作家网。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "现代汉语",
+  "textual_witness": "以首要来源为主要文本锚点：《杨绛：集戏剧家、散文家与小说家于一身》，中国作家网。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Modern Chinese"
 }

@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "A King Gives His Daughter in Marriage, Tuti-nama, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/137864",
+      "url": "https://clevelandart.org/art/1962.279.339.a",
       "note": "莫卧儿时期宫廷嫁女细密画，作为史诗时代王室婚姻与宫院日常的器物参照；画面不绘黑公主一家。"
     }
   ],
@@ -59,7 +59,8 @@
   "published_at": "2026-12-02",
   "series": "mahabharata",
   "series_order": 3,
-  "original_language": "梵语、泰米尔语、孟加拉语或其他南亚语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Mahabharata, Adi Parva, swayamvara and wedding chapter, Swaveda text。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "梵语",
+  "textual_witness": "以首要来源为主要文本锚点：Mahabharata, Adi Parva, swayamvara and wedding chapter, Swaveda text。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Sanskrit"
 }

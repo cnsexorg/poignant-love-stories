@@ -74,5 +74,8 @@
   "status": "published",
   "score": 88,
   "published_at": "2026-12-03",
-  "image_note_en": "Both images are Dongba manuscripts in Yunnan museums, showing thick paper, pictographic signs, and scroll format; they are not a specific manuscript of Lubanlurao and do not represent a Wind Sacrifice scene."
+  "image_note_en": "Both images are Dongba manuscripts in Yunnan museums, showing thick paper, pictographic signs, and scroll format; they are not a specific manuscript of Lubanlurao and do not represent a Wind Sacrifice scene.",
+  "original_language_en": "Naxi (written in Dongba pictographic script)",
+  "textual_witness_en": "The 2009 Chinese edition compiled by Niu Xiangkui and Zhao Jingxiu from three dongba oral recitations is the main textual anchor; Library of Congress NZD185 and UNESCO Memory of the World provide manuscript and ritual context.",
+  "translation_note_en": "The Chinese is an editorial retelling based on the Chinese compilation, English translation, and studies, not a line-by-line translation of the Naxi text; the Liki–Lubanlurao correspondence follows the editions cited."
 }

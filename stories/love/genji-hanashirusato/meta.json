@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "Section of an Illustrated Tale of Genji Poetry Contest, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/154405",
+      "url": "https://clevelandart.org/art/1989.119",
       "note": "日本《源氏物语》绘卷残段，作为平安朝物语题材的同文化圈视觉参照；画面为诗歌合卷场景，不绘花散里本人。"
     }
   ],
@@ -59,7 +59,8 @@
   "published_at": "2026-12-02",
   "series": "genji",
   "series_order": 5,
-  "original_language": "日语、韩语或越南语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Murasaki Shikibu, Genji Monogatari, ch. 11 \"Hanachiru Sato\", Japanese Text Initiative, University of Virginia。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "日语（古典日语）",
+  "textual_witness": "以首要来源为主要文本锚点：Murasaki Shikibu, Genji Monogatari, ch. 11 \"Hanachiru Sato\", Japanese Text Initiative, University of Virginia。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Japanese"
 }

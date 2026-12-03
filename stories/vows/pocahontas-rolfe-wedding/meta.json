@@ -37,21 +37,21 @@
       "type": "history",
       "primary": false,
       "citation": "Wedding Jar, 1800s, Eastern Band of Cherokee, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/113876",
+      "url": "https://clevelandart.org/art/1933.16",
       "note": "北美东南部陶罐器物，用于部族饮食与婚嫁器物的参照。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Bandolier Bag, 1850–1900, Anishinaabe, beadwork on wool cloth, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/151017",
+      "url": "https://clevelandart.org/art/1982.61",
       "note": "北美原住民珠饰挎包，用于同文化圈织物工艺参照。"
     },
     {
       "type": "history",
       "primary": false,
       "citation": "Locket, 1700s, gold and crystal with woven hair, Cleveland Museum of Art",
-      "url": "https://www.clevelandart.org/art/122381",
+      "url": "https://clevelandart.org/art/1942.67",
       "note": "近代早期纪念坠饰，用于随身信物的器物参照。"
     }
   ],
@@ -71,7 +71,8 @@
   "status": "published",
   "score": 90,
   "published_at": "2026-12-02",
-  "original_language": "原住民语言、英语、西班牙语、葡萄牙语或法语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Encyclopedia Virginia, 'Pocahontas (d. 1617)'。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "原住民语言/英语",
+  "textual_witness": "以首要来源为主要文本锚点：Encyclopedia Virginia, 'Pocahontas (d. 1617)'。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Indigenous languages / English"
 }

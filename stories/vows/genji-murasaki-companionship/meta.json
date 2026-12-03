@@ -37,7 +37,7 @@
       "type": "history",
       "primary": false,
       "citation": "Album of Illustrations for the Tale of Genji, Cleveland Museum of Art (136664)",
-      "url": "https://www.clevelandart.org/art/136664",
+      "url": "https://clevelandart.org/art/1961.202",
       "note": "《源氏物语》绘卷册页，作为平安宫廷与物语场景的视觉参照；画中人物不对应当事人。"
     }
   ],
@@ -59,7 +59,8 @@
   "published_at": "2026-12-02",
   "series": "genji",
   "series_order": 8,
-  "original_language": "日语、韩语或越南语（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：紫式部《源氏物语》御法卷（与谢野晶子译，青空文库 #5056）。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "日语（古典日语）",
+  "textual_witness": "以首要来源为主要文本锚点：紫式部《源氏物语》御法卷（与谢野晶子译，青空文库 #5056）。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Classical Japanese"
 }

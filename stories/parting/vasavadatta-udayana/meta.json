@@ -37,7 +37,7 @@
       "type": "literature",
       "primary": false,
       "citation": "The Elephant of Maharana Jai Singh of Mewar Catches a Horse by the Tail, c. 1680, Cleveland Museum of Art (314442)",
-      "url": "https://www.clevelandart.org/art/314442",
+      "url": "https://clevelandart.org/art/2018.137",
       "note": "印度宫廷绘画中的马与象，作本篇夜逃坐骑与巡夜象队的同文化圈器物参照；画面绘拉杰普特题材，不绘剧中人物。"
     }
   ],
@@ -57,7 +57,8 @@
   "status": "published",
   "score": 86,
   "published_at": "2026-12-02",
-  "original_language": "梵语、泰米尔语、孟加拉语或其他南亚语言（视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：Bhāsa, Svapnavāsavadattam (The Dream of Vasavadatta), M. R. Kale & L. S. Bhandare edition with Sanskrit commentary and English translation, Motilal Banarsidass。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "梵语",
+  "textual_witness": "以首要来源为主要文本锚点：Bhāsa, Svapnavāsavadattam (The Dream of Vasavadatta), M. R. Kale & L. S. Bhandare edition with Sanskrit commentary and English translation, Motilal Banarsidass。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "Sanskrit"
 }

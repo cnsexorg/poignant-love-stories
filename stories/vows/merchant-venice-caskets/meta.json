@@ -38,7 +38,7 @@
       "type": "history",
       "primary": false,
       "citation": "Boncompagni-Ludovisi-Ottoboni Marriage Casket, c. 1610, Cleveland Museum of Art (147991)",
-      "url": "https://www.clevelandart.org/art/147991",
+      "url": "https://clevelandart.org/art/1974.86",
       "note": "欧洲十七世纪婚礼嫁妆匣实物，作为匣子定亲这一形制的视觉参照；画面并非《威尼斯商人》场景。"
     }
   ],
@@ -58,7 +58,8 @@
   "status": "published",
   "score": 87,
   "published_at": "2026-12-02",
-  "original_language": "欧洲各语言（拉丁语、法语、英语、意大利语、德语等，视具体版本）",
-  "textual_witness": "以 primary 来源为主要文本锚点：William Shakespeare, The Merchant of Venice, Project Gutenberg eBook #1515。另见下方来源的版本说明与交叉核对。",
-  "translation_note": "中文为本站据 primary 来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。"
+  "original_language": "英语",
+  "textual_witness": "以首要来源为主要文本锚点：William Shakespeare, The Merchant of Venice, Project Gutenberg eBook #1515。另见下方来源的版本说明与交叉核对。",
+  "translation_note": "中文为本站据首要来源与独立研究所作的编辑性重述，不是逐字翻译；专名、年代与短引文以所注版本为准。",
+  "original_language_en": "English"
 }
