@@ -79,5 +79,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 司马迁《史记》卷四十一《越王勾践世家》. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": -450
+  "year_start": -450,
+  "summary_zh": "姑苏城外的水网在晨雾里铺开，范蠡站在渡口，手里那支桨还沾着昨夜的湖水。船是一条窄长的乌篷，篷檐压得低，舱里只容得下两个人。",
+  "summary_en": "Outside Gusu, the web of waterways lay spread in morning mist, and Fan Li stood at the landing with an oar in his hand still wet from the night before.",
+  "place_en": "Gusu (Suzhou), China",
+  "editorial_form": "short",
+  "language_family": "汉语"
 }

@@ -70,5 +70,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 孔子博物馆藏《孔子世家谱》（清康熙二十三年孔氏刻朱印本，二十四卷，孔毓圻鉴定、孔尚任编次）藏品记录. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1550
+  "year_start": 1550,
+  "summary_zh": "谱册摊在案上，绫面夹板压着卷角，纸页翻动时带起一股旧墨和浆糊的气味。孔闻礼坐在案后，面前摞着三册旧抄本，旁边是新修谱的誊写稿。",
+  "summary_en": "The genealogy lay open on the desk, silk-bound boards holding down the curled corners; turning the pages raised a smell of old ink and paste.",
+  "place_en": "Qufu, China",
+  "editorial_form": "standard",
+  "language_family": "汉语"
 }

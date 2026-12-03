@@ -86,5 +86,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Leo Tolstoy, Anna Karenina, translated by Constance Garnett, Project Gutenberg. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1877
+  "year_start": 1877,
+  "summary_zh": "莫斯科车站的月台上满是蒸汽，煤烟被风卷着贴地走过，夜班车的灯一节一节亮起来。安娜从车厢里下来，皮手笼抱在臂弯，脚刚踩上石板，就看见站在灯影里的伏伦斯基。",
+  "summary_en": "Steam hung over the platform at the Moscow station, coal smoke dragged low along the ground by the wind, and the lights of the night train came on car by car.",
+  "place_en": "Moscow and St Petersburg, Russia",
+  "editorial_form": "short",
+  "language_family": "俄语"
 }

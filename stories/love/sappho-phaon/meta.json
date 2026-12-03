@@ -86,5 +86,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Ovid, Heroides XV, Sappho to Phaon, English translation, Theoi Classical Texts Library. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": -550
+  "year_start": -550,
+  "summary_zh": "莱斯博斯岛的海风吹着岸边的橄榄丛，傍晚的光落在港里的船桅上。萨福坐在海边的廊下，膝上横着一张里拉琴，琴弦很久没有拨响。港里的小船随浪起伏，远处山坡上有牧羊人的笛声。",
+  "summary_en": "The wind off Lesbos stirred the olive bushes along the shore, evening light falling across the masts in the harbor. Small boats rose and fell with the swell, and from the hillside above came a shepherd's flute.",
+  "place_en": "Lesbos, Greece",
+  "editorial_form": "standard",
+  "language_family": "古希腊语"
 }

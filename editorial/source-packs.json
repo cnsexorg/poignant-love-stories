@@ -405,5 +405,90 @@
     "storyRefs": [
       "love-pursuit-liu-sanjie"
     ]
+  },
+  {
+    "slug": "abelard-heloise",
+    "order": 15,
+    "titleZh": "阿伯拉尔与爱洛依丝来源包",
+    "titleEn": "Abelard and Heloise source pack",
+    "dekZh": "一部自述、一组书信、几个拉丁文版本，以及后世不断改写的“中世纪爱情”。",
+    "dekEn": "One autobiography, a body of letters, several Latin editions, and a medieval love story continually rewritten.",
+    "bodyZh": "这个来源包以阿伯拉尔的《我的灾难史》（Historia Calamitatum）为文本锚点。它是一部自述，不是中立档案：阿伯拉尔在里面解释自己的学术生涯、与爱洛依丝的私情、秘密婚姻、被阉割、修道院生活与后来的争议。读它，要先问“他为什么这样讲自己”。\n\n第二层是书信。现存阿伯拉尔与爱洛依丝的信件是否为原始通信、是否经过后世编纂、哪些段落是文学构造，学界有长期争论。中译本与英译本的选择会改变语气：有的把爱洛依丝译成“痴情女子”，有的把她译成精通拉丁文、神学与管理的修道院院长。本文依据的版本见每篇来源，不把一种译本当唯一原文。\n\n第三层是后世接受。十八世纪以来，两人的故事被改写成书信体小说、歌剧、戏剧与电影；这些改编常常把复杂的制度冲突缩成“师生恋悲剧”。来源包提醒读者：我们今天熟悉的“阿伯拉尔与爱洛依丝”，已经是多个世纪的再叙述，不只是十二世纪的两封信。\n\n可继续查：拉丁文校勘本、英译本（如 Bellows、Radice）、爱洛依丝书信的独立研究、圣但尼与阿让特伊修道院的历史。引用时尽量回到具体版本与卷次，不用“据说”代替。",
+    "bodyEn": "This source pack takes Abelard's *Historia Calamitatum* as its textual anchor. It is an autobiography, not a neutral archive: Abelard explains his academic career, his affair with Heloise, the secret marriage, his castration, monastic life, and later controversies. Read it by asking first why he tells his own story in this way.\n\nThe second layer is the correspondence. Whether the surviving letters between Abelard and Heloise are original exchanges, later editorial constructions, or a mix of both has been debated for a long time. Translation choices change the tone: some English versions turn Heloise into a \"lovesick woman,\" others into a Latin-literate abbess with a grasp of theology and administration. The editions used here are listed in each story's sources; no single translation is treated as the original.\n\nThe third layer is reception. Since the eighteenth century the story has been rewritten as epistolary novel, opera, drama, and film; these adaptations often reduce a complex institutional conflict to a \"teacher-student tragedy.\" The pack reminds the reader that the \"Abelard and Heloise\" we know today is already a multi-century re-narration, not only two twelfth-century letters.\n\nTo go further: Latin critical editions, English translations (Bellows, Radice), independent studies of Heloise's letters, and the histories of Saint-Denis and the Paraclete. Cite editions and volumes where possible; do not substitute \"it is said\" for a text.",
+    "kind": "来源包",
+    "storyRefs": [
+      "love-forbidden-abelard-heloise"
+    ],
+    "links": [
+      {
+        "labelZh": "CCEL: Historia Calamitatum",
+        "labelEn": "CCEL: Historia Calamitatum",
+        "url": "https://ccel.org/ccel/abelard/misfortunes.iii.vii.html"
+      },
+      {
+        "labelZh": "Fordham Medieval Sourcebook",
+        "labelEn": "Fordham Medieval Sourcebook",
+        "url": "https://sourcebooks.fordham.edu/source/abelard-sel.asp"
+      }
+    ]
+  },
+  {
+    "slug": "pocahontas-rolfe",
+    "order": 16,
+    "titleZh": "波卡洪塔斯与约翰·罗尔夫来源包",
+    "titleEn": "Pocahontas and John Rolfe source pack",
+    "dekZh": "殖民档案、公司宣传、后世画像与迪士尼，把一个人变成四种不同的“波卡洪塔斯”。",
+    "dekEn": "Colonial records, company publicity, later portraits, and Disney turn one person into four different \"Pocahontas\" figures.",
+    "bodyZh": "这个来源包要处理一个名字的层次。她出生时是 Powhatan 联盟的 Amonute，后来被称为 Matoaka，殖民者叫她 Pocahontas，受洗后叫 Rebecca。每一个名字都对应一套关系与权力：家族、部落、殖民者、教会。\n\n第一层是十七世纪文献：John Smith 的游记、John Rolfe 的书信、Virginia Company 的宣传册、伦敦的演出记录。它们不是中立档案；Smith 的叙述经过多次改写，Rolfe 的信要为婚姻辩护，公司的宣传要为殖民地募资。读这些文本，要先问“谁在向谁交代”。\n\n第二层是考古与物质文化。James Fort、Werowocomoco、Pocahontas 的画像与所谓“肖像盒”都需要分别处理。克利夫兰的挂坠盒是十八世纪英国物件，不是她的生前肖像；把它放在故事页，是为了讨论“后世如何制造她的脸”，而不是提供证据。\n\n第三层是记忆政治。十九世纪美国把她写成“和平公主”，二十世纪迪士尼把她写成“自然之女”，Powhatan 后裔则不断指出这些形象如何抹去她的部落、年龄与被俘经历。写她，不能只写“爱情”，还要写殖民、翻译、绑架、婚姻与早期死亡。\n\n可继续查：Smith 与 Rolfe 的原作、Virginia Company 记录、Smithsonian 与 Historic Jamestowne 的研究、Powhatan 部落自己的叙述。",
+    "bodyEn": "This source pack has to handle the layers of a name. Born Amonute of the Powhatan confederacy, she was later called Matoaka, then Pocahontas by the colonists, and Rebecca after baptism. Each name belongs to a set of relations and powers: family, tribe, colonist, church.\n\nThe first layer is seventeenth-century documentation: John Smith's travel writings, John Rolfe's letter, Virginia Company publicity, and records of the London performance. These are not neutral archives; Smith's account was rewritten several times, Rolfe's letter defends a marriage, and the company's publicity raises money for the colony. Read them by asking who is accounting to whom.\n\nThe second layer is archaeology and material culture. James Fort, Werowocomoco, the portraits of Pocahontas, and the so-called \"locket\" must be handled separately. The Cleveland locket is an eighteenth-century English object, not a lifetime portrait; it sits on the story page to discuss how later generations manufactured her face, not to provide evidence.\n\nThe third layer is memory politics. Nineteenth-century America made her a \"princess of peace\"; twentieth-century Disney made her a \"daughter of nature\"; Powhatan descendants continue to point out how these images erase her tribe, her age, and her captivity. To write her is not only to write \"love\" but to write colonisation, translation, kidnapping, marriage, and early death.\n\nTo go further: the original writings of Smith and Rolfe, Virginia Company records, research from the Smithsonian and Historic Jamestowne, and the Powhatan tribe's own accounts.",
+    "kind": "来源包",
+    "storyRefs": [
+      "love-pursuit-pocahontas-rolfe",
+      "memory-relics-pocahontas-locket",
+      "love-first-sight-pocahontas-john-smith-first-meeting"
+    ],
+    "links": [
+      {
+        "labelZh": "Historic Jamestowne",
+        "labelEn": "Historic Jamestowne",
+        "url": "https://historicjamestowne.org/"
+      },
+      {
+        "labelZh": "Smithsonian: Pocahontas",
+        "labelEn": "Smithsonian: Pocahontas",
+        "url": "https://www.smithsonianmag.com/history/how-much-do-we-really-know-about-pocahontas-180962276/"
+      }
+    ]
+  },
+  {
+    "slug": "kozy-korpesh",
+    "order": 17,
+    "titleZh": "科济·科尔佩什来源包",
+    "titleEn": "Kozy Korpesh source pack",
+    "dekZh": "哈萨克史诗的口传版本、苏联整理本、中文转写与“爱情悲剧”的现代包装。",
+    "dekEn": "Oral Kazakh versions, Soviet editions, Chinese transliterations, and the modern packaging of a \"love tragedy.\"",
+    "bodyZh": "科济·科尔佩什与巴彦苏鲁的故事在哈萨克、柯尔克孜与部分突厥语民族中以多种版本流传。核心骨架相对稳定：两家订下婚约，男方在婚前死去，女方被许配给他人，男方返乡/显灵/被认出，最后以悲剧收场。但细节变化很大：谁先死、谁背叛、谁认出了谁、结局是殉情还是复仇，各版本不同。\n\n第一层是口传。史诗由 akyn（歌手）在婚礼、节庆与集会中演唱；不同歌手的版本会因听众、地方传统与政治环境变化。把某一版当“标准文本”，会抹掉口传的现场性。\n\n第二层是整理与翻译。苏联时期有整理本、俄译本与哈萨克文印刷本；中国有中文转写与研究。这些版本受编辑方针、民族政策与出版条件影响。引用时要说明用的是哪一版，不把苏联整理本当成“原始口传”。\n\n第三层是现代接受。歌剧、电影、芭蕾与旅游宣传把故事包装成“哈萨克爱情悲剧”；这些改编扩大了知名度，也把复杂的婚约制度、部落政治与歌手传统缩成“两个人相爱却不能在一起”。\n\n可继续查：哈萨克科学院的口传档案、俄译本、中国哈萨克文学研究、以及不同歌手的录音。",
+    "bodyEn": "The story of Kozy Korpesh and Bayan Sulu circulates in many versions among Kazakh, Kyrgyz, and other Turkic-speaking peoples. The core skeleton is relatively stable: two households contract a marriage, the man dies before the wedding, the woman is betrothed to another, the man returns/is recognised/appears, and the ending is tragic. But the details vary widely: who dies first, who betrays, who recognises whom, and whether the ending is double suicide or revenge.\n\nThe first layer is oral performance. The epic was sung by akyn at weddings, festivals, and gatherings; versions changed with audience, local tradition, and political circumstance. Treating one version as the \"standard text\" erases the oral occasion.\n\nThe second layer is editing and translation. Soviet-era editions, Russian translations, and Kazakh printed texts; Chinese transliterations and scholarship. These versions were shaped by editorial policy, nationality policy, and publishing conditions. Cite which edition is used; do not treat a Soviet edition as \"original oral tradition.\"\n\nThe third layer is modern reception. Opera, film, ballet, and tourism publicity package the story as a \"Kazakh love tragedy\"; they increase its fame and reduce complex betrothal institutions, tribal politics, and singerly tradition to \"two people who love but cannot be together.\"\n\nTo go further: oral archives of the Kazakh Academy, Russian translations, Chinese scholarship on Kazakh literature, and recordings of different singers.",
+    "kind": "来源包",
+    "storyRefs": [
+      "parting-separation-kozy-korpesh"
+    ],
+    "links": []
+  },
+  {
+    "slug": "guanina-sotomayor",
+    "order": 18,
+    "titleZh": "瓜尼娜与索托马约尔来源包",
+    "titleEn": "Guanina and Sotomayor source pack",
+    "dekZh": "波多黎各的地方传说、殖民编年史、十九世纪文学与 Taíno 记忆政治。",
+    "dekEn": "Puerto Rican local legend, colonial chronicles, nineteenth-century literature, and Taíno memory politics.",
+    "bodyZh": "瓜尼娜与索托马约尔的故事是波多黎各最著名的殖民初期传说之一：Taíno 女子 Guanina 爱上西班牙士兵 Sotomayor，警告他避开伏击，失败后与他一起死去。这个故事有强烈的反殖民浪漫色彩，但它的文本层次比“爱情传说”复杂。\n\n第一层是殖民编年史。十六世纪的西班牙记录提到 Taíno 领袖、叛乱、惩罚与婚姻，但没有以 Guanina 为主角的完整故事。后来的地方史把散落的记录拼成叙事，加入爱情、预言与殉情。\n\n第二层是十九世纪文学。波多黎各作家在民族主义与废奴语境中重写这个故事，把 Guanina 写成“和平与牺牲”的象征；这类版本影响至今的旅游宣传与教科书。\n\n第三层是 Taíno 记忆政治。当代 Taíno 社群与学者提醒：Guanina 不是“殖民者喜欢的土著公主”，她的故事不能被用来美化征服；Taíno 人没有消失，他们的语言、宗教与土地斗争仍在继续。\n\n可继续查：波多黎各地方史、十六世纪编年史、十九世纪文学作品、以及 Taíno 社群自己的叙述。写这个故事，最好同时写“谁在讲述”和“谁被讲述”。",
+    "bodyEn": "The story of Guanina and Sotomayor is one of Puerto Rico's best-known early colonial legends: a Taíno woman, Guanina, loves the Spanish soldier Sotomayor, warns him of an ambush, fails, and dies with him. The story has strong anti-colonial romance, but its textual layers are more complicated than \"a love legend.\"\n\nThe first layer is colonial chronicle. Sixteenth-century Spanish records mention Taíno leaders, rebellion, punishment, and marriage, but no complete story centred on Guanina. Later local histories assembled scattered records into a narrative and added love, prophecy, and double death.\n\nThe second layer is nineteenth-century literature. Puerto Rican writers rewrote the story in the context of nationalism and abolition, making Guanina a symbol of \"peace and sacrifice\"; such versions still shape tourism and textbooks.\n\nThe third layer is Taíno memory politics. Contemporary Taíno communities and scholars remind us that Guanina is not a \"native princess\" convenient for colonisers, and her story must not beautify conquest; Taíno people did not disappear, and their language, religion, and land struggles continue.\n\nTo go further: Puerto Rican local history, sixteenth-century chronicles, nineteenth-century literature, and Taíno community accounts. When writing this story, write both who tells and who is told.",
+    "kind": "来源包",
+    "storyRefs": [
+      "love-forbidden-guanina-sotomayor",
+      "parting-war-anacaona-caonabo"
+    ],
+    "links": []
   }
 ]

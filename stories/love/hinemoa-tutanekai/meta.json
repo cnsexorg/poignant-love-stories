@@ -92,5 +92,27 @@
   "textual_witness_en": "The primary source anchors the narrative: Wiremu Maihi Te Rangikāheke, manuscript account of Hinemoa and Tūtānekai (1849); English in George Grey, Polynesian Mythology (1855), chapter 15. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-03",
-  "year_start": 1849
+  "year_start": 1849,
+  "summary_zh": "罗托鲁瓦湖的夜里，独木舟都被拖上岸。奥瓦塔的酋长家把船藏起来，因为女儿希内莫阿（Hinemoa）最近总在听湖对岸的笛声。",
+  "summary_en": "At night on Lake Rotorua, the canoes were dragged up the shore. The chief's household at Owhata hid them because the daughter, Hinemoa, had been listening to a flute across the water.",
+  "place_en": "Lake Rotorua, New Zealand",
+  "editorial_form": "standard",
+  "language_family": "毛利语",
+  "claims": [
+    {
+      "claim": "Hinemoa 游过罗托鲁阿湖到 Mokoia 岛见 Tutanekai，是 Te Rangikāheke 1849 年手稿与 Grey 1855 年转述的核心情节。",
+      "source": "Te Rangikāheke manuscript; Grey, Polynesian Mythology, ch. 15",
+      "status": "checked"
+    },
+    {
+      "claim": "故事中笛/号角与“六个葫芦”的细节在不同版本里有差异，本文不把某一版当唯一原文。",
+      "source": "Te Ara; Rotorua Library; Rotorua Museum",
+      "status": "contested"
+    },
+    {
+      "claim": "克利夫兰艺术博物馆的 hei-tiki 与 wakahuia 不是故事现场物，只提供毛利物质文化语境。",
+      "source": "Cleveland Museum of Art, 1969.107; 1961.405",
+      "status": "checked"
+    }
+  ]
 }

@@ -88,5 +88,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Murasaki Shikibu, The Tale of Genji, 'Yugao' chapter, summary and embedded funeral waka (Helen McCullough translation), Willamette University. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1050
+  "year_start": 1050,
+  "summary_zh": "光源氏十七岁那年，去五条探望生病的乳母。车子在巷口停下，他下车步行，穿过两旁低矮的土墙。这一带不是他平日走动的街坊，屋舍陈旧，院里晾着家常衣物。",
+  "summary_en": "When the Shining Prince Genji was seventeen, he went to Gojo to visit his ailing old wet nurse. The carriage stopped at the lane mouth; he got down and walked between the low earthen walls on either side.",
+  "place_en": "Kyoto, Japan",
+  "editorial_form": "standard",
+  "language_family": "日语"
 }

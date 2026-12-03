@@ -68,5 +68,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Shota Rustaveli, Vepkhistqaosani (The Knight in the Panther’s Skin), Georgian text, 12th century, c. 6,648 lines. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-03",
-  "year_start": 1150
+  "year_start": 1150,
+  "summary_zh": "格鲁吉亚的十二世纪，第比利斯还不是现在这座满是玻璃和广告牌的城市。鲁斯塔维利在诗里写阿拉伯、印度、中国和海上岛屿，写的却不是地理书；他写的是格鲁吉亚黄金时代对自身权力、友谊与爱情的想象。",
+  "summary_en": "In twelfth-century Georgia, Tbilisi was not yet the city of glass and billboards it is today. Rustaveli writes of Arabia, India, China, and islands across the sea, but he is not writing a geography book; he is writing the Georgian Golden Age’s imagination of its own power, friendship, and love.",
+  "place_en": "Tbilisi, Georgia (Arabia and India in the poem)",
+  "editorial_form": "short",
+  "language_family": "格鲁吉亚语"
 }

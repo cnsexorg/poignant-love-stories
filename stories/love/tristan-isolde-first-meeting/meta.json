@@ -71,5 +71,10 @@
   "textual_witness_en": "The primary source anchors the narrative: The Tristram Legend and Its Treatment by Three Victorian Poets, University of British Columbia Open Collections (survey of the Celtic oral folk-tale stratum and early written versions). See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1150
+  "year_start": 1150,
+  "summary_zh": "传说里，特里斯坦是康沃尔人，从小在叔叔马克王的宫里长大。他父母早逝，宫里的骑士教他骑马、使剑，也教他竖琴和猎鹰。他少年时剑法出众，弓马娴熟，宫里的人提起他，都说这孩子将来是个好骑士。",
+  "summary_en": "In the tradition, Tristan came from Cornwall and grew up at the court of his uncle, King Mark. His parents had died young, and the knights at the court taught him to ride and wield a sword, along with the harp and falconry.",
+  "place_en": "The coast of Ireland",
+  "editorial_form": "short",
+  "language_family": "法语"
 }

@@ -77,5 +77,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 苏轼《江城子·乙卯正月二十日夜记梦》，古诗文岛. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1075
+  "year_start": 1075,
+  "summary_zh": "密州正月的夜里，苏轼从梦里醒来，袖口压在案角。案上一只旧妆奁，铜扣磨得发亮，里面收着一面铜镜、一把木梳。窗纸透进一点月色，他伸手把奁盖合上，没有再打开。",
+  "summary_en": "In the night of the first month at Mizhou, Su Shi woke from a dream, his sleeve pressed against the corner of the desk. On the desk stood an old dressing case, its brass clasp worn bright; inside were a bronze mirror and a wooden comb.",
+  "place_en": "Meishan, China",
+  "editorial_form": "standard",
+  "language_family": "汉语"
 }

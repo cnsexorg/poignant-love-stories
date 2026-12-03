@@ -77,5 +77,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Encyclopaedia Britannica, “Albert, Prince Consort”. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1840
+  "year_start": 1840,
+  "summary_zh": "温莎城堡的书房里，壁炉火烧得正匀，维多利亚伏在案上写日记，羽毛笔划过纸面，沙沙地响。窗外是伯克郡的秋雨，顺着玻璃往下淌。",
+  "summary_en": "In the study at Windsor Castle the fire burned steady. Victoria bent over her journal, the quill scratching across the page. Outside, Berkshire rain ran down the glass.",
+  "place_en": "Windsor, England",
+  "editorial_form": "standard",
+  "language_family": "英语"
 }

@@ -69,5 +69,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 《列子·汤问》，中国哲学书电子化计划（ctext.org）. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": -350
+  "year_start": -350,
+  "summary_zh": "夜船泊在汉阳江口，水拍船舷，一下一下，船板随浪轻轻晃。伯牙膝上横着那张七弦琴，桐木琴面被手汗磨出一层薄光，指尖刚落下去，岸上有人停了脚。",
+  "summary_en": "The boat lay moored at the Hanyang ferry at night, and the water struck the hull in slow, repeated strokes, the planks swaying a little with the swell.",
+  "place_en": "Hanyang, China",
+  "editorial_form": "standard",
+  "language_family": "汉语"
 }

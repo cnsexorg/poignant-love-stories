@@ -70,5 +70,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Henrik Ibsen, Hedda Gabler, Project Gutenberg eBook #4093 (Gosse & Archer translation). See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1890
+  "year_start": 1890,
+  "summary_zh": "傍晚的客厅没点灯，赫达坐在窗边长椅上，手指搭在抽屉的铜把手上。壁炉里的柴烧到半截，火光一明一暗，把墙上的镜框照出一层油色。",
+  "summary_en": "The drawing room was left unlit at dusk. Hedda sat on the bench by the window, her hand resting on the brass pull of a drawer.",
+  "place_en": "Oslo, Norway",
+  "editorial_form": "short",
+  "language_family": "挪威语"
 }

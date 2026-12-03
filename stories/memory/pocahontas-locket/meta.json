@@ -77,5 +77,28 @@
   "textual_witness_en": "The primary source anchors the narrative: Historic Jamestowne, \"Ambassador to England\" (Pocahontas). See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1617
+  "year_start": 1617,
+  "summary_zh": "1617 年三月，格雷夫森德的港屋里，一只小金盒搁在窗台上。盒面嵌着一枚象牙微绘：女子戴高顶帽，蕾丝绉领，衣着是伦敦最新的时样。",
+  "summary_en": "In March 1617, in a harbor room at Gravesend, a small gold case lay on the windowsill. Set into its face was an ivory miniature: a woman in a tall hat and lace ruff, dressed in the latest London fashion.",
+  "place_en": "Gravesend, England",
+  "editorial_form": "short",
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "克利夫兰艺术博物馆 122381 是十八世纪英国珐琅挂坠盒，不是 Pocahontas 生前肖像。",
+      "source": "Cleveland Museum of Art, 122381",
+      "status": "checked"
+    },
+    {
+      "claim": "Pocahontas 于 1616–1617 年访英，1617 年在 Gravesend 去世。",
+      "source": "Historic Jamestowne; Encyclopaedia Britannica",
+      "status": "checked"
+    },
+    {
+      "claim": "Pocahontas 与 John Rolfe 于 1614 年结婚。",
+      "source": "Historic Jamestowne; Smithsonian Magazine",
+      "status": "checked"
+    }
+  ],
+  "editorial_note": "Pocahontas died at Gravesend, but the story and the locket belong to the Virginia–London exchange. culture=americas follows the American strand, not the English burial place."
 }

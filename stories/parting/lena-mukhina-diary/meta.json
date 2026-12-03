@@ -10,7 +10,7 @@
   "era": "modern",
   "year_label": "1941–1942",
   "bond": "family",
-  "form": "history",
+  "form": "diary",
   "motifs": [
     "siege",
     "hunger",
@@ -71,5 +71,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Lena Mukhina, Siege Diary entries, My Regiment UK transcript. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1941
+  "year_start": 1941,
+  "summary_zh": "本子是普通的练习本，横线印得密，她把每一天的事记在左侧一页，右侧留着补记。一九四一年五月二十一日，她在莫霍瓦亚街合租公寓的房间里写下第一页；窗外还是春末，街上有人走，电车照常响铃。",
+  "summary_en": "The notebook was an ordinary exercise book, its ruled lines close together; she kept each day on the left page and left the right for later additions.",
+  "place_en": "Leningrad, USSR",
+  "editorial_form": "standard",
+  "language_family": "俄语"
 }

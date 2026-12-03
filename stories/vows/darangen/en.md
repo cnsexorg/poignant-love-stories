@@ -33,3 +33,8 @@ The images are drawn from public collections or historical materials to show the
 - Wikimedia Commons, 'Lumad Kulintang (Philippines)', photograph by Obsidian Soul, CC0
 - Cleveland Museum of Art, Sword (Kalis or Sundang) (1916.744), Philippines, Mindanao, before 1916
 
+## Note on the English text
+
+This English retelling follows Ma. Delia Coronel's edition and translation of *Darangen*, with the Maranao text transcribed by Hadji Lawa Cali, and the UNESCO intangible heritage listing. It keeps the lake, the house on posts, the rattan floor, the oil lamps, and the wedding because those details anchor the epic in a specific material world. It does not reproduce the kirim script, the chant, or the long formulaic repetitions that make *Darangen* a performance. The English also compresses the genealogical openings and the epic's cosmological framing, which would require a much longer apparatus.
+
+The English is a prose retelling, not a translation. Where it says a character speaks, it follows the episode's action as summarised in the edition; it does not invent dialogue. Readers who want the Maranao text should consult Coronel's volume and the UNESCO listing. The English is written for readers who need to understand why a wedding in a lake house can carry an entire epic's argument about alliance, rank, and memory. The bamboo floor and the kulintang are not decorations; they are the social arrangement in which the story happens.

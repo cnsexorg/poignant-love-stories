@@ -77,5 +77,32 @@
   "textual_witness_en": "The primary source anchors the narrative: Peter Abelard, Historia Calamitatum (The Story of My Misfortunes), ch. VII, tr. Henry Adams Bellows, Christian Classics Ethereal Library. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1118
+  "year_start": 1118,
+  "summary_zh": "阿伯拉尔把一堂论辩讲完，教室里的学生散去，他在廊下遇见富尔贝尔的外甥女。埃洛伊斯低着头，手里攥着一卷刚抄好的书，听见他问她读的是什么，才把封皮翻过来。",
+  "summary_en": "When Abelard finished a lesson in dialectic and the students drifted out, he met Fulbert's niece in the corridor. Héloïse stood with her head lowered, a freshly copied scroll in her hand.",
+  "place_en": "Paris, France",
+  "editorial_form": "short",
+  "language_family": "拉丁语",
+  "claims": [
+    {
+      "claim": "阿伯拉尔与埃洛伊斯的秘密婚姻、儿子阿斯特罗拉伯的出生，见于阿伯拉尔《我的灾难史》第七节。",
+      "source": "Peter Abelard, Historia Calamitatum, ch. VII",
+      "status": "checked"
+    },
+    {
+      "claim": "富尔贝尔下令袭击并阉割阿伯拉尔，是阿伯拉尔自述中的关键事件。",
+      "source": "Peter Abelard, Historia Calamitatum, ch. VII",
+      "status": "checked"
+    },
+    {
+      "claim": "两人现存书信是否全为情侣间原始通信，学界有争议；本文按十二世纪书信传统与后世编纂层次阅读。",
+      "source": "Europeana; Fordham Medieval Sourcebook",
+      "status": "contested"
+    },
+    {
+      "claim": "埃洛伊丝进入阿让特伊修道院、阿伯拉尔进入圣但尼修道院，见于同一自述。",
+      "source": "Peter Abelard, Historia Calamitatum, ch. VII",
+      "status": "checked"
+    }
+  ]
 }

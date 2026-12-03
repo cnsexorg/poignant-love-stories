@@ -70,5 +70,10 @@
   "textual_witness_en": "The primary source anchors the narrative: David C. Conrad (ed.), *Sunjata: A West African Epic of the Mande Peoples*, Hackett Publishing, 2004; excerpts from a performance by Djanka Tassey Condé of Fadama, Guinea; translated with assistance of Djobba Kamara and Lansana Magasouba. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1950
+  "year_start": 1950,
+  "summary_zh": "科拉琴靠在土墙根，羊皮面被夜气浸得发暗。詹卡·塔塞·孔代坐在草席上，把琴抱到膝头，先拨一个长音，弦声在院子里绕了一圈才落下去。",
+  "summary_en": "The kora leaned against the mud wall, its hide darkened by the night air. Djanka Tassey Condé sat on the mat and drew the instrument onto his knees, plucking one long note first; the string sound circled the compound before it settled.",
+  "place_en": "Fadama, Guinea",
+  "editorial_form": "short",
+  "language_family": "曼丁哥语"
 }

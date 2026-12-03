@@ -77,5 +77,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Encyclopaedia Britannica, “Eleanor Roosevelt”. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1905
+  "year_start": 1905,
+  "summary_zh": "海德公园的老宅里，壁炉火烧得正旺，埃莉诺坐在炉边写信，膝上摊着一沓便笺。窗外是纽约州的雪，压在松枝上。门被推开，富兰克林拄着拐杖进来，身上带着外头的寒气；她把写好的信封好，搁在他要带走的那叠文件旁边。",
+  "summary_en": "In the old house at Hyde Park the fire burned steady; Eleanor sat beside it writing letters, a stack of notes on her lap. Outside, New York State snow lay heavy on the pine boughs.",
+  "place_en": "Hyde Park, USA",
+  "editorial_form": "standard",
+  "language_family": "英语"
 }

@@ -93,5 +93,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Frida Kahlo Foundation, detailed biography (frida-kahlo.org). See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1939
+  "year_start": 1939,
+  "summary_zh": "墨西哥城科约阿坎的阳光下，弗里达·卡罗坐在画架前，腰上还带着 1925 年那场车祸留下的旧伤。那年她十七岁，乘坐的公共汽车与电车相撞，脊柱、骨盆和腿都受了损，此后多年在疼痛里过日子。",
+  "summary_en": "In the Coyoacán district of Mexico City, in the sunlight, Frida Kahlo sat at her easel, still carrying the old injury from the bus accident of 1925.",
+  "place_en": "Mexico City, Mexico",
+  "editorial_form": "standard",
+  "language_family": "西班牙语"
 }

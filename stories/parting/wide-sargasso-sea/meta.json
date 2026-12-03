@@ -93,5 +93,27 @@
   "textual_witness_en": "The primary source anchors the narrative: Jean Rhys, Wide Sargasso Sea (1966; Penguin Classics, ed. Angela Smith, 2000). See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-03",
-  "year_start": 1966
+  "year_start": 1966,
+  "summary_zh": "《藻海无边》出版于 1966 年，故事却发生在 1830 年代的牙买加和多米尼克。安的列斯群岛的糖业废奴之后，白人克里奥尔家庭失去了奴隶劳动，却没有失去对黑人的恐惧。",
+  "summary_en": "Wide Sargasso Sea was published in 1966, but its story takes place in 1830s Jamaica and Dominica. After emancipation in the British Caribbean, white Creole families lost enslaved labour but not their fear of Black people.",
+  "place_en": "Jamaica, Dominica and Britain",
+  "editorial_form": "standard",
+  "language_family": "英语",
+  "claims": [
+    {
+      "claim": "《藻海无边》1966 年出版，是对《简·爱》的前传式重写。",
+      "source": "Jean Rhys, Wide Sargasso Sea (1966)",
+      "status": "checked"
+    },
+    {
+      "claim": "Rhys 把 Rochester 称为“英国人”，Antoinette 的克里奥尔身份与殖民史是小说核心。",
+      "source": "Wide Sargasso Sea; Cambridge Companion to Jean Rhys",
+      "status": "checked"
+    },
+    {
+      "claim": "Spivak 1985 年的文章把小说放入帝国主义与女性文本批评的框架。",
+      "source": "Gayatri Chakravorty Spivak, Critical Inquiry 12:1 (1985)",
+      "status": "checked"
+    }
+  ]
 }

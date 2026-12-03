@@ -68,5 +68,32 @@
   "textual_witness_en": "The primary source anchors the narrative: The Book of Dede Korkut, Dresden manuscript (16th century), English translation by Geoffrey Lewis, Penguin Classics, 1974. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-03",
-  "year_start": 1550
+  "year_start": 1550,
+  "summary_zh": "乌古斯人的营地扎在草肥水足的地方，毡帐一排排铺开，马群在远处吃草。巴伊·比雷是个没有孩子的贝伊，他和妻子年年向神求子；另一个贝伊巴伊·比琴也没有孩子。",
+  "summary_en": "The Oghuz camps are pitched where the grass is rich and the water is sweet; felt tents open in rows, horses graze in the distance.",
+  "place_en": "An Oghuz camp, Anatolia–Caucasus",
+  "editorial_form": "standard",
+  "language_family": "奥斯曼土耳其语",
+  "claims": [
+    {
+      "claim": "《Dede Korkut》Dresden 抄本为十六世纪，Bamsi Beyrek 故事见于其中。",
+      "source": "The Book of Dede Korkut, Dresden manuscript",
+      "status": "checked"
+    },
+    {
+      "claim": "Bamsi 与 Banu Chichek 的婚约、长期分离与返乡认妻，是故事骨架。",
+      "source": "The Book of Dede Korkut; Encyclopaedia Britannica",
+      "status": "checked"
+    },
+    {
+      "claim": "Dede Korkut 史诗文化被 UNESCO 列入人类非物质文化遗产代表作名录。",
+      "source": "UNESCO Intangible Cultural Heritage",
+      "status": "checked"
+    },
+    {
+      "claim": "故事中 kopuz 琴师与返乡场景的细节随版本变化，本文保留差异而不合并。",
+      "source": "The Book of Dede Korkut; UNESCO",
+      "status": "contested"
+    }
+  ]
 }

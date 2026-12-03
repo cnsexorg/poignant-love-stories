@@ -74,5 +74,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Sophocles, Antigone, trans. Richard C. Jebb, Perseus Digital Library. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-03",
-  "year_start": -450
+  "year_start": -450,
+  "summary_zh": "天还没亮，安提戈涅把伊斯墨涅带到宫门外。城外的平原上，波吕涅刻斯的尸首还躺在那里，没有人收殓。克瑞翁下令，谁都不许埋葬他，也不许哭他；谁违令，就在城民面前被石头砸死。",
+  "summary_en": "Before dawn Antigone led Ismene outside the palace gate. On the plain beyond the city, the body of Polyneices still lay unburied. Creon had ordered that no one was to bury him or mourn him; anyone who disobeyed would be stoned to death before the people.",
+  "place_en": "Thebes, Greece",
+  "editorial_form": "short",
+  "language_family": "古希腊语"
 }

@@ -76,5 +76,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Nguyễn Du, Truyện Kiều (Đoạn Trường Tân Thanh), Vietnamese text in chữ Nôm, 3,254 lines. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-03",
-  "year_start": 1800
+  "year_start": 1800,
+  "summary_zh": "阮攸写《断肠新声》的时候，越南还没有“文学史”这个词。他用的是一种叫喃字的文字，把越南语的声音借汉字和仿造字记下来；他用的诗体叫六八体，一句六字，一句八字，押韵、平仄、停顿都像歌。",
+  "summary_en": "When Nguyễn Du wrote The Tale of Kieu, Vietnam did not yet have the word “literary history.",
+  "place_en": "Thăng Long, Linzi and Qiantang, Vietnam",
+  "editorial_form": "standard",
+  "language_family": "越南语（喃字）"
 }

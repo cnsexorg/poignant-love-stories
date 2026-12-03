@@ -69,5 +69,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Nizami Ganjavi, Khusrau and Shirin, Farhad episode, translated prose excerpt, Zoroastrian Centre (UK) archive. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1150
+  "year_start": 1150,
+  "summary_zh": "法尔哈德是霍斯陆宫里的石匠，凿石、刻像、修台阶，手艺在城里数得上。他平日在作坊里敲敲打打，石料的粉尘落在袖口，掌心磨出一层硬茧。",
+  "summary_en": "Farhad was a stonemason in Khusrau's court, cutting stone, carving figures, building steps; his craft ranked among the best in the city. He spent his days hammering and chiseling in the workshop, stone dust settling on his sleeves, a hard callus working up across his palms.",
+  "place_en": "Mount Bisotun, Persia",
+  "editorial_form": "standard",
+  "language_family": "波斯语"
 }

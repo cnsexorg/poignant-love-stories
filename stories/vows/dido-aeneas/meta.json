@@ -87,5 +87,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Virgil, Aeneid, Book 4, translated by John Dryden, Internet Classics Archive. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": -50
+  "year_start": -50,
+  "summary_zh": "港口的船坞里，新削的龙骨一段一段架上支架，松木还留着树脂的清香。狄多站在王宫的高台上，看见木排从林子里一筏一筏顺水推到岸边，工匠的斧声隔着水面传过来，断断续续。",
+  "summary_en": "In the shipyards below the palace, freshly hewn keels lay one after another on their supports, the pine still smelling of resin. From the terrace Dido watched rafts of timber drift down the shore, and the carpenters' axes reached her across the water in broken strokes.",
+  "place_en": "Carthage (present-day Tunisia)",
+  "editorial_form": "short",
+  "language_family": "古希腊语"
 }

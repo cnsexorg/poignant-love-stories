@@ -84,5 +84,10 @@
   "textual_witness_en": "The 1953 Chinese collection by Huang Tie, Yang Zhiyong, Liu Qi, and Gong Liu, the 1955 People's Literature edition, and Gladys Yang's English translations are the textual layer; Li Zuanxu's 1986 collection of twenty source texts provides the variant record.",
   "translation_note_en": "The Chinese is an editorial retelling based on the Chinese compilation, English translation, and studies, not a line-by-line translation of the Sani Yi text; names follow the Chinese and Sani conventions cited.",
   "updated_at": "2026-12-03",
-  "year_start": 1953
+  "year_start": 1953,
+  "summary_zh": "石林的导游举着小旗，把一群人带到一根石柱前。石柱有六七米高，顶部宽，底部窄，像一个人背着竹篓。导游说：这是阿诗玛。游客排队拍照，有人伸手摸石面，被栏杆挡住。",
+  "summary_en": "At the Stone Forest, the guide holds up a small flag and stops a group in front of a pillar. The pillar is six or seven metres tall, wide at the top and narrow at the base, like a person carrying a basket on her back.",
+  "place_en": "The Stone Forest (Azhedi), Yunnan, China",
+  "editorial_form": "standard",
+  "language_family": "撒尼彝语（口传）"
 }

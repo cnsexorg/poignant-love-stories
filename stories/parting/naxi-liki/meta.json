@@ -84,5 +84,10 @@
   "textual_witness_en": "The 2009 Chinese edition compiled by Niu Xiangkui and Zhao Jingxiu from three dongba oral recitations is the main textual anchor; Library of Congress NZD185 and UNESCO Memory of the World provide manuscript and ritual context.",
   "translation_note_en": "The Chinese is an editorial retelling based on the Chinese compilation, English translation, and studies, not a line-by-line translation of the Naxi text; the Liki–Lubanlurao correspondence follows the editions cited.",
   "updated_at": "2026-12-03",
-  "year_start": 1950
+  "year_start": 1950,
+  "summary_zh": "东巴把经书摊在木桌上，不是一页一页翻，而是整摞摊开。纸是厚棉纸，边角起毛，墨是松烟和胶。他先不读，用手指沿着图画符号的次序点过去，像在确认一条路没有断。",
+  "summary_en": "The Dongba priest does not open the book page by page. He spreads the whole stack on the wooden table. The paper is thick and fibrous, the edges frayed; the ink is pine soot and glue.",
+  "place_en": "Lijiang, Yunnan, China",
+  "editorial_form": "standard",
+  "language_family": "纳西语（东巴文图画符号书写）"
 }

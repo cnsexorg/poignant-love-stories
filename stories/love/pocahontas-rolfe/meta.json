@@ -10,7 +10,7 @@
   "era": "early-modern",
   "year_label": "1614 年",
   "bond": "romantic",
-  "form": "history",
+  "form": "letter",
   "motifs": [
     "captivity",
     "language",
@@ -69,5 +69,10 @@
   "textual_witness_en": "The primary source anchors the narrative: John Rolfe to Sir Thomas Dale, 1614, transcribed letter, Encyclopedia Virginia. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1614
+  "year_start": 1614,
+  "summary_zh": "詹姆斯敦上游的亨利科定居点，木房一间挨着一间，墙外是潮水浸软的沼泽，芦苇在风里哗啦响，空气里有咸水和腐叶的气味。被留下的女子名叫玛托阿卡，波瓦坦联盟首领瓦洪塞纳卡的女儿，殖民者称她波卡洪塔斯。",
+  "summary_en": "Upstream from Jamestown, the Henricus settlement stood with log houses one after another, marsh softened by tidal water outside the walls, reeds rattling in the wind, the air smelling of brine and rotting leaves.",
+  "place_en": "Jamestown, North America",
+  "editorial_form": "standard",
+  "language_family": "原住民语言"
 }

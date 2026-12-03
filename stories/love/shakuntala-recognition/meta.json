@@ -85,5 +85,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Kalidasa, Abhijnanashakuntalam (Sanskrit text with English translation), Wisdom Library. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 450
+  "year_start": 450,
+  "summary_zh": "国王豆扇陀出猎，追一头鹿进了森林深处。林子里草深露重，马蹄踩过落叶，惊起一群山鸟。循着鹿踪，他走到一座修道人的净舍，舍外栽着菩提与芦苇，溪水从舍旁绕过去，几只鹿在舍边的草地上嚼草。",
+  "summary_en": "King Dushyanta was hunting when he chased a deer deep into the forest. The grass was tall and heavy with dew; hooves pressed through fallen leaves and flushed a flock of mountain birds.",
+  "place_en": "Hastinapur, India",
+  "editorial_form": "standard",
+  "language_family": "梵语"
 }

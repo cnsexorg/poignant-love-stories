@@ -71,5 +71,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Murasaki Shikibu, The Tale of Genji, chapter \"Wakamurasaki\" (若紫), Japanese Text Initiative, University of Virginia. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1050
+  "year_start": 1050,
+  "summary_zh": "源氏公子被疟疾缠了多日，符咒、念经都不见好。有人说北山某寺里有位修道僧，去年暑天疫症流行，别人禳祷都不灵，只他治好的人最多。",
+  "summary_en": "For days Genji had been laid low by a fever; charms recited and sutras chanted had done no good. Someone spoke of a holy man at a temple in the northern hills, who in the summer epidemic of the year before had cured the most people when every other prayer and rite had failed.",
+  "place_en": "Kyoto, Japan",
+  "editorial_form": "short",
+  "language_family": "日语"
 }

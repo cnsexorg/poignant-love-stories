@@ -70,5 +70,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 王实甫《西厢记》第一本，识典古籍全文库. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1250
+  "year_start": 1250,
+  "summary_zh": "普救寺的山门里，香客和借住的书生往来进出。院里有老松、古井和半塌的回廊，僧人扫着落叶。张生带着书琴行囊路过河中府，借宿在寺中西厢。",
+  "summary_en": "Inside the gate of Pujiu Temple, pilgrims and scholars lodging for the night came and went. The courtyard held old pines, an ancient well, and a half-crumbled cloister; monks swept fallen leaves.",
+  "place_en": "Pujiu Temple, China",
+  "editorial_form": "standard",
+  "language_family": "汉语"
 }

@@ -1,0 +1,124 @@
+{
+  "titleZh": "编辑标准",
+  "titleEn": "Editorial standards",
+  "updatedZh": "2026 年 12 月 3 日",
+  "updatedEn": "3 December 2026",
+  "introZh": "这份标准说明「山有木」如何判断一篇故事是否值得写、写到什么程度可以发布，以及出错之后如何更正。它不设篇数、字数、地域比例或来源条数目标；这些数字不能代替编辑判断。",
+  "introEn": "These standards explain how Shan You Mu decides whether a story is worth writing, when it is ready to publish, and how errors are corrected. They set no targets for the number of stories, word counts, regional proportions, or source counts; such numbers cannot replace editorial judgement.",
+  "sections": [
+    {
+      "titleZh": "一、材料先于题目",
+      "titleEn": "1. Material before topic",
+      "bodyZh": [
+        "先找到可核查的文本、档案、口传记录或实物，再决定写什么。没有文本见证的“世界爱情传说”不进入选集；只有后世影视、游戏或网络段子支撑的配对也不进入。",
+        "每篇至少能回答四个问题：关系核心是什么；文本载体是什么；历史与地理位置能落到哪里；它为什么值得现在读。四个问题不必平均用力，但不能有一个完全悬空。",
+        "选题不按地域、年代、门类或关系类型配额分配。一个方向已经饱和，就停下来找材料，而不是换一个标签继续生产。"
+      ],
+      "bodyEn": [
+        "Begin with a checkable text, archive, oral record, or object; then decide what to write. A 'world love legend' without textual witness does not enter the anthology, and neither does a pairing supported only by later film, games, or internet anecdote.",
+        "Every story should answer four questions: what relation is at its centre; what text carries it; where can it be placed historically and geographically; and why is it worth reading now. The four do not need equal weight, but none should be left entirely in the air.",
+        "Selection is not distributed by quotas of region, period, genre, or bond type. When a direction is saturated, stop and look for material rather than switching labels and continuing to produce."
+      ]
+    },
+    {
+      "titleZh": "二、证据与判断分开",
+      "titleEn": "2. Evidence and judgement kept apart",
+      "bodyZh": [
+        "来源首先服务于判断，而不是装饰页面。能回到具体版本、卷次、页码、馆藏号或访谈记录的，不写成“据说”；不同版本冲突时，说明冲突，不取最戏剧化的那一版冒充定本。",
+        "primary 来源是文本锚点，不等于“唯一真相”。史诗的口传版本、回忆录的自我辩护、殖民档案的分类，都有各自的立场；正文要说出这层立场。",
+        "事实核查用 claims ledger 记录关键判断：哪一句依据哪一条材料，哪些仍有争议，哪些只是编辑推论。没有把握的句子，宁可删掉，不用模糊副词撑过去。",
+        "AI 可以参与检索、整理、翻译与初稿，但不能代替版本核对与编辑判断。每篇的 textual_witness 与 translation_note 要说清楚：依据什么版本，哪些是重述，哪些是翻译。"
+      ],
+      "bodyEn": [
+        "Sources serve judgement before they decorate a page. If a claim can be tied to an edition, volume, page, accession number, or interview record, do not write 'it is said'; when versions conflict, state the conflict rather than taking the most dramatic one as the definitive text.",
+        "A primary source is a textual anchor, not 'the only truth'. Oral epic, self-justifying memoir, and colonial archive each have a position; the text should name that position.",
+        "Fact-checking uses a claims ledger for key judgements: which sentence rests on which source, what remains contested, and what is only an editorial inference. If a sentence cannot be supported, cut it rather than propping it up with vague adverbs.",
+        "AI may assist with search, organisation, translation, and drafting, but it does not replace collation or editorial judgement. Each story's textual_witness and translation_note should state the edition used, what is retelling, and what is translation."
+      ]
+    },
+    {
+      "titleZh": "三、篇幅跟着材料走",
+      "titleEn": "3. Length follows the material",
+      "bodyZh": [
+        "不设统一字数。短章可以把一个物件、一封信或一个版本问题说透；标准章要完成文本、故事、解释与图像交代；长文只有在出现独立信息增量时才成立——新版本、新考古、新比较，或此前未被讲清的制度背景。",
+        "长不等于好。把情节复述拉长、把同一判断换三种说法、用抒情替代证据，都是应该删的。短也不等于浅；只要问题回答完整，短章可以比长文更有用。",
+        "中英两版不追求逐句对应，但要有相同的材料、判断与保留。英文不是中文的摘要；中文也不为英文的省略承担全部细节。两版都读得通，才算完成。"
+      ],
+      "bodyEn": [
+        "There is no uniform word count. A short chapter can do justice to an object, a letter, or a textual problem; a standard chapter should cover text, story, interpretation, and images; a long piece is justified only by an independent increment of information—a new edition, new archaeology, a new comparison, or an institutional context not previously explained.",
+        "Long is not automatically good. Stretching plot summary, repeating one judgement in three ways, or replacing evidence with lyricism should be cut. Short is not automatically thin; if the questions are answered, a short chapter can be more useful than a long one.",
+        "The Chinese and English versions need not correspond sentence by sentence, but they should carry the same material, judgements, and reservations. The English is not a summary of the Chinese, and the Chinese does not carry all the detail omitted from the English. Both must read as finished work."
+      ]
+    },
+    {
+      "titleZh": "四、编辑流程",
+      "titleEn": "4. Editorial workflow",
+      "bodyZh": [
+        "一篇故事按以下顺序推进：材料卡（文本、版本、地点、关系）→ 结构草稿 → 事实核查 → 双语编辑 → 图像与权利 → 敏感内容复核 → 发布。任何一步发现材料不足，都可以退回上一步，而不是用修辞补洞。",
+        "编辑形态分为 short、standard、long，只用于工作安排，不是质量等级。review 字段记录审读状态：internal 为内部编辑审读，external 为外部专家审读，community 为相关社群或讲述者审读，pending 为待审。没有真实审读者时，不虚构姓名或机构。",
+        "发布前至少做一次“反方阅读”：假设作者错了，哪一条证据最可能推翻这篇？如果找不到可推翻它的材料，说明证据链可能太薄；如果找到了，就把争议写进正文。"
+      ],
+      "bodyEn": [
+        "A story moves through: material card (text, edition, place, relation) → structural draft → fact-check → bilingual edit → images and rights → sensitivity review → publication. If any stage exposes insufficient material, return to the previous stage rather than filling the gap with rhetoric.",
+        "Editorial form is recorded as short, standard, or long for workflow only; it is not a quality grade. The review field records review status: internal for in-house editing, external for a specialist reader, community for a relevant community or storyteller, and pending for awaiting review. When there is no real reviewer, do not invent a name or institution.",
+        "Before publication, perform at least one 'adversarial read': if the author were wrong, which piece of evidence would most likely overturn the piece? If no such material can be found, the evidence chain may be too thin; if it can, write the dispute into the text."
+      ]
+    },
+    {
+      "titleZh": "五、图像不是插图",
+      "titleEn": "5. Images are not illustrations",
+      "bodyZh": [
+        "优先使用博物馆、档案馆、图书馆的开放授权图像，并记录馆藏号、作者/制作者、年代、材质、权利状态与来源链接。作者不可考时写“作者未详”，不猜名字。",
+        "器物、画作、照片不自动等于故事现场。若图像与叙事不是同一时空，图注要说明它在提供什么：物质语境、接受史、后世想象，还是收藏史。",
+        "不用异域奇观式的裸体、婚俗或“部落”标签吸引点击；涉及living tradition时，先问图像是否会被相关社群视为不当使用。"
+      ],
+      "bodyEn": [
+        "Prefer open-licensed images from museums, archives, and libraries, and record accession number, maker, date, medium, rights status, and source link. When the maker is unknown, write 'maker unidentified'; do not guess a name.",
+        "An object, painting, or photograph is not automatically a scene from the story. If image and narrative belong to different times, the caption should say what the image provides: material context, reception history, later imagination, or collection history.",
+        "Do not use exoticising nudity, wedding-custom spectacle, or 'tribal' labels for clicks. Where a living tradition is involved, ask first whether the image would be considered inappropriate by the community concerned."
+      ]
+    },
+    {
+      "titleZh": "六、敏感内容",
+      "titleEn": "6. Sensitive content",
+      "bodyZh": [
+        "涉及性暴力、自伤、处决、宗教迫害、殖民暴力或仍在世的社群时，正文以制度与后果为重点，不描写身体细节，不把受害者变成景观。",
+        "需要时加 content note：说明文本涉及什么、处理到什么程度、读者可能遇到什么。content note 不是免责声明，而是编辑决定的一部分。",
+        "不把不同传统强行合并成“人类共同爱情神话”；比较必须说明比较的单位、历史距离与权力差异。"
+      ],
+      "bodyEn": [
+        "Where a text involves sexual violence, self-harm, execution, religious persecution, colonial violence, or a living community, focus on institutions and consequences rather than physical detail, and do not turn the victim into spectacle.",
+        "Add a content note where needed: what the text involves, how it is handled, and what a reader may encounter. A content note is not a disclaimer; it is part of the editorial decision.",
+        "Do not merge different traditions into a single 'universal love myth'; comparison must state its unit, historical distance, and power difference."
+      ]
+    },
+    {
+      "titleZh": "七、更正",
+      "titleEn": "7. Corrections",
+      "bodyZh": [
+        "事实、年代、地名、作者、版本或分类出错，都应记录在 corrections 页：日期、故事、字段、原文、更正后、理由。能改正文的改正文；不能确定的不装作确定。",
+        "不静默改稿。读者有权知道哪一处曾经错过、为什么错、现在依据什么。分类调整也记录，因为它影响读者如何找到这篇故事。",
+        "更正不是羞耻，是出版物可被检验的一部分。没有更正记录的站点，通常不是没有错，而是没有检查。"
+      ],
+      "bodyEn": [
+        "Errors of fact, date, place, authorship, edition, or classification are recorded on the corrections page: date, story, field, previous text, corrected text, and reason. Correct the body where possible; where uncertainty remains, do not pretend otherwise.",
+        "Do not make silent edits. Readers are entitled to know what was wrong, why, and what the current evidence is. Classification changes are also recorded because they affect how readers find a story.",
+        "A correction is not a disgrace; it is part of a publication being testable. A site with no correction record usually has not avoided error—it has avoided checking."
+      ]
+    },
+    {
+      "titleZh": "八、读者先于算法",
+      "titleEn": "8. Readers before algorithms",
+      "bodyZh": [
+        "标题、摘要与社交卡片不写“震惊”“最美”“不为人知”一类点击词；不用虚假悬念。搜索引擎与推荐系统是分发渠道，不是编辑标准。",
+        "每篇故事都要能被一个没有背景知识的读者读懂：人名、地名、文本名首次出现时交代清楚；不假设读者已经知道史诗的谱系。",
+        "不排名，不评“世界十大爱情故事”。选集的顺序是阅读路径，不是价值高低。"
+      ],
+      "bodyEn": [
+        "Titles, summaries, and social cards avoid clickbait such as 'shocking', 'most beautiful', or 'untold'; no false suspense. Search engines and recommendation systems are distribution channels, not editorial standards.",
+        "Every story should be readable by someone without prior background: introduce names, places, and titles on first appearance; do not assume the reader already knows the epic's genealogy.",
+        "No rankings, no 'ten greatest love stories'. The order of the anthology is a reading path, not a hierarchy of value."
+      ]
+    }
+  ]
+}

@@ -70,5 +70,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Death register (kakocho), Jōdo Shinshū tradition, Japan, 17th–18th century, gold on blue-dyed paper with silk inset paintings, Chester Beatty Library CBL J 1049.5 (separated folios 1049.1–4; 29–48), Europeana record 1100/6522. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1750
+  "year_start": 1750,
+  "summary_zh": "册页摊在寺院案上，蓝染的纸底发深，金字一行压着一行。灯下僧人把新添的一折接在旧册末尾，笔尖蘸了金墨，先在试纸上落一笔，看色泽匀不匀。",
+  "summary_en": "The album lay open on the temple desk, its blue-dyed paper dark, lines of gold script row on row. By lamplight the priest attached a newly added folding leaf to the album's end, dipping his brush in gold ink and laying a trial stroke on scrap paper first to test the evenness of the color.",
+  "place_en": "Japan",
+  "editorial_form": "long",
+  "language_family": "日语"
 }

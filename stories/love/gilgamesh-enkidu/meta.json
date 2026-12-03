@@ -69,5 +69,10 @@
   "textual_witness_en": "The primary source anchors the narrative: The Epic of Gilgamesh, standard Babylonian version, English translation, Ancient Texts archive. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": -2100
+  "year_start": -2100,
+  "summary_zh": "原野上的露水还没干，恩奇狄跟羚羊一道在井边饮水。他满身长毛，不识面包，不识啤酒，兽群走到哪里他跟到哪里。猎手在陷阱边蹲了几日，看见这个人形与走兽同行，跑回城去报给乌鲁克的王。",
+  "summary_en": "Dew still lay on the steppe when Enkidu drank at the well with the gazelles. His body was covered in long hair; he knew neither bread nor beer, and went wherever the beasts went.",
+  "place_en": "Uruk, Mesopotamia",
+  "editorial_form": "short",
+  "language_family": "阿卡德语"
 }

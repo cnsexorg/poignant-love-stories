@@ -10,7 +10,7 @@
   "era": "early-modern",
   "year_label": "传说时代",
   "bond": "romantic",
-  "form": "history",
+  "form": "oral-history",
   "motifs": [
     "tomb",
     "empty coffin",
@@ -76,5 +76,10 @@
   "image_note_en": "The page images are: The Tomb of Nero, 1747–48, etching with engraving and drypoint, Cleveland Museum of Art, Open Access; Angel from a Tomb, 1330–50, marble, Cleveland Museum of Art, Open Access; Celestial banquet hanging, from the tomb of Bishop Gurb, 1200–1284, Silk and gold thread: plain weave with inwoven tapestry weave, Cleveland Museum of Art, Open Access. They provide material and visual context for the tradition behind the story; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
   "textual_witness_en": "The primary source anchors the narrative: Verona official tourism portal, POI record: Juliet's Tomb and Frescoes Museum, San Francesco al Corso. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
-  "updated_at": "2026-12-02"
+  "updated_at": "2026-12-02",
+  "summary_zh": "维罗纳老城南边，路易吉·达·波尔托街五号，原圣弗朗切斯科修道院的地下墓室里，搁着一具红色大理石石棺。棺盖不在，四壁敞着，里面是空的。",
+  "summary_en": "In the crypt below the former Franciscan convent of San Francesco al Corso, at number five Via Luigi da Porto in the south of old Verona, stands a red marble sarcophagus.",
+  "place_en": "Verona, Italy",
+  "editorial_form": "standard",
+  "language_family": "英语"
 }

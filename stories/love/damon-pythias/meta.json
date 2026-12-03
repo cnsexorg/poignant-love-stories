@@ -81,5 +81,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Cicero, De Officiis III.45, Perseus Digital Library. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-03",
-  "year_start": -350
+  "year_start": -350,
+  "summary_zh": "叙拉古的宫廷里，狄奥尼修斯把判决宣读完毕。皮西厄斯被押下去，罪名是谋反，刑期定在当天。皮西厄斯没有喊冤，只求给他一天时间，回家里料理田产、交代仆役、与亲人告别。",
+  "summary_en": "In the court of Syracuse, Dionysius finished reading the sentence. Pythias was led away, charged with conspiracy against the tyrant, the execution set for that same day.",
+  "place_en": "Syracuse, Sicily",
+  "editorial_form": "standard",
+  "language_family": "古希腊语"
 }

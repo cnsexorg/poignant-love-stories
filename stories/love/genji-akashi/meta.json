@@ -79,5 +79,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 紫式部《源氏物语》明石卷，日本文本典藏（JTI）. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1050
+  "year_start": 1050,
+  "summary_zh": "明石浦的夜潮拍着岸边的松树，源氏站在客舍的廊下，看月亮从海面上浮起来。潮水把月影推到廊前，又退回去，沙地上留一道湿亮的痕。",
+  "summary_en": "The night tide at Akashi Bay broke against the pines along the shore. Genji stood on the veranda of the guest house and watched the moon rise off the water.",
+  "place_en": "Akashi, Japan",
+  "editorial_form": "short",
+  "language_family": "日语"
 }

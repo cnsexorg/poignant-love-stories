@@ -42,3 +42,8 @@ The images are drawn from public collections or historical materials to show the
 - The Shūmon Aratame Chō: Japan's Population Registers, Journal of Family History (Sage Journals, DOI 10.1177/036319908601100401)
 - The Family Record, 1875, wood engraving, Cleveland Museum of Art (121582)
 
+## Note on the English text
+
+This English retelling follows the Chester Beatty death register (CBL J 1049.5) and the *Journal of Family History* article on Japanese population registers. It keeps the blue-dyed paper, the gold ink, the priest's trial stroke, and the folding leaf because those material details are the story's evidence. It does not translate the register's names, dates, or sectarian formulas in full; those are not decorative, and a partial translation can easily mislead. The English also does not reproduce the Japanese funerary vocabulary, which distinguishes posthumous names, dharma names, and secular names in ways that English usually flattens into "name."
+
+The English is an editorial description of an object and a practice, not a translation of the register. Where it says the priest writes, it means the album records a death in a Jōdo Shinshū context; it does not mean that every priest, every family, or every region used the same format. Readers who want the documentary layer should begin with the Chester Beatty record and the *Journal of Family History* article. The English keeps the scene small because the object is small: a book, a brush, a lamp, and a name added at the end.

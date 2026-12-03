@@ -70,5 +70,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Massachusetts Historical Society, Adams Family Papers: Letter from Abigail Adams to John Adams, 31 March 1776 (manuscript, Adams Papers Digital Edition). See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1776
+  "year_start": 1776,
+  "summary_zh": "布伦特里农场的厨房里，阿比盖尔·亚当斯把信纸摊在桌上，墨水瓶搁在角上。窗外是三月末的田地，残雪沿着田埂化出一道黑泥，鸡在院子里刨食，大孩子背着小的从后门进来，手里攥着一把捡来的柴枝。",
+  "summary_en": "In the kitchen of the Braintree farm, Abigail Adams laid a sheet of letter paper on the table, the ink bottle set in the corner.",
+  "place_en": "Boston, USA",
+  "editorial_form": "standard",
+  "language_family": "英语"
 }

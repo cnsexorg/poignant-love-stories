@@ -93,5 +93,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 《环球人物》：张爱玲与胡兰成，人民日报海外版. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1947
+  "year_start": 1947,
+  "summary_zh": "1947 年 6 月 10 日，温州乡下，胡兰成收到一封从上海寄来的挂号信。信封单薄，拆开是一页信纸，夹着一张三十万元的支票。",
+  "summary_en": "On June 10, 1947, in a village outside Wenzhou, Hu Lancheng received a registered letter posted from Shanghai. The envelope was thin; inside were a page of letter paper and a check for 300,000 yuan.",
+  "place_en": "Shanghai, China",
+  "editorial_form": "standard",
+  "language_family": "汉语"
 }

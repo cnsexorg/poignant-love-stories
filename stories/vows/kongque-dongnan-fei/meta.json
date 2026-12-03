@@ -70,5 +70,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 《古诗为焦仲卿妻作》（《孔雀东南飞》），《玉台新咏》卷一，识典古籍全文库. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 250
+  "year_start": 250,
+  "summary_zh": "鸡鸣头遍，织机的木梭已经在刘兰芝手里来回了第三遭。天还黑着，窗纸泛出一层灰青，机杼声压过院里的风声。她脚下踩着踏板，手里递梭，经线绷得紧，断了一根她就低头接，指腹被线勒出细白的印子。",
+  "summary_en": "Before the first cockcrow, the wooden shuttle had already crossed Liu Lanzhi's loom for the third time. The sky outside the window paper was still a grey-green darkness, and the click of the treadles covered the wind in the courtyard.",
+  "place_en": "Lujiang, China",
+  "editorial_form": "standard",
+  "language_family": "汉语"
 }

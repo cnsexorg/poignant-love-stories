@@ -70,5 +70,10 @@
   "textual_witness_en": "The primary source anchors the narrative: George Washington's Last Will and Testament, July 9, 1799 (handwritten transcript), George Washington's Mount Vernon, Primary Source Collections. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1799
+  "year_start": 1799,
+  "summary_zh": "墨水在鹅毛笔尖凝住，华盛顿把笔搁在砚台边，揉了揉右手手指。一七九九年七月九日，弗农山庄，书房窗外是波托马克河的一段河湾；七月的蝉声一阵接一阵，书架上的皮面书排到墙角。",
+  "summary_en": "Ink thickened at the quill's point, and Washington set the pen beside the inkstone, rubbing the fingers of his right hand. On July 9, 1799, at Mount Vernon, the study window looked out over a bend in the Potomac; July cicadas rose in waves, leather-bound books lining the shelf to the wall corner.",
+  "place_en": "Mount Vernon, USA",
+  "editorial_form": "short",
+  "language_family": "英语"
 }

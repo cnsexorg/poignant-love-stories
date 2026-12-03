@@ -86,5 +86,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 刘向《说苑·善说》（中国哲学书电子化计划 Ctext）. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": -550
+  "year_start": -550,
+  "summary_zh": "船行到新波中间，桨叶起落，水声一下一下拍着船底。撑船的越人抱着船楫，低声唱起一支歌来。钟鼓的音刚歇，江面上只剩他的嗓音，裹着水汽，顺着风送进舱里。",
+  "summary_en": "Midway on the new waters, the oars rose and fell, the water knocking against the hull one stroke after another. The Yue boatman held his oar and began to sing under his breath.",
+  "place_en": "On the river in E (Hubei), China",
+  "editorial_form": "standard",
+  "language_family": "汉语"
 }

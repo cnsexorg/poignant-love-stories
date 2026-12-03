@@ -6,7 +6,7 @@
   "collection": "divorce",
   "collection_order": 2,
   "culture": "china",
-  "place": "中国·柏林",
+  "place": "德国·柏林",
   "era": "modern",
   "year_label": "1922 年",
   "bond": "romantic",
@@ -93,5 +93,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 张幼仪口述、张邦梅记录《小脚与西服》（后改名《安之如仪：张幼仪回忆录》），澎湃新闻转载摘录. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1922
+  "year_start": 1922,
+  "summary_zh": "柏林，1922 年春。张幼仪坐在朋友家的桌前，桌上摊着一份已经写好的离婚文件，纸边压着一只瓷杯。窗外是柏林街的石板路，马车轮碾过去，声音又冷又硬。",
+  "summary_en": "Berlin, spring 1922. Zhang Youyi sat at a friend's table, where a divorce document already drawn up lay spread out, its edge held down by a porcelain cup.",
+  "place_en": "Berlin, Germany",
+  "editorial_form": "short",
+  "language_family": "汉语"
 }

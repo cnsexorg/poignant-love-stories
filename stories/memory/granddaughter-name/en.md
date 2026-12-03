@@ -44,3 +44,8 @@ The images are drawn from public collections or historical materials to show the
 - Born in Slavery: Slave Narratives from the Federal Writers' Project, 1936–1938, About this Collection, Library of Congress
 - Crowell Children at Avondale, 1885–1890, platinum print, Cleveland Museum of Art (162316)
 
+## Note on the English text
+
+This English retelling follows the Legacies Project oral history transcript with Nancy Cornelia Wheeler, interviewed in 2022 and held by the Ann Arbor District Library. It keeps the spelling of her names, the recorder on the table, and the interview room because those details show how a name is transmitted through a bureaucratic setting. It does not reproduce the interviewer's prompts, the pauses, or the ordinary repetitions of speech; the English is edited for readability. Nor does it change the names to protect anyone: Nancy Cornelia Wheeler is speaking in a public oral history, and the names are part of the record.
+
+The English also does not reproduce the full context of the *Born in Slavery* narratives or the history of the Crowell family beyond what the transcript supports. The photograph of the Crowell children is used as a visual document of the world the interview describes, not as a portrait of the speaker. Readers should treat the English as a narrative built from a transcript, not as a verbatim transcript. The distinction matters: oral history is co-produced, and the interviewer's questions are part of the evidence.

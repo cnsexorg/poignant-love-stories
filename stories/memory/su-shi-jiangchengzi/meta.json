@@ -75,5 +75,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 苏轼《江城子·乙卯正月二十日夜记梦》，汉典诗词录文及注释. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1075
+  "year_start": 1075,
+  "summary_zh": "正月二十的夜，密州官舍里，苏轼从枕上醒来。窗纸外风声很紧，院里枯树的影子压在纸上，一晃一晃。灯盏里的油快尽了，灯花结了一层，光发黄，把床头的墙照出一块暖红。",
+  "summary_en": "On the twentieth night of the first lunar month, Su Shi woke in his quarters at Mizhou. Wind pushed hard against the window paper; the shadow of a bare tree in the courtyard swayed across it, back and forth.",
+  "place_en": "Mizhou, China",
+  "editorial_form": "standard",
+  "language_family": "汉语"
 }

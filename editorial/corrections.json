@@ -1,0 +1,85 @@
+{
+  "titleZh": "更正记录",
+  "titleEn": "Corrections",
+  "introZh": "这里记录已经发生的事实、年代、地名、作者、版本与分类更正。更正不删旧文，读者可以看到改了什么、为什么改。",
+  "introEn": "This page records corrections of fact, date, place, authorship, edition, and classification. Corrections do not erase the previous text; readers can see what changed and why.",
+  "entries": [
+    {
+      "date": "2026-12-03",
+      "storyRef": "memory/ancestors-graves",
+      "storyTitleZh": "祖先的院子",
+      "storyTitleEn": "The Ancestors’ Yard",
+      "field": "form",
+      "before": "history",
+      "after": "oral-history",
+      "reasonZh": "正文的主要材料是口述记忆与地方讲述，不是一般史学叙述；改为 oral-history 后，读者能更准确判断文本性质。",
+      "reasonEn": "The main material is oral memory and local narration rather than general historiography; oral-history better describes the text."
+    },
+    {
+      "date": "2026-12-03",
+      "storyRef": "memory/romeo-juliet-tomb",
+      "storyTitleZh": "维罗纳的墓",
+      "storyTitleEn": "The Tomb in Verona",
+      "field": "form",
+      "before": "history",
+      "after": "oral-history",
+      "reasonZh": "故事的核心是维罗纳地方口传与旅游记忆如何制造“朱丽叶之墓”，不是单一史实考证。",
+      "reasonEn": "The story concerns how local oral tradition and tourism memory produce 'Juliet's tomb', not a single historical verification."
+    },
+    {
+      "date": "2026-12-03",
+      "storyRef": "memory/village-of-ancestors",
+      "storyTitleZh": "祖先的村子",
+      "storyTitleEn": "The village of the ancestors",
+      "field": "form",
+      "before": "history",
+      "after": "oral-history",
+      "reasonZh": "材料以塞内加尔村落的家族口述为主；口传的转述层次需要在形式上标明。",
+      "reasonEn": "The material rests on family oral testimony from a Senegalese village; the layers of transmission should be visible in the form."
+    },
+    {
+      "date": "2026-12-03",
+      "storyRef": "parting/elizabeth-marsh",
+      "storyTitleZh": "伊丽莎白·马什与詹姆斯·克里斯普",
+      "storyTitleEn": "Elizabeth Marsh and James Crisp",
+      "field": "form",
+      "before": "history",
+      "after": "memoir",
+      "reasonZh": "主要文本是 Elizabeth Marsh 的自述；改为 memoir 后，不再把自述当作中性史学。",
+      "reasonEn": "The main text is Elizabeth Marsh's own narrative; memoir avoids presenting it as neutral historiography."
+    },
+    {
+      "date": "2026-12-03",
+      "storyRef": "parting/lena-mukhina-diary",
+      "storyTitleZh": "列宁格勒的日记",
+      "storyTitleEn": "The Leningrad diary",
+      "field": "form",
+      "before": "history",
+      "after": "diary",
+      "reasonZh": "核心材料是围城中的日记；日记的日期、删改与事后整理，与一般历史叙述不同。",
+      "reasonEn": "The core material is a diary written during the siege; its dates, cuts, and later editing differ from general historical narrative."
+    },
+    {
+      "date": "2026-12-03",
+      "storyRef": "vows/dong-xiaowan-mao-pijiang",
+      "storyTitleZh": "董小宛与冒辟疆",
+      "storyTitleEn": "Dong Xiaowan and Mao Pijiang",
+      "field": "form",
+      "before": "history",
+      "after": "memoir",
+      "reasonZh": "主要依据是冒襄的《影梅庵忆语》，属自述性悼亡文字；改为 memoir 以标明叙述者的位置。",
+      "reasonEn": "The main source is Mao Xiang's memoir of Dong Xiaowan; memoir marks the narrator's position."
+    },
+    {
+      "date": "2026-12-03",
+      "storyRef": "love/pocahontas-rolfe",
+      "storyTitleZh": "亨利科的信",
+      "storyTitleEn": "The Letter from Henrico",
+      "field": "form",
+      "before": "history",
+      "after": "letter",
+      "reasonZh": "故事围绕一封可考书信及其后世转述展开；letter 比 history 更准确地说明文本入口。",
+      "reasonEn": "The story turns on a surviving letter and its later retellings; letter describes the textual entry point more accurately than history."
+    }
+  ]
+}

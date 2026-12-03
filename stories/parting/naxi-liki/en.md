@@ -30,3 +30,8 @@ The images are drawn from public collections or historical materials to show the
 - UNESCO Memory of the World, 'Ancient Naxi Dongba Literature Manuscripts', inscribed 2003
 - Wikimedia Commons, 'Naxi Dongba scripture, Yunnan Provincial Museum' and 'Manuscripts in the Yunnan Nationalities Museum', photographs by Daderot, public domain
 
+## Note on the English text
+
+This English retelling follows the 2009 Chinese整理本 of *Luku Luku* (《鲁般鲁饶》), based on the recitation of three Dongba priests, and the Library of Congress descriptions of Naxi pictographic manuscripts. It keeps the priest, the stack of thick paper, the pine-soot ink, and the wind rite because those details show how the text is used. It does not reproduce the Dongba glyphs, the ritual language, or the chanted sequences; the English explains a manuscript practice rather than performing it. The Naxi pictographs are not a simple alphabet, and a word-for-word transcription would be misleading.
+
+The English also compresses the comparative material on Naxi and Lahu suicide customs that appears in the Chinese scholarship. It mentions the ritual frame without turning the story into an ethnographic case. Readers who want the textual layer should begin with the 2009 edition, the Library of Congress manuscript description, and the UNESCO Memory of the World listing. The English is written to keep the materiality of the book in view: paper, ink, hand, and the priest's finger tracing a path through the signs.

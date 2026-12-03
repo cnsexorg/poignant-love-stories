@@ -35,3 +35,8 @@ The images are drawn from public collections or historical materials to show the
 - Beaker with Seated Princes, 1180–1220, Mina'i ware, Cleveland Museum of Art
 - Encyclopaedia Britannica, “Neẓāmī”
 
+## Note on the English text
+
+This English retelling follows Nizami Ganjavi's *Khusrow and Shirin* in the *Khamsa* tradition, with the Metropolitan Museum's 1524–25 folio and the Cleveland Museum's velvet fragment as visual anchors. It keeps the Ctesiphon hall, the candles, the musicians, and the wedding because those are the episode's concrete images. It does not reproduce the masnavi's metre, the Persian rhetorical figures, or the miniature's composition. The English also compresses the long philosophical speeches and the astrological framing that Nizami uses to connect the lovers' fates to the cosmos.
+
+The English is a narrative retelling, not a verse translation. Where it describes a gesture or a room, it follows the poem's imagery; it does not invent details from later operas or films. Readers who want the textual layer should consult Nizami's *Khamsa*, the Metropolitan folio, and the Cleveland velvet. The English is written for readers who meet the story through a painting or a wedding scene, and who need to know that the scene is part of a much longer poem about desire, sovereignty, and the ethics of looking.

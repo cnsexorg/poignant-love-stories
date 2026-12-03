@@ -39,3 +39,8 @@ The images are drawn from public collections or historical materials to show the
 - Palestine Chronicle, “We Shall Return: The Story of Iqrit”
 - Overview of Palestinian Oral Testimonies and Archives, International University College, Israel
 
+## Note on the English text
+
+This English retelling follows the Italian transcript of Maher Daoud's testimony published by Amicizia Italo-Palestinese, not the Arabic speech of the interview. It keeps the Good Friday visit, the drive from Mi'ilya to Iqrit, the mother's grave, and the demolished village because those are the concrete anchors of the account. It does not reproduce the dialect, the pauses, or the way a speaker moves between mourning and political explanation. The English also shortens the legal and archival background that the testimony assumes: Iqrit's residents were evacuated in 1948 and were not allowed to return, and the village's cemetery remains a site of annual visitation.
+
+The English is therefore an edited retelling of an oral testimony, not a verbatim translation. It does not invent dialogue or interior monologue; where the text says what someone thought, it follows the transcript's own framing. Readers who want the testimony should consult the Italian dossier and the Iqrit Village Association's historical overview. The English is written to make the place and the practice legible to readers who do not know Palestinian history, without turning the account into a generic story of loss.

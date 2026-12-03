@@ -77,5 +77,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Royal Museums Greenwich, \"The Titanic in our collection\" (Robert Douglas Norman's pocket watch). See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1912
+  "year_start": 1912,
+  "summary_zh": "海事博物馆的柜里，一只金壳怀表搁在深色绒垫上。表针锈住，停在三点零七分；表壳起了麻点，表链留在一旁。柜灯落下来，金壳的暗黄里透着海水浸过的灰。",
+  "summary_en": "In the maritime museum's case, a gold-cased pocket watch rests on a dark velvet pad. Its hands are rusted fast at three-seven; the case is pitted, the chain laid beside it.",
+  "place_en": "The North Atlantic",
+  "editorial_form": "standard",
+  "language_family": "英语"
 }

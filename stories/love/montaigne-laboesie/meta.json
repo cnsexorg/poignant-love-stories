@@ -69,5 +69,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Michel de Montaigne, Essais I.28, \"Of Friendship\", tr. John Florio (1603), Monadnock Valley Press. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1557
+  "year_start": 1557,
+  "summary_zh": "波尔多的集会厅堂里坐满了人，烛台上的蜡油顺着铜台往下淌。埃蒂安·德·拉博埃西站在人群前面，念他写的文章；台下的米歇尔·德·蒙田本来只是随父执长辈来应酬，听见中段，往前面挪了两步。",
+  "summary_en": "The assembly hall in Bordeaux was full, and candle wax ran down the brass holders in slow trails. Étienne de La Boétie stood before the gathering and read from what he had written.",
+  "place_en": "Bordeaux, France",
+  "editorial_form": "short",
+  "language_family": "法语"
 }

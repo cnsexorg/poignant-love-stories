@@ -77,5 +77,11 @@
   "textual_witness_en": "The primary source anchors the narrative: Encyclopaedia Britannica, “Nelson Mandela”. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1958
+  "year_start": 1958,
+  "summary_zh": "约翰内斯堡的高地上，太阳晒得铁丝网发白。温妮站在院子里等探视的班车，手里攥着探视许可，纸角被汗浸软。这是一九六四年以后常有的情形：他在岛牢里，她在外面，两个人靠隔了一层检查的信和一年有限的几次见面维持。",
+  "summary_en": "On the high veld outside Johannesburg the sun bleached the wire fence white. Winnie stood in the yard waiting for the visit bus, the permit in her hand, its corner softened by sweat.",
+  "place_en": "Johannesburg, South Africa",
+  "editorial_form": "short",
+  "language_family": "南非荷兰语/英语",
+  "editorial_note": "A history article that quotes letters, not a letter. form=history describes the piece; the quoted correspondence is recorded in sources and claims."
 }

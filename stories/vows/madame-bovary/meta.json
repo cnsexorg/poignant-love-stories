@@ -86,5 +86,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Gustave Flaubert, Madame Bovary, translated by Eleanor Marx-Aveling, Project Gutenberg. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1856
+  "year_start": 1856,
+  "summary_zh": "布店老板勒合把一叠借据摊在柜台上，纸边压着黄铜镇纸。爱玛一张张翻过去，借条上的签名是她的，数目一笔比一笔大，墨色新旧不一。",
+  "summary_en": "The draper Lheureux laid a stack of promissory notes on his counter, the paper edges held down by a brass paperweight. Emma turned them over one by one.",
+  "place_en": "Yonville (Tostes and Yonville-l'Abbaye), France",
+  "editorial_form": "standard",
+  "language_family": "法语"
 }

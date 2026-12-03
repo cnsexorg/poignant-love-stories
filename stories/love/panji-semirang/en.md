@@ -32,3 +32,8 @@ The images are drawn from public collections or historical materials to show the
 - Museum Rietberg, Zurich, Mask of Panji (RIN 204), Java, c. 1850; photograph by Andreas Praefcke, public domain
 - Cleveland Museum of Art, Sarong (1917.26), Java, north coast, mid-19th century
 
+## Note on the English text
+
+This English retelling follows the Malay *Hikayat Panji Semirang* rather than a Javanese dance scenario. It keeps the disguise, the founding of Semirang, the gambuh performance, and the recognition scene because those episodes carry the story's argument about gender and power. It does not carry the gamelan, the mask, the clowning, or the audience's prior knowledge of the Panji cycle—elements that make a performance different from a written synopsis. The Malay text itself survives in manuscript and has been discussed in relation to Panji's fluid sexual orientation; the English does not resolve that fluidity into a modern identity label.
+
+The English also compresses the long formal speeches and the genealogical framing that a Malay manuscript would expect. What remains is the sequence of actions: a princess leaves the court, becomes a bandit leader, performs as a male dancer, and is finally recognised. Readers should treat the English as an introduction to the story's plot and problem, not as a substitute for the manuscript. The UNESCO Memory of the World listing and the Leiden digital collection are the places to go for the textual layers.

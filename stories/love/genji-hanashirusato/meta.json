@@ -71,5 +71,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Murasaki Shikibu, Genji Monogatari, ch. 11 \"Hanachiru Sato\", Japanese Text Initiative, University of Virginia. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1050
+  "year_start": 1050,
+  "summary_zh": "雨落了一整旬，京都的庭院被水泡得发暗。花散里坐在廊沿，听雨点打在竹叶上。院门推开的时候，光源氏的侍从先收了伞，水珠顺着檐口往下滴。",
+  "summary_en": "The rain had fallen for ten days, darkening the gardens of Kyoto. Hanachirusato sat on the veranda, listening to drops strike the bamboo. When the gate opened, Genji's attendants folded their umbrellas first, water dripping from the eaves.",
+  "place_en": "Kyoto, Japan",
+  "editorial_form": "standard",
+  "language_family": "日语"
 }

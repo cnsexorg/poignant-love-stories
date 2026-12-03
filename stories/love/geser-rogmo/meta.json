@@ -71,7 +71,7 @@
     }
   ],
   "image_ids": [
-    "cma-1955-geser",
+    "cma-132819-wang-zhaojun",
     "cma-1970-geser"
   ],
   "image_plan": [
@@ -93,5 +93,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Igor de Rachewiltz and Li Narangoa, trans., Joro's Youth: The First Part of the Mongolian Epic of Geser Khan (ANU Press, 2017), Chapter One. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-03",
-  "year_start": 1716
+  "year_start": 1716,
+  "summary_zh": "1716年，北京。康熙皇帝下令刻印的蒙古文《格斯尔》第一章里，英雄出场时并不像英雄。他叫约罗（Joro），是被赶出营地的桑伦与格舍·阿穆尔其拉的儿子，脸上挂着鼻涕，替家里放牛，饿极了就杀一头小牛，把骨头装进皮袋里甩三下，让牛重新站起来。",
+  "summary_en": "In 1716, in Beijing, a Mongolian printed edition of the Geser epic was issued on the Kangxi emperor's order. Its first chapter does not introduce a hero in heroic pose.",
+  "place_en": "The Mongolian and Tibetan Plateaus (transmission area)",
+  "editorial_form": "standard",
+  "language_family": "蒙古语/藏语"
 }

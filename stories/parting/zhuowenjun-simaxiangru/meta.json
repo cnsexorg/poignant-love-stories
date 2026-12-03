@@ -69,5 +69,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 司马迁《史记·司马相如列传》，识典古籍全文库. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": -150
+  "year_start": -150,
+  "summary_zh": "后半夜，卓文君在自己房里把一只小包袱系好。包袱里叠着两件夹衣、一条布裙，耳饰从妆匣里取了一对，揣进袖中。灯盏搁在案上，油快干了，火苗压得很低，窗纸被院里的树影磨出一层毛边。",
+  "summary_en": "Deep in the night, Zhuo Wenjun tied a small bundle shut in her chamber. Two padded jackets and a cloth skirt were folded inside, and she had slipped a pair of earrings from her dressing box into her sleeve.",
+  "place_en": "Linqiong, China",
+  "editorial_form": "standard",
+  "language_family": "汉语"
 }

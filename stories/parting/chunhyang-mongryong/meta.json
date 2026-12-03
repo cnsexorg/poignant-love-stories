@@ -77,5 +77,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 《春香歌》（Chunhyangga），朝鲜盘索里传统曲目，DBpedia 曲目记录. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1750
+  "year_start": 1750,
+  "summary_zh": "春日的广寒楼苑里，桃花落了一地。成春香蹲在石径边折一枝开得晚的杜鹃，袖口沾了花瓣。园墙外传来马蹄声，停在楼前。她抬头，看见一个年轻公子立在柳荫下，身后跟着书童。",
+  "summary_en": "In the garden of Kwanghallu on a spring day, peach blossoms lay scattered on the ground. Sung Chunhyang squatted by the stone path, breaking off a late azalea, petals caught on her sleeve.",
+  "place_en": "Namwon, Korea",
+  "editorial_form": "standard",
+  "language_family": "韩语"
 }

@@ -76,5 +76,10 @@
   "textual_witness_en": "The primary source anchors the narrative: George Chigas, Tum Teav: A Translation and Analysis of a Cambodian Literary Classic, Documentation Center of Cambodia, 2005. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-03",
-  "year_start": 1850
+  "year_start": 1850,
+  "summary_zh": "十九世纪的高棉文本里，洞萨河与湄公河的水还没有现在这样浑浊。一个叫 Tum 的年轻沙弥，从波罗勉的巴普农出发，带着寺院编的竹饭盒，沿着乡间的路往磅湛去。",
+  "summary_en": "In the nineteenth-century Khmer text, the water of the Tonle Sap and the Mekong is not yet the colour of the present. Tum, a young novice, leaves Ba Phnum in Prey Veng with bamboo rice containers made at his pagoda and follows the road towards Tboung Khmum.",
+  "place_en": "Kampong Cham, Cambodia",
+  "editorial_form": "standard",
+  "language_family": "高棉语"
 }

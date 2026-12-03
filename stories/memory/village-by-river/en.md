@@ -39,3 +39,8 @@ The images are drawn from public collections or historical materials to show the
 - Two-Part Panorama with View of the Narmada River at Omkareshwar, Cleveland Museum of Art
 - Krishna Ferrying Radha Across the Yamuna River, Cleveland Museum of Art
 
+## Note on the English text
+
+This English retelling follows the 1947 Partition Archive interview with Anil Kumar Kundu, as discussed by Sumallya Mukhopadhyay, and the *Modern Asian Studies* article on Noakhali. It keeps the Madaripur subdivision, the ferry crossing, the bleached planks, and the river because those are the spatial anchors of the memory. It does not reproduce the Bengali speech, the interview's pauses, or the oral historian's prompts. The English also compresses the legal and familial details of the partition: land records, migration routes, and the different fates of family members are mentioned only where the transcript supports them.
+
+The English is an edited retelling, not a translation. Where it says "remembered," it means the interview records a memory, not that the memory is uncontested. The 1947 Partition Archive holds the interview; the article supplies context, not a substitute for the testimony. Readers who want the oral history should begin with the archive recording. The English is written to keep the river and the ferry in view, because the story's argument is that borders are experienced as distances, not only as lines on a map.

@@ -30,3 +30,8 @@ The images are drawn from public collections or historical materials to show the
 - Wikimedia Commons, 'Ashima rock 1', photograph by LHOON, CC BY-SA 2.0
 - Wikimedia Commons, 'Yi bimo wizard costume, Yunnan Nationalities Museum', photograph by Daderot, public domain
 
+## Note on the English text
+
+This English retelling follows the 1955 Chinese整理本 of *Ashima* and Gladys Yang's 1957/1981 English translation, not a direct transcription of a Sani oral performance. It keeps the Stone Forest, the guide, the tourists, and the pillar because those are the story's present-day frame. It does not reproduce the Sani song, the Yi script, or the oral formulas that make Ashima a living epic; the English explains the story rather than performing it. The Chinese整理本 itself was a collaborative production of the 1950s, and its text reflects the editorial assumptions of that moment.
+
+The English also does not settle the question of whether Ashima is a historical person, a legendary figure, or a tourist attraction. It keeps the three possibilities in view: the poem, the stone, and the guide's flag. Readers who want the textual layer should consult the 1955 edition, Yang's translation, and the UNESCO intangible heritage listing. The English is written for readers who encounter Ashima first as a rock in Yunnan, and who need to know why the rock has a story attached to it.

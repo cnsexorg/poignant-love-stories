@@ -71,5 +71,11 @@
   "textual_witness_en": "The primary source anchors the narrative: Medical Historical Library, Cushing/Whitney Medical Library, Yale University: Kristaps J. Keggi Vietnam War service papers, Ms Coll 29, Series 1 Correspondence — letters between Kristaps J. Keggi and Julia Q. Keggi, 1965–1966. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1965
+  "year_start": 1965,
+  "summary_zh": "边和的野战医院帐篷里，灯挂在帆布横梁上，消毒水的气味压不住外面蒸腾的潮热。克里斯塔普斯·凯吉上尉坐在折叠桌前给妻子朱莉娅写信，信纸是部队发的横格纸，笔尖在纸上停了一下，先写下家里三个女儿的名字。",
+  "summary_en": "Inside the field-hospital tent at Biên Hòa, the lamp hung from the canvas crossbeam, and the smell of disinfectant could not cover the damp heat rising from the ground outside.",
+  "place_en": "Biên Hòa, Vietnam",
+  "editorial_form": "standard",
+  "language_family": "英语",
+  "editorial_note": "The letters were written by an American serviceman stationed in Vietnam. culture=americas follows the correspondence and its American archive, not the location of the base."
 }

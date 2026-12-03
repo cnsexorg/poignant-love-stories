@@ -10,7 +10,7 @@
   "era": "ancient",
   "year_label": "古代",
   "bond": "family",
-  "form": "history",
+  "form": "oral-history",
   "motifs": [
     "graves",
     "feast",
@@ -68,5 +68,10 @@
   "image_note_en": "The page images are: Mask (wan-balinga), early 1900s, Wood and paint, Cleveland Museum of Art, Open Access; Figure, possibly early 1400s, soapstone, Cleveland Museum of Art, Open Access; Headdress, 1900s, African gray parrot feathers, wood, plant fiber, probably cotton, string, and colorant, Cleveland Museum of Art, Open Access. They provide material and visual context for the tradition behind the story; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
   "textual_witness_en": "The primary source anchors the narrative: Kings College London, repository thesis: women's roles in burial rituals among the Yoruba of Ile-Ife, southwestern Nigeria (field record of lineage compound graves, Baale, Loogun and isogan guilds). See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
-  "updated_at": "2026-12-02"
+  "updated_at": "2026-12-02",
+  "summary_zh": "伊费老城的家族院子里，西墙根并排三座土坟。坟不高，贴着墙根排开，土面踩实，长不出大树。正午的日头把红土晒得发烫，赤脚踩在院子中间还能忍，靠近墙根那片，热气从脚底往上钻。",
+  "summary_en": "In a lineage compound in the old quarter of Ile-Ife, three earthen graves stand side by side along the west wall. They are low, lined up against the wall root, the soil trodden firm so that no tall tree can grow.",
+  "place_en": "A village in Africa",
+  "editorial_form": "standard",
+  "language_family": "英语"
 }

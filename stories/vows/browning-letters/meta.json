@@ -69,5 +69,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Elizabeth Barrett Browning, Sonnets from the Portuguese (Project Gutenberg, EBook #2002). See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1845
+  "year_start": 1845,
+  "summary_zh": "伦敦温波尔街五十号，二楼的房间常年拉着窗帘，炉火在墙角烧着。伊丽莎白·巴雷特坐在沙发上盖一条披肩，膝头摊着刚收到的信。她拆开信封，信纸叠得整齐，落款是罗伯特·勃朗宁。",
+  "summary_en": "At number 50 Wimpole Street in London, the curtains stayed drawn on the second-floor room; a fire burned in the corner. Elizabeth Barrett sat on the sofa wrapped in a shawl, a letter unfolded on her knees.",
+  "place_en": "London, England",
+  "editorial_form": "short",
+  "language_family": "英语"
 }

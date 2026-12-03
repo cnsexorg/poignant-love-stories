@@ -86,5 +86,11 @@
   "textual_witness_en": "The primary source anchors the narrative: The Art Story, “Benjamin West Paintings, Bio, Ideas”: marriage to Elizabeth Shewell at St Martin-in-the-Fields (1765), eldest son named after Raphael, Madonna della Sedia pose. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1770
+  "year_start": 1770,
+  "summary_zh": "画室朝北，天窗漏下一片灰白的光。画布支在画架上，本杰明·韦斯特退后两步，看膝头抱着婴孩的妻子。伊丽莎白·休厄尔·韦斯特穿一件浅色长裙，孩子裹在白布襁褓里，靠在她臂弯中。",
+  "summary_en": "The studio faced north, a sheet of grey-white light falling through the skylight. The canvas stood on the easel, and Benjamin West stepped back to look at his wife, who held the infant on her knees.",
+  "place_en": "London, England",
+  "editorial_form": "standard",
+  "language_family": "英语",
+  "editorial_note": "The family is American; the sitting took place in London. culture=americas follows the family’s nationality and archive, not the city of the photograph."
 }

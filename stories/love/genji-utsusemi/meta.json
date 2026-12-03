@@ -71,5 +71,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 紫式部《源氏物语》第三帖·空蝉，与谢野晶子日文译本，青空文库. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1050
+  "year_start": 1050,
+  "summary_zh": "雨下了一整天，源氏公子坐在纪伊守家的廊下，看檐水连成一线，砸在阶下的青石板上，溅起细小的水花。庭前的菖蒲被雨压低，水珠积在叶尖，风一过便滚落。",
+  "summary_en": "Rain had fallen all day. Prince Genji sat on the veranda of the Kii lieutenant's house, watching the eaves water run in one line and strike the blue stone below.",
+  "place_en": "Kyoto, Japan",
+  "editorial_form": "standard",
+  "language_family": "日语"
 }

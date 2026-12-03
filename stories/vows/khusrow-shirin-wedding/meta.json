@@ -93,5 +93,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Nizami Ganjavi, Khusrow and Shirin (Khamsa, second poem); Thomas J. Watson Library digital collection, Metropolitan Museum of Art. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1150
+  "year_start": 1150,
+  "summary_zh": "泰西封王宫的大殿里，丝绒帷幔从梁上垂到地面，烛台上的蜡烛一排接一排点起，灯影在墙上轻轻晃动。乐师坐在西侧廊下，鼓与竖琴调好弦，等候开席的信号。",
+  "summary_en": "In the great hall of the Ctesiphon palace, velvet hangings fell from the beams to the floor, and candles on their stands were lit row after row, lamplight swaying softly on the walls.",
+  "place_en": "Ctesiphon, Persia",
+  "editorial_form": "standard",
+  "language_family": "波斯语"
 }

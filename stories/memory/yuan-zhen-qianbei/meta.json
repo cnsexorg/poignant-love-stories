@@ -75,5 +75,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 元稹《遣悲怀三首》，汉典诗词录文及注释（出《全唐诗》卷四百四）. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 809
+  "year_start": 809,
+  "summary_zh": "冬夜的长安宅里，元稹把榻边叠好的旧衣一件件抚平。衣裳多是素色，布面洗得发软，领口磨出薄边。案上搁着一只针线箧，木漆发暗，铜扣半开，里头露着半截布头和几束残线。",
+  "summary_en": "On a winter night in their Chang'an house, Yuan Zhen smoothed the old clothes folded at the edge of the couch. Most were plain-colored, the cloth washed soft, the collars worn thin at the edge.",
+  "place_en": "Chang'an, China",
+  "editorial_form": "standard",
+  "language_family": "汉语"
 }

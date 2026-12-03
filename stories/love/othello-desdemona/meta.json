@@ -77,5 +77,10 @@
   "textual_witness_en": "The primary source anchors the narrative: William Shakespeare, Othello, Project Gutenberg eBook 1531. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1603
+  "year_start": 1603,
+  "summary_zh": "布拉班修家的厅堂里，灯烛排到长案尽头，壁炉的松柴烧得噼啪响，壁上挂着威尼斯将领的旧兵器。奥赛罗站在案旁，讲自己从军这些年的事：围城怎样攻，壕沟怎样过，身陷敌阵怎样脱身，在荒野与山洞里走过什么路，见过怎样的部族。",
+  "summary_en": "In Brabantio's hall the candles ran the length of the long table, pine logs crackling on the hearth, old Venetian officers' weapons hung on the wall.",
+  "place_en": "Venice, Italy",
+  "editorial_form": "standard",
+  "language_family": "英语"
 }

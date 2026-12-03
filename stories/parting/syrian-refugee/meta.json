@@ -48,7 +48,7 @@
   "image_ids": [
     "cma-151940-syrian-refugee",
     "cma-143786-syrian-refugee",
-    "cma-95058-syrian-refugee"
+    "cma-95058-knight-panther"
   ],
   "image_plan": [
     "Cleveland Museum of Art, CC0: Seated Figure holding a Vase or Flask",
@@ -70,5 +70,10 @@
   "textual_witness_en": "The primary source anchors the narrative: UNHCR, Refugees/Migrants Emergency Response – Mediterranean, Europe's Refugee Emergency Response Update #7, October 2015. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 2015
+  "year_start": 2015,
+  "summary_zh": "2015 年 10 月，莱斯博斯岛南岸的卵石滩上，一艘充气小艇被浪推到岸边。塔里克扶着妻子先下船，又回身把小女儿抱下来。",
+  "summary_en": "In October 2015 an inflatable dinghy was pushed onto the pebbled shore of southern Lesbos. Tariq helped his wife off first, then turned back to carry their little daughter down.",
+  "place_en": "Lesbos, Greece",
+  "editorial_form": "standard",
+  "language_family": "阿拉伯语"
 }

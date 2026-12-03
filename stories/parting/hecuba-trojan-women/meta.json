@@ -72,5 +72,10 @@
   "image_note_en": "The page images are: Model for a Fallen Warrior, c. 1520, wax on a metal armature, mounted on wood, Cleveland Museum of Art, Open Access; The Disillusioned Medea, ca. 1640, Oil on canvas, The Metropolitan Museum of Art, Open Access; Columbarium Tomb Plaque with the Monogram of Christ, 400–800, terracotta, Cleveland Museum of Art, Open Access. They provide material and visual context for the tradition behind the story; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
   "textual_witness_en": "The primary source anchors the narrative: Euripides, Trojan Women, Loeb Classical Library reader. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
-  "updated_at": "2026-12-02"
+  "updated_at": "2026-12-02",
+  "summary_zh": "清晨的风从还在冒烟的城墙边吹过来。赫卡柏伏在地上，头发被剃短，王袍换成了俘虏穿的粗布。帐篷外挤着特洛伊留下的女人，母亲、妻子、姐妹，衣袍上还沾着昨夜的灰。",
+  "summary_en": "The morning wind blew in from the smoking walls. Hecuba lay prostrate on the ground, her hair shorn, her queen's robe replaced by the coarse cloth of a captive.",
+  "place_en": "The ruins of Troy",
+  "editorial_form": "short",
+  "language_family": "古希腊语"
 }

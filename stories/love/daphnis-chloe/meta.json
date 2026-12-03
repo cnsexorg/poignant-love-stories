@@ -77,5 +77,10 @@
   "textual_witness_en": "The primary source anchors the narrative: Longus, Daphnis and Chloe (Thornley translation), e-text PDF hosted by the University of North Carolina Wilmington course pages. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 150
+  "year_start": 150,
+  "summary_zh": "莱斯博斯岛的山坡上，羊群顺着草势散开，草尖上的露水被日头晒出潮气，风里有百里香和干草的气味。达佛尼斯是被人放在山羊身边的弃婴，由牧人拉蒙和妻子米尔塔勒养大；克洛伊是放在绵羊身边的弃婴，由牧人德律阿斯和妻子娜佩养大。",
+  "summary_en": "On the slopes of Lesbos the flocks spread out with the grass, dew on the grass tips warming into damp by the sun, the wind carrying thyme and dry hay.",
+  "place_en": "Lesbos, Greece",
+  "editorial_form": "standard",
+  "language_family": "古希腊语"
 }

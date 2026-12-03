@@ -85,5 +85,10 @@
   "textual_witness_en": "The primary source anchors the narrative: 李清照《金石录后序》全文，古诗文岛. See the source list below for edition details and cross-checks.",
   "translation_note_en": "The English text is an editorial retelling based on the primary source and independent scholarship, not a literal translation; names, dates, and short quotations follow the editions cited.",
   "updated_at": "2026-12-02",
-  "year_start": 1134
+  "year_start": 1134,
+  "summary_zh": "灯下摊开三十卷《金石录》，纸角被手磨得发软。我从箱底取出最后一函，函套的蓝布起了毛，绳结是他生前打的，年头久了抽不出头。",
+  "summary_en": "Under the lamp I spread out the thirty volumes of the Jinshi lu, the Records of Metal and Stone. The corners of the paper have gone soft from being handled.",
+  "place_en": "Lin'an (Hangzhou), China",
+  "editorial_form": "standard",
+  "language_family": "汉语"
 }

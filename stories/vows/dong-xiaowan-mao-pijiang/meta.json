@@ -13,7 +13,7 @@
   "year_label": "17 世纪中叶",
   "year_start": 1640,
   "bond": "romantic",
-  "form": "history",
+  "form": "memoir",
   "motifs": [
     "courtesan",
     "war",
@@ -64,5 +64,7 @@
   "image_note": "页面图像为与该传统相关的博物馆藏品或历史图像；除非另注，它们不是叙事现场的照片，也不充当人物画像。",
   "image_note_en": "The images are museum objects or historical images related to the tradition; unless otherwise noted, they are not photographs of the narrated scene and do not serve as portraits of its characters.",
   "summary_zh": "秦淮名妓董小宛嫁给冒辟疆，战乱中跟着他逃难，操持家务，最后病死在如皋；他写了一本书怀念她。",
-  "summary_en": "Dong Xiaowan, a famous courtesan of Nanjing, marries Mao Pijiang, follows him through war and displacement, runs his household, and dies of illness in Rugao; he writes a book in her memory."
+  "summary_en": "Dong Xiaowan, a famous courtesan of Nanjing, marries Mao Pijiang, follows him through war and displacement, runs his household, and dies of illness in Rugao; he writes a book in her memory.",
+  "editorial_form": "short",
+  "language_family": "汉语"
 }

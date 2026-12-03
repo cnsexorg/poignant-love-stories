@@ -35,3 +35,8 @@ The images are drawn from public collections or historical materials to show the
 - Cleveland Museum of Art, Neck Pendant (Hei-tiki) (1969.107)
 - Cleveland Museum of Art, Treasure Box (Wakahuia) (1961.405)
 
+## Note on the English text
+
+This English retelling follows the Te Rangikāheke manuscript as mediated by George Grey's 1855 English text, not a literal translation of the Māori. It keeps the lake crossing, the six gourds, the flute, and the recognition because those are the load-bearing actions of the plot. It does not reproduce the genealogical openings, karakia, or oral formulas that make the story a performance rather than a short story. Grey's Victorian diction also softens the physical danger: the cold lake, the hidden canoes, and the shame of a chief's daughter leaving at night are more explicit in Māori commentary than in the nineteenth-century English.
+
+The English therefore reads as a narrative retelling, not as an edition. Where the text says that Hinemoa swam, it means that the story's action is a swim; it does not mean that every version gives the same distance, the same night, or the same ending. Readers who want the Māori text should begin with the Te Rangikāheke manuscript and the Rotorua Museum resource, both listed above. The English is written for readers who need the story to remain legible without pretending that translation is transparent.
