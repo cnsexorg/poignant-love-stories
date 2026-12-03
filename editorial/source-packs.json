@@ -250,5 +250,160 @@
     "storyRefs": [
       "love-pursuit-knight-panther-skin"
     ]
+  },
+  {
+    "slug": "panji-semirang",
+    "order": 10,
+    "titleZh": "《潘吉·塞米兰传》来源包",
+    "titleEn": "Source pack: Hikayat Panji Semirang",
+    "dekZh": "一部在八种语言、两百多部抄本里流动的爪哇—马来故事；本站以 Br. 126 抄本的研究为锚点，重述女扮男装的公主，不把研究性重述冒充宫廷授权版本。",
+    "dekEn": "A Javanese–Malay tale moving through more than two hundred manuscripts in eight languages; this site anchors its retelling in the study of MS Br. 126 and does not pass a research retelling off as a court-authorised version.",
+    "kind": "写本传统",
+    "dateLabelZh": "13 世纪以来；19 世纪马来抄本",
+    "dateLabelEn": "From the 13th century; 19th-century Malay manuscript",
+    "bodyZh": "《潘吉·塞米兰传》属于 Panji 故事群。Panji 不是一个人的名字，而是一个称号；故事的核心是王子潘吉寻找未婚妻钱德拉·基拉娜，在找到她之前，两个人不断改名、换装、错认。塞米兰这一支的特殊之处，是钱德拉·基拉娜主动穿上男装、借用山贼名号、建立自己的寨子，并在第二次相遇时才被潘吉认出。\n\n写本情况很复杂。雅加达印度尼西亚国家图书馆的 Br. 126 号马来语抄本，由一位布吉裔孤儿抄写，没有抄写年款；故事开头明说从爪哇语转写。莱顿大学图书馆、印度尼西亚、马来西亚、柬埔寨的国家图书馆共提名了 252 部 Panji 抄本，至少八种语言；2017 年入选 UNESCO 记忆遗产名录。不同抄本对塞米兰的性别、婚姻结局和潘吉的识别方式有差异，不能用一个“原版”压平。\n\n本站的处理：以 Br. 126 的研究为情节锚点，参考 UNESCO 提名文件与莱顿数字化收藏；只重述关键段落，不虚构宫廷仪式细节。文章明确标注：这是研究性重述，不是爪哇宫廷、马来抄写者或任何社区的授权版本。配图用约 1850 年爪哇 Panji 面具与 19 世纪中叶爪哇北岸蜡染纱笼，提供表演与服饰语境，不是人物画像。",
+    "bodyEn": "Hikayat Panji Semirang belongs to the Panji cycle. Panji is a title, not a single person; the core story is Prince Panji's search for his betrothed, Candra Kirana, during which the two repeatedly change names, clothes, and identities. The Semirang branch is distinctive because Candra Kirana puts on a man's coat, borrows a bandit's name, founds her own settlement, and is recognised by Panji only at their second meeting.\n\nThe manuscript situation is complex. MS Br. 126 in the National Library of Indonesia, Jakarta, was copied by a Buginese orphan and has no date; its opening says it was carried from Javanese into Malay. Leiden University Libraries and the national libraries of Indonesia, Malaysia, and Cambodia nominated 252 Panji manuscripts in at least eight languages; UNESCO inscribed them in the Memory of the World register in 2017. Manuscripts differ on Semirang's gender, the ending of the marriage, and how Panji recognises her. No single \"original\" should flatten that variation.\n\nOur treatment: the plot is anchored in the study of Br. 126, with the UNESCO nomination file and Leiden's digital collection as checks. We retell only key episodes and invent no court ritual detail. The article states plainly that it is a research-based retelling, not an authorised version from a Javanese court, a Malay copyist, or any community. The images—a Javanese Panji mask of c. 1850 and a mid-nineteenth-century north-coast batik sarong—provide performance and dress context, not portraits.",
+    "links": [
+      {
+        "labelZh": "UNESCO：Panji 抄本",
+        "labelEn": "UNESCO: Panji Tales Manuscripts",
+        "url": "https://www.unesco.org/en/memory-world/panji-tales-manuscripts"
+      },
+      {
+        "labelZh": "Br. 126 研究论文",
+        "labelEn": "Study of MS Br. 126",
+        "url": "http://repository.ikj.ac.id/662/1/SGA%20Jurnal%20Lekesan%202020%20-%20The%20Sexual%20Orientation%20of%20Panji-Cultural%20Construction%20in%20Intermediation.pdf"
+      },
+      {
+        "labelZh": "莱顿大学：Panji 数字化收藏",
+        "labelEn": "Leiden: Panji digital collection",
+        "url": "https://digitalcollections.universiteitleiden.nl/panji"
+      }
+    ],
+    "storyRefs": [
+      "love-secret-love-panji-semirang"
+    ]
+  },
+  {
+    "slug": "darangen",
+    "order": 11,
+    "titleZh": "《达兰根》来源包",
+    "titleEn": "Source pack: Darangen",
+    "dekZh": "马拉瑙人的十七循环史诗，仍在婚礼上演唱；本站以棉兰老州立大学第一卷译本与 UNESCO 文件为锚点，重述 Singkil 的地震与救援，不冒充社区授权版本。",
+    "dekEn": "A seventeen-cycle Maranao epic still sung at weddings; this site anchors its retelling of the Singkil earthquake and rescue in the Mindanao State University translation and UNESCO documents, without pretending to be a community-authorised version.",
+    "kind": "活态史诗",
+    "dateLabelZh": "前伊斯兰时期口传；1986 年第一卷英译",
+    "dateLabelEn": "Pre-Islamic oral tradition; first English volume 1986",
+    "bodyZh": "《达兰根》是马拉瑙人的史诗，主要流传于菲律宾南拉瑙湖地区。它由十七个循环组成，约七万二千行，用马拉瑙语演唱，写本使用 kirim（阿拉伯字母系统）。它不是只在婚礼上唱的“祝福歌”；它包含战争、航海、祖先谱系、习惯法与婚姻谈判。2008 年，UNESCO 把它列入人类非物质文化遗产代表作名录。\n\n可核对的主要文本，是棉兰老州立大学民俗研究组 1986 年出版的第一卷：马拉瑙文本由 Hadji Lawa Cali 从 kirim 抄本转写，Ma. Delia Coronel 主持英文韵译。第一卷收前三部故事，开篇从一个“还没有结婚”的统治者写起，说明婚姻在这部史诗里是王国政治，而不是私人心事。Singkil 舞常被单独抽出：公主甘丁岸在地震中被卷走，班图甘救她，竹竿代表倒下的树。舞蹈让观众看脚步，文本让读者看联姻。\n\n本站只重述这个被广泛表演的段落，并把它放回史诗的婚礼与习惯法语境；不补写马拉瑙仪式细节，不把 Singkil 的旅游版当成完整史诗。文章明确标注：这是研究性重述，不是马拉瑙社区、歌者或任何王族的授权版本。",
+    "bodyEn": "The Darangen is a Maranao epic, transmitted mainly around Lake Lanao in the southern Philippines. It consists of seventeen cycles, about seventy-two thousand lines, sung in Maranao and written in kirim, an Arabic-derived script. It is not a wedding blessing only; it contains warfare, voyages, genealogies, customary law, and marriage negotiation. UNESCO inscribed it on the Representative List of the Intangible Cultural Heritage of Humanity in 2008.\n\nThe main checkable text is the first volume published by the Mindanao State University folklore research group in 1986: the Maranao text was transcribed from a kirim manuscript by Hadji Lawa Cali, and Ma. Delia Coronel directed the English verse translation. The volume contains the first three books and opens with a ruler who is \"still unmarried,\" which shows that marriage in this epic is kingdom politics, not private feeling. The Singkil dance is often extracted: Princess Gandingan is carried off in an earthquake, Bantugan rescues her, and the bamboo poles stand for falling trees. The dance shows the feet; the text shows the alliance.\n\nWe retell only this widely performed episode and place it back inside the epic's wedding and customary-law setting. We invent no Maranao ritual detail and do not treat the tourist version of Singkil as the whole epic. The article states plainly that it is a research-based retelling, not an authorised version from a Maranao community, singer, or royal house.",
+    "links": [
+      {
+        "labelZh": "UNESCO：达兰根",
+        "labelEn": "UNESCO: Darangen",
+        "url": "https://ich.unesco.org/en/RL/darangen-epic-of-the-maranao-people-of-lake-lanao-00159"
+      },
+      {
+        "labelZh": "棉兰老州立大学第一卷 PDF",
+        "labelEn": "MSU Volume One PDF",
+        "url": "https://filameducation.com/wp-content/uploads/Darangen.pdf"
+      }
+    ],
+    "storyRefs": [
+      "vows-promise-darangen"
+    ]
+  },
+  {
+    "slug": "naxi-liki",
+    "order": 12,
+    "titleZh": "《鲁般鲁饶》来源包",
+    "titleEn": "Source pack: Lvbbel Lvssaq",
+    "dekZh": "纳西族祭风仪式里的殉情长诗；本站以 2009 年汉文整理本、国会图书馆写本与 UNESCO 记忆遗产为锚点，重述两个名字如何被仪式安置。",
+    "dekEn": "A Naxi love-death poem performed in the Wind Sacrifice; this site anchors its retelling in the 2009 Chinese edition, the Library of Congress manuscript, and UNESCO Memory of the World documentation.",
+    "kind": "仪式长诗",
+    "dateLabelZh": "东巴口传与写本；2009 年汉文整理",
+    "dateLabelEn": "Dongba oral and manuscript tradition; Chinese edition 2009",
+    "bodyZh": "计划里写作 Liki 的那一组纳西殉情叙事，中文文献常以《鲁般鲁饶》为代表。它讲朱古羽勒排与开美久命金相爱、被父母拆开、最后死亡；长诗在祭风仪式里被唱，用来安置那些死得不对的人。它不是“纳西版罗密欧与朱丽叶”，而是一部把婚姻制度、家族财产、性别压力与死后世界放在一起处理的仪式文本。\n\n文本层很清楚：20 世纪上半叶，洛克在丽江、永宁收集了大量东巴经，后来分散到欧美图书馆；美国国会图书馆 NZD185 号写本被编目为“与爱情和恋爱仪式有关的经文”，尺寸约 31 × 10 厘米。2003 年，东巴古籍文献入选 UNESCO 世界记忆名录。2009 年，牛相奎、赵净修据三位东巴的口诵出版汉文整理本。近年英语学界开始以这个汉文整理本为对象做翻译研究。今天读者看到的“完整故事”，是口诵、汉文整理与学术翻译三层叠加的结果。\n\n本站以 2009 年汉文整理本为主要锚点，参考国会图书馆写本与 UNESCO 文件；只重述核心情节与仪式位置，不描写自杀方式，不补写东巴仪式细节。文章明确标注：这是研究性重述，不是东巴祭司或纳西社区的授权版本。",
+    "bodyEn": "The group of Naxi love-death narratives called Liki in the plan is usually represented in Chinese by Lvbbel Lvssaq. It tells of Zhugv Yulleqpai and Kaimei Jiumingjin, their love, their separation by parents, and their deaths; the poem is sung in the Wind Sacrifice to settle those who died improperly. It is not a Naxi Romeo and Juliet but a ritual text that deals at once with marriage rules, family property, gender pressure, and the afterworld.\n\nThe textual layers are clear. In the first half of the twentieth century Joseph Rock collected large numbers of Dongba manuscripts in Lijiang and Yongning; they are now scattered across libraries in Europe and the United States. Library of Congress MS NZD185 is catalogued as a text for \"romance and love-related ceremonies\" and measures about 31 by 10 centimetres. In 2003 the Ancient Naxi Dongba Literature Manuscripts were inscribed in UNESCO's Memory of the World register. In 2009 Niu Xiangkui and Zhao Jingxiu published a Chinese edition based on the recitation of three Dongba priests. Recent English-language scholarship studies translations made from that Chinese edition. The \"complete story\" readers meet today is a stack of recitation, Chinese compilation, and academic translation.\n\nWe anchor the retelling in the 2009 Chinese edition, with the Library of Congress manuscript and UNESCO file as checks. We retell only the core plot and ritual placement, do not describe methods of suicide, and invent no Dongba ritual detail. The article states plainly that it is a research-based retelling, not an authorised version from a Dongba priest or Naxi community.",
+    "links": [
+      {
+        "labelZh": "美国国会图书馆 NZD185",
+        "labelEn": "Library of Congress NZD185",
+        "url": "https://www.loc.gov/resource/asianscd.asnaxi-nzd185/"
+      },
+      {
+        "labelZh": "UNESCO：纳西东巴古籍",
+        "labelEn": "UNESCO: Naxi Dongba manuscripts",
+        "url": "https://www.unesco.org/en/memory-world/ancient-naxi-dongba-literature-manuscripts"
+      },
+      {
+        "labelZh": "《鲁般鲁饶》研究 PDF",
+        "labelEn": "Study of Lvbbel Lvssaq",
+        "url": "http://www.mzywfyj.org.cn/downloadRepository/35d1ed27-e26a-460f-a58c-ca2fd0ffc8d3.pdf"
+      }
+    ],
+    "storyRefs": [
+      "parting-separation-naxi-liki"
+    ]
+  },
+  {
+    "slug": "ashima",
+    "order": 13,
+    "titleZh": "《阿诗玛》来源包",
+    "titleEn": "Source pack: Ashima",
+    "dekZh": "撒尼叙事诗在 1950 年代被整理成汉文、再译成英文；本站以 1955 年整理本、Gladys Yang 英译与 1986 年原始资料集为锚点，重述一块石头的拒绝。",
+    "dekEn": "A Sani narrative poem compiled in Chinese in the 1950s and then translated into English; this site anchors its retelling in the 1955 Chinese edition, Gladys Yang's translation, and the 1986 source-text collection.",
+    "kind": "口传叙事诗",
+    "dateLabelZh": "撒尼口传；1953—1955 年汉文整理；2006 年国家级非遗",
+    "dateLabelEn": "Sani oral tradition; Chinese compilation 1953–1955; national ICH 2006",
+    "bodyZh": "《阿诗玛》是云南石林撒尼人的叙事诗。它讲阿诗玛与阿黑相爱，头人热布巴拉的儿子阿支求婚被拒后抢亲，阿黑救回她，阿支放水，阿诗玛被洪水卷走，化为石林中的石柱。故事的核心不是“有情人不能成眷属”，而是一个女人在婚姻交易里被反复转手，最后用石头拒绝被带走。\n\n今天的通行文本，是 1953 年前后黄铁、杨知勇、刘绮、公刘等人整理的汉文本，1955 年由人民文学出版社出版；1955、1957、1981 年，Gladys Yang 据汉文整理本译成英文。1986 年，李缵绪编《阿诗玛原始资料集》出版二十份原始资料本，读者才能看到整理本之外的异文。2006 年，阿诗玛叙事诗入选第一批国家级非物质文化遗产名录。也就是说，通行本不是撒尼语“原诗”的透明复制，而是口传、汉文整理、英译与非遗认定层层叠加的产物。\n\n本站以 1955 年汉文整理本与 Gladys Yang 英译为锚点，参考 1986 年原始资料集与研究文献；只重述核心情节，不描写抢婚与洪水的暴力细节。文章明确标注：这是研究性重述，不是石林撒尼社区或任何歌手的授权版本。",
+    "bodyEn": "Ashima is a narrative poem of the Sani people of Shilin, Yunnan. It tells of Ashima and Ahei; Azhi, son of the headman Rebubala, is refused and takes her by force; Ahei rescues her; Azhi opens the floodgates; Ashima is carried away and becomes a stone pillar in the Stone Forest. The core is not \"lovers who cannot marry\" but a woman passed between marriage transactions who finally refuses to be carried off by becoming stone.\n\nThe current text was compiled around 1953 by Huang Tie, Yang Zhiyong, Liu Qi, and Gong Liu, and published by People's Literature Publishing House in 1955. Gladys Yang translated it into English in 1955, 1957, and 1981 from the Chinese compilation. In 1986 Li Zuanxu published Twenty Source Texts of Ashima, making variants outside the compilation visible. In 2006 the poem was placed on the first national intangible cultural heritage list. The standard text is therefore not a transparent copy of a Sani \"original\" but a stack of oral performance, Chinese compilation, English translation, and heritage designation.\n\nWe anchor the retelling in the 1955 Chinese edition and Gladys Yang's English translation, with the 1986 source-text collection and scholarship as checks. We retell only the core plot and do not describe the violence of abduction or flood in physical detail. The article states plainly that it is a research-based retelling, not an authorised version from a Sani community in Shilin or from any singer.",
+    "links": [
+      {
+        "labelZh": "《阿诗玛》英译研究 PDF",
+        "labelEn": "Study of Ashima translations",
+        "url": "https://pdf.hanspub.org/ml_2915063.pdf"
+      },
+      {
+        "labelZh": "中国非物质文化遗产网：阿诗玛",
+        "labelEn": "China ICH: Ashima",
+        "url": "https://www.ihchina.cn/project_details/12217/"
+      }
+    ],
+    "storyRefs": [
+      "parting-elopement-ashima"
+    ]
+  },
+  {
+    "slug": "liu-sanjie",
+    "order": 14,
+    "titleZh": "刘三姐歌谣来源包",
+    "titleEn": "Source pack: Liu Sanjie's songs",
+    "dekZh": "从 915 年铜石岩歌台刻字到 1960 年代电影，再到 2021 年双语译唱本；本站把刘三姐放回歌圩的即兴对唱，而不是只讲一个阶级英雄。",
+    "dekEn": "From a 915 inscription at Tongshi Rock to the 1960s film and a 2021 bilingual singing edition; this site returns Liu Sanjie to the improvised song fair rather than reducing her to a class hero.",
+    "kind": "歌谣传统",
+    "dateLabelZh": "唐代传说；915 年刻字；2006 年国家级非遗",
+    "dateLabelEn": "Tang legend; 915 inscription; national ICH 2006",
+    "bodyZh": "刘三姐是岭南多民族共享的“歌仙”，不是某一个县独占的历史人物。最早的文字记载是南宋王象之《舆地纪胜》的“三妹山”条；更早的物证是广东阳春铜石岩“乾化乙亥重阳日 刘仙三姐歌台”刻字，乾化乙亥即 915 年。她的故事在宜州、柳州、桂林、贵港各有版本：骑鲤升天、化鸟、化石、出奔成仙，结尾不同，是因为每个地方都想把她留在自己的河湾。\n\n20 世纪五六十年代，彩调剧、歌舞剧与电影《刘三姐》把她塑造成阶级英雄：地主莫怀仁逼婚、禁歌、请三秀才赛歌，刘三姐用山歌把他打败。这个版本非常成功，也压平了传说的多重性。2006 年，刘三姐歌谣入选第一批国家级非物质文化遗产名录。2021 年，黄少政的《刘三姐歌谣英译与演唱》尝试把“以唱代译”带回英文，让韵脚与机锋还能落地。\n\n本站以黄少政译唱本、南宋文献记载与地方志为锚点，参考壮族三月三歌圩资料；只重述传说与对歌结构，不复录某一首固定歌辞，以免把口头即兴固定成唯一版本。文章明确标注：这是研究性重述，不是壮族歌圩社区或任何歌师的授权版本。",
+    "bodyEn": "Liu Sanjie is a song goddess shared across Lingnan by several peoples, not a historical figure owned by one county. The earliest literary record is the \"Sanmei Mountain\" entry in Wang Xiangzhi's Southern Song gazetteer; an earlier material trace is the inscription at Tongshi Rock in Yangchun, Guangdong: \"Qianhua yihai, Double Ninth, Liu Xian Sanjie's song platform.\" Qianhua yihai is 915. Her story has different endings in Yizhou, Liuzhou, Guilin, and Guigang—rising on a carp, turning into birds, becoming stone, eloping into immortality—because each place wants to keep her in its own bend of the river.\n\nIn the 1950s and 1960s, caidiao opera, song-and-dance drama, and the film Liu Sanjie made her a class hero: the landlord Mo Huairen forces marriage, bans singing, and hires three scholars for a song duel; Liu Sanjie defeats him with folk songs. This version was enormously successful and flattened the multiplicity of the legend. In 2006 Liu Sanjie's songs were placed on the first national intangible cultural heritage list. In 2021 Huang Shaozheng's bilingual edition tried to bring \"singing rather than literal translation\" into English, so that rhyme and riposte could still land.\n\nWe anchor the retelling in Huang's singing edition, the Southern Song record, and local gazetteers, with Zhuang Third Month song-fair material as context. We retell the legend and the structure of the duel, and do not fix any single song text, lest oral improvisation be frozen into one version. The article states plainly that it is a research-based retelling, not an authorised version from a Zhuang song-fair community or from any song master.",
+    "links": [
+      {
+        "labelZh": "《光明日报》：刘三姐文献",
+        "labelEn": "Guangming Daily: Liu Sanjie sources",
+        "url": "https://epaper.gmw.cn/gmrb/html/2018-08/03/nw.D110000gmrb_20180803_1-16.htm"
+      },
+      {
+        "labelZh": "China Culture：三月三歌圩",
+        "labelEn": "China Culture: Third Month song fair",
+        "url": "http://en.chinaculture.org/focus/2006-09/27/content_87488_3.htm"
+      },
+      {
+        "labelZh": "刘三姐歌谣英译研究 PDF",
+        "labelEn": "Study of Liu Sanjie translation",
+        "url": "https://www.hillpublisher.com/UpFile/202510/20251013154006.pdf"
+      }
+    ],
+    "storyRefs": [
+      "love-pursuit-liu-sanjie"
+    ]
   }
 ]

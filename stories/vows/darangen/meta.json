@@ -1,0 +1,70 @@
+{
+  "id": "vows-promise-darangen",
+  "title_zh": "竹竿下的地震",
+  "title_en": "The Earthquake under the Bamboo",
+  "door": "vows",
+  "collection": "promise",
+  "collection_order": 12,
+  "culture": "southeast-asia",
+  "place": "菲律宾·南拉瑙湖",
+  "era": "medieval",
+  "year_label": "前伊斯兰时期口传；20 世纪写定与英译",
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "bamboo",
+    "earthquake",
+    "kulintang",
+    "rescue",
+    "wedding"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "Darangen: In Original Maranao Verse with English Translation, Volume One, trans. Ma. Delia Coronel et al., Maranao text transcribed by Hadji Lawa Cali (Marawi: Mindanao State University Folklore Division, 1986)",
+      "url": "https://filameducation.com/wp-content/uploads/Darangen.pdf",
+      "note": "PDF 为第一卷扫描，含前三部故事的马拉瑙文本与英文韵译；开篇引文据第 22—23 页，中文为本站据英文转译。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "UNESCO Intangible Cultural Heritage, 'Darangen epic of the Maranao people of Lake Lanao', inscribed 2008",
+      "url": "https://ich.unesco.org/en/RL/darangen-epic-of-the-maranao-people-of-lake-lanao-00159",
+      "note": "用于核对十七个循环、约七万二千行、婚礼演唱、kulintang 与 kudyapi 伴奏、习惯法编码与 2008 年列入名录。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Wikimedia Commons, 'Lumad Kulintang (Philippines)', photograph by Obsidian Soul, CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lumad_Kulintang_(Philippines).jpg",
+      "note": "Bukidnon 的 Lumad kulintang 合奏乐器，用于说明棉兰老岛锣乐的物质形制；不是马拉瑙婚礼现场，也不证明 Darangen 的演奏组合。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Sword (Kalis or Sundang) (1916.744), Philippines, Mindanao, before 1916",
+      "url": "https://clevelandart.org/art/1916.744",
+      "note": "棉兰老岛 kalis/sundang 剑，作为岛内金属工艺与战争语境的物证；不是班图甘的武器。"
+    }
+  ],
+  "image_ids": [
+    "lumad-kulintang-darangen",
+    "cma-1916-darangen"
+  ],
+  "image_plan": [
+    "Wikimedia Commons, CC0: Lumad kulintang ensemble, Bukidnon",
+    "Cleveland Museum of Art, CC0: Mindanao kalis/sundang sword"
+  ],
+  "original_language": "马拉瑙语（kirim 字母书写）",
+  "textual_witness": "以棉兰老州立大学 1986 年第一卷为主要文本锚点：马拉瑙文本由 Hadji Lawa Cali 从 kirim 抄本转写，Ma. Delia Coronel 主持英文韵译；另见 UNESCO 2008 年名录文件与马拉瑙社区演唱传统。",
+  "translation_note": "中文为本站据英文韵译与 UNESCO 说明所作的编辑性重述，不是马拉瑙语逐行翻译；开篇引文据英文韵译转译，专名按马拉瑙语拼写。",
+  "image_note": "kulintang 为 Bukidnon 的 Lumad 合奏乐器，剑为棉兰老岛 kalis/sundang；两图提供棉兰老岛的物质文化语境，不是 Darangen 的插图，也不是婚礼现场。",
+  "sensitivity": "content_note",
+  "content_note_zh": "含地震、绑架、战争与贵族婚姻政治；本文以概述处理，不描写暴力或身体细节。",
+  "content_note_en": "Includes earthquake, abduction, warfare, and aristocratic marriage politics; these are summarised rather than depicted in physical detail.",
+  "status": "published",
+  "score": 88,
+  "published_at": "2026-12-03"
+}

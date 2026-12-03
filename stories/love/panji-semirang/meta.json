@@ -1,0 +1,77 @@
+{
+  "id": "love-secret-love-panji-semirang",
+  "title_zh": "塞米兰的假王子",
+  "title_en": "The Pretender of Semirang",
+  "door": "love",
+  "collection": "secret-love",
+  "collection_order": 11,
+  "culture": "southeast-asia",
+  "place": "印度尼西亚·东爪哇；雅加达（抄本）",
+  "era": "medieval",
+  "year_label": "13 世纪以来流传；19 世纪马来抄本",
+  "bond": "romantic",
+  "form": "epic",
+  "motifs": [
+    "disguise",
+    "mask",
+    "recognition",
+    "exile",
+    "gambuh"
+  ],
+  "source_type": "literature",
+  "sources": [
+    {
+      "type": "literature",
+      "primary": true,
+      "citation": "Hikayat Panji Semirang, MS Br. 126, National Library of Indonesia, Jakarta; Malay text discussed in 'The Sexual Orientation of Panji: Cultural Construction in Intermediation', Lekesan: Interdisciplinary Journal of Asia Pacific Arts, 2020",
+      "url": "http://repository.ikj.ac.id/662/1/SGA%20Jurnal%20Lekesan%202020%20-%20The%20Sexual%20Orientation%20of%20Panji-Cultural%20Construction%20in%20Intermediation.pdf",
+      "note": "Br. 126 为无年款马来语抄本，由一位布吉裔孤儿抄写；论文附情节概述与抄本描述。中文正文为编辑性重述，不逐字翻译。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "UNESCO Memory of the World, 'Panji Tales Manuscripts', inscribed 2017",
+      "url": "https://www.unesco.org/en/memory-world/panji-tales-manuscripts",
+      "note": "用于核对 2017 年入选、五国联合提名、250 余部抄本与至少八种语言。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Leiden University Libraries, 'Panji Tales Manuscripts' digital collection",
+      "url": "https://digitalcollections.universiteitleiden.nl/panji",
+      "note": "莱顿大学图书馆的 Panji 抄本数字化入口；用于核对抄本的地理分布与语言。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Museum Rietberg, Zurich, Mask of Panji (RIN 204), Java, c. 1850; photograph by Andreas Praefcke, public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Java_Maske_Panji_Museum_Rietberg_RIN_204.jpg",
+      "note": "木雕彩绘面具，约 1850 年，爪哇；作为 Panji 表演传统的物质语境，不是钱德拉·基拉娜的画像。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Cleveland Museum of Art, Sarong (1917.26), Java, north coast, mid-19th century",
+      "url": "https://clevelandart.org/art/1917.26",
+      "note": "棉质蜡染 sarong；作为 19 世纪爪哇织物与演出服装的语境，不证明具体戏服。"
+    }
+  ],
+  "image_ids": [
+    "rietberg-204-panji",
+    "cma-1917-panji"
+  ],
+  "image_plan": [
+    "Museum Rietberg, public domain: Mask of Panji, Java, c. 1850",
+    "Cleveland Museum of Art, CC0: Javanese batik sarong, mid-19th century"
+  ],
+  "original_language": "爪哇语；现存马来语、爪哇语、巴厘语等八种语言抄本",
+  "textual_witness": "以 Br. 126 马来语抄本为主要文本锚点；另见莱顿大学图书馆与印度尼西亚国家图书馆的 Panji 抄本群，以及 2017 年 UNESCO 记忆遗产提名文件。",
+  "translation_note": "中文为本站据马来语抄本研究与英文摘要所作的编辑性重述，不是逐字翻译；人名、王国名与剧种名以所注版本为准。",
+  "image_note": "面具为约 1850 年爪哇 Panji 面具，纱笼为 19 世纪中叶爪哇北岸蜡染；两图提供表演与服饰语境，不是故事现场，也不是人物画像。",
+  "sensitivity": "content_note",
+  "content_note_zh": "含性别伪装、宫廷黑魔法、暴力与女性在婚姻中的有限选择；本文以概述处理，不描写身体或暴力细节。",
+  "content_note_en": "Includes gender disguise, court black magic, violence, and the narrow choices open to a woman in marriage; these are summarised rather than depicted in physical detail.",
+  "status": "published",
+  "score": 88,
+  "published_at": "2026-12-03"
+}

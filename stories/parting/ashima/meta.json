@@ -1,0 +1,77 @@
+{
+  "id": "parting-elopement-ashima",
+  "title_zh": "石头的回声",
+  "title_en": "The Echo in the Stone",
+  "door": "parting",
+  "collection": "elopement",
+  "collection_order": 11,
+  "culture": "china",
+  "place": "中国·云南石林（阿着底）",
+  "era": "early-modern",
+  "year_label": "撒尼口传传统；1953—1955 年汉文整理",
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": [
+    "stone",
+    "echo",
+    "flood",
+    "forced-marriage",
+    "song"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "《阿诗玛》，黄铁、杨知勇、刘绮、公刘整理，北京：人民文学出版社，1955；英文版 Ashima, trans. Gladys Yang, Beijing: Foreign Languages Press, 1957/1981",
+      "url": "https://www.yunnanadventure.com/attractions/the-story-of-ashima.html",
+      "note": "汉文整理本与杨宪益夫人 Gladys Yang 的英译是主要文本层；此网页提供情节、人物与一句英译引文，便于核对，不替代纸本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Xiaoxia Cui, 'A Study on English Translations of Ashima', 2018; cited in 'A Study on the English Translation of Ashima from the Perspective of Translation Aesthetics', Open Access Library Journal, 2021",
+      "url": "https://pdf.hanspub.org/ml_2915063.pdf",
+      "note": "用于核对 1955/1957/1981 年 Gladys Yang 英译均据汉文整理本，而非直接据撒尼语；并核对 1986 年李缵绪《阿诗玛原始资料集》二十份原始资料本。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "中国非物质文化遗产网，'阿诗玛'，第一批国家级非物质文化遗产名录，2006",
+      "url": "https://www.ihchina.cn/project_details/12217/",
+      "note": "用于核对 2006 年入选国家级非遗与撒尼叙事诗的项目信息。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Wikimedia Commons, 'Ashima rock 1', photograph by LHOON, CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ashima_rock_1.jpg",
+      "note": "石林中的阿诗玛石柱，2006 年拍摄；是旅游指认现场，不是叙事诗中的‘原石’。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Wikimedia Commons, 'Yi bimo wizard costume, Yunnan Nationalities Museum', photograph by Daderot, public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Yi_bimo_wizard_costume_-_Yunnan_Nationalities_Museum_-_DSC04181.JPG",
+      "note": "彝族毕摩法衣，云南民族博物馆藏；作为撒尼/彝族仪式与文字传统的物质语境，不是阿诗玛的服饰。"
+    }
+  ],
+  "image_ids": [
+    "wik-ashima-rock",
+    "wik-ashima-bimo"
+  ],
+  "image_plan": [
+    "Wikimedia Commons, CC BY-SA 2.0: Ashima rock, Stone Forest",
+    "Wikimedia Commons, public domain: Yi bimo wizard costume, Yunnan Nationalities Museum"
+  ],
+  "original_language": "撒尼彝语（口传）",
+  "textual_witness": "以 1955 年黄铁等汉文整理本与 Gladys Yang 1957/1981 英译本为主要文本锚点；另见 1986 年李缵绪《阿诗玛原始资料集》二十份原始资料本、2006 年国家级非遗名录与石林撒尼社区的口传。",
+  "translation_note": "中文为本站据汉文整理本、英译与研究文献所作的编辑性重述，不是撒尼语逐行翻译；引文据英文网页转译，专名按撒尼/汉文通行写法。",
+  "image_note": "石柱为石林景区被指认为阿诗玛的岩体，毕摩法衣为云南民族博物馆藏彝族仪式服饰；两图提供地点与仪式语境，不是叙事诗插图，也不证明人物相貌。",
+  "sensitivity": "content_note",
+  "content_note_zh": "含抢婚、逼婚、洪水、死亡与女性在婚姻中的有限选择；本文以概述处理，不描写暴力或身体细节。",
+  "content_note_en": "Includes abduction, forced marriage, flood, death, and the narrow choices open to a woman in marriage; these are summarised rather than depicted in physical detail.",
+  "status": "published",
+  "score": 89,
+  "published_at": "2026-12-03"
+}

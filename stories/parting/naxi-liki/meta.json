@@ -1,0 +1,70 @@
+{
+  "id": "parting-separation-naxi-liki",
+  "title_zh": "祭风上的名字",
+  "title_en": "The Names on the Wind",
+  "door": "parting",
+  "collection": "separation",
+  "collection_order": 13,
+  "culture": "china",
+  "place": "中国·云南丽江",
+  "era": "early-modern",
+  "year_label": "东巴口传与写本传统；20 世纪收集，2009 年汉文整理",
+  "bond": "romantic",
+  "form": "poetry",
+  "motifs": [
+    "wind",
+    "manuscript",
+    "ritual",
+    "love-death",
+    "pictograph"
+  ],
+  "source_type": "oral",
+  "sources": [
+    {
+      "type": "oral",
+      "primary": true,
+      "citation": "《鲁般鲁饶》，牛相奎、赵净修据三位东巴口诵整理，汉文版，2009 年；研究综述见 'A Study on the Naxi Love-death Culture and Lubanlurao', 2009",
+      "url": "http://www.mzywfyj.org.cn/downloadRepository/35d1ed27-e26a-460f-a58c-ca2fd0ffc8d3.pdf",
+      "note": "论文讨论《鲁般鲁饶》的仪式位置、五言体式与殉情文化；汉文整理本的具体版次以论文所注为准。中文正文为编辑性重述，不逐字翻译。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Library of Congress, Naxi pictographic manuscripts, NZD185, 'Romance and Love-related Ceremonies'",
+      "url": "https://www.loc.gov/resource/asianscd.asnaxi-nzd185/",
+      "note": "美国国会图书馆藏东巴经写本，31 × 10 厘米；用于核对写本形制、洛克 1924—1945 年收集背景与‘祭风’类目。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "UNESCO Memory of the World, 'Ancient Naxi Dongba Literature Manuscripts', inscribed 2003",
+      "url": "https://www.unesco.org/en/memory-world/ancient-naxi-dongba-literature-manuscripts",
+      "note": "用于核对 2003 年入选世界记忆名录与东巴古籍的全球收藏情况。"
+    },
+    {
+      "type": "history",
+      "primary": false,
+      "citation": "Wikimedia Commons, 'Naxi Dongba scripture, Yunnan Provincial Museum' and 'Manuscripts in the Yunnan Nationalities Museum', photographs by Daderot, public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Naxi_Dongba_scripture_-_Yunnan_Provincial_Museum_-_DSC02093.JPG",
+      "note": "两图均为云南省博物馆与云南民族博物馆藏东巴经写本；作为写本与图画符号的物质语境，不是《鲁般鲁饶》的特定抄本。"
+    }
+  ],
+  "image_ids": [
+    "yunnan-naxi-manuscript-1",
+    "yunnan-naxi-manuscript-2"
+  ],
+  "image_plan": [
+    "Wikimedia Commons, public domain: Naxi Dongba scripture, Yunnan Provincial Museum",
+    "Wikimedia Commons, public domain: Naxi manuscripts, Yunnan Nationalities Museum"
+  ],
+  "original_language": "纳西语（东巴文图画符号书写）",
+  "textual_witness": "以 2009 年牛相奎、赵净修据三位东巴口诵整理的汉文《鲁般鲁饶》为主要文本锚点；另见美国国会图书馆 NZD185 写本、2003 年 UNESCO 世界记忆名录与丽江东巴文化研究院的仪式传统。",
+  "translation_note": "中文为本站据汉文整理本与研究文献所作的编辑性重述，不是纳西语逐行翻译；‘Liki’与《鲁般鲁饶》的对应关系按计划文件与中文文献的常用称法处理，不主张二者是唯一等同的标题。",
+  "image_note": "两图均为云南博物馆藏东巴经写本，展示厚棉纸、图画符号与经卷形制；不是《鲁般鲁饶》的某一特定抄本，也不代表祭风现场。",
+  "sensitivity": "content_note",
+  "content_note_zh": "含殉情、家族反对、仪式性死亡与婚姻压迫；本文以文本与仪式背景处理，不描写自杀方式或身体细节。",
+  "content_note_en": "Includes love-death, family opposition, ritual death, and marriage pressure; these are discussed in textual and ritual context, without describing methods or physical detail.",
+  "status": "published",
+  "score": 88,
+  "published_at": "2026-12-03"
+}
