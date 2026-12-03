@@ -28,7 +28,7 @@ West himself does not appear in the painting. What that day in the studio left b
 
 ## Text, image, and further reading
 
-This retelling follows The Art Story, “Benjamin West Paintings, Bio, Ideas”: marriage to Elizabeth Shewell at St Martin-in-the-Fields (1765), eldest son named after Raphael, Madonna della Sedia pose and is checked against W. C. Monkhouse, “West, Benjamin (1738–1820)”, Oxford Dictionary of National Biography（条目含 Raphael Lamar West 子条）; Pennsylvania Center for the Book, “Benjamin West”（宾州州立大学图书馆传记条目） for names, dates, and transmission. The primary source anchors the narrative: The Art Story, “Benjamin West Paintings, Bio, Ideas”: marriage to Elizabeth Shewell at St Martin-in-the-Fields (1765), eldest son named after Raphael, Madonna della Sedia pose. See the source list below for edition details and cross-checks.
+This retelling follows The Art Story, “Benjamin West Paintings, Bio, Ideas”: marriage to Elizabeth Shewell at St Martin-in-the-Fields (1765), eldest son named after Raphael, Madonna della Sedia pose and is checked against W. C. Monkhouse, “West, Benjamin (1738–1820)”, Oxford Dictionary of National Biography (entry includes a sub-entry on Raphael Lamar West); Pennsylvania Center for the Book, “Benjamin West” (Penn State University Libraries biographical entry) for names, dates, and transmission. The primary source anchors the narrative: The Art Story, “Benjamin West Paintings, Bio, Ideas”: marriage to Elizabeth Shewell at St Martin-in-the-Fields (1765), eldest son named after Raphael, Madonna della Sedia pose. See the source list below for edition details and cross-checks.
 
 The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
 
@@ -37,8 +37,8 @@ The images are drawn from public collections or historical materials to show the
 ### Further reading
 
 - The Art Story, “Benjamin West Paintings, Bio, Ideas”: marriage to Elizabeth Shewell at St Martin-in-the-Fields (1765), eldest son named after Raphael, Madonna della Sedia pose
-- W. C. Monkhouse, “West, Benjamin (1738–1820)”, Oxford Dictionary of National Biography（条目含 Raphael Lamar West 子条）
-- Pennsylvania Center for the Book, “Benjamin West”（宾州州立大学图书馆传记条目）
+- W. C. Monkhouse, “West, Benjamin (1738–1820)”, Oxford Dictionary of National Biography (entry includes a sub-entry on Raphael Lamar West)
+- Pennsylvania Center for the Book, “Benjamin West” (Penn State University Libraries biographical entry)
 - Benjamin West, Elizabeth Shewell West and Her Son, Raphael, c.1770, oil on canvas, Cleveland Museum of Art (1927.393)
 - Portrait of Lisa Colt Curtis, Cleveland Museum of Art (160289)
 

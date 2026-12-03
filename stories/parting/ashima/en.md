@@ -16,7 +16,7 @@ At the Stone Forest the stone is fenced off and tourists queue to touch it. The 
 
 ## Text, image, and further reading
 
-This retelling follows 《阿诗玛》，黄铁、杨知勇、刘绮、公刘整理，北京：人民文学出版社，1955；英文版 Ashima, trans. Gladys Yang, Beijing: Foreign Languages Press, 1957/1981 and is checked against Xiaoxia Cui, 'A Study on English Translations of Ashima', 2018; cited in 'A Study on the English Translation of Ashima from the Perspective of Translation Aesthetics', Open Access Library Journal, 2021; 中国非物质文化遗产网，'阿诗玛'，第一批国家级非物质文化遗产名录，2006 for names, dates, and transmission. The 1953 Chinese collection by Huang Tie, Yang Zhiyong, Liu Qi, and Gong Liu, the 1955 People's Literature edition, and Gladys Yang's English translations are the textual layer; Li Zuanxu's 1986 collection of twenty source texts provides the variant record.
+This retelling follows Ashima, compiled by Huang Tie, Yang Zhiyong, Liu Qi, and Gong Liu (Beijing: People's Literature Publishing House, 1955); English edition Ashima, trans. Gladys Yang (Beijing: Foreign Languages Press, 1957/1981) and is checked against Xiaoxia Cui, 'A Study on English Translations of Ashima', 2018; cited in 'A Study on the English Translation of Ashima from the Perspective of Translation Aesthetics', Open Access Library Journal, 2021; China Intangible Cultural Heritage Network, "Ashima," first national list of intangible cultural heritage, 2006 for names, dates, and transmission. The 1953 Chinese collection by Huang Tie, Yang Zhiyong, Liu Qi, and Gong Liu, the 1955 People's Literature edition, and Gladys Yang's English translations are the textual layer; Li Zuanxu's 1986 collection of twenty source texts provides the variant record.
 
 The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
 
@@ -24,14 +24,14 @@ The images are drawn from public collections or historical materials to show the
 
 ### Further reading
 
-- 《阿诗玛》，黄铁、杨知勇、刘绮、公刘整理，北京：人民文学出版社，1955；英文版 Ashima, trans. Gladys Yang, Beijing: Foreign Languages Press, 1957/1981
+- Ashima, compiled by Huang Tie, Yang Zhiyong, Liu Qi, and Gong Liu (Beijing: People's Literature Publishing House, 1955); English edition Ashima, trans. Gladys Yang (Beijing: Foreign Languages Press, 1957/1981)
 - Xiaoxia Cui, 'A Study on English Translations of Ashima', 2018; cited in 'A Study on the English Translation of Ashima from the Perspective of Translation Aesthetics', Open Access Library Journal, 2021
-- 中国非物质文化遗产网，'阿诗玛'，第一批国家级非物质文化遗产名录，2006
+- China Intangible Cultural Heritage Network, "Ashima," first national list of intangible cultural heritage, 2006
 - Wikimedia Commons, 'Ashima rock 1', photograph by LHOON, CC BY-SA 2.0
 - Wikimedia Commons, 'Yi bimo wizard costume, Yunnan Nationalities Museum', photograph by Daderot, public domain
 
 ## Note on the English text
 
-This English retelling follows the 1955 Chinese整理本 of *Ashima* and Gladys Yang's 1957/1981 English translation, not a direct transcription of a Sani oral performance. It keeps the Stone Forest, the guide, the tourists, and the pillar because those are the story's present-day frame. It does not reproduce the Sani song, the Yi script, or the oral formulas that make Ashima a living epic; the English explains the story rather than performing it. The Chinese整理本 itself was a collaborative production of the 1950s, and its text reflects the editorial assumptions of that moment.
+This English retelling follows the 1955 Chinese compiled edition of *Ashima* and Gladys Yang's 1957/1981 English translation, not a direct transcription of a Sani oral performance. It keeps the Stone Forest, the guide, the tourists, and the pillar because those are the story's present-day frame. It does not reproduce the Sani song, the Yi script, or the oral formulas that make Ashima a living epic; the English explains the story rather than performing it. The Chinese compiled edition itself was a collaborative production of the 1950s, and its text reflects the editorial assumptions of that moment.
 
 The English also does not settle the question of whether Ashima is a historical person, a legendary figure, or a tourist attraction. It keeps the three possibilities in view: the poem, the stone, and the guide's flag. Readers who want the textual layer should consult the 1955 edition, Yang's translation, and the UNESCO intangible heritage listing. The English is written for readers who encounter Ashima first as a rock in Yunnan, and who need to know why the rock has a story attached to it.

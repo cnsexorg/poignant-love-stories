@@ -45,7 +45,7 @@ Several stories in East Asia share motifs with this one while driving them towar
 5. The bond here is a romantic bond. What does the story assume about duty, consent, or kinship that a modern reader might not share?
 6. Compare Hwang Jini and Seojangga in this archive. Both use “hundred nights” as a motif; why does one end in union and the other in loss?
 7. If you retold this story today, which detail would you refuse to modernise, and which would you change first?
-8. What does the story gain by naming 日本 rather than leaving the place unnamed?
+8. What does the story gain by naming Japan rather than leaving the place unnamed?
 9. Look at the images after reading. Which object, garment, or landscape helps you see something the text only implies?
 10. Read the ending aloud. What does its rhythm tell you that the plot summary cannot?
 

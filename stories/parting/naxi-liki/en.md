@@ -16,7 +16,7 @@ Today the Lijiang Dongba Culture Research Institute still teaches young people t
 
 ## Text, image, and further reading
 
-This retelling follows 《鲁般鲁饶》，牛相奎、赵净修据三位东巴口诵整理，昆明：云南人民出版社，2009，ISBN 978-7-2220-5835-4 and is checked against 陈艳萍，《血色情殇：纳西族、拉祜族的殉情自杀遗风》，《吉首大学学报（社会科学版）》，2011; Library of Congress, Naxi pictographic manuscripts, NZD185, 'Romance and Love-related Ceremonies' for names, dates, and transmission. The 2009 Chinese edition compiled by Niu Xiangkui and Zhao Jingxiu from three dongba oral recitations is the main textual anchor; Library of Congress NZD185 and UNESCO Memory of the World provide manuscript and ritual context.
+This retelling follows Luku Luku, compiled by Niu Xiangkui and Zhao Jingxiu from the oral recitations of three Dongba priests (Kunming: Yunnan People's Publishing House, 2009), ISBN 978-7-2220-5835-4 and is checked against Chen Yanping, "Blood-Colored Love: The Custom of Lovers' Suicide among the Naxi and Lahu," Journal of Jishou University (Social Sciences Edition), 2011; Library of Congress, Naxi pictographic manuscripts, NZD185, 'Romance and Love-related Ceremonies' for names, dates, and transmission. The 2009 Chinese edition compiled by Niu Xiangkui and Zhao Jingxiu from three dongba oral recitations is the main textual anchor; Library of Congress NZD185 and UNESCO Memory of the World provide manuscript and ritual context.
 
 The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
 
@@ -24,14 +24,14 @@ The images are drawn from public collections or historical materials to show the
 
 ### Further reading
 
-- 《鲁般鲁饶》，牛相奎、赵净修据三位东巴口诵整理，昆明：云南人民出版社，2009，ISBN 978-7-2220-5835-4
-- 陈艳萍，《血色情殇：纳西族、拉祜族的殉情自杀遗风》，《吉首大学学报（社会科学版）》，2011
+- Luku Luku, compiled by Niu Xiangkui and Zhao Jingxiu from the oral recitations of three Dongba priests (Kunming: Yunnan People's Publishing House, 2009), ISBN 978-7-2220-5835-4
+- Chen Yanping, "Blood-Colored Love: The Custom of Lovers' Suicide among the Naxi and Lahu," Journal of Jishou University (Social Sciences Edition), 2011
 - Library of Congress, Naxi pictographic manuscripts, NZD185, 'Romance and Love-related Ceremonies'
 - UNESCO Memory of the World, 'Ancient Naxi Dongba Literature Manuscripts', inscribed 2003
 - Wikimedia Commons, 'Naxi Dongba scripture, Yunnan Provincial Museum' and 'Manuscripts in the Yunnan Nationalities Museum', photographs by Daderot, public domain
 
 ## Note on the English text
 
-This English retelling follows the 2009 Chinese整理本 of *Luku Luku* (《鲁般鲁饶》), based on the recitation of three Dongba priests, and the Library of Congress descriptions of Naxi pictographic manuscripts. It keeps the priest, the stack of thick paper, the pine-soot ink, and the wind rite because those details show how the text is used. It does not reproduce the Dongba glyphs, the ritual language, or the chanted sequences; the English explains a manuscript practice rather than performing it. The Naxi pictographs are not a simple alphabet, and a word-for-word transcription would be misleading.
+This English retelling follows the 2009 Chinese compiled edition of *Luku Luku*, based on the recitation of three Dongba priests, and the Library of Congress descriptions of Naxi pictographic manuscripts. It keeps the priest, the stack of thick paper, the pine-soot ink, and the wind rite because those details show how the text is used. It does not reproduce the Dongba glyphs, the ritual language, or the chanted sequences; the English explains a manuscript practice rather than performing it. The Naxi pictographs are not a simple alphabet, and a word-for-word transcription would be misleading.
 
 The English also compresses the comparative material on Naxi and Lahu suicide customs that appears in the Chinese scholarship. It mentions the ritual frame without turning the story into an ethnographic case. Readers who want the textual layer should begin with the 2009 edition, the Library of Congress manuscript description, and the UNESCO Memory of the World listing. The English is written to keep the materiality of the book in view: paper, ink, hand, and the priest's finger tracing a path through the signs.

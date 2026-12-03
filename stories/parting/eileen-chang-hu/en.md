@@ -24,7 +24,7 @@ Chang left Shanghai in 1952, going to Hong Kong and later to the United States, 
 
 ## Text, image, and further reading
 
-This retelling follows 《环球人物》：张爱玲与胡兰成，人民日报海外版 and is checked against 中国新闻网：一本书与一段缘——张爱玲与胡兰成对情的态度; 澎湃新闻：真相｜张爱玲给了胡兰成 30 万分手费？ for names, dates, and transmission. The primary source anchors the narrative: 《环球人物》：张爱玲与胡兰成，人民日报海外版. See the source list below for edition details and cross-checks.
+This retelling follows Global People: Eileen Chang and Hu Lancheng, People's Daily Overseas Edition and is checked against China News Service: "One Book and One Fate: Eileen Chang and Hu Lancheng's Attitude toward Love"; The Paper: "The Truth: Did Eileen Chang Give Hu Lancheng 300,000 Yuan as a Breakup Settlement?" for names, dates, and transmission. The primary source anchors the narrative: Global People: Eileen Chang and Hu Lancheng, People's Daily Overseas Edition. See the source list below for edition details and cross-checks.
 
 The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
 
@@ -32,9 +32,9 @@ The images are drawn from public collections or historical materials to show the
 
 ### Further reading
 
-- 《环球人物》：张爱玲与胡兰成，人民日报海外版
-- 中国新闻网：一本书与一段缘——张爱玲与胡兰成对情的态度
-- 澎湃新闻：真相｜张爱玲给了胡兰成 30 万分手费？
+- Global People: Eileen Chang and Hu Lancheng, People's Daily Overseas Edition
+- China News Service: "One Book and One Fate: Eileen Chang and Hu Lancheng's Attitude toward Love"
+- The Paper: "The Truth: Did Eileen Chang Give Hu Lancheng 300,000 Yuan as a Breakup Settlement?"
 - Story of the Western Chamber — The Delivery of the Love Letter, 1700–1800, Cleveland Museum of Art
 - Zhao Mengfu Writing the Heart Sutra in Exchange for Tea, 1300s, Cleveland Museum of Art
 - River Landscape, 1644–1911, Cleveland Museum of Art

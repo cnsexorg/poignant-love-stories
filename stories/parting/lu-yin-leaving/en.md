@@ -28,7 +28,7 @@ The sea wind blows year after year, and old friends are scattered everywhere. Op
 
 ## Text, image, and further reading
 
-This retelling follows 中国作家网，庐隐作者专页（《海滨故人》1925 年商务印书馆初版记录） and is checked against 福州市人民政府门户网站，庐隐生平与家世记述; Cleveland Museum of Art, Two Women with Needlework in a Garden, 1800s for names, dates, and transmission. The primary source anchors the narrative: 中国作家网，庐隐作者专页（《海滨故人》1925 年商务印书馆初版记录）. See the source list below for edition details and cross-checks.
+This retelling follows China Writers Association, Lu Yin author page (record of the 1925 Commercial Press first edition of Hai Bin Gu Ren) and is checked against Fuzhou Municipal People's Government portal, "Lu Yin: Life and Family"; Cleveland Museum of Art, Two Women with Needlework in a Garden, 1800s for names, dates, and transmission. The primary source anchors the narrative: China Writers Association, Lu Yin author page (record of the 1925 Commercial Press first edition of Hai Bin Gu Ren). See the source list below for edition details and cross-checks.
 
 The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
 
@@ -36,7 +36,7 @@ The images are drawn from public collections or historical materials to show the
 
 ### Further reading
 
-- 中国作家网，庐隐作者专页（《海滨故人》1925 年商务印书馆初版记录）
-- 福州市人民政府门户网站，庐隐生平与家世记述
+- China Writers Association, Lu Yin author page (record of the 1925 Commercial Press first edition of Hai Bin Gu Ren)
+- Fuzhou Municipal People's Government portal, "Lu Yin: Life and Family"
 - Cleveland Museum of Art, Two Women with Needlework in a Garden, 1800s
 

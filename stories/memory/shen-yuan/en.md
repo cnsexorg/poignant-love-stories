@@ -24,7 +24,7 @@ He came again a few years later. Spring had returned to the southern lane; plum 
 
 ## Text, image, and further reading
 
-This retelling follows 陆游《沈园二首》，古诗文网录文 and is checked against 《名篇探妙录·陆游：沈园二首》，光明日报 1999-12-30; Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman's Buff in a Garden, Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: 陆游《沈园二首》，古诗文网录文. See the source list below for edition details and cross-checks.
+This retelling follows Lu You, "Two Poems on Shen Garden," text from Gushiwen and is checked against "Exploring the Subtleties of Famous Works: Lu You's 'Two Poems on Shen Garden'," Guangming Daily, 30 December 1999; Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman's Buff in a Garden, Cleveland Museum of Art for names, dates, and transmission. The primary source anchors the narrative: Lu You, "Two Poems on Shen Garden," text from Gushiwen. See the source list below for edition details and cross-checks.
 
 The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
 
@@ -32,8 +32,8 @@ The images are drawn from public collections or historical materials to show the
 
 ### Further reading
 
-- 陆游《沈园二首》，古诗文网录文
-- 《名篇探妙录·陆游：沈园二首》，光明日报 1999-12-30
+- Lu You, "Two Poems on Shen Garden," text from Gushiwen
+- "Exploring the Subtleties of Famous Works: Lu You's 'Two Poems on Shen Garden'," Guangming Daily, 30 December 1999
 - Album of Landscape Paintings Illustrating Old Poems: Children Playing Blindman's Buff in a Garden, Cleveland Museum of Art
 - Happy Birds in a Spring Garden, Cleveland Museum of Art
 

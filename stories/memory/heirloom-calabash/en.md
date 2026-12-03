@@ -32,7 +32,7 @@ The beam in the new hut was lower than the old one; hung there, the gourd's rim 
 
 ## Text, image, and further reading
 
-This retelling follows Ursula Nafula, "Khayanga and her Gourd", African Storybook (Storybooks Saide, 0345) and is checked against East Carolina University Library, African Art Database, L0159: Maasai gourd vessel（民族志整理条目，Wilson 访谈记录 1995-12-30）; Mandolin (wood, calabash, rawhide, string), Cleveland Museum of Art (98692) for names, dates, and transmission. The primary source anchors the narrative: Ursula Nafula, "Khayanga and her Gourd", African Storybook (Storybooks Saide, 0345). See the source list below for edition details and cross-checks.
+This retelling follows Ursula Nafula, "Khayanga and her Gourd", African Storybook (Storybooks Saide, 0345) and is checked against East Carolina University Library, African Art Database, L0159: Maasai gourd vessel (ethnographic catalogue entry; Wilson interview record, 30 December 1995); Mandolin (wood, calabash, rawhide, string), Cleveland Museum of Art (98692) for names, dates, and transmission. The primary source anchors the narrative: Ursula Nafula, "Khayanga and her Gourd", African Storybook (Storybooks Saide, 0345). See the source list below for edition details and cross-checks.
 
 The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
 
@@ -41,7 +41,7 @@ The images are drawn from public collections or historical materials to show the
 ### Further reading
 
 - Ursula Nafula, "Khayanga and her Gourd", African Storybook (Storybooks Saide, 0345)
-- East Carolina University Library, African Art Database, L0159: Maasai gourd vessel（民族志整理条目，Wilson 访谈记录 1995-12-30）
+- East Carolina University Library, African Art Database, L0159: Maasai gourd vessel (ethnographic catalogue entry; Wilson interview record, 30 December 1995)
 - Mandolin (wood, calabash, rawhide, string), Cleveland Museum of Art (98692)
 - Kora (gourd, wood, leather, string), Cleveland Museum of Art (98653)
 - Male Figure of a Pair, 19th century, Cleveland Museum of Art (168758)

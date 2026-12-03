@@ -24,7 +24,7 @@ Each early morning the ghat steps fill above and below. Believers bathe in the r
 
 ## Text, image, and further reading
 
-This retelling follows Valmiki Ramayana, Bala Kanda, Sarga 43（Bhagiratha 苦行与恒河降临） and is checked against Ramayana, Bala Kanda, Sarga 43, hindbiswas 译本; Descent of the Ganges (Gangavataran), Cleveland Museum of Art (314247) for names, dates, and transmission. The primary source anchors the narrative: Valmiki Ramayana, Bala Kanda, Sarga 43（Bhagiratha 苦行与恒河降临）. See the source list below for edition details and cross-checks.
+This retelling follows Valmiki Ramayana, Bala Kanda, Sarga 43 (Bhagiratha's austerities and the descent of the Ganges) and is checked against Ramayana, Bala Kanda, Sarga 43, trans. hindbiswas; Descent of the Ganges (Gangavataran), Cleveland Museum of Art (314247) for names, dates, and transmission. The primary source anchors the narrative: Valmiki Ramayana, Bala Kanda, Sarga 43 (Bhagiratha's austerities and the descent of the Ganges). See the source list below for edition details and cross-checks.
 
 The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
 
@@ -32,7 +32,7 @@ The images are drawn from public collections or historical materials to show the
 
 ### Further reading
 
-- Valmiki Ramayana, Bala Kanda, Sarga 43（Bhagiratha 苦行与恒河降临）
-- Ramayana, Bala Kanda, Sarga 43, hindbiswas 译本
+- Valmiki Ramayana, Bala Kanda, Sarga 43 (Bhagiratha's austerities and the descent of the Ganges)
+- Ramayana, Bala Kanda, Sarga 43, trans. hindbiswas
 - Descent of the Ganges (Gangavataran), Cleveland Museum of Art (314247)
 

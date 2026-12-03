@@ -26,7 +26,7 @@ A year later Genji withdrew from the noise of the world and entered monastic lif
 
 ## Text, image, and further reading
 
-This retelling follows 紫式部《源氏物语》御法卷（与谢野晶子译，青空文库 #5056） and is checked against Encyclopaedia Britannica, “The Tale of Genji”; Album of Illustrations for the Tale of Genji, Cleveland Museum of Art (136664) for names, dates, and transmission. The primary source anchors the narrative: 紫式部《源氏物语》御法卷（与谢野晶子译，青空文库 #5056）. See the source list below for edition details and cross-checks.
+This retelling follows Murasaki Shikibu, The Tale of Genji, "Minori" chapter (trans. Akiko Yosano, Aozora Bunko #5056) and is checked against Encyclopaedia Britannica, “The Tale of Genji”; Album of Illustrations for the Tale of Genji, Cleveland Museum of Art (136664) for names, dates, and transmission. The primary source anchors the narrative: Murasaki Shikibu, The Tale of Genji, "Minori" chapter (trans. Akiko Yosano, Aozora Bunko #5056). See the source list below for edition details and cross-checks.
 
 The English text is an editorial retelling for this site, not a literal translation; verse forms, puns, and rhetorical figures are reduced in prose, while names, places, and dates follow the editions cited.
 
@@ -34,7 +34,7 @@ The images are drawn from public collections or historical materials to show the
 
 ### Further reading
 
-- 紫式部《源氏物语》御法卷（与谢野晶子译，青空文库 #5056）
+- Murasaki Shikibu, The Tale of Genji, "Minori" chapter (trans. Akiko Yosano, Aozora Bunko #5056)
 - Encyclopaedia Britannica, “The Tale of Genji”
 - Album of Illustrations for the Tale of Genji, Cleveland Museum of Art (136664)
 
