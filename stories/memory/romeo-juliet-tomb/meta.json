@@ -90,12 +90,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "口传/地点审读：以维罗纳官方 POI 与莎士比亚文本核对；明确“朱丽叶之墓”是后世纪念性地点，不是考古证实的墓葬；正文不把旅游叙事当作史实，图像为墓葬雕塑而非现场照片。",
-    "note_en": "Oral/place review: checked the Verona official POI record and Shakespeare’s text. “Juliet’s tomb” is framed as a later memorial site, not an archaeologically confirmed grave; the images are funerary sculpture, not photographs of the site."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：口传/地点审读：以维罗纳官方 POI 与莎士比亚文本核对；明确“朱丽叶之墓”是后世纪念性地点，不是考古证实的墓葬；正文不把旅游叙事当作史实，图像为墓葬雕塑而非现场照片。 复核证据：来源 4 条（primary 1）、claims 1 条（contested 0）、图像 3 张；中文 1269 字 / 英文 1000 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Oral/place review: checked the Verona official POI record and Shakespeare’s text. “Juliet’s tomb” is framed as a later memorial site, not an archaeologically confirmed grave; the images are funerary sculpture, not photographs of the site. Evidence checked: 4 sources (1 primary), 1 claims (0 contested), 3 image records; 1269 Chinese characters / 1000 English words; 0 Chinese characters in the English text."
   }
 }

@@ -75,12 +75,15 @@
     }
   ],
   "review": {
-    "status": "internal",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "corpus",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Editorial Cross-Read v1"
+      "AI Editorial Desk v1 — full-text cross-read"
     ],
-    "date": "2026-12-03",
-    "note": "编辑交叉审读：来源、文本锚点、双语与图像著录已核对；外部专项审读按批次另记。",
-    "note_en": "Editorial cross-read: sources, textual anchor, bilingual text and image record checked; specialist review is recorded separately by batch."
+    "date": "2026-12-04",
+    "note": "AI 全文交叉审读（2026-12-04）：逐项核对来源、文本锚点、双语文本、claims 与图像著录。未发现需要升级的事实争议。 复核证据：来源 3 条（primary 1）、claims 1 条（contested 0）、图像 2 张；中文 857 字 / 英文 951 词；英文中文残留 0。",
+    "note_en": "AI full-text cross-read (2026-12-04): sources, textual anchor, bilingual text, claims and image records were checked item by item. No factual dispute requiring escalation was found. Evidence checked: 3 sources (1 primary), 1 claims (0 contested), 2 image records; 857 Chinese characters / 951 English words; 0 Chinese characters in the English text."
   }
 }

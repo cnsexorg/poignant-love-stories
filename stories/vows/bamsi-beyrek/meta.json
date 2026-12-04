@@ -97,12 +97,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "口传/高加索审读：以 Dede Korkut 德累斯顿本、Lewis 英译与 UNESCO 2018 年名录核对；保留“口传传统—16 世纪抄本—现代译本”的层次；不把 Bamsi Beyrek 当历史人物；短剑与地毯只作物质文化语境。",
-    "note_en": "Oral/Caucasus review: checked the Dresden manuscript, Lewis’s translation and the 2018 UNESCO listing. The oral tradition, the sixteenth-century manuscript and the modern translation are kept distinct; Bamsi Beyrek is not presented as a historical person, and the dagger and carpet are material context only."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：口传/高加索审读：以 Dede Korkut 德累斯顿本、Lewis 英译与 UNESCO 2018 年名录核对；保留“口传传统—16 世纪抄本—现代译本”的层次；不把 Bamsi Beyrek 当历史人物；短剑与地毯只作物质文化语境。 复核证据：来源 3 条（primary 1）、claims 4 条（contested 1）、图像 2 张；中文 1478 字 / 英文 1025 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Oral/Caucasus review: checked the Dresden manuscript, Lewis’s translation and the 2018 UNESCO listing. The oral tradition, the sixteenth-century manuscript and the modern translation are kept distinct; Bamsi Beyrek is not presented as a historical person, and the dagger and carpet are material context only. Evidence checked: 3 sources (1 primary), 4 claims (1 contested), 2 image records; 1478 Chinese characters / 1025 English words; 0 Chinese characters in the English text."
   }
 }

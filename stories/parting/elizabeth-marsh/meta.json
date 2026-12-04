@@ -75,12 +75,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "回忆录审读：以 1769 年《女俘记》与 Linda Colley 的档案研究核对；回忆录带有自我辩护与市场化的叙事策略；正文保留“婚姻、改宗与返回英国的细节有不同说法”，不把单一自述当完整事实。",
-    "note_en": "Memoir review: checked the 1769 Female Captive and Linda Colley’s archival study. The memoir has a self-justifying and commercial narrative strategy; the text keeps the disputed details of marriage, conversion and return open rather than treating one account as complete."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：回忆录审读：以 1769 年《女俘记》与 Linda Colley 的档案研究核对；回忆录带有自我辩护与市场化的叙事策略；正文保留“婚姻、改宗与返回英国的细节有不同说法”，不把单一自述当完整事实。 复核证据：来源 3 条（primary 1）、claims 1 条（contested 0）、图像 2 张；中文 908 字 / 英文 943 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Memoir review: checked the 1769 Female Captive and Linda Colley’s archival study. The memoir has a self-justifying and commercial narrative strategy; the text keeps the disputed details of marriage, conversion and return open rather than treating one account as complete. Evidence checked: 3 sources (1 primary), 1 claims (0 contested), 2 image records; 908 Chinese characters / 943 English words; 0 Chinese characters in the English text."
   }
 }

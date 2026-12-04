@@ -90,12 +90,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "长篇审读：核对 1986 年棉兰老州立大学版、UNESCO 2008 年名录与马拉瑙 kirim 转写说明；保留“前伊斯兰口传、20 世纪写定”的层次；kulintang 图注明确为 Bukidnon Lumad 合奏，不是马拉瑙婚礼现场。",
-    "note_en": "Long-form review: checked the 1986 Mindanao State University edition, the 2008 UNESCO listing and the kirim transcription note. The oral/pre-Islamic layer and the twentieth-century writing-down are kept distinct; the kulintang image is labelled as Bukidnon Lumad, not a Maranao wedding."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：长篇审读：核对 1986 年棉兰老州立大学版、UNESCO 2008 年名录与马拉瑙 kirim 转写说明；保留“前伊斯兰口传、20 世纪写定”的层次；kulintang 图注明确为 Bukidnon Lumad 合奏，不是马拉瑙婚礼现场。 复核证据：来源 4 条（primary 1）、claims 1 条（contested 0）、图像 2 张；中文 1280 字 / 英文 1281 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Long-form review: checked the 1986 Mindanao State University edition, the 2008 UNESCO listing and the kirim transcription note. The oral/pre-Islamic layer and the twentieth-century writing-down are kept distinct; the kulintang image is labelled as Bukidnon Lumad, not a Maranao wedding. Evidence checked: 4 sources (1 primary), 1 claims (0 contested), 2 image records; 1280 Chinese characters / 1281 English words; 0 Chinese characters in the English text."
   }
 }

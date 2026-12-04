@@ -91,12 +91,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "口传/民族志审读：以 Indiana University Press 专著第三章核对 Usu 返乡叙事；这是单一民族志案例，不概括为“非洲”整体；图注中的塞内加尔/马里器物只作区域物质文化参照，不作人物或现场证明。",
-    "note_en": "Oral/ethnographic review: checked Chapter 3 of the Indiana University Press study of Usu’s return. It is a single ethnographic case, not a continental generalization; the Senegalese/Malian objects are regional material context, not evidence of the person or scene."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：口传/民族志审读：以 Indiana University Press 专著第三章核对 Usu 返乡叙事；这是单一民族志案例，不概括为“非洲”整体；图注中的塞内加尔/马里器物只作区域物质文化参照，不作人物或现场证明。 复核证据：来源 4 条（primary 1）、claims 1 条（contested 0）、图像 3 张；中文 1250 字 / 英文 902 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Oral/ethnographic review: checked Chapter 3 of the Indiana University Press study of Usu’s return. It is a single ethnographic case, not a continental generalization; the Senegalese/Malian objects are regional material context, not evidence of the person or scene. Evidence checked: 4 sources (1 primary), 1 claims (0 contested), 3 image records; 1250 Chinese characters / 902 English words; 0 Chinese characters in the English text."
   }
 }

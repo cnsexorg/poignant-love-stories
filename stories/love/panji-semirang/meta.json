@@ -98,12 +98,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "长篇审读：核对 Br. 126 抄本群、Leiden 数字馆藏与 UNESCO 2017 年《Panji Tales Manuscripts》提名；正文把 Panji 面具与蜡染限定为表演/物质语境，未把 Panji 对应到某一历史王子。保留“19 世纪马来抄本”的版本限定。",
-    "note_en": "Long-form review: checked the Br. 126 manuscript group, the Leiden digital collection and the 2017 UNESCO Memory of the World nomination. The masks and batik are framed as performance and material context, not as portraits or a documented historical court."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：长篇审读：核对 Br. 126 抄本群、Leiden 数字馆藏与 UNESCO 2017 年《Panji Tales Manuscripts》提名；正文把 Panji 面具与蜡染限定为表演/物质语境，未把 Panji 对应到某一历史王子。保留“19 世纪马来抄本”的版本限定。 复核证据：来源 5 条（primary 1）、claims 1 条（contested 0）、图像 2 张；中文 1512 字 / 英文 1312 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Long-form review: checked the Br. 126 manuscript group, the Leiden digital collection and the 2017 UNESCO Memory of the World nomination. The masks and batik are framed as performance and material context, not as portraits or a documented historical court. Evidence checked: 5 sources (1 primary), 1 claims (0 contested), 2 image records; 1512 Chinese characters / 1312 English words; 0 Chinese characters in the English text."
   }
 }

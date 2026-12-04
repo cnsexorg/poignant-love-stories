@@ -75,12 +75,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "tradition-batch",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1 — caribbean tradition batch"
+      "AI Editorial Desk v1 — caribbean tradition batch"
     ],
-    "date": "2026-12-03",
-    "note": "由「caribbean」传统批次审读覆盖：加勒比批次：把殖民档案、克里奥尔口传与 20 世纪小说分开；不把“加勒比”当旅游意象。重点复核 Wide Sargasso Sea 的殖民地背景、La Diablesse 的社区变异与殖民人类学照片的观看伦理。",
-    "note_en": "Covered by the caribbean tradition batch: Caribbean batch: colonial archive, Creole oral narrative and twentieth-century novel are kept apart; “Caribbean” is not reduced to tourist imagery. The colonial setting of Wide Sargasso Sea, the community variants of La Diablesse and the ethics of colonial anthropometric photographs were rechecked."
+    "date": "2026-12-04",
+    "note": "AI 传统批次审读（caribbean，2026-12-04）：加勒比批次：把殖民档案、克里奥尔口传与 20 世纪小说分开；不把“加勒比”当旅游意象。重点复核 Wide Sargasso Sea 的殖民地背景、La Diablesse 的社区变异与殖民人类学照片的观看伦理。 复核证据：来源 3 条（primary 1）、claims 1 条（contested 0）、图像 2 张；中文 1048 字 / 英文 974 词；英文中文残留 0。",
+    "note_en": "AI tradition-batch review (caribbean, 2026-12-04): Caribbean batch: colonial archive, Creole oral narrative and twentieth-century novel are kept apart; “Caribbean” is not reduced to tourist imagery. The colonial setting of Wide Sargasso Sea, the community variants of La Diablesse and the ethics of colonial anthropometric photographs were rechecked. Evidence checked: 3 sources (1 primary), 1 claims (0 contested), 2 image records; 1048 Chinese characters / 974 English words; 0 Chinese characters in the English text."
   }
 }

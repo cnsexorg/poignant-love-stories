@@ -106,12 +106,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "争议题材审读：以 Historia Calamitatum、Fordham Medieval Sourcebook 与 Europeana 记述交叉；阿伯拉尔自述有自我辩护；书信是否全为原始情侣通信仍有争议；claims 已把“自述事件”和“书信真伪争议”分开标注。",
-    "note_en": "Contested review: checked Historia Calamitatum against the Fordham Medieval Sourcebook and Europeana. Abelard’s account is self-justifying, and the authenticity of the whole correspondence remains disputed; the claims ledger separates narrated events from the authenticity debate."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：争议题材审读：以 Historia Calamitatum、Fordham Medieval Sourcebook 与 Europeana 记述交叉；阿伯拉尔自述有自我辩护；书信是否全为原始情侣通信仍有争议；claims 已把“自述事件”和“书信真伪争议”分开标注。 复核证据：来源 4 条（primary 1）、claims 4 条（contested 1）、图像 3 张；中文 1283 字 / 英文 942 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Contested review: checked Historia Calamitatum against the Fordham Medieval Sourcebook and Europeana. Abelard’s account is self-justifying, and the authenticity of the whole correspondence remains disputed; the claims ledger separates narrated events from the authenticity debate. Evidence checked: 4 sources (1 primary), 4 claims (1 contested), 3 image records; 1283 Chinese characters / 942 English words; 0 Chinese characters in the English text."
   }
 }

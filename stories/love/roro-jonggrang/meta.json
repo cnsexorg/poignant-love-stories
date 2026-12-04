@@ -76,12 +76,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "tradition-batch",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1 — southeast-asia tradition batch"
+      "AI Editorial Desk v1 — southeast-asia tradition batch"
     ],
-    "date": "2026-12-03",
-    "note": "由「southeast-asia」传统批次审读覆盖：东南亚批次：把口传史诗、宫廷叙事与 UNESCO 名录文本分开；不把“东南亚”当单一文化区。重点复核 Panji、Darangen、Phra Aphai Mani 的表演情境、语言与殖民/民族国家整理层。",
-    "note_en": "Covered by the southeast-asia tradition batch: Southeast Asia batch: oral epic, court narrative and UNESCO-listed performance are kept apart; “Southeast Asia” is not treated as one culture area. The performance settings, languages and colonial/national collection layers of Panji, Darangen and Phra Aphai Mani were rechecked."
+    "date": "2026-12-04",
+    "note": "AI 传统批次审读（southeast-asia，2026-12-04）：东南亚批次：把口传史诗、宫廷叙事与 UNESCO 名录文本分开；不把“东南亚”当单一文化区。重点复核 Panji、Darangen、Phra Aphai Mani 的表演情境、语言与殖民/民族国家整理层。 复核证据：来源 3 条（primary 1）、claims 1 条（contested 0）、图像 2 张；中文 975 字 / 英文 952 词；英文中文残留 0。",
+    "note_en": "AI tradition-batch review (southeast-asia, 2026-12-04): Southeast Asia batch: oral epic, court narrative and UNESCO-listed performance are kept apart; “Southeast Asia” is not treated as one culture area. The performance settings, languages and colonial/national collection layers of Panji, Darangen and Phra Aphai Mani were rechecked. Evidence checked: 3 sources (1 primary), 1 claims (0 contested), 2 image records; 975 Chinese characters / 952 English words; 0 Chinese characters in the English text."
   }
 }

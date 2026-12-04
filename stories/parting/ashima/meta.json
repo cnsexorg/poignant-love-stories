@@ -98,12 +98,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "tradition-batch",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1 — china tradition batch"
+      "AI Editorial Desk v1 — china tradition batch"
     ],
-    "date": "2026-12-03",
-    "note": "由「china」传统批次审读覆盖：中国批次：把地方传说、戏曲、文人笔记与现代整理本分层；不把“汉族”当默认，不把地方信仰收编为统一神话。重点复核白蛇、梁祝、孟姜女、刘三姐等传说的地域异文与整理史。",
-    "note_en": "Covered by the china tradition batch: China batch: local legends, opera, literati notes and modern collections are layered. “Han” is not treated as the default, and local cults are not flattened into a single mythology. Regional variants and collection histories of White Snake, Liang-Zhu, Meng Jiangnü and Liu Sanjie were rechecked."
+    "date": "2026-12-04",
+    "note": "AI 传统批次审读（china，2026-12-04）：中国批次：把地方传说、戏曲、文人笔记与现代整理本分层；不把“汉族”当默认，不把地方信仰收编为统一神话。重点复核白蛇、梁祝、孟姜女、刘三姐等传说的地域异文与整理史。 复核证据：来源 5 条（primary 1）、claims 1 条（contested 0）、图像 2 张；中文 1494 字 / 英文 1291 词；英文中文残留 0。",
+    "note_en": "AI tradition-batch review (china, 2026-12-04): China batch: local legends, opera, literati notes and modern collections are layered. “Han” is not treated as the default, and local cults are not flattened into a single mythology. Regional variants and collection histories of White Snake, Liang-Zhu, Meng Jiangnü and Liu Sanjie were rechecked. Evidence checked: 5 sources (1 primary), 1 claims (0 contested), 2 image records; 1494 Chinese characters / 1291 English words; 0 Chinese characters in the English text."
   }
 }

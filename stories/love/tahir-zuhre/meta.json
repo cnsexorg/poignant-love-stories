@@ -75,12 +75,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "tradition-batch",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1 — caucasus-central-asia tradition batch"
+      "AI Editorial Desk v1 — caucasus-central-asia tradition batch"
     ],
-    "date": "2026-12-03",
-    "note": "由「caucasus-central-asia」传统批次审读覆盖：高加索/中亚批次：把口传史诗、苏联时期转写与民族国家经典化分开；不把 Manas、Dede Korkut、Kozy Korpesh 当作单一民族财产。重点复核译者、转写者与表演者署名。",
-    "note_en": "Covered by the caucasus-central-asia tradition batch: Caucasus/Central Asia batch: oral epic, Soviet-era transcription and national canonization are kept apart; Manas, Dede Korkut and Kozy Korpesh are not treated as the property of a single nation. Translators, transcribers and performers were rechecked for attribution."
+    "date": "2026-12-04",
+    "note": "AI 传统批次审读（caucasus-central-asia，2026-12-04）：高加索/中亚批次：把口传史诗、苏联时期转写与民族国家经典化分开；不把 Manas、Dede Korkut、Kozy Korpesh 当作单一民族财产。重点复核译者、转写者与表演者署名。 复核证据：来源 3 条（primary 1）、claims 1 条（contested 0）、图像 2 张；中文 964 字 / 英文 928 词；英文中文残留 0。",
+    "note_en": "AI tradition-batch review (caucasus-central-asia, 2026-12-04): Caucasus/Central Asia batch: oral epic, Soviet-era transcription and national canonization are kept apart; Manas, Dede Korkut and Kozy Korpesh are not treated as the property of a single nation. Translators, transcribers and performers were rechecked for attribution. Evidence checked: 3 sources (1 primary), 1 claims (0 contested), 2 image records; 964 Chinese characters / 928 English words; 0 Chinese characters in the English text."
   }
 }

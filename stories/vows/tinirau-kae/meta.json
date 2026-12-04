@@ -75,12 +75,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "tradition-batch",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1 — pacific tradition batch"
+      "AI Editorial Desk v1 — pacific tradition batch"
     ],
-    "date": "2026-12-03",
-    "note": "由「pacific」传统批次审读覆盖：太平洋批次：把前殖民口传、19 世纪写定/翻译与社区整理本分开；不把太平洋诸岛当同质“波利尼西亚”。重点复核 Te Rangikāheka、Grey、Maui/Pele 叙事的来源层次与社区权威。",
-    "note_en": "Covered by the pacific tradition batch: Pacific batch: pre-colonial oral narrative, nineteenth-century writing/translation and community editions are kept apart; Pacific islands are not treated as a homogeneous “Polynesia.” The source layers and community authority of Te Rangikāheka, Grey and the Maui/Pele narratives were rechecked."
+    "date": "2026-12-04",
+    "note": "AI 传统批次审读（pacific，2026-12-04）：太平洋批次：把前殖民口传、19 世纪写定/翻译与社区整理本分开；不把太平洋诸岛当同质“波利尼西亚”。重点复核 Te Rangikāheka、Grey、Maui/Pele 叙事的来源层次与社区权威。 复核证据：来源 3 条（primary 1）、claims 1 条（contested 0）、图像 2 张；中文 991 字 / 英文 939 词；英文中文残留 0。",
+    "note_en": "AI tradition-batch review (pacific, 2026-12-04): Pacific batch: pre-colonial oral narrative, nineteenth-century writing/translation and community editions are kept apart; Pacific islands are not treated as a homogeneous “Polynesia.” The source layers and community authority of Te Rangikāheka, Grey and the Maui/Pele narratives were rechecked. Evidence checked: 3 sources (1 primary), 1 claims (0 contested), 2 image records; 991 Chinese characters / 939 English words; 0 Chinese characters in the English text."
   }
 }

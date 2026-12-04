@@ -85,12 +85,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "日记审读：以 My Regiment UK 转写与 Anna Reid 书评核对；现存日记经过编辑与删节，不是逐日完整原件；正文保留围困背景与日记文本的编辑层，不把文学化补写当原始记录。",
-    "note_en": "Diary review: checked the My Regiment UK transcript and Anna Reid’s review. The surviving diary is edited and abridged, not a complete day-by-day original; the text keeps the siege context and the editorial layer distinct from the raw record."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：日记审读：以 My Regiment UK 转写与 Anna Reid 书评核对；现存日记经过编辑与删节，不是逐日完整原件；正文保留围困背景与日记文本的编辑层，不把文学化补写当原始记录。 复核证据：来源 3 条（primary 1）、claims 1 条（contested 0）、图像 3 张；中文 1266 字 / 英文 976 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Diary review: checked the My Regiment UK transcript and Anna Reid’s review. The surviving diary is edited and abridged, not a complete day-by-day original; the text keeps the siege context and the editorial layer distinct from the raw record. Evidence checked: 3 sources (1 primary), 1 claims (0 contested), 3 image records; 1266 Chinese characters / 976 English words; 0 Chinese characters in the English text."
   }
 }

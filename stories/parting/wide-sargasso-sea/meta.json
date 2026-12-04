@@ -117,12 +117,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "争议/加勒比审读：以 Penguin Classics 2000 年版与 Sydney Review of Books 五十周年评论核对；小说不是历史档案；殖民人类学测量照片被明确标为“需要批判观看的殖民档案”，不充当异域插图。",
-    "note_en": "Contested/Caribbean review: checked the Penguin Classics 2000 edition and the Sydney Review of Books fiftieth-anniversary essay. The novel is not treated as a historical archive; the colonial anthropometric photograph is explicitly framed as a colonial document to be read critically, not as exotic illustration."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：争议/加勒比审读：以 Penguin Classics 2000 年版与 Sydney Review of Books 五十周年评论核对；小说不是历史档案；殖民人类学测量照片被明确标为“需要批判观看的殖民档案”，不充当异域插图。 复核证据：来源 6 条（primary 1）、claims 3 条（contested 0）、图像 2 张；中文 1478 字 / 英文 901 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Contested/Caribbean review: checked the Penguin Classics 2000 edition and the Sydney Review of Books fiftieth-anniversary essay. The novel is not treated as a historical archive; the colonial anthropometric photograph is explicitly framed as a colonial document to be read critically, not as exotic illustration. Evidence checked: 6 sources (1 primary), 3 claims (0 contested), 2 image records; 1478 Chinese characters / 901 English words; 0 Chinese characters in the English text."
   }
 }

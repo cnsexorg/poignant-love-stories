@@ -99,12 +99,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "tradition-batch",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1 — middle-east-persia tradition batch"
+      "AI Editorial Desk v1 — middle-east-persia tradition batch"
     ],
-    "date": "2026-12-03",
-    "note": "由「middle-east-persia」传统批次审读覆盖：中东/波斯批次：把口传史诗、宫廷爱情叙事与苏非/宗教寓言分开；不把《一千零一夜》式框架当全部传统。重点复核 Layla/Majnun、Antar、Nizami 等文本的版本与翻译层。",
-    "note_en": "Covered by the middle-east-persia tradition batch: Middle East/Persia batch: oral epic, court romance and Sufi/religious allegory are kept apart; the Thousand-and-One-Nights frame is not treated as the whole tradition. The Layla/Majnun, Antar and Nizami transmission layers were rechecked."
+    "date": "2026-12-04",
+    "note": "AI 传统批次审读（middle-east-persia，2026-12-04）：中东/波斯批次：把口传史诗、宫廷爱情叙事与苏非/宗教寓言分开；不把《一千零一夜》式框架当全部传统。重点复核 Layla/Majnun、Antar、Nizami 等文本的版本与翻译层。 复核证据：来源 5 条（primary 1）、claims 1 条（contested 0）、图像 3 张；中文 1255 字 / 英文 1058 词；英文中文残留 0。",
+    "note_en": "AI tradition-batch review (middle-east-persia, 2026-12-04): Middle East/Persia batch: oral epic, court romance and Sufi/religious allegory are kept apart; the Thousand-and-One-Nights frame is not treated as the whole tradition. The Layla/Majnun, Antar and Nizami transmission layers were rechecked. Evidence checked: 5 sources (1 primary), 1 claims (0 contested), 3 image records; 1255 Chinese characters / 1058 English words; 0 Chinese characters in the English text."
   }
 }

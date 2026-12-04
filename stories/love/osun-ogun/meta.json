@@ -75,12 +75,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "tradition-batch",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1 — africa tradition batch"
+      "AI Editorial Desk v1 — africa tradition batch"
     ],
-    "date": "2026-12-03",
-    "note": "由「africa」传统批次审读覆盖：非洲批次：把 griot 表演、口传史诗与殖民/民族志记录分开；不把“部落”当固定单位。重点复核 Sunjata、Bayajidda、Mami Wata 等叙事的表演情境与族群归属，避免把区域案例写成全洲通则。",
-    "note_en": "Covered by the africa tradition batch: Africa batch: griot performance, oral epic and colonial/ethnographic records are kept apart; “tribe” is not treated as a fixed unit. The performance settings and ethnic attributions of Sunjata, Bayajidda and Mami Wata were rechecked, and regional cases are not generalized to the continent."
+    "date": "2026-12-04",
+    "note": "AI 传统批次审读（africa，2026-12-04）：非洲批次：把 griot 表演、口传史诗与殖民/民族志记录分开；不把“部落”当固定单位。重点复核 Sunjata、Bayajidda、Mami Wata 等叙事的表演情境与族群归属，避免把区域案例写成全洲通则。 复核证据：来源 3 条（primary 1）、claims 1 条（contested 0）、图像 2 张；中文 1004 字 / 英文 968 词；英文中文残留 0。",
+    "note_en": "AI tradition-batch review (africa, 2026-12-04): Africa batch: griot performance, oral epic and colonial/ethnographic records are kept apart; “tribe” is not treated as a fixed unit. The performance settings and ethnic attributions of Sunjata, Bayajidda and Mami Wata were rechecked, and regional cases are not generalized to the continent. Evidence checked: 3 sources (1 primary), 1 claims (0 contested), 2 image records; 1004 Chinese characters / 968 English words; 0 Chinese characters in the English text."
   }
 }

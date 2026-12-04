@@ -82,12 +82,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "tradition-batch",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1 — americas tradition batch"
+      "AI Editorial Desk v1 — americas tradition batch"
     ],
-    "date": "2026-12-03",
-    "note": "由「americas」传统批次审读覆盖：美洲批次：把原住民口传、殖民记录与后世民族主义重述分开；不把 Pocahontas、Hiawatha 等殖民中介文本当“原住民原声”。重点复核部落归属、同意与殖民档案的观看伦理。",
-    "note_en": "Covered by the americas tradition batch: Americas batch: Indigenous oral tradition, colonial records and later nationalist retellings are kept apart. Pocahontas, Hiawatha and similar mediated texts are not presented as unmediated Indigenous voice. Tribal attribution, consent and the ethics of viewing colonial archives were rechecked."
+    "date": "2026-12-04",
+    "note": "AI 传统批次审读（americas，2026-12-04）：美洲批次：把原住民口传、殖民记录与后世民族主义重述分开；不把 Pocahontas、Hiawatha 等殖民中介文本当“原住民原声”。重点复核部落归属、同意与殖民档案的观看伦理。 复核证据：来源 3 条（primary 1）、claims 1 条（contested 0）、图像 3 张；中文 1270 字 / 英文 1004 词；英文中文残留 0。",
+    "note_en": "AI tradition-batch review (americas, 2026-12-04): Americas batch: Indigenous oral tradition, colonial records and later nationalist retellings are kept apart. Pocahontas, Hiawatha and similar mediated texts are not presented as unmediated Indigenous voice. Tribal attribution, consent and the ethics of viewing colonial archives were rechecked. Evidence checked: 3 sources (1 primary), 1 claims (0 contested), 3 image records; 1270 Chinese characters / 1004 English words; 0 Chinese characters in the English text."
   }
 }

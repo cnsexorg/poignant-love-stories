@@ -82,12 +82,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "口传/民族志审读：以 KCL 论文与 ACJOL 研究核对伊费家族院落葬俗；正文把“祖先的院子”写成民族志现场，不推广为全约鲁巴通则；图注中的 Lega 面具与约鲁巴葬俗无直接关系，已按“物质语境”处理。",
-    "note_en": "Oral/ethnographic review: checked the KCL thesis and the ACJOL study on Ile-Ife compound burial. The account is kept as a situated ethnographic record, not a pan-Yoruba rule; the Lega mask is treated as material context, not as a Yoruba burial object."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：口传/民族志审读：以 KCL 论文与 ACJOL 研究核对伊费家族院落葬俗；正文把“祖先的院子”写成民族志现场，不推广为全约鲁巴通则；图注中的 Lega 面具与约鲁巴葬俗无直接关系，已按“物质语境”处理。 复核证据：来源 3 条（primary 1）、claims 1 条（contested 0）、图像 3 张；中文 1302 字 / 英文 1164 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Oral/ethnographic review: checked the KCL thesis and the ACJOL study on Ile-Ife compound burial. The account is kept as a situated ethnographic record, not a pan-Yoruba rule; the Lega mask is treated as material context, not as a Yoruba burial object. Evidence checked: 3 sources (1 primary), 1 claims (0 contested), 3 image records; 1302 Chinese characters / 1164 English words; 0 Chinese characters in the English text."
   }
 }

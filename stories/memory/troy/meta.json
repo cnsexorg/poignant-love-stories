@@ -90,12 +90,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "tradition-batch",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1 — europe tradition batch"
+      "AI Editorial Desk v1 — europe tradition batch"
     ],
-    "date": "2026-12-03",
-    "note": "由「europe」传统批次审读覆盖：欧洲批次：把中世纪文学、圣徒传、地方传说与回忆录分开；不把“民间”当成无作者的自然生长，也不把某国版本当唯一正统。重点复核亚瑟王、特洛伊、罗密欧与朱丽叶等后世接受史层。",
-    "note_en": "Covered by the europe tradition batch: Europe batch: medieval literature, hagiography, local legend and memoir are kept distinct. “Folklore” is not treated as anonymous natural growth, and no national version is made the only orthodox one. Arthurian, Trojan and Romeo-and-Juliet reception layers were rechecked."
+    "date": "2026-12-04",
+    "note": "AI 传统批次审读（europe，2026-12-04）：欧洲批次：把中世纪文学、圣徒传、地方传说与回忆录分开；不把“民间”当成无作者的自然生长，也不把某国版本当唯一正统。重点复核亚瑟王、特洛伊、罗密欧与朱丽叶等后世接受史层。 复核证据：来源 4 条（primary 1）、claims 1 条（contested 0）、图像 2 张；中文 1293 字 / 英文 960 词；英文中文残留 0。",
+    "note_en": "AI tradition-batch review (europe, 2026-12-04): Europe batch: medieval literature, hagiography, local legend and memoir are kept distinct. “Folklore” is not treated as anonymous natural growth, and no national version is made the only orthodox one. Arthurian, Trojan and Romeo-and-Juliet reception layers were rechecked. Evidence checked: 4 sources (1 primary), 1 claims (0 contested), 2 image records; 1293 Chinese characters / 960 English words; 0 Chinese characters in the English text."
   }
 }

@@ -92,12 +92,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "tradition-batch",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1 — south-asia tradition batch"
+      "AI Editorial Desk v1 — south-asia tradition batch"
     ],
-    "date": "2026-12-03",
-    "note": "由「south-asia」传统批次审读覆盖：南亚批次：把史诗、往世书、地方表演与现代民族主义重述分开；不把梵语文本当唯一权威。重点复核种姓、性别与宗教归属在叙事中的处理，避免把“印度”当作单一传统。",
-    "note_en": "Covered by the south-asia tradition batch: South Asia batch: epic, puranic, regional performance and modern nationalist retellings are kept apart; Sanskrit texts are not treated as the only authority. Caste, gender and religious affiliation were rechecked, and “India” is not treated as a single tradition."
+    "date": "2026-12-04",
+    "note": "AI 传统批次审读（south-asia，2026-12-04）：南亚批次：把史诗、往世书、地方表演与现代民族主义重述分开；不把梵语文本当唯一权威。重点复核种姓、性别与宗教归属在叙事中的处理，避免把“印度”当作单一传统。 复核证据：来源 4 条（primary 1）、claims 1 条（contested 0）、图像 3 张；中文 1429 字 / 英文 1063 词；英文中文残留 0。",
+    "note_en": "AI tradition-batch review (south-asia, 2026-12-04): South Asia batch: epic, puranic, regional performance and modern nationalist retellings are kept apart; Sanskrit texts are not treated as the only authority. Caste, gender and religious affiliation were rechecked, and “India” is not treated as a single tradition. Evidence checked: 4 sources (1 primary), 1 claims (0 contested), 3 image records; 1429 Chinese characters / 1063 English words; 0 Chinese characters in the English text."
   }
 }

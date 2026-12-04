@@ -75,12 +75,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "回忆录审读：以冒辟疆《影梅庵忆语》与同时代笔记互证；这是男性悼亡视角，董小宛的形象经过文学化与道德化；正文保留“需与同时代笔记互证”的限定，不把悼亡文字当客观传记。",
-    "note_en": "Memoir review: checked Mao Pijiang’s Recollections and contemporary notes. The account is a male mourning narrative, and Dong Xiaowan’s image is literary and moralized; the text keeps the need for cross-checking against contemporary notes."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：回忆录审读：以冒辟疆《影梅庵忆语》与同时代笔记互证；这是男性悼亡视角，董小宛的形象经过文学化与道德化；正文保留“需与同时代笔记互证”的限定，不把悼亡文字当客观传记。 复核证据：来源 3 条（primary 1）、claims 1 条（contested 0）、图像 2 张；中文 866 字 / 英文 902 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Memoir review: checked Mao Pijiang’s Recollections and contemporary notes. The account is a male mourning narrative, and Dong Xiaowan’s image is literary and moralized; the text keeps the need for cross-checking against contemporary notes. Evidence checked: 3 sources (1 primary), 1 claims (0 contested), 2 image records; 866 Chinese characters / 902 English words; 0 Chinese characters in the English text."
   }
 }

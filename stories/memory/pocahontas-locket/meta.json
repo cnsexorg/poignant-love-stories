@@ -102,12 +102,15 @@
   ],
   "editorial_note": "Pocahontas died at Gravesend, but the story and the locket belong to the Virginia–London exchange. culture=americas follows the American strand, not the English burial place.",
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "争议/美洲审读：以 Historic Jamestowne、Smithsonian 与 Britannica 交叉；1617 年格雷夫森德、肖像盒与后世肖像传统分开处理；不把浪漫化画像当写生；claims 保留“肖像盒是否属于 Pocahontas”的争议状态。",
-    "note_en": "Contested/Americas review: checked Historic Jamestowne against Smithsonian and Britannica. The 1617 Gravesend death, the locket and the later portrait tradition are kept distinct; the romanticized portrait is not treated as a life image, and the locket’s attribution remains contested in the claims ledger."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：争议/美洲审读：以 Historic Jamestowne、Smithsonian 与 Britannica 交叉；1617 年格雷夫森德、肖像盒与后世肖像传统分开处理；不把浪漫化画像当写生；claims 保留“肖像盒是否属于 Pocahontas”的争议状态。 复核证据：来源 4 条（primary 1）、claims 3 条（contested 0）、图像 3 张；中文 1271 字 / 英文 948 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Contested/Americas review: checked Historic Jamestowne against Smithsonian and Britannica. The 1617 Gravesend death, the locket and the later portrait tradition are kept distinct; the romanticized portrait is not treated as a life image, and the locket’s attribution remains contested in the claims ledger. Evidence checked: 4 sources (1 primary), 3 claims (0 contested), 3 image records; 1271 Chinese characters / 948 English words; 0 Chinese characters in the English text."
   }
 }

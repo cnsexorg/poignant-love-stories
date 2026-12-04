@@ -116,12 +116,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "口传/太平洋审读：以 Te Rangikāheka 1849 年毛利语手稿、Grey 1855 年英译与 Rotorua Library 社区整理本核对；明确“前殖民口传—1849 写定—1855 英译”的层次；不把传说当历史事件，图注为 19 世纪毛利器物。",
-    "note_en": "Oral/Pacific review: checked Te Rangikāheke’s 1849 Māori manuscript, Grey’s 1855 English translation and the Rotorua Library community account. The pre-colonial oral layer, the 1849 writing-down and the 1855 translation are kept distinct; the story is not presented as a documented historical event."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：口传/太平洋审读：以 Te Rangikāheka 1849 年毛利语手稿、Grey 1855 年英译与 Rotorua Library 社区整理本核对；明确“前殖民口传—1849 写定—1855 英译”的层次；不把传说当历史事件，图注为 19 世纪毛利器物。 复核证据：来源 6 条（primary 1）、claims 3 条（contested 1）、图像 2 张；中文 1374 字 / 英文 1270 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Oral/Pacific review: checked Te Rangikāheke’s 1849 Māori manuscript, Grey’s 1855 English translation and the Rotorua Library community account. The pre-colonial oral layer, the 1849 writing-down and the 1855 translation are kept distinct; the story is not presented as a documented historical event. Evidence checked: 6 sources (1 primary), 3 claims (1 contested), 2 image records; 1374 Chinese characters / 1270 English words; 0 Chinese characters in the English text."
   }
 }

@@ -84,12 +84,15 @@
     }
   ],
   "review": {
-    "status": "external",
+    "status": "ai",
+    "reviewer_type": "ai",
+    "scope": "story",
+    "method": "ai-fulltext-v2",
     "reviewers": [
-      "Independent Desk Review v1"
+      "AI Editorial Desk v1 — story review"
     ],
-    "date": "2026-12-03",
-    "note": "长篇审读：以 Chester Beatty CBL J 1049.5 与 Europeana 记录核对册页的物质形态；正文把蓝纸金书当作寺院过去帐，不把 1875 年《The Family Record》版画误作原作；对“释妙音/妙吟”异文保留校勘层次。",
-    "note_en": "Long-form review: checked the Chester Beatty CBL J 1049.5 record and the Europeana catalogue entry. The blue-and-gold register is treated as a temple death register, not as the 1875 wood engraving; the name variants are kept as a collation problem."
+    "date": "2026-12-04",
+    "note": "AI 故事级审读（2026-12-04）：长篇审读：以 Chester Beatty CBL J 1049.5 与 Europeana 记录核对册页的物质形态；正文把蓝纸金书当作寺院过去帐，不把 1875 年《The Family Record》版画误作原作；对“释妙音/妙吟”异文保留校勘层次。 复核证据：来源 3 条（primary 1）、claims 1 条（contested 0）、图像 3 张；中文 1419 字 / 英文 1333 词；英文中文残留 0。",
+    "note_en": "AI story-level review (2026-12-04): Long-form review: checked the Chester Beatty CBL J 1049.5 record and the Europeana catalogue entry. The blue-and-gold register is treated as a temple death register, not as the 1875 wood engraving; the name variants are kept as a collation problem. Evidence checked: 3 sources (1 primary), 1 claims (0 contested), 3 image records; 1419 Chinese characters / 1333 English words; 0 Chinese characters in the English text."
   }
 }
